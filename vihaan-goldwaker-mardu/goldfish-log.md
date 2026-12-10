@@ -1,5 +1,7 @@
 # Goldfish Log — Vihaan, Goldwaker
 
+> **Anguished Unmaking no lugar da Requisition Raid — simulação + custo real da Raid (13ª rodada), 2026-12-10:** [`resultados-ab/2026-12-10-anguished-unmaking/LEIAME.md`](resultados-ab/2026-12-10-anguished-unmaking/LEIAME.md) — brutos `.json.xz`, código, testes, bit-identidade, regressão, mutação, determinismo, `SHA256SUMS` e `cmp` (Regra #8 do `CLAUDE.md`).
+
 > **O que cada lista do Vihaan pode emprestar da outra (nossa × Olívia/Commander at Home), 2026-12-10:** [`resultados-ab/2026-12-10-trocas-entre-listas/LEIAME.md`](resultados-ab/2026-12-10-trocas-entre-listas/LEIAME.md) — avaliação por oráculo, rulings, motores e Spellbook antes/depois (sem simulação), dados brutos `.json.xz`, scripts, `SHA256SUMS` e conferência por `cmp` (Regra #8 do `CLAUDE.md`).
 
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
@@ -38,6 +40,92 @@
 
 
 ---
+
+## Anguished Unmaking no lugar da Requisition Raid — simulação + custo real da Raid (13ª rodada) — 2026-12-10
+
+**Pedido:** *"FAÇA A SIMULAÇÃO COM O ANGUSIHED UNMAKING PRIMEIRO"*, depois da avaliação de trocas entre as listas (`resultados-ab/2026-12-10-trocas-entre-listas/AVALIACAO.md`). **Nenhuma lista foi alterada.** Dados brutos, código e reprodução:
+[`resultados-ab/2026-12-10-anguished-unmaking/LEIAME.md`](resultados-ab/2026-12-10-anguished-unmaking/LEIAME.md) (Regra #8).
+
+**Veredito:** no goldfish, trocar a Requisition Raid pela Anguished Unmaking **não muda nada mensurável nos motores**: vitória até T8 **−0,02 ±0,19 pp** (convenção do arquivo), comandante até T3/T4 +0,05/+0,04 pp, Treasures −0,03, drain e dano dentro do ruído; no modo de resiliência o mesmo.
+O que a troca custa no simulador é só **vida** (−3 por conjuração: **−0,46 ±0,08** de vida final por partida na convenção, −0,16 ±0,08 como instantânea) e **disponibilidade** (custa 3, a Raid 2: conjurada até T6 em 7,4% das partidas contra 12,3%). O argumento a favor da troca, resposta **em instante** a qualquer permanente
+não-terreno (a lacuna que a seção de 2026-10-03 já registrava: *Council's Judgment e Requisition Raid são as únicas respostas a encantamento/artefato, nenhuma em instant*), é 📊: o goldfish não tem permanente de oponente, então **a simulação não confirma nem refuta a troca; só mostra que ela não custa nada aos motores**.
+Commander Spellbook: **4 → 4 combos, 0 novos** (cenário `o_unmaking`, `resultados-ab/2026-12-10-trocas-entre-listas/`; controles positivo e de corte passaram).
+
+**Achado de simulador (Regra #1), vale pra lista ATUAL:** a **Requisition Raid** tem **Spree**, e o ruling de 2024-04-12 manda *"You must choose at least one of the listed modes and pay its associated additional cost"*: custo mínimo real `{W}`+`{1}` = **2**; o simulador cobrava **1**
+(a auditoria de 2026-09-14 marcou isso como "modelado como remoção genérica de custo base… estrutural", o que estava errado: custo é dado do oráculo, não estado de oponente; o Kutzil já cobrava 2 desde 2026-09-13). Corrigido atrás de `REQUISITION_RAID_SPREE_COST_ENABLED` (padrão ligada; o MV continua 1).
+Efeito isolado da correção (`base_raid2 − base`): vitória até T8 **−0,27 ±0,18 pp** no modo padrão (o simulador superestimava a lista) e **+0,09 ±0,12** na resiliência (ruído). **Todos os números absolutos anteriores foram medidos com a Raid custando 1**; as linhas de base não foram refeitas.
+
+### Oráculo e rulings (Scryfall ao vivo, 2026-12-10; lidos ANTES de montar o harness, Regra #3)
+
+- **Anguished Unmaking** `{1}{W}{B}` Instant: *Exile target nonland permanent. You lose 3 life.* Ruling (2024-04-12): alvo ilegal na resolução ⇒ nada acontece, **sem perda de vida**.
+- **Requisition Raid** `{W}` Sorcery, Spree: `+{1}` destruir artefato alvo / `+{1}` destruir encantamento alvo / `+{1}` +1/+1 em cada criatura que um jogador alvo controla. Rulings (2024-04-12): é preciso escolher ao menos um modo e pagar o custo dele; **o MV é só o custo impresso** (cascade/Lotho leem 1); modo com alvo só se houver alvo legal.
+
+### Como foi simulado (o simulador foi preservado; a carta entra por `swap` e monkeypatch)
+
+11 variantes pareadas (mesma semente), dois modos (padrão e resiliência), 8 turnos, N=2.000 e N=10.000; troca posicional. Linhas principais: `unm_main_cor − base_raid2_cor` (a Unmaking como toda remoção do arquivo: main phase, mais barata primeiro) e `unm_held_cor − base_raid2_cor` (**instantânea**:
+só no fim do meu turno e só com mana de **terreno/rocha que sobrou**, sem gastar Treasure; é turno separado para o Lotho e a cascade da Rain of Riches; a Magda ganha o Treasure próprio por esse crime, pois o gatilho é 1× por turno e o turno do oponente é outro). Cor conferida **dos dois lados** (`{1}{W}{B}` e `{W}`; otimista). Controles: cortar Sol Ring e Arcane Signet.
+
+Modelagem da Unmaking: *Exile target nonland permanent* = 📊 (comete crime, conta como remoção); *You lose 3 life* = `state.life −= 3`; o ruling do alvo ilegal = 📊. Clausula por cláusula em `checklist-oraculo.md`.
+
+### Resultados (diferença pareada variante − base, IC95%)
+
+**Modo padrao, N=10.000 (sementes 3.000.000+i, 8 turnos), diferenca pareada (variante − base) com IC95%:**
+
+| troca (variante − base) | win<=T8 (pp) | cmd<=T3 (pp) | cmd<=T4 (pp) | Treasures | combate | drain | vida final | remocoes |
+|---|---|---|---|---|---|---|---|---|
+| so' a Raid custando 2 (correcao de custo no simulador) (`base_raid2` − `base`) | -0.27 ±0.18 | -0.05 ±0.06 | -0.02 ±0.04 | +0.00 ±0.05 | -0.35 ±0.26 | -0.04 ±0.24 | -0.01 ±0.07 | -0.01 ±0.00 |
+| **Unmaking no lugar da Raid, convencao do arquivo (main), cor conferida**, Raid custo real (`unm_main_cor` − `base_raid2_cor`) | -0.02 ±0.19 | +0.05 ±0.04 | +0.04 ±0.04 | -0.03 ±0.07 | -0.01 ±0.30 | -0.04 ±0.30 | -0.46 ±0.08 | -0.04 ±0.01 |
+| **Unmaking como instantanea (so' mana de terreno/rocha que sobra), cor conferida**, Raid custo real (`unm_held_cor` − `base_raid2_cor`) | +0.33 ±0.19 | +0.05 ±0.04 | +0.04 ±0.04 | +0.00 ±0.07 | +0.55 ±0.31 | +0.07 ±0.32 | -0.16 ±0.08 | -0.13 ±0.01 |
+| referencia: Raid sai e entra carta morta (`blank_raid` − `base`) | +0.24 ±0.18 | +0.05 ±0.04 | +0.03 ±0.03 | +0.04 ±0.06 | +0.38 ±0.15 | +0.16 ±0.24 | +0.05 ±0.06 | -0.21 ±0.01 |
+| **controle** cortar Sol Ring (`ctrl_sol_ring` − `base`) | -4.28 ±0.43 | -1.01 ±0.20 | -0.68 ±0.16 | -1.22 ±0.17 | -6.11 ±0.81 | -2.34 ±0.44 | -0.53 ±0.12 | -0.04 ±0.01 |
+| **controle** cortar Arcane Signet (`ctrl_signet` − `base`) | -0.41 ±0.27 | -0.33 ±0.20 | -0.50 ±0.15 | -0.15 ±0.14 | -0.58 ±0.28 | +0.05 ±0.66 | +0.04 ±0.19 | -0.00 ±0.01 |
+
+Disponibilidade (% das partidas em que a carta ja' foi conjurada ate' o fim do turno):
+
+| carta/politica | <=T3 | <=T4 | <=T5 | <=T6 | <=T7 | <=T8 |
+|---|---|---|---|---|---|---|
+| Requisition Raid (custo real 2, cor) | 3.9% | 6.9% | 10.0% | 12.3% | 15.3% | 18.9% |
+| Anguished Unmaking, main (cor) | 0.1% | 0.9% | 3.7% | 7.4% | 11.4% | 15.4% |
+| Anguished Unmaking, instantanea (cor) | 0.0% | 0.1% | 0.5% | 1.7% | 3.6% | 6.6% |
+
+**Modo resiliencia, N=10.000 (sementes 3.000.000+i, 8 turnos), diferenca pareada (variante − base) com IC95%:**
+
+| troca (variante − base) | win<=T8 (pp) | cmd<=T3 (pp) | cmd<=T4 (pp) | Treasures | combate | drain | vida final | remocoes |
+|---|---|---|---|---|---|---|---|---|
+| so' a Raid custando 2 (correcao de custo no simulador) (`base_raid2` − `base`) | +0.09 ±0.12 | +0.01 ±0.07 | +0.03 ±0.06 | +0.02 ±0.03 | -0.04 ±0.11 | -0.00 ±0.05 | -0.01 ±0.04 | -0.01 ±0.00 |
+| **Unmaking no lugar da Raid, convencao do arquivo (main), cor conferida**, Raid custo real (`unm_main_cor` − `base_raid2_cor`) | -0.01 ±0.13 | +0.04 ±0.05 | +0.02 ±0.05 | -0.03 ±0.03 | -0.06 ±0.19 | -0.02 ±0.07 | -0.35 ±0.05 | -0.05 ±0.01 |
+| **Unmaking como instantanea (so' mana de terreno/rocha que sobra), cor conferida**, Raid custo real (`unm_held_cor` − `base_raid2_cor`) | +0.08 ±0.15 | +0.04 ±0.05 | +0.02 ±0.05 | -0.02 ±0.04 | +0.20 ±0.19 | +0.04 ±0.08 | -0.13 ±0.05 | -0.11 ±0.01 |
+| referencia: Raid sai e entra carta morta (`blank_raid` − `base`) | +0.18 ±0.14 | +0.08 ±0.06 | +0.04 ±0.06 | +0.01 ±0.04 | +0.18 ±0.14 | +0.05 ±0.07 | +0.01 ±0.04 | -0.18 ±0.01 |
+| **controle** cortar Sol Ring (`ctrl_sol_ring` − `base`) | -1.15 ±0.24 | -1.39 ±0.23 | -1.16 ±0.21 | -0.45 ±0.07 | -2.39 ±0.28 | -0.65 ±0.13 | -0.12 ±0.06 | -0.02 ±0.01 |
+| **controle** cortar Arcane Signet (`ctrl_signet` − `base`) | +0.02 ±0.16 | -0.20 ±0.21 | -0.57 ±0.18 | -0.07 ±0.05 | -0.14 ±0.17 | -0.08 ±0.09 | +0.04 ±0.05 | -0.00 ±0.01 |
+
+Disponibilidade (% das partidas em que a carta ja' foi conjurada ate' o fim do turno):
+
+| carta/politica | <=T3 | <=T4 | <=T5 | <=T6 | <=T7 | <=T8 |
+|---|---|---|---|---|---|---|
+| Requisition Raid (custo real 2, cor) | 3.9% | 6.7% | 9.1% | 11.4% | 13.5% | 15.8% |
+| Anguished Unmaking, main (cor) | 0.1% | 0.8% | 3.0% | 5.8% | 8.9% | 11.7% |
+| Anguished Unmaking, instantanea (cor) | 0.0% | 0.1% | 0.5% | 1.5% | 2.8% | 4.8% |
+
+**Como ler (Regra #5: o simulador é evidência de apoio, não árbitro):**
+- **A linha "instantânea" (+0,33 ±0,19 pp em vitória até T8, 63 partidas ganhas × 30 perdidas) NÃO é vantagem da carta:** é o simulador **premiando não gastar mana**. A referência `blank_raid` (a Raid vira carta morta) dá +0,24 ±0,18 pp: qualquer remoção conjurada como proxy tira mana do desenvolvimento, e a Unmaking como instantânea quase nunca é conjurada (6,6% das partidas até T8). Na resiliência some (+0,08 ±0,15).
+- **Disponibilidade:** o simulador gasta mana de forma gananciosa; 3 de mana livres no fim do turno quase não existem antes de T6. Segurar a Unmaking aberta tem um custo de desenvolvimento real que só a linha `main` mede (vitória −0,02, comandante +0,05, ou seja, nada).
+- **Raid pelo simulador:** vale ~0 (a carta morta no lugar dela dá +0,24 pp); o simulador não vê o que ela faz de verdade (destruir artefato e encantamento, os dois modos juntos).
+- **Controles passaram:** cortar Sol Ring −4,28 ±0,43 pp (padrão) e −1,15 ±0,24 (resiliência); cortar Arcane Signet atrasa o comandante (−0,50 ±0,15 pp até T4).
+- **Cor:** o `{1}{W}{B}` trava a conjuração (custo coberto, cor faltando) em 0,038 turno por partida; a Raid `{W}` em 0,057 (fica mais tempo na mão); leitura otimista.
+- **Magda:** a janela de instantânea rende +0,0057 Treasure por partida (+0,0039 na resiliência): irrelevante.
+- **Modo 3 da Raid (+1/+1 em cada criatura minha; mirar eu mesmo) não modelado, teto medido:** ≈0,93 ponto de combate por partida de 54,3 (**1,7%**) supondo que todas as criaturas sobrevivem e atacam até T8; não muda a conclusão.
+
+### Validação (CLAUDE.md, Regra #1 e #10)
+
+Suíte do repositório 31/31 (+1 teste do custo Spree); 15 testes dirigidos (clausulas, custo, cor, janela, premissa do Lotho/Rain com **controle positivo**); **bit-identidade 20.000/20.000 × 2 modos** (chave da Raid desligada × `4fcf97c`); **regressão 20.000 × 14 configurações, 0 exceções, 0 violações de invariante**
+(dois falsos positivos do PRÓPRIO invariante achados e corrigidos antes: comandante vem da zona de comando, `impulse_lands` guarda tuplas); **controle de mutação 7/7** (quebrar o harness dispara o invariante certo); **determinismo** com 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos idêntico; tabelas refeitas dos `.json.xz` por `cmp`.
+
+**Varredura da classe "custo adicional obrigatório não cobrado" (`varredura-2026-10-05/scripts/audit_spree.py`):** 7 cartas Spree no cache, 4 pares (deck, carta) em listas: Vihaan e Kutzil (Requisition Raid), Nekusar (Return the Favor, `{R}{R}`+`{1}` = 3: o simulador cobra 3) e Mothman (Smuggler's Surprise, modos modelados com custo). **Só o Vihaan estava errado**; li à mão a linha de registro de cada um, não as demais cláusulas.
+
+### Escopo NÃO verificado
+Valor contra oponente real (exílio × destruir, instante, escolha de alvo, ruling do alvo ilegal) 📊; a política `held` é um modelo meu e a decisão real de segurar mana não é modelada; cor otimista só nas duas cartas; resposta da Unmaking ao ataque de oponente do modo de resiliência não implementada;
+Teysa Karlov e as outras candidatas da avaliação **não foram simuladas**; outras 3 cartas Spree só pelo custo. A escolha do corte continua sendo sua.
 
 ## Mythos of Snapdax entra no lugar do Blood Money — 2026-10-04 (12ª rodada)
 

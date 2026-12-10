@@ -361,6 +361,26 @@ def test_mythos_swap_pairs_with_blood_money_position():
         vg.BASE_LIBRARY = base
 
 
+def test_requisition_raid_spree_cost():
+    # 13a rodada: Spree (ruling 2024-04-12): "You must choose at least one of the listed modes and pay its associated additional cost" => {W}+{1} = 2; o MV continua 1
+    flag = vg.REQUISITION_RAID_SPREE_COST_ENABLED
+    try:
+        s = fresh(hand=["Requisition Raid"])
+        put(s, "Plains")
+        s.commander_in_play = True
+        vg.REQUISITION_RAID_SPREE_COST_ENABLED = True
+        assert vg.CARD_DB["Requisition Raid"].mv == 1 and vg.spell_cost(s, "Requisition Raid") == 2
+        assert not vg.can_cast(s, "Requisition Raid")               # 1 de mana nao basta
+        put(s, "Swamp")
+        assert vg.can_cast(s, "Requisition Raid")
+        vg.main_phase(s)
+        assert "Requisition Raid" in s.graveyard and s.mana_spent_this_turn == 2 and s.commits_crime_this_turn
+        vg.REQUISITION_RAID_SPREE_COST_ENABLED = False              # desligada: o custo de antes (1)
+        assert vg.spell_cost(s, "Requisition Raid") == 1
+    finally:
+        vg.REQUISITION_RAID_SPREE_COST_ENABLED = flag
+
+
 def run_all():
     tests = [(n, f) for n, f in sorted(globals().items()) if n.startswith("test_") and callable(f)]
     failed = 0

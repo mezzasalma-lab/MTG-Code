@@ -4,6 +4,8 @@ Pedido do usuário (2026-12-10), depois do comparativo ([`../2026-12-10-comparat
 Protocolo: Regras #3 (rulings antes de concluir), #4 e adendo (documentação do deck → Commander Spellbook antes/depois com controles → enumeração por script → corte avaliado pelo mesmo critério), #5 (oráculo, regras e deck primeiro; simulador só como apoio) e `references/user-standing-rules.md` §7 (probabilidade real de cada combo).
 **Nenhuma lista foi alterada.** Isto é avaliação; quem decide o corte é você (o próprio `goldfish-log.md` do deck já registra que a escolha do que sai é sua).
 
+> **Atualização posterior (2026-12-10, mesma sessão):** a **Anguished Unmaking** (no lugar da Requisition Raid) foi **simulada** a pedido do usuário: [`../2026-12-10-anguished-unmaking/LEIAME.md`](../2026-12-10-anguished-unmaking/LEIAME.md). Resultado: nenhum custo mensurável nos motores (vitória até T8 −0,02 ±0,19 pp, N=10.000), só −3 de vida por conjuração; o valor da carta (resposta em instante) segue 📊. A mesma rodada achou e corrigiu no simulador o custo da Requisition Raid (Spree: custo mínimo real 2, não 1). O resto desta avaliação (Teysa etc.) segue **sem simulação**; onde o texto abaixo diz "nada foi simulado", vale para o que não é a Unmaking.
+
 ## Veredito
 
 **Nossa lista, o que vale pegar da dela (nesta ordem):**

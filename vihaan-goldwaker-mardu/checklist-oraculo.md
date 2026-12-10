@@ -1,5 +1,19 @@
 # Checklist cláusula-a-cláusula — Vihaan, Goldwaker
 
+## Anguished Unmaking no lugar da Requisition Raid (13ª rodada) — oráculo, rulings e cláusulas — 2026-12-10
+
+Origem: *"FAÇA A SIMULAÇÃO COM O ANGUSIHED UNMAKING PRIMEIRO"*. Oráculo e rulings **ao vivo** (Scryfall, 2026-12-10), lidos antes de montar o harness (Regra #3). A carta **não está na lista**: vive só no harness (`resultados-ab/2026-12-10-anguished-unmaking/orquestracao/unm_common.py`).
+
+| Cláusula do oráculo | Ruling | Modelagem |
+|---|---|---|
+| **Anguished Unmaking** `{1}{W}{B}` Instant | — | ✅ MV 3, `instant`, tag `removal`; `{W}`+`{B}` em fontes distintas na variante de cor (`color_sources`/`pips_ok`) |
+| *Exile target nonland permanent.* | alvo ilegal na resolução ⇒ a magia não resolve | 📊 **estrutural** (permanente de OPONENTE; o goldfish não o modela): conta em `removal_cast_total` e **comete crime** (`commits_crime_this_turn`, Magda). O ruling do alvo ilegal também é 📊 (o proxy sempre tem alvo legal) |
+| *You lose 3 life.* | 2024-04-12: sem alvo legal, **não perde** vida | ✅ `state.life -= 3` ao resolver (o simulador não tem derrota por vida; só métrica) |
+| Timing: **Instant** | — | ✅ variante `held`: só no fim do meu turno, com mana de terreno/rocha que sobrou; turno separado para o Lotho/Rain of Riches; Magda ganha o Treasure próprio. 📊 responder a ameaça de oponente |
+| **Requisition Raid** `{W}` Sorcery, **Spree** (já na lista) | 2024-04-12: **escolha ao menos um modo e pague o custo dele**; MV = só o custo impresso | 🐛 **corrigido nesta rodada:** custava 1; custo mínimo real `{W}`+`{1}` = **2** (`REQUISITION_RAID_SPREE_COST_ENABLED`, `spell_cost`; o MV segue 1). A auditoria de 2026-09-14 (linha "Requisition Raid (Spree)" acima) a marcou como "estrutural"; o custo nunca foi estrutural (Regra #7, item 2) |
+| Raid modo 1/2: destruir artefato / encantamento alvo | só se houver alvo legal | 📊 estrutural (permanente de oponente); comete crime |
+| Raid modo 3: +1/+1 em cada criatura que um jogador alvo controla | — | 📊 **não modelado, teto medido:** mirando eu mesmo, ≤1,7% do dano de combate do proxy (`resumos/ab_10000.txt`); o poder de cada criatura está em `CREATURE_POWER`, então **não** é estrutural: é trabalho de modelagem não feito, declarado |
+
 ## Mythos of Snapdax entra no lugar do Blood Money (12ª rodada) — oráculo, rulings e cláusulas — 2026-10-04
 
 Origem: mensagem do usuário: *"Quero adicionar o Mythos pelo menos."* (corte escolhido por ele: **Blood Money**). Oráculo e rulings **ao vivo** (Scryfall, 2026-10-04, **lidos antes de codar e relidos contra o código**; `resultados-ab/2026-10-04-mythos-no-lugar-do-blood-money/dados/oraculo_rulings_ao_vivo.json`). A lista mudou; a Mythos não tem `flavor_name` (Regra #2), é legal em Commander e tem identidade `BRW`.

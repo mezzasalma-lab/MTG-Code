@@ -450,6 +450,11 @@ COMMANDER_TAX_ENABLED = True                 # CR 903.8: o imposto ({2} por cast
 MYTHOS_REPLACES_BLOOD_MONEY_ENABLED = True   # a lista tem Mythos of Snapdax no lugar do Blood Money
 MYTHOS_COLOR_CHECK_ENABLED = True            # a Mythos so' e' conjuravel com `{W}{W}` nas fontes em campo (o resto do simulador ignora cor de mana)
 CASCADE_DECLINE_HELD_WIPES_ENABLED = True    # achado na validacao da Mythos: o cascade ("you MAY cast it") conjurava a forca todo wipe proprio que acertasse, ignorando a retencao da 10a rodada; agora o acerto segurado vai pro fundo da biblioteca
+REQUISITION_RAID_SPREE_COST_ENABLED = True   # 13a rodada (2026-12-10, achado ao montar o A/B da Anguished Unmaking): Requisition Raid tem SPREE e o ruling de 2024-04-12 manda "You must choose at least one of the
+# listed modes and pay its associated additional cost": o custo MINIMO real e' {W}+{1} = 2 (cada modo custa {1}), o simulador cobrava so' {W} = 1. O MV continua 1 (cascade/Lotho leem o MV, nao o custo
+# pago; ruling: "The mana value of a spell with spree is determined only by its mana cost"). O proxy escolhe 1 modo (o mais barato). Desligada, o arquivo se comporta bit-a-bit como o do commit 4fcf97c.
+# Os efeitos dos modos (destruir artefato/encantamento do oponente) sao 📊; o modo 3 (+1/+1 em cada criatura que um jogador controla) nao e' estrutural, mas o teto medido e' ~1,6% do dano de
+# combate do proxy (resultados-ab/2026-12-10-anguished-unmaking/resumos/ab_10000.txt), entao segue nao modelado e DECLARADO.
 OWN_WIPES =("Blood Money", "Blasphemous Act", "Mythos of Snapdax")
 MYTHOS = "Mythos of Snapdax"
 KEEP_ENGINES = ("Vihaan, Goldwaker", "Mahadi, Emporium Master", "Mayhem Devil")  # ordem da criatura que guardo na Mythos
@@ -1258,6 +1263,8 @@ def spell_cost(state: GameState, name: str) -> int:
         return mv + 2 * state.commander_cast_count  # CR 903.8: o comandante conjurado da zona de comando custa {2} a mais por cast anterior
     if BLASPHEMOUS_ACT_COST_REDUCTION_ENABLED and name == "Blasphemous Act":
         return max(1, mv - creatures_on_battlefield(state))
+    if REQUISITION_RAID_SPREE_COST_ENABLED and name == "Requisition Raid":
+        return mv + 1  # Spree: {W} + o custo adicional do modo escolhido, no minimo UM modo ({1})
     return mv
 
 

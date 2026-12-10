@@ -13,7 +13,7 @@ Pedido do usuário (2026-12-10): *"Sim, avalie o que cada lista poderia empresta
    - **lote 2** (`trocas2.json`): cortes finais da lista dela (`h_splendor2`, `h_xorn2`, `h_bats2`, `h_splendor_xorn`, `h_quatro2`) e as duas **uniões** de 140 cartas **com controles** (`U_nossa+soDela`, `U_olivia+soNossa`).
    - `uniao.json` (primeira rodada das uniões, **sem** controles): superada pelas do lote 2; o resultado foi o mesmo.
 6. **Probabilidade** de cada combo (`orquestracao/hipergeo.py`, §7 das regras do usuário): N = 7 + T cartas, 99 no baralho, sem tutor; inclusão-exclusão exata e Monte Carlo de 400 mil com semente fixa.
-7. **Simulador:** só como apoio, e só a tabela já arquivada do `goldfish-log.md` (Inevitable Defeat no lugar de Requisition Raid). Nenhuma candidata está no simulador (`grep` de Teysa em `vihaan_goldfish_v1.py` = 0), então nenhum A/B foi rodado.
+7. **Simulador:** só como apoio, e só a tabela já arquivada do `goldfish-log.md` (Inevitable Defeat no lugar de Requisition Raid). Nenhuma candidata está no simulador (`grep` de Teysa em `vihaan_goldfish_v1.py` = 0), então nenhum A/B foi rodado **nesta pasta**. *(Depois, na mesma sessão, a Anguished Unmaking foi simulada: `../2026-12-10-anguished-unmaking/`.)*
 
 ## Mapa arquivo → o que é
 
@@ -52,7 +52,7 @@ Descomprimi tudo em um diretório novo, refiz as 4 saídas de resumo e comparei 
 
 ## O que NÃO foi verificado (Regra #7)
 
-- **Nada foi simulado**; as candidatas não estão no simulador (Regra #1 exige implementar todas as cláusulas antes de um A/B).
+- **Nada foi simulado nesta pasta**; as candidatas não estão no simulador (Regra #1 exige implementar todas as cláusulas antes de um A/B). A Anguished Unmaking foi simulada depois, em `../2026-12-10-anguished-unmaking/`; as demais, não.
 - **Cortes propostos por oráculo e motores**, não por auditoria das 99 cartas; a matriz de motores é heurística por regex.
 - Valor contra oponente real, cor no simulador, preço, Bracket oficial da lista dela: não verificados.
 - As APIs não foram reconsultadas depois do arquivamento.
