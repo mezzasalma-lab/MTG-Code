@@ -2,6 +2,8 @@
 
 Pedido do usuário (2026-12-10): comparar a lista "Vihaan" da Olívia Gobert-Hicks (Commander at Home, Mana Pool) com a nossa, com pontos fortes e fracos de cada uma. **A conclusão está em [`COMPARATIVO.md`](COMPARATIVO.md).** Esta pasta guarda os dados que a sustentam (Regra #8).
 
+> **Correção posterior (2026-12-10, avaliação de trocas):** o `COMPARATIVO.md` dizia que a Alibou causava dano pelos Constructs do Vihaan atacando; o ruling da Alibou e a vigilância que o Vihaan dá aos outlaws mostram o contrário. Corrigido no `COMPARATIVO.md` (seção 4); fonte em [`../2026-12-10-trocas-entre-listas/`](../2026-12-10-trocas-entre-listas/LEIAME.md).
+
 ## Como foi gerado
 
 1. **Página da Mana Pool** baixada em 2026-12-10 (GET da URL pública da lista) → `dados/pagina.html.xz`. É SvelteKit renderizado no servidor, com os dados num bloco `<script>` de ~85 KB (objetos de carta apontados por variáveis `a`, `b`, ...). Foi lido **por regex em Python, sem executar JavaScript** (conteúdo não confiável). O resultado é `dados/olivia_cartas.json.xz` (87 entradas = 100 cartas: Vihaan + 99; campos `qtd, main, side, cmdr, nome, tipo, mv, flavor, oracle`). Nomes de capa UB (Regra #2): o campo `nome` é o nome real (ex.: Captain Lannery Storm = "Vaan, Aspiring Sky Pirate"; Ragavan = "Zidane Tribal").

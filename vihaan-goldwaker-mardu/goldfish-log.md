@@ -1,5 +1,7 @@
 # Goldfish Log — Vihaan, Goldwaker
 
+> **O que cada lista do Vihaan pode emprestar da outra (nossa × Olívia/Commander at Home), 2026-12-10:** [`resultados-ab/2026-12-10-trocas-entre-listas/LEIAME.md`](resultados-ab/2026-12-10-trocas-entre-listas/LEIAME.md) — avaliação por oráculo, rulings, motores e Spellbook antes/depois (sem simulação), dados brutos `.json.xz`, scripts, `SHA256SUMS` e conferência por `cmp` (Regra #8 do `CLAUDE.md`).
+
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
 
 > **Dados brutos e como reproduzir as tabelas da seção Mythos of Snapdax no lugar do Blood Money (2026-10-04):** [`resultados-ab/2026-10-04-mythos-no-lugar-do-blood-money/LEIAME.md`](resultados-ab/2026-10-04-mythos-no-lugar-do-blood-money/LEIAME.md) — brutos `.json.xz` por partida, código antes, resumos, comandos, hashes e verificação de reprodutibilidade (Regra #8 do `CLAUDE.md`).

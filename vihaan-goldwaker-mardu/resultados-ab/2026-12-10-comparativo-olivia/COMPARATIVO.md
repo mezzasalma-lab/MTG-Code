@@ -2,6 +2,8 @@
 
 Pedido do usuário (2026-12-10): *"Compare este deck da Olívia Gobert-Hicks do Commander at home com o nosso Vihaan e me diga um comparativo detalhado com pontos fortes e fracos de cada uma das listas"*. Fonte da lista dela: página pública da Mana Pool (100 cartas: Vihaan + 99, sem sideboard), baixada em 2026-12-10 (`dados/pagina.html.xz`). A lista pode ter mudado na Mana Pool depois dessa data.
 
+> **Correção de 2026-12-10 (avaliação de trocas):** a primeira versão deste texto dizia que a Alibou fazia dano pelos Constructs atacando. O ruling de 2021-04-16 da Alibou ('perhaps because they were destroyed or had vigilance') e o texto do Vihaan (vigilância para outlaws) mostram o contrário; corrigido nas seções 4. Fonte: `../2026-12-10-trocas-entre-listas/dados/rulings.json.xz`.
+
 **Veredito:** são dois jogos diferentes com o mesmo comandante. A nossa é um motor de Treasure com sacrifício, dreno e combos (4 combos de 3 cartas no Commander Spellbook, 2 Game Changers). A dela é um deck de criaturas outlaw/Assassin que ganha pelo combate (0 combos, 1 Game Changer). Dentro do que o oráculo e o Spellbook mostram, a nossa é mais forte em motor, interação e plano B. A dela é mais forte em encaixe com o texto do Vihaan (mais outlaws, mais Assassins, mais criaturas) e em aceleração inicial (5 rochas contra 2).
 
 ## 1. O que as duas têm em comum
@@ -54,10 +56,10 @@ Pedido do usuário (2026-12-10): *"Compare este deck da Olívia Gobert-Hicks do 
 
 **Pontos fortes**
 - **Encaixe com o texto do Vihaan.** 36 criaturas, 22 outlaws e 7 Assassins (Aya, Layla Hassan, Mari, Olivia, Queen Marchesa, Vincent Valentine, Vincent Vengeful Atoner). A Maskwood Nexus faz **todas** as criaturas dela serem todo tipo, ou seja, todas viram outlaw (vigilância + pressa do Vihaan) e Assassin (gatilho da Layla).
-- **Sinergias específicas com os Treasures animados do Vihaan** (pelo texto): os Constructs são Assassins (Layla dispara quando causam dano), são criaturas de artefato (Alibou dá pressa e causa dano igual ao nº de artefatos virados quando atacam) e são fichas de criatura (Teysa dá vigilância e lifelink).
+- **Sinergias específicas com os Treasures animados do Vihaan** (pelo texto): os Constructs são Assassins (Layla dispara quando causam dano), são criaturas de artefato (a Alibou lhes dá pressa, mas o dano dela conta artefatos **virados** e o Vihaan dá vigilância aos outlaws: os Constructs, que são Assassins, atacam sem virar e **não entram na conta**; ruling de 2021-04-16: com vigilância, nenhum dano. O X fica com as rochas viradas e os Treasures que entram virados) e são fichas de criatura (Teysa dá vigilância e lifelink).
 - **Combate extra.** Port Razer (desvira tudo e dá combate adicional) e Great Train Heist (desvira, combate adicional e Treasure por dano) multiplicam o valor das fichas que o Vihaan anima.
 - **Aceleração e curva baixa.** 5 rochas, 7 cartas de MV 1 (Sol Ring, Ragavan, Swords, Hell to Pay, Reconnaissance, Paladin Class, Great Train Heist), 16 básicos, mais fetches (Arid Mesa, Marsh Flats), Godless Shrine e Savai Triome.
-- **Dano de alcance**: Alchemist's Talent (nível 2 dá a cláusula do Goldspan; nível 3 causa dano igual ao MV de cada magia paga com Treasure), Rose Room Treasurer (a partir do 3º gatilho do turno, paga X para causar X), Alibou, Burakos e Spiteful Repossession (condicional: só contra quem tem mais terrenos).
+- **Dano de alcance**: Alchemist's Talent (nível 2 dá a cláusula do Goldspan; nível 3 causa dano igual ao MV de cada magia paga com Treasure), Rose Room Treasurer (a partir do 3º gatilho do turno, paga X para causar X), Alibou (só pelas rochas e Treasures virados, ver acima), Burakos e Spiteful Repossession (condicional: só contra quem tem mais terrenos).
 - **Cheat de criatura**: Purphoros põe criatura vermelha ou de artefato da mão no campo por `{2}{R}` (ela é sacrificada no próximo end step).
 
 **Pontos fracos**
