@@ -55,7 +55,12 @@ TAPPED_LAND_FIRST_ENABLED = True
 COMMANDER_LAND_OVERRIDES_ANYWHERE = 0   # diagnostico: trocas de terreno aplicadas EM QUALQUER estado (inclusive copias de ensaio a seco); nao afeta o jogo
 COMMANDER_ENABLING_LAND = True          # True (padrao desde 2026-11-11) = se a Tam esta no comando, NAO e' conjuravel agora e um terreno da mao/impulso/cemiterio (nao fetch, nao entra virado) a deixaria conjuravel NESTE turno (ensaio a seco com o terreno em campo e remocao imediata), joga esse terreno em vez do de maior pontuacao (Plaza of Heroes da' qualquer cor so' para magia lendaria e era pontuada como incolor; o ensaio do terreno virado ignora o comandante); False = o comportamento de d4a122b, bit a bit
 TAPPED_LAND_FIRST_MAX_TURN = 2
-TAPPED_LAND_FIRST_GHOST = False          # so' validacao: roda o ensaio mas joga o padrao (a chave ligada + GHOST == chave desligada prova que o ensaio nao tem efeito colateral)
+T1_TAPPED_LAND_FIRST = True             # True (padrao desde 2026-12-11, pedido do usuario) = no MEU 1o turno, se a mao tem terreno que entra VIRADO (triome etc.) e terreno que entra DESVIRADO, joga o VIRADO (o desvirado fica pro T2: 2 de mana no T2 em vez de 1), A NAO SER QUE um terreno desvirado libere uma magia IMPORTANTE de T1 (T1_IMPORTANT_SPELLS / geradores de mana de 1): ai' joga esse terreno. False = o comportamento de a62dc75, bit a bit
+T1_IMPORTANT_SPELLS = frozenset({"Esper Sentinel", "Authority of the Consuls"})   # os exemplos que o usuario deu ("ex: Esper Sentinel, Authority of the consuls, etc"); nenhuma das duas esta na lista do Tam (a chave serve a qualquer lista)
+T1_MANA_GENERATORS_IMPORTANT = True     # POLITICA MINHA (o usuario nao disse): geradores de mana (tag dork/rock) conjuraveis com o terreno desvirado contam como "importantes de T1" (Birds, Noble/Ignoble Hierarch, Sol Ring); False = so' T1_IMPORTANT_SPELLS (sensibilidade)
+T1_ALL_ONE_DROPS_IMPORTANT = False      # sensibilidade: QUALQUER magia nao-terreno conjuravel com o terreno desvirado conta (inclui Oath of Nissa) = a regra antiga de T1 (`count_castable` sobe), mas jogando o terreno que de fato libera a magia
+UNTAPPED_ENABLING_PICK = True           # True (padrao desde 2026-12-11) = em T1-T2, quando algum terreno DESVIRADO da mao libera mais magias, JOGA o de maior pontuacao entre os que liberam (antes devolvia None e o fallback por pontuacao ainda podia escolher o VIRADO: goldfish manual #7, T2: Spara's virado em vez do Undergrowth Stadium, e o Bloom Tender nao saia); False = a62dc75, bit a bit
+TAPPED_LAND_FIRST_GHOST = False         # so' validacao: roda o ensaio mas joga o padrao (a chave ligada + GHOST == chave desligada prova que o ensaio nao tem efeito colateral)
 NUM_OPPONENTS = 3
 OPP_START_LIFE = 40
 OPP_HAND_START = 7
@@ -354,6 +359,8 @@ class GameState:
     combo_assembled_turn: Optional[int] = None
     # metricas
     m: collections.Counter = field(default_factory=collections.Counter)      # contadores diversos
+    lpm: collections.Counter = field(default_factory=collections.Counter)    # contadores NOVOS da politica de terreno de T1-T2 (2026-12-11); separados de `m` para a chave desligada/partida sem troca ficar bit-identica a a62dc75
+    by_turn2: dict = field(default_factory=dict)                             # {turno: {campo: valor}}: metricas de desenvolvimento ate' o T2 (novas em 2026-12-11; so' leitura, nao afeta o jogo)
     by_turn: dict = field(default_factory=dict)                               # {turno: {campo: valor}}
     casts_by_card: dict = field(default_factory=dict)
     draws_by_source: dict = field(default_factory=dict)
@@ -1697,8 +1704,30 @@ def count_castable(state: GameState) -> int:
     return n
 
 
-def tapped_first_pick(state: GameState, cands: list) -> Optional[str]:
-    """T1/T2: se existe terreno que entra virado, so' o jogo ele primeiro quando o ensaio a seco mostra que isso NAO custa nenhuma conjuracao (CLAUDE.md Regra #10)."""
+def untapped_enabling_land(state: GameState, untapped: list, base: int) -> Optional[str]:
+    """UNTAPPED_ENABLING_PICK: entre os terrenos que entram DESVIRADOS (fetch fora: nao da' mana no ensaio), o de maior `land_play_score` cuja presenca em campo faz `count_castable` subir acima de `base`; None se nenhum.
+    Ensaio a seco (CLAUDE.md Regra #10): o terreno entra so' para a checagem e sai em seguida, com `next_uid` restaurado; nao dispara landfall nem mexe em contador."""
+    ok = []
+    for c in untapped:
+        if LANDS[c]["kind"] == "fetch":
+            continue
+        uid0 = state.next_uid
+        tmp = mk_perm(state, c)
+        state.battlefield.append(tmp)
+        try:
+            n = count_castable(state)
+        finally:
+            state.battlefield.remove(tmp)
+            state.next_uid = uid0
+        if n > base:
+            ok.append(c)
+    return max(ok, key=lambda c: (land_play_score(state, c), c)) if ok else None
+
+
+def tapped_first_pick(state: GameState, cands: list, count: bool = True) -> Optional[str]:
+    """T1/T2: se existe terreno que entra virado, so' o jogo ele primeiro quando o ensaio a seco mostra que isso NAO custa nenhuma conjuracao (CLAUDE.md Regra #10).
+    UNTAPPED_ENABLING_PICK: quando algum terreno desvirado libera mais magias, DEVOLVE esse terreno (o de maior pontuacao entre os que liberam; antes devolvia None e o fallback por pontuacao podia escolher o virado).
+    `count=False`: nao mexe em contador (so' para comparar com a politica nova sem efeito colateral)."""
     tapped = [c for c in cands if land_enters_tapped(state, c)]
     if not tapped:
         return None
@@ -1706,6 +1735,17 @@ def tapped_first_pick(state: GameState, cands: list) -> Optional[str]:
     if not untapped:
         return None
     base = count_castable(state)
+    if UNTAPPED_ENABLING_PICK:
+        alt = untapped_enabling_land(state, untapped, base)
+        if alt is not None:
+            if count:
+                state.m["tapped_land_skipped_for_play"] += 1
+                state.lpm["enabling_untapped_plays"] += 1
+            return alt
+        pick = max(tapped, key=lambda c: (land_play_score(state, c), c))
+        if count:
+            state.m["tapped_land_first_plays"] += 1
+        return pick
     best_un = max(untapped, key=lambda c: (land_play_score(state, c), c))
     uid0 = state.next_uid
     tmp = mk_perm(state, best_un)
@@ -1714,11 +1754,91 @@ def tapped_first_pick(state: GameState, cands: list) -> Optional[str]:
     state.battlefield.remove(tmp)
     state.next_uid = uid0                    # ensaio a seco sem efeito colateral
     if with_un > base:
-        state.m["tapped_land_skipped_for_play"] += 1
+        if count:
+            state.m["tapped_land_skipped_for_play"] += 1
         return None
     pick = max(tapped, key=lambda c: (land_play_score(state, c), c))
-    state.m["tapped_land_first_plays"] += 1
+    if count:
+        state.m["tapped_land_first_plays"] += 1
     return pick
+
+
+def t1_important_spell(name: str) -> bool:
+    """T1_TAPPED_LAND_FIRST: o que conta como 'magia importante de T1' (o usuario deu os exemplos Esper Sentinel e Authority of the Consuls e deixou o resto a criterio; ver as chaves T1_* no topo)."""
+    c = CARD_DB[name]
+    if "land" in c.types or c.token:
+        return False
+    if T1_ALL_ONE_DROPS_IMPORTANT:
+        return True
+    if name in T1_IMPORTANT_SPELLS:
+        return True
+    return T1_MANA_GENERATORS_IMPORTANT and bool(c.tags & {"dork", "rock"})
+
+
+def t1_land_pick(state: GameState, cands: list) -> Optional[str]:
+    """T1_TAPPED_LAND_FIRST (pedido do usuario, 2026-12-11): "o terreno no T1 [sempre] tapped a nao ser que nao haja deste tipo; se houver um terreno que entra desvirado e uma magia importante para o T1, isso tb e' prioridade;
+    caso contrario, sempre um terreno virado no T1 para permitir jogar cartas melhores no T2". Devolve: o terreno DESVIRADO de maior pontuacao que libera uma magia importante agora (ensaio a seco: o terreno entra em campo so' para
+    a checagem, `next_uid` restaurado), senao o terreno VIRADO de maior pontuacao; None se a mao nao tem os dois tipos (segue a pontuacao de sempre)."""
+    tapped = [c for c in cands if land_enters_tapped(state, c)]
+    if not tapped:
+        return None
+    untapped = [c for c in cands if c not in tapped]
+    if not untapped:
+        return None
+    ja = {n for n in dict.fromkeys(state.hand) if t1_important_spell(n) and can_cast_name(state, n)}      # ja' conjuraveis sem o terreno (mana de fora)
+    ok = []
+    for c in untapped:
+        if LANDS[c]["kind"] == "fetch":
+            continue
+        uid0 = state.next_uid
+        tmp = mk_perm(state, c)
+        state.battlefield.append(tmp)
+        try:
+            libera = any(n not in ja and t1_important_spell(n) and can_cast_name(state, n) for n in dict.fromkeys(state.hand))
+        finally:
+            state.battlefield.remove(tmp)
+            state.next_uid = uid0
+        if libera:
+            ok.append(c)
+    if ok:
+        state.m["tapped_land_skipped_for_play"] += 1       # o mesmo contador de a62dc75 quando um terreno desvirado libera magia (partida sem troca fica identica)
+        state.lpm["t1_important_untapped_plays"] += 1
+        return max(ok, key=lambda c: (land_play_score(state, c), c))
+    state.m["tapped_land_first_plays"] += 1                # idem: o contador de a62dc75 para "joguei o virado"
+    state.lpm["t1_tapped_first_plays"] += 1
+    return max(tapped, key=lambda c: (land_play_score(state, c), c))
+
+
+LAND_POLICY_CHANGES_ANYWHERE = 0   # diagnostico: escolhas de terreno em T1-T2 em que a politica nova (T1_TAPPED_LAND_FIRST / UNTAPPED_ENABLING_PICK) difere da a62dc75, EM QUALQUER estado (inclusive copias de ensaio a seco); nao afeta o jogo
+
+
+def turn_land_pick(state: GameState, cands: list) -> Optional[str]:
+    """Escolha do terreno em T1-T2 (antes do fallback por pontuacao). Chaves novas desligadas = `tapped_first_pick` de a62dc75, bit a bit; ligadas: T1 pela politica do T1, o resto pelo `tapped_first_pick` corrigido."""
+    if not (T1_TAPPED_LAND_FIRST or UNTAPPED_ENABLING_PICK):
+        return tapped_first_pick(state, cands)
+    if T1_TAPPED_LAND_FIRST and state.turn == 1:
+        pick = t1_land_pick(state, cands)
+    else:
+        pick = tapped_first_pick(state, cands)
+    if not state.ghost:
+        global LAND_POLICY_CHANGES_ANYWHERE
+        pk = pick if pick is not None else max(cands, key=lambda c: (land_play_score(state, c), c))
+        ant = _legacy_land_pick(state, cands)
+        if pk != ant:
+            LAND_POLICY_CHANGES_ANYWHERE += 1
+    return pick
+
+
+def _legacy_land_pick(state: GameState, cands: list) -> str:
+    """O que a62dc75 jogaria (so' para o diagnostico `LAND_POLICY_CHANGES_ANYWHERE`): `tapped_first_pick` de a62dc75 sem contador, depois o fallback por pontuacao. Chaves novas desligadas durante a chamada, sem tocar o estado."""
+    global T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK
+    k1, k2 = T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK
+    T1_TAPPED_LAND_FIRST = UNTAPPED_ENABLING_PICK = False
+    try:
+        pick = tapped_first_pick(state, cands, count=False)
+    finally:
+        T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK = k1, k2
+    return pick if pick is not None else max(cands, key=lambda c: (land_play_score(state, c), c))
 
 
 def commander_enabling_land(state: GameState, cands: list) -> Optional[str]:
@@ -1761,7 +1881,7 @@ def play_land_phase(state: GameState):
             break
         pick = None
         if TAPPED_LAND_FIRST_ENABLED and state.turn <= TAPPED_LAND_FIRST_MAX_TURN:
-            pick = tapped_first_pick(state, cands)
+            pick = turn_land_pick(state, cands)
             if state.ghost:
                 pick = None
         if pick is None:
@@ -5054,6 +5174,11 @@ def record_turn_metrics(state: GameState):
     bt["dmg"] = state.m["opp_damage_total"]
     bt["tam"] = 0 if state.commander_in_cz else 1
     bt["library"] = len(state.library)
+    b2 = state.by_turn2.setdefault(t, {})
+    b2["gens"] = sum(1 for p in state.battlefield if not p.phased and (p.card.tags & {"dork", "rock"}))
+    b2["spells"] = state.m.get("spells_cast_total", 0)
+    b2["spent"] = state.m.get("mana_spent_total", 0)
+    b2["perms"] = sum(1 for p in state.battlefield if "land" not in p.card.types)
 
 
 # =========================================================
@@ -5803,8 +5928,8 @@ def finalize(state: GameState):
         setattr(state, f"died_T{n}", 1 if (d is not None and d <= n) else 0)
     state.died_any = 1 if state.died_life else 0
     c = state.commander_cast_turn
-    for n in (3, 4, 5, 6):
-        setattr(state, f"tam_cast_by_T{n}", 1 if (c is not None and c <= n) else 0)         # Tam conjurada ate' o turno N (indicador; o turno cru pode ser None)
+    for n in (2, 3, 4, 5, 6):
+        setattr(state, f"tam_cast_by_T{n}", 1 if (c is not None and c <= n) else 0)         # Tam conjurada ate' o turno N (indicador; o turno cru pode ser None; T2 incluido em 2026-12-11)
     for k, n in (("first_tam_activation", 6), ("first_tam_activation", 8), ("first_ultimate", 8), ("first_ultimate", 10), ("first_pw", 3), ("first_pw", 4)):
         v = state.first_turn.get(k)
         setattr(state, f"{k}_by_T{n}", 1 if (v is not None and v <= n) else 0)
@@ -5812,7 +5937,15 @@ def finalize(state: GameState):
         """Valor do campo no turno T; se a partida acabou antes (mesa limpa), o do ultimo turno que registrou o campo (senao as partidas encerradas entrariam como 0 e o numero de T10 ficaria abaixo do de T8)."""
         ks = [k for k, d in state.by_turn.items() if k <= T and campo in d]
         return state.by_turn[max(ks)][campo] if ks else 0
-    for T in (3, 4, 5, 6, 8, 10):
+    def ultimo2(T, campo):
+        ks = [k for k, d in state.by_turn2.items() if k <= T and campo in d]
+        return state.by_turn2[max(ks)][campo] if ks else 0
+    for T in (2, 3, 4, 5, 6):
+        setattr(state, f"gens_T{T}", ultimo2(T, "gens"))             # geradores de mana em campo (tag dork/rock) no fim do turno T
+        setattr(state, f"spells_T{T}", ultimo2(T, "spells"))         # magias conjuradas ate' o fim do turno T (acumulado)
+        setattr(state, f"spent_T{T}", ultimo2(T, "spent"))           # mana gasto ate' o fim do turno T (acumulado, bruto)
+        setattr(state, f"perms_T{T}", ultimo2(T, "perms"))           # permanentes que nao sao terreno em campo no fim do turno T
+    for T in (2, 3, 4, 5, 6, 8, 10):
         setattr(state, f"pws_T{T}", ultimo(T, "pws"))
         setattr(state, f"loyalty_T{T}", ultimo(T, "loyalty"))
         setattr(state, f"mana_T{T}", ultimo(T, "mana"))
@@ -5823,6 +5956,8 @@ def finalize(state: GameState):
     for k, v in list(state.m.items()):
         if isinstance(k, str) and not k.startswith("_"):
             setattr(state, "m_" + k, v)
+    for k, v in list(state.lpm.items()):
+        setattr(state, "lpm_" + k, v)
     for k, v in state.first_turn.items():
         setattr(state, k + "_turn", v)
     state.mulligans_v = state.mulligans

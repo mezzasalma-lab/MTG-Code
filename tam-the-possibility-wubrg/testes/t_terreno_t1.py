@@ -1,0 +1,214 @@
+"""Politica de terreno em T1-T2 (pedido do usuario, 2026-12-11): T1_TAPPED_LAND_FIRST e UNTAPPED_ENABLING_PICK. Cada teste dirigido tem CONTROLE (a chave desligada ou a variante de politica da resultado diferente),
+porque um teste que passa com qualquer politica e' vacuo (CLAUDE.md Regra #10, item 4).
+O pedido (literal): "Quero que o terreno no T1 seja sempre tapped a nao ser que nao haja deste tipo (triomas, etc), no simulador. Se houver um terreno que entra desvirado e uma magia importante para o T1
+(ex: Esper Sentinel, Authority of the consuls, etc), isso tb e' prioridade. Caso contrario, sempre jogue um terreno virado no T1 para permitir jogar cartas melhores no T2 (especialmente geradores de mana,
+sejam criaturas, artefatos ou o que for!)." """
+import contextlib
+from harness import *
+
+BIB = ["Command Tower"] * 40           # biblioteca neutra (a compra do turno nao muda o estudo; so' os testes de `play_turn` compram dela)
+
+
+@contextlib.contextmanager
+def chaves(**kw):
+    ant = {k: getattr(T, k) for k in kw}
+    for k, v in kw.items():
+        setattr(T, k, v)
+    try:
+        yield
+    finally:
+        for k, v in ant.items():
+            setattr(T, k, v)
+
+
+ANTIGA = dict(T1_TAPPED_LAND_FIRST=False, UNTAPPED_ENABLING_PICK=False)       # a62dc75, bit a bit
+
+
+def jogada(hand, bf=(), turn=1, opps=3):
+    st = mk(hand=hand, bf=bf, turn=turn, lib=BIB, opps=opps)
+    T.play_land_phase(st)
+    nomes = {b if isinstance(b, str) else b[0] for b in bf}
+    return st, [(p.card.name, p.tapped) for p in st.battlefield if "land" in p.card.types and p.card.name not in nomes]
+
+
+@test("T1 (magia importante): Zagoth Triome + Breeding Pool + Birds of Paradise: joga o Breeding Pool DESVIRADO (libera o gerador de mana de 1); a62dc75 jogava o Triome (o fallback por pontuacao ignorava a Birds)")
+def _():
+    st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Birds of Paradise"])
+    check(ls == [("Breeding Pool", False)], f"novo: {ls}")
+    check(T.can_cast_name(st, "Birds of Paradise") and T.cast_card(st, "Birds of Paradise") and perm(st, "Birds of Paradise") is not None, "a Birds sai no T1")
+    check(st.lpm["t1_important_untapped_plays"] == 1 and st.m["tapped_land_skipped_for_play"] == 1, f"contadores {dict(st.lpm)} {dict(st.m)}")
+    with chaves(**ANTIGA):
+        st0, ls0 = jogada(["Zagoth Triome", "Breeding Pool", "Birds of Paradise"])
+    check(ls0 == [("Zagoth Triome", True)], f"controle (a62dc75): {ls0}")
+
+
+@test("T1: Noble Hierarch tambem ({G}, gerador de mana de 1): joga o desvirado; controle com T1_MANA_GENERATORS_IMPORTANT=False joga o Triome")
+def _():
+    st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Noble Hierarch"])
+    check(ls == [("Breeding Pool", False)], str(ls))
+    with chaves(T1_MANA_GENERATORS_IMPORTANT=False):
+        st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Noble Hierarch"])
+    check(ls == [("Zagoth Triome", True)], f"sem geradores importantes: {ls}")
+    check(st.lpm["t1_tapped_first_plays"] == 1 and st.lpm["t1_important_untapped_plays"] == 0, str(dict(st.lpm)))
+
+
+@test("T1: Sol Ring ({1}, artefato de mana): qualquer desvirado paga; joga o Command Tower e nao o Triome")
+def _():
+    st, ls = jogada(["Zagoth Triome", "Command Tower", "Sol Ring"])
+    check(ls == [("Command Tower", False)], str(ls))
+    with chaves(T1_MANA_GENERATORS_IMPORTANT=False):
+        st, ls = jogada(["Zagoth Triome", "Command Tower", "Sol Ring"])
+    check(ls == [("Zagoth Triome", True)], f"controle: {ls}")
+
+
+@test("T1: Oath of Nissa ({G}, nao e' gerador de mana nem esta em T1_IMPORTANT_SPELLS): o terreno de T1 e' o VIRADO; controle T1_ALL_ONE_DROPS_IMPORTANT=True joga o desvirado que paga a Oath")
+def _():
+    st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Oath of Nissa"])
+    check(ls == [("Zagoth Triome", True)], str(ls))
+    check(st.lpm["t1_tapped_first_plays"] == 1, str(dict(st.lpm)))
+    with chaves(T1_ALL_ONE_DROPS_IMPORTANT=True):
+        st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Oath of Nissa"])
+    check(ls == [("Breeding Pool", False)], f"controle (todo 1-drop importante): {ls}")
+
+
+@test("T1: os exemplos do usuario (Esper Sentinel, Authority of the Consuls) estao em T1_IMPORTANT_SPELLS e a chave vale para QUALQUER nome (stand-in: Oath of Nissa) ; nenhuma das duas esta na lista do Tam")
+def _():
+    check({"Esper Sentinel", "Authority of the Consuls"} <= set(T.T1_IMPORTANT_SPELLS), "exemplos do usuario")
+    check("Esper Sentinel" not in T.CARD_DB and "Authority of the Consuls" not in T.CARD_DB, "nao estao na lista do Tam (CARD_DB)")
+    with chaves(T1_IMPORTANT_SPELLS=frozenset({"Oath of Nissa"})):
+        st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Oath of Nissa"])
+    check(ls == [("Breeding Pool", False)], f"o nome na chave vira importante: {ls}")
+
+
+@test("T1: o terreno desvirado tem de LIBERAR a magia (cor): Birds ({G}) com Watery Grave (U/B) nao conta; joga o Triome")
+def _():
+    st, ls = jogada(["Zagoth Triome", "Watery Grave", "Birds of Paradise"])
+    check(ls == [("Zagoth Triome", True)], str(ls))
+    st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Watery Grave", "Birds of Paradise"])
+    check(ls == [("Breeding Pool", False)], f"com um terreno que da' G na mao, esse e' o escolhido: {ls}")
+
+
+@test("T1: fetch nao entra no ensaio (nao da' mana em campo): Triome + Windswept Heath + Birds joga o Triome virado")
+def _():
+    st, ls = jogada(["Zagoth Triome", "Windswept Heath", "Birds of Paradise"])
+    check(ls == [("Zagoth Triome", True)], str(ls))
+
+
+@test("T1: so' terrenos VIRADOS na mao (Zagoth Triome + Spara's Headquarters): `t1_land_pick` devolve None (segue a pontuacao de sempre) e entra um virado")
+def _():
+    st = mk(hand=["Zagoth Triome", "Spara's Headquarters", "Birds of Paradise"], turn=1, lib=BIB)
+    check(T.t1_land_pick(st, ["Zagoth Triome", "Spara's Headquarters"]) is None, "sem terreno desvirado")
+    T.play_land_phase(st)
+    ls = [(p.card.name, p.tapped) for p in st.battlefield]
+    check(len(ls) == 1 and ls[0][1] is True, str(ls))
+
+
+@test("T1: so' terrenos DESVIRADOS (Breeding Pool + Command Tower): `t1_land_pick` devolve None e joga um desvirado, pela pontuacao")
+def _():
+    st = mk(hand=["Breeding Pool", "Command Tower", "Birds of Paradise"], turn=1, lib=BIB)
+    check(T.t1_land_pick(st, ["Breeding Pool", "Command Tower"]) is None, "sem terreno virado")
+    T.play_land_phase(st)
+    ls = [(p.card.name, p.tapped) for p in st.battlefield]
+    check(len(ls) == 1 and ls[0][1] is False, str(ls))
+
+
+@test("T1: sem magia de T1 na mao, o terreno virado vem primeiro (Triome + Breeding Pool + Garruk): joga o Triome")
+def _():
+    st, ls = jogada(["Zagoth Triome", "Breeding Pool", "Garruk Wildspeaker"])
+    check(ls == [("Zagoth Triome", True)], str(ls))
+    check(st.lpm["t1_tapped_first_plays"] == 1 and st.m["tapped_land_first_plays"] == 1, f"{dict(st.lpm)} {dict(st.m)}")
+
+
+@test("T1: com o terreno ja' em campo no T1 (2o land drop, ex.: efeito de terreno extra) a politica de T1 continua valendo pela mao restante")
+def _():
+    st = mk(hand=["Zagoth Triome", "Breeding Pool", "Birds of Paradise"], turn=1, lib=BIB)
+    st.extra_land_drops = 1
+    T.play_land_phase(st)
+    ls = [(p.card.name, p.tapped) for p in st.battlefield]
+    check(sorted(ls) == [("Breeding Pool", False), ("Zagoth Triome", True)], str(ls))
+
+
+@test("T2 (goldfish manual #7): Zagoth Triome em campo, mao Spara's Headquarters + Undergrowth Stadium + Bloom Tender, 3 oponentes: joga o Stadium DESVIRADO e o Bloom Tender sai; a62dc75 jogava o Spara's virado")
+def _():
+    mao = ["Spara's Headquarters", "Undergrowth Stadium", "Bloom Tender"]
+    st, ls = jogada(mao, bf=["Zagoth Triome"], turn=2)
+    check(ls == [("Undergrowth Stadium", False)], str(ls))
+    check(T.can_cast_name(st, "Bloom Tender") and T.cast_card(st, "Bloom Tender") and perm(st, "Bloom Tender") is not None, "Bloom Tender no T2")
+    check(st.lpm["enabling_untapped_plays"] == 1, str(dict(st.lpm)))
+    with chaves(**ANTIGA):
+        st0, ls0 = jogada(mao, bf=["Zagoth Triome"], turn=2)
+    check(ls0 == [("Spara's Headquarters", True)], f"controle (a62dc75): {ls0}")
+    check(not T.can_cast_name(st0, "Bloom Tender"), "controle: com o Spara's virado o Bloom Tender nao sai")
+    with chaves(T1_TAPPED_LAND_FIRST=False):
+        st1, ls1 = jogada(mao, bf=["Zagoth Triome"], turn=2)
+    check(ls1 == ls, "so' UNTAPPED_ENABLING_PICK ligada ja' corrige o T2 (as chaves sao independentes)")
+
+
+@test("T2: se o terreno desvirado NAO libera nada, o virado continua primeiro (Triome em campo; Spara's + Breeding Pool; mao so' com Garruk, 4 de mana)")
+def _():
+    st, ls = jogada(["Spara's Headquarters", "Breeding Pool", "Garruk Wildspeaker"], bf=["Zagoth Triome"], turn=2)
+    check(ls == [("Spara's Headquarters", True)], str(ls))
+    check(st.lpm["enabling_untapped_plays"] == 0, str(dict(st.lpm)))
+
+
+@test("T2: entre dois desvirados que liberam, joga o de maior pontuacao (nao o primeiro da mao)")
+def _():
+    st = mk(hand=["Spara's Headquarters", "Command Tower", "Breeding Pool", "Bloom Tender"], bf=["Zagoth Triome"], turn=2, lib=BIB)
+    cands = ["Spara's Headquarters", "Command Tower", "Breeding Pool"]
+    esperado = max(["Command Tower", "Breeding Pool"], key=lambda c: (T.land_play_score(st, c), c))
+    check(T.tapped_first_pick(st, cands) == esperado, f"{T.tapped_first_pick(st, cands)} != {esperado}")
+
+
+@test("T3 em diante a politica nao se aplica (TAPPED_LAND_FIRST_MAX_TURN = 2): o terreno do T3 e' o mesmo com as chaves novas ligadas ou desligadas")
+def _():
+    mao = ["Spara's Headquarters", "Breeding Pool", "Birds of Paradise"]
+    bf = ["Zagoth Triome", "Command Tower"]
+    st, ls = jogada(mao, bf=bf, turn=3)
+    with chaves(**ANTIGA):
+        st0, ls0 = jogada(mao, bf=bf, turn=3)
+    check(ls == ls0, f"{ls} != {ls0}")
+    check(T.LAND_POLICY_CHANGES_ANYWHERE >= 0, "diagnostico existe")
+
+
+@test("Diagnostico LAND_POLICY_CHANGES_ANYWHERE: sobe so' quando a politica nova escolhe um terreno DIFERENTE do que a62dc75 escolheria")
+def _():
+    T.LAND_POLICY_CHANGES_ANYWHERE = 0
+    jogada(["Zagoth Triome", "Breeding Pool", "Garruk Wildspeaker"])                    # as duas politicas jogam o Triome: nao muda
+    check(T.LAND_POLICY_CHANGES_ANYWHERE == 0, f"nao devia contar: {T.LAND_POLICY_CHANGES_ANYWHERE}")
+    jogada(["Zagoth Triome", "Breeding Pool", "Birds of Paradise"])                      # nova: Breeding Pool; antiga: Triome
+    check(T.LAND_POLICY_CHANGES_ANYWHERE == 1, f"devia contar 1: {T.LAND_POLICY_CHANGES_ANYWHERE}")
+    jogada(["Spara's Headquarters", "Undergrowth Stadium", "Bloom Tender"], bf=["Zagoth Triome"], turn=2)      # nova: Stadium; antiga: Spara's
+    check(T.LAND_POLICY_CHANGES_ANYWHERE == 2, f"devia contar 2: {T.LAND_POLICY_CHANGES_ANYWHERE}")
+    with chaves(**ANTIGA):
+        jogada(["Zagoth Triome", "Breeding Pool", "Birds of Paradise"])
+    check(T.LAND_POLICY_CHANGES_ANYWHERE == 2, "chaves desligadas nunca contam")
+
+
+@test("Chaves novas desligadas: `turn_land_pick` e' exatamente `tapped_first_pick` (a62dc75), inclusive os contadores")
+def _():
+    with chaves(**ANTIGA):
+        st = mk(hand=["Zagoth Triome", "Breeding Pool", "Garruk Wildspeaker"], turn=1, lib=BIB)
+        a = T.turn_land_pick(st, ["Zagoth Triome", "Breeding Pool"])
+        st2 = mk(hand=["Zagoth Triome", "Breeding Pool", "Garruk Wildspeaker"], turn=1, lib=BIB)
+        b = T.tapped_first_pick(st2, ["Zagoth Triome", "Breeding Pool"])
+    check(a == b == "Zagoth Triome" and dict(st.m) == dict(st2.m) and not st.lpm, f"{a} {b} {dict(st.m)} {dict(st2.m)} {dict(st.lpm)}")
+
+
+@test("Partida de T1 a T2 (play_turn): com Birds + Breeding Pool/Command Tower, a Birds sai no T1 e a Tam ({1}{G}{U}) sai no T2 (2 terrenos + Birds); com a chave de geradores desligada o T1 e' o Triome, a Birds nao sai no T1 e a Tam nao sai no T2")
+def _():
+    mao = ["Zagoth Triome", "Breeding Pool", "Birds of Paradise", "Bloom Tender", "Garruk Wildspeaker", "Chromatic Orrery", "Overwrite the Multiverse"]
+
+    def roda(**kw):
+        with chaves(**kw):
+            st = mk(hand=mao, turn=0, lib=BIB)
+            st.on_play = True
+            T.play_turn(st)
+            g1 = perm(st, "Birds of Paradise") is not None
+            T.play_turn(st)
+            return st, g1
+    st, g1 = roda()
+    check(g1, "Birds no T1")
+    check(st.by_turn2[1]["gens"] == 1 and st.by_turn2[2]["gens"] == 1, str(st.by_turn2))
+    check(perm(st, "Tam, the Possibility") is not None, "a Tam sai no T2 (Birds do T1 + 2 terrenos)")
+    st0, g10 = roda(T1_MANA_GENERATORS_IMPORTANT=False)
+    check(not g10 and perm(st0, "Zagoth Triome") is not None and perm(st0, "Tam, the Possibility") is None, "controle: T1 virou o Triome, sem Birds no T1 e sem a Tam no T2")
