@@ -1,7 +1,7 @@
 # Backup versionado da skill `mtg-commander`
 
 Cópia de segurança da skill **`mtg-commander`** (especialista em Commander/EDH, com as regras permanentes do usuário e o protocolo de avaliação de cartas/simuladores).
-Criada em **2026-09-30**; atualizada em **2026-10-05** (Regra #10), em **2026-10-07** (ordem terreno × payoff de landfall) em **2026-10-22** (classes novas do Tam) em **2026-10-23** (gatilho de fase preso a `can_attack`) em **2026-11-05** (Tom #12) em **2026-11-11** (Mothman #3, terrenos de mana restrita, Tom #13) e em **2026-11-12** (Exotic Orchard decidida e aplicada; Tom #13 entra na skill). Regra de manutenção: Regra #9 do `CLAUDE.md` (raiz do repositório).
+Criada em **2026-09-30**; atualizada em **2026-10-05** (Regra #10), em **2026-10-07** (ordem terreno × payoff de landfall) em **2026-10-22** (classes novas do Tam) em **2026-10-23** (gatilho de fase preso a `can_attack`) em **2026-11-05** (Tom #12) em **2026-11-11** (Mothman #3, terrenos de mana restrita, Tom #13) em **2026-11-12** (Exotic Orchard decidida e aplicada; Tom #13 entra na skill) e em **2026-12-11** (Regra 22: hook que impõe a consulta às regras). Regra de manutenção: Regra #9 do `CLAUDE.md` (raiz do repositório).
 
 > **Este backup é a cópia durável.** A pasta viva da skill (`/root/.claude/skills/synced/<id>/mtg-commander/`) é sincronizada com a conta do usuário, mas
 > **alterações feitas nela durante uma sessão não são gravadas na conta** e o próximo sync pode sobrescrevê-las. Para a skill da conta refletir a versão
@@ -13,7 +13,7 @@ Criada em **2026-09-30**; atualizada em **2026-10-05** (Regra #10), em **2026-10
 |---|---|
 | `mtg-commander/SKILL.md` | a skill (frontmatter `name`/`description` + fluxo de trabalho, Scryfall, brackets, checklist de análise, tom) |
 | `mtg-commander/references/commander-rules.md`, `archetypes.md`, `scryfall-api.md` | referências originais da skill (inalteradas) |
-| `mtg-commander/references/user-standing-rules.md` | **regras permanentes do usuário** (21 seções; cópia idêntica de `references/user-standing-rules.md` do repositório) |
+| `mtg-commander/references/user-standing-rules.md` | **regras permanentes do usuário** (22 seções; cópia idêntica de `references/user-standing-rules.md` do repositório) |
 | `mtg-commander/references/protocolo-de-avaliacao.md` | **novo:** protocolo de avaliação de cartas, simuladores, A/B e relatório (destilado das Regras #1–#10) e checklist de erros já cometidos |
 | `mtg-commander/references/goldfish-sim-card-rules.md`, `pod-simulator-design.md` | lições de processo dos simuladores e design do motor de mesa (cópias idênticas de `references/` do repositório) |
 | `mtg-commander/references/CLAUDE-repositorio.md` | texto integral das regras do repositório (cópia idêntica do `CLAUDE.md` da raiz, Regras #1–#10) |
@@ -109,6 +109,13 @@ Estado anterior da skill (2026-09-26): `SKILL.md` + 3 referências. Agora:
 - `references/user-standing-rules.md` §21: o trecho da Exotic Orchard do bullet de 2026-11-11 foi reescrito com a decisão, e há um **bullet novo do Tom #13** (0 violações provadas pelo log; 2 fichas esquecidas confirmadas; a Boon dispara no capítulo final que DISPARA, não na Saga sacrificada; Goldberry tirando o marcador só vale com o capítulo III na pilha, CR 714.4/117.5/704.3, e a resposta do usuário não esclareceu a ordem; rulings lidas antes; a CR veio do `rules-cache`, nada foi baixado).
 - `mtg-commander/references/protocolo-de-avaliacao.md`: 3 linhas novas no checklist de erros (§8): critério de bit-identidade por um só ponto de leitura, texto gerado por script sem ler, lista de simuladores citada de memória.
 - **Como foi feito (Regra #9):** espelhos copiados do repositório direto para o backup (`cmp` igual nos 4); `protocolo-de-avaliacao.md` e este README editados **direto no backup**; **não** rodei `sincronizar-skill.sh --para-backup` (a pasta viva da skill é MAIS ANTIGA que o backup e o comando a copiaria por cima). `SHA256SUMS` e `mtg-commander.zip` refeitos do backup. **A skill da conta NÃO foi atualizada**; só o usuário consegue reenviar `mtg-commander.zip` (Customize → Skills → Upload a skill).
+
+## O que mudou na atualização de 2026-12-11 (Regra 22: hook que impõe a consulta às regras)
+
+- `references/user-standing-rules.md`: **seção 22 nova** (a consulta às regras passa a ser imposta por hook do Claude Code em `.claude/hooks/` do repositório; quando o hook negar, ler inteiro e repetir, nunca contornar; o hook garante consulta, não aplicação). Pedido do usuário, ao analisar o goldfish manual #7 da Tam: *"Quero o hook que obrigue a consultar as regras sempre sim!"*.
+- `mtg-commander/references/protocolo-de-avaliacao.md` (§8): 1 linha nova no checklist de erros (analisei o log antes de ler as regras e dei o Undergrowth Stadium como terreno que entra virado).
+- **O hook em si NÃO está neste backup**: ele mora em `.claude/settings.json` e `.claude/hooks/` do repositório (versionados por exceção no `.gitignore`; texto, custo, limites e testes em `.claude/hooks/LEIAME.md` e `TESTES-SAIDA.txt`). A skill só carrega a regra; reinstalar a skill não instala o hook.
+- **Como foi feito (Regra #9):** `user-standing-rules.md` copiado do repositório direto para o backup (`cmp` igual); `protocolo-de-avaliacao.md` e este README editados **direto no backup**; **não** rodei `sincronizar-skill.sh --para-backup`: `--status` mostrou a pasta viva da skill MAIS ANTIGA que o backup (sincronizada em 2026-12-06; faltavam as 4 linhas do protocolo de 2026-11-12 e o `CLAUDE-repositorio.md` tinha 52.393 bytes contra 56.229 do repositório) e o comando a teria copiado por cima do backup. Rodei `--para-skill` (os 4 espelhos) e copiei o `protocolo-de-avaliacao.md` do backup para a pasta viva; o `SKILL.md` vivo só difere do backup na formatação do YAML da `description` (aspas numa linha contra `>` dobrado) e não foi tocado. `SHA256SUMS` (9 de 9 conferem) e `mtg-commander.zip` refeitos do backup. **A skill da conta NÃO foi atualizada** (alterações na pasta viva não são gravadas na conta e o próximo sync pode sobrescrevê-las); só o usuário consegue reenviar `mtg-commander.zip`.
 
 ## Como restaurar / reinstalar
 
