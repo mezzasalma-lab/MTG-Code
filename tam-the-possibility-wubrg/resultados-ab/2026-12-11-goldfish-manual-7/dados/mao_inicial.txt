@@ -1,0 +1,19 @@
+Goldfish manual #7 do Tam (playtester do Archidekt), 2026-12-11.
+Mensagem do usuario (literal): "Mais um goldfish manual da Tam. Mão inicial na foto"
+
+Foto da mao inicial, LIDA POR MIM (transcricao; o arquivo da imagem NAO foi salvo: ela chegou
+embutida na conversa, sem arquivo no disco; diferente do #6, que tem dados/mao_inicial.webp).
+Tela: "Opening hand", botoes "Keep this" / "Mulligan (0)" / "Options", "Interaction simulator (On)".
+Mao de 7 cartas, na ordem da foto, da esquerda para a direita:
+  1. Zagoth Triome            (terreno; entra virado)
+  2. Garruk Wildspeaker       ({2}{G}{G})
+  3. Chromatic Orrery         ({7})
+  4. Overwrite the Multiverse ({4}{B}{B}, feitico)
+  5. Undergrowth Stadium      (terreno; entra virado, a menos que haja 2+ oponentes)
+  6. Spara's Headquarters     (terreno; entra virado)
+  7. Bloom Tender             ({1}{G})
+As 7 estao na lista.md do Tam (sem troca). Oraculo conferido no scryfall-cache/oracle-cache.json.
+
+STATUS: aguardando o log do playtester (ainda nao enviado). Pela instrucao permanente do usuario
+("me pergunte qq duvida antes de comecar a compilar qq coisa"): quando o log chegar, arquivar o bruto
+intacto, PERGUNTAR as duvidas, esperar a resposta e so entao compilar.
