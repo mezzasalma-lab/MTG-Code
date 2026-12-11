@@ -1,0 +1,8 @@
+| turno | compras (biblioteca -> mão) | terreno jogado | conjurou | buscou (biblioteca -> campo) | saiu do campo | oponente | lealdade no fim do bloco |
+|---|---|---|---|---|---|---|---|
+| T1 | Zagoth Triome, Garruk Wildspeaker, Chromatic Orrery, Overwrite the Multiverse, Undergrowth Stadium, Spara's Headquarters, Bloom Tender, Mossfire Valley | Spara's Headquarters | — | — | — | — | — |
+| T2 | Tamiyo, Field Researcher | Undergrowth Stadium | Bloom Tender | — | — | — | — |
+| T3 | Boseiju, Who Endures | Mossfire Valley | Tam, the Possibility | — | — | — | — |
+| T4 | Fellwar Stone | Zagoth Triome | Garruk Wildspeaker, Fellwar Stone | — | — | — | Garruk Wildspeaker 2 |
+| T5 | Saheeli, Sublime Artificer | — | Saheeli, Sublime Artificer, Tamiyo, Field Researcher | — | — | Archivist of Oghma | Saheeli 8, Garruk Wildspeaker 6, Tamiyo 8 |
+| T6 | Staff of Compleation, Overflowing Basin, Plaza of Heroes, Way of the Wildspeaker, Chandra, Legacy of Fire | Boseiju, Who Endures | Chromatic Orrery, Way of the Wildspeaker, Chandra, Legacy of Fire, Way of the Pyromancer (do exílio), Oath of Teferi (do exílio) | — | Tam, the Possibility → exile | — | Garruk Wildspeaker 9, Tamiyo 5, Jace 10, Chandra 7, Saheeli 12 |

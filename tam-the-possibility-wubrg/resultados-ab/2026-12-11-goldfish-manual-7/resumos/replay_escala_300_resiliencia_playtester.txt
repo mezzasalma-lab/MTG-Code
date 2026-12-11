@@ -1,0 +1,9 @@
+Replay do goldfish manual #7 | modo resiliencia | perfil playtester | N=300 ordens do resto do baralho
+turno | planeswalkers: mediana [Q1-Q3] | usuario (log) | P(sim >= usuario)
+  T 1 |  0.0 [0-0] | 0 | 100.0%
+  T 2 |  0.0 [0-0] | 0 | 100.0%
+  T 3 |  0.0 [0-0] | 0 | 100.0%
+  T 4 |  0.0 [0-0] | 1 |   0.7%
+  T 5 |  3.0 [2-3] | 3 |  60.7%
+  T 6 |  3.0 [2-3] | 5 |   0.0%
+Tam conjurada: mediana T3.0 (300/300 partidas); o usuario: T3

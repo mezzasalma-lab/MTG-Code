@@ -14,5 +14,5 @@ Mao de 7 cartas, na ordem da foto, da esquerda para a direita:
   7. Bloom Tender             ({1}{G})
 As 7 estao na lista.md do Tam (sem troca). Oraculo conferido no scryfall-cache/oracle-cache.json.
 
-STATUS (atualizado): o log chegou (dados/goldfish_manual_7_bruto.json, 6 blocos). Aberta, aguardando as respostas as 8 duvidas; ver LEIAME.md.
+STATUS (atualizado em 2026-12-11): o log chegou (dados/goldfish_manual_7_bruto.json, 6 blocos), as 8 respostas chegaram (dados/respostas_usuario_2026-12-11.txt) e a rodada foi COMPILADA; ver LEIAME.md (a resposta 5 e a politica de terreno ficam abertas).
 Nota: a leitura 'o Stadium entra virado' que dei na 1a resposta estava ERRADA para a mesa de 4 (3 oponentes): ele entra desvirado.

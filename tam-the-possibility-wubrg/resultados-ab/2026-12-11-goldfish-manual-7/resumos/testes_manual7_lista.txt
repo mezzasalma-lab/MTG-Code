@@ -1,0 +1,19 @@
+OK     Manual #7 T1: Spara's Headquarters ('This land enters tapped') entra virado; a compra do T1 completa 8 cartas (7 + 1)
+OK     Manual #7 T2 (correcao do usuario): Undergrowth Stadium ('enters tapped unless you have two or more opponents') entra DESVIRADO com 3 oponentes; com 1 oponente entraria virado (controle de corte)
+OK     Manual #7 T2: Bloom Tender ({1}{G}) conjurado com Undergrowth Stadium ({G}) + Spara's Headquarters (os 2 terrenos virados no log)
+OK     Manual #7 T3: Tam ({1}{G}{U}, comandante) paga com Stadium + Spara's + Mossfire Valley ({1},{T}: {R}{G}: o filtro paga o generico); com so' 2 terrenos nao conjura (controle)
+OK     Manual #7 T4: Zagoth Triome entra virado; Garruk ({2}{G}{G} - 1 pela Tam) entra com 3; `-1` cria um Beast 3/3 (L3 -> L2)
+OK     Manual #7 T4: Fellwar Stone ({2}) paga so' com o Bloom Tender (Vivid: 1 por cor entre meus permanentes: G e U = 2) com todos os terrenos virados; sem o Tender (virado) nao conjura (controle)
+OK     Manual #7 T5 (resposta 1: ESQUECIMENTO; DIVERGENCIA DO RELATO): o Boseiju esta na mao desde o T3 e o T5 nao tem terreno jogado; o simulador jogaria o Boseiju (terreno na mao + jogada de terreno livre)
+OK     Manual #7 T5: Saheeli ({1}{U/R}{U/R} - 1), Garruk `+1` (desvira 2 terrenos), Tamiyo ({1}{G}{W}{U} - 1), Tamiyo `+1` e a Tam com X = 3 (Garruk, Saheeli, Tamiyo): o mana FECHA e as lealdades finais batem com o log (8, 6, 8)
+OK     Manual #7 T6: Garruk `-1` (L6 -> L5, Beast 3/3) e Tamiyo `-7` (L8 -> L1): compra 3 (Overflowing Basin, Plaza of Heroes, Way of the Wildspeaker) e cria o emblema de conjurar da MAO sem pagar
+OK     Manual #7 T6: com o emblema, Chromatic Orrery, Way of the Wildspeaker e Chandra saem da MAO de graca (3 Servos da Saheeli, como no log); empower Jace 7 cria a ficha com 7 e o `-3` compra a Chandra (L7 -> L4)
+OK     Manual #7 T6: a Tam com X = 5 (Garruk, Saheeli, Tamiyo, Jace, Chandra) e' paga pelo Chromatic Orrery ({T}: {C}{C}{C}{C}{C}, gasto como qualquer cor) e vira; as 5 ondas dao as lealdades finais do log (10, 13, 6, 9, 8)
+OK     Manual #7 T6: Chandra `0` nos 5 planeswalkers tira 1 contador de cada (9, 12, 5, 8, 7) e exila 5 cartas do topo que podem ser JOGADAS neste turno; o bruto tem os cinco `-1` e os cinco exilios
+OK     Manual #7 T6 (resposta 3; DIVERGENCIA DO RELATO): o emblema so' vale pra magia da MAO; Way of the Pyromancer ({1}{R}) e Oath of Teferi ({3}{W}{U}) vindos do EXILIO pagam o custo normal (7 de mana). Com as fontes que ele tinha o simulador paga os dois
+OK     Manual #7 T6 (resposta 4: Servos esquecidos): 5 magias nao-criatura conjuradas com a Saheeli em campo (Orrery, Way of the Wildspeaker, Chandra, Pyromancer, Oath) e 3 Servos no log: faltam 2 = os das magias do exilio
+OK     Manual #7 T6 (resposta 5; DIVERGENCIA DO RELATO): os `+1` do Jace (L8 -> L9 -> L10, eventos 85 e 86) vem DEPOIS de a Tam sair (84) e do ultimo proliferate (71); nao sao proliferate. O `empower Jace 2` do Pyromancer poe 2 contadores (L8 -> L10)
+OK     Manual #7 T6 (limite do Oath): com o Oath of Teferi cada planeswalker ativa 2 vezes por turno; o Jace ja' ativou 1 (`-3`), entao cabe mais UMA ativacao: se os 2 `+1` do log fossem ativacoes do `[+1]: Add {R}`, seriam 3 (acima do limite)
+OK     Manual #7 T6 (resposta 6): o Oath of Teferi exila a Tam (ETB) e ela volta no INICIO do proximo end step (objeto novo, desvirada) mesmo depois de ter sido virada pela propria ativacao
+OK     Manual #7 T5 (resposta 8): 'Interaction simulator (On)': so' aparece UMA carta de oponente no log (Archivist of Oghma, None -> opponentsCards, T5 evento 30); o log nao registra o que foi anulado/mortalha (resposta: 'so' o archivist'); nenhuma busca na biblioteca dele
+18 passaram, 0 falharam, 18 testes 'Manual #7'

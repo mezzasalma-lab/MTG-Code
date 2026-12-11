@@ -1,0 +1,10 @@
+N 2000 resiliencia {'turnos_com_terreno_jogado': 3995, 'perdidos': 309, 'perdidos_T2': 131, 'perdidos_T1': 178}
+partidas com ao menos 1 ocasiao perdida (T1-T2): 291 de 2000 (14.6%)
+(2, "Jetmir's Garden", ['Bountiful Promenade', 'Fire-Lit Thicket'])
+(1, 'Ketria Triome', ['Yavimaya, Cradle of Growth', 'Spire Garden', 'Stomping Ground', 'Overgrown Tomb'])
+(1, "Spara's Headquarters", ['Yavimaya, Cradle of Growth'])
+(1, 'Ketria Triome', ['Spire Garden'])
+(1, 'Indatha Triome', ['Steam Vents', 'Stomping Ground'])
+(2, "Jetmir's Garden", ['Twilight Mire', 'Steam Vents'])
+(2, "Spara's Headquarters", ['Exotic Orchard', 'Bountiful Promenade', 'Boseiju, Who Endures'])
+(1, "Jetmir's Garden", ['Fire-Lit Thicket'])

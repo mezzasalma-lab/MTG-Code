@@ -1,0 +1,22 @@
+IGUAL  linha_do_tempo.txt
+IGUAL  eventos_compactos.txt
+IGUAL  deltas_lealdade.txt
+IGUAL  pws_por_turno.txt
+IGUAL  pws_por_turno_com_copias_garruk.txt
+IGUAL  fatos_das_duvidas.txt
+IGUAL  replay_semente_1.txt
+IGUAL  replay_semente_2.txt
+IGUAL  replay_semente_3.txt
+IGUAL  replay_escala_300_padrao_default.txt
+IGUAL  replay_escala_300_resiliencia_default.txt
+IGUAL  replay_escala_300_resiliencia_playtester.txt
+IGUAL  mede_terreno_libera_magia_padrao.txt
+IGUAL  mede_terreno_libera_magia_resiliencia.txt
+IGUAL  replay_escala_300_padrao_default_terreno_atual.txt
+IGUAL  replay_escala_300_padrao_default_terreno_variante.txt
+IGUAL  replay_escala_300_resiliencia_playtester_terreno_atual.txt
+IGUAL  replay_escala_300_resiliencia_playtester_terreno_variante.txt
+IGUAL  testes_tam_todos.txt
+IGUAL  testes_manual7_lista.txt
+20/20 saidas byte a byte iguais
+FIM rc=0

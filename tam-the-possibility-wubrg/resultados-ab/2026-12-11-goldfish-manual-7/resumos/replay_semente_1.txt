@@ -1,0 +1,6 @@
+T 1: PWs 0 [] | terrenos 1 | mana(ini) 0 | Tam nao | mao 7 | outros []
+T 2: PWs 0 [] | terrenos 2 | mana(ini) 1 | Tam nao | mao 7 | outros []
+T 3: PWs 0 [] | terrenos 3 | mana(ini) 2 | Tam sim | mao 7 | outros ['Tam, the Possibility']
+T 4: PWs 0 [] | terrenos 4 | mana(ini) 3 | Tam sim | mao 5 | outros ['Tam, the Possibility', 'Bloom Tender', 'Fellwar Stone']
+T 5: PWs 3 [('Garruk', 4), ('Tamiyo', 5), ('Saheeli', 5)] | terrenos 5 | mana(ini) 7 | Tam sim | mao 3 | outros ['Tam, the Possibility', 'Bloom Tender', 'Fellwar Stone']
+T 6: PWs 3 [('Garruk', 6), ('Tamiyo', 9), ('Saheeli', 6)] | terrenos 6 | mana(ini) 10 | Tam sim | mao 2 | outros ['Tam, the Possibility', 'Bloom Tender', 'Fellwar Stone', 'Servo Token', 'Chromatic Orrery', 'Servo Token', 'Staff of Compleation', 'Beast3 Token']

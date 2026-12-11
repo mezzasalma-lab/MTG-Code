@@ -1,0 +1,7 @@
+turno | planeswalkers em campo no fim do turno (so' do bruto; COM as 6 copias de Garruk do T6)
+T 1 | 0 | 
+T 2 | 0 | 
+T 3 | 0 | 
+T 4 | 1 | Garruk Wildspeaker
+T 5 | 3 | Garruk Wildspeaker, Saheeli, Sublime Artificer, Tamiyo, Field Researcher
+T 6 | 11 | Chandra, Legacy of Fire, Garruk Wildspeaker, Garruk Wildspeaker, Garruk Wildspeaker, Garruk Wildspeaker, Garruk Wildspeaker, Garruk Wildspeaker, Garruk Wildspeaker, Jace, Saheeli, Sublime Artificer, Tamiyo, Field Researcher
