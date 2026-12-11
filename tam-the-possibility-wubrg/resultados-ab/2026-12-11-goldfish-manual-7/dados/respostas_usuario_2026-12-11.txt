@@ -9,3 +9,9 @@ Respostas do usuario as 8 duvidas do goldfish manual #7 do Tam (dados/duvidas_a_
 7 - Sim, já achei que estava muito forte o board
 8 - Só o archivist mesmo, mas não busquei nada no grimório
 Não simulei combate algum
+
+Complemento (2026-12-11, DEPOIS da compilacao, resposta a pergunta 1 de 'Perguntas em aberto' do LEIAME: os dois `+1` do Jace foram o `empower Jace 2` do Way of the Pyromancer ou duas ativacoes do `[+1]: Add {R}`?), LITERAL:
+
+VC ACERTOU, FOI EFEITO DO WAY OF THE PYROMANCER MESMO!
+
+(A parte `{R}{R}` serviu para algo? segue sem resposta.)
