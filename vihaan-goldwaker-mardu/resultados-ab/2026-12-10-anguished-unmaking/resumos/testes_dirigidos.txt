@@ -1,0 +1,16 @@
+OK    t_base_sem_patch_e_igual_ao_modulo_anterior
+OK    t_cadb
+OK    t_chave_da_raid_ligada_por_padrao_no_repositorio
+OK    t_cor_raid_so_W
+OK    t_cor_unmaking_precisa_W_e_B
+OK    t_held_janela_e_outro_turno_lotho_e_rain
+OK    t_held_magda_treasure_proprio
+OK    t_held_nao_conjura_na_main_conjura_na_janela
+OK    t_held_so_gasta_mana_de_terreno_e_rocha
+OK    t_main_nao_conjura_com_2_de_mana
+OK    t_main_resolve_perde_3_crime_remocao
+OK    t_oraculo_no_cache
+OK    t_raid_custo_real_2
+OK    t_unmaking_chega_ao_campo_de_verdade
+OK    t_unmaking_entra_na_biblioteca_pelo_swap
+15 testes, 0 falhas

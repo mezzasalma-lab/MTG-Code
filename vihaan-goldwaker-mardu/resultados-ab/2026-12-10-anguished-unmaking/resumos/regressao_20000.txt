@@ -1,0 +1,15 @@
+base            padrao       jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 0, Raid em 4064 | Magda (turno do oponente) 0
+base            resiliencia  jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 0, Raid em 3517 | Magda (turno do oponente) 0
+base_raid2_cor  padrao       jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 0, Raid em 3789 | Magda (turno do oponente) 0
+base_raid2_cor  resiliencia  jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 0, Raid em 3220 | Magda (turno do oponente) 0
+unm_main        padrao       jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 3120, Raid em 0 | Magda (turno do oponente) 0
+unm_main        resiliencia  jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 2461, Raid em 0 | Magda (turno do oponente) 0
+unm_held        padrao       jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 1430, Raid em 0 | Magda (turno do oponente) 118
+unm_held        resiliencia  jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 1006, Raid em 0 | Magda (turno do oponente) 69
+unm_main_cor    padrao       jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 3091, Raid em 0 | Magda (turno do oponente) 0
+unm_main_cor    resiliencia  jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 2419, Raid em 0 | Magda (turno do oponente) 0
+unm_held_cor    padrao       jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 1411, Raid em 0 | Magda (turno do oponente) 118
+unm_held_cor    resiliencia  jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 984, Raid em 0 | Magda (turno do oponente) 65
+blank_raid      padrao       jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 0, Raid em 0 | Magda (turno do oponente) 0
+blank_raid      resiliencia  jogos  20000 | excecoes 0 | violacoes 0 | Unmaking conjurada em 0, Raid em 0 | Magda (turno do oponente) 0
+TOTAL excecoes 0, violacoes de invariante 0

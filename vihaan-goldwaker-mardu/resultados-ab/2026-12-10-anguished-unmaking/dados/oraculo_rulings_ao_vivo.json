@@ -1,0 +1,136 @@
+{
+ "consultado_em": "2026-12-10",
+ "cartas": {
+  "Anguished Unmaking": {
+   "name": "Anguished Unmaking",
+   "oracle_id": "ad09b3c3-c8e7-481c-8c45-e7f234935117",
+   "mana_cost": "{1}{W}{B}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "Exile target nonland permanent. You lose 3 life.",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "legal",
+    "modern": "legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "legal",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "legal",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "legal"
+   },
+   "rulings_uri": "https://api.scryfall.com/cards/8a6357d2-f77c-4df7-90cd-6e416e6405cc/rulings",
+   "rulings": [
+    [
+     "2024-04-12",
+     "If the target nonland permanent is an illegal target as Anguished Unmaking tries to resolve, it won't resolve and none of its effects will happen. You won't lose 3 life."
+    ]
+   ]
+  },
+  "Requisition Raid": {
+   "name": "Requisition Raid",
+   "oracle_id": "09669283-eb14-46a2-b37a-51d7a52da891",
+   "mana_cost": "{W}",
+   "cmc": 1.0,
+   "type_line": "Sorcery",
+   "oracle_text": "Spree (Choose one or more additional costs.)\n+ {1} — Destroy target artifact.\n+ {1} — Destroy target enchantment.\n+ {1} — Put a +1/+1 counter on each creature target player controls.",
+   "color_identity": [
+    "W"
+   ],
+   "legalities": {
+    "standard": "legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "legal",
+    "modern": "legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "legal",
+    "brawl": "legal",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "legal",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "legal"
+   },
+   "rulings_uri": "https://api.scryfall.com/cards/154e9ba9-0d0e-4b0e-acf2-f66a993cf3a2/rulings",
+   "rulings": [
+    [
+     "2024-04-12",
+     "Spells with spree have a + (plus sign) indicator in the upper right corner of the card frame. This has no rules meaning and serves only to remind players that at least one additional cost is required to cast the spell."
+    ],
+    [
+     "2024-04-12",
+     "If a mode requires a target, you can select that mode only if there's a legal target available. Ignore the targeting requirements for modes you don't choose."
+    ],
+    [
+     "2024-04-12",
+     "Each additional cost and associated mode in the text box is also preceded with a + indicator. These symbols also have no rules meaning and serve only to remind players that the listed costs are additional costs."
+    ],
+    [
+     "2024-04-12",
+     "No matter which modes you choose, you always follow the instructions in the order they are written."
+    ],
+    [
+     "2024-04-12",
+     "You must choose at least one of the listed modes and pay its associated additional cost in order to cast a spell with spree."
+    ],
+    [
+     "2024-04-12",
+     "The mana value of a spell with spree is determined only by its mana cost (in the upper right corner of the card). It doesn't matter which modes you choose or which additional costs you pay, including any additional costs imposed by other effects."
+    ],
+    [
+     "2024-04-12",
+     "No player can cast spells or activate abilities in between the modes of a resolving spell. Any abilities that trigger won't be put onto the stack until the spell is done resolving."
+    ],
+    [
+     "2024-04-12",
+     "You choose the modes as you cast the spell with spree. Once modes are chosen, they can't be changed."
+    ],
+    [
+     "2024-04-12",
+     "You can't choose the same mode more than once."
+    ],
+    [
+     "2024-04-12",
+     "If a spell with spree is copied, the effect that creates the copy may allow you to choose new targets. You cannot choose new modes."
+    ],
+    [
+     "2024-04-12",
+     "If all targets for the chosen modes become illegal before a spell with spree resolves, the spell won't resolve and none of its effects will happen. If at least one target is still legal, the spell will resolve but will have no effect on any illegal targets."
+    ],
+    [
+     "2024-04-12",
+     "If an effect allows you to cast a spell with spree \"without paying its mana cost,\" you must still choose at least one mode and pay the associated additional costs."
+    ]
+   ]
+  }
+ }
+}

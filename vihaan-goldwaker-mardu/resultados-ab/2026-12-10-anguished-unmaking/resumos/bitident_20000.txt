@@ -1,0 +1,2 @@
+padrao       20000/20000 partidas identicas (campos do GameState inteiros) | divergentes: []
+resiliencia  20000/20000 partidas identicas (campos do GameState inteiros) | divergentes: []

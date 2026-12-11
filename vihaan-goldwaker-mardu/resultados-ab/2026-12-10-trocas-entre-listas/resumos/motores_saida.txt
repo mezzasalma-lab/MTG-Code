@@ -1,0 +1,146 @@
+
+######## NOSSA
+0 | Arcane Signet | 
+0 | Boros Charm | 
+0 | Mayhem Devil | 
+0 | Sentinel Sarah Lyons | 
+0 | Sol Ring | 
+0 | Teferi's Protection | 
+1 | Ashnod's Altar | SAC-OUT
+1 | Back in Town | RECURSAO
+1 | Blasphemous Act | REMOCAO
+1 | Council's Judgment | REMOCAO
+1 | Dictate of Erebos | MORTE
+1 | Krark-Clan Ironworks | SAC-OUT
+1 | Laughing Jasper Flint | OUTLAW
+1 | Mythos of Snapdax | REMOCAO
+1 | Path to Exile | REMOCAO
+1 | Phyrexian Reclamation | RECURSAO
+1 | Requisition Raid | REMOCAO
+1 | Sevinne's Reclamation | RECURSAO
+1 | Shared Animosity | COMBATE
+1 | Shoot the Sheriff | REMOCAO
+2 | Agent of the Iron Throne | MORTE DRENO
+2 | Anointed Procession | MULT FICHA
+2 | Caretaker's Talent | FICHA COMPRA
+2 | Inspired Tinkering | TESOURO FICHA
+2 | Kambal, Profiteering Mayor | FICHA DRENO
+2 | Lich-Knights' Conquest | FICHA RECURSAO
+2 | Mahadi, Emporium Master | TESOURO FICHA
+2 | Mirkwood Bats | FICHA DRENO
+2 | Monologue Tax | TESOURO FICHA
+2 | Nadier's Nightblade | FICHA DRENO
+2 | Smothering Tithe | TESOURO FICHA
+2 | Urabrask's Forge | FICHA COMBATE
+2 | Witch of the Moors | RECURSAO OUTLAW
+3 | Academy Manufactor | TESOURO MULT FICHA
+3 | Aya of Alexandria | FICHA COMBATE OUTLAW
+3 | Big Score | TESOURO FICHA COMPRA
+3 | Deadly Derision | TESOURO FICHA REMOCAO
+3 | Gleaming Splendor | TESOURO FICHA COMPRA
+3 | Goldspan Dragon | TESOURO FICHA COMBATE
+3 | Grenzo, Havoc Raiser | COMBATE COMPRA OUTLAW
+3 | Jan Jansen, Chaos Crafter | TESOURO SAC-OUT FICHA
+3 | Marionette Master | MORTE FICHA DRENO
+3 | Orochi Soul-Reaver | TESOURO FICHA OUTLAW
+3 | Professional Face-Breaker | TESOURO SAC-OUT FICHA
+3 | Prosper, Tome-Bound | TESOURO FICHA OUTLAW
+3 | Rain of Riches | TESOURO FICHA COUNT-TES
+3 | The Reaver Cleaver | TESOURO FICHA COMBATE
+3 | Unexpected Windfall | TESOURO FICHA COMPRA
+3 | Xorn | TESOURO MULT FICHA
+3 | Zulaport Cutthroat | MORTE DRENO OUTLAW
+4 | Black Market Connections | TESOURO FICHA COMPRA DRENO
+4 | Captain Lannery Storm | TESOURO FICHA COMBATE OUTLAW
+4 | Deadly Dispute | TESOURO SAC-OUT FICHA COMPRA
+4 | Life Insurance | TESOURO MORTE FICHA DRENO
+4 | Lotho, Corrupt Shirriff | TESOURO FICHA DRENO OUTLAW
+4 | Magda, the Hoardmaster | TESOURO SAC-OUT FICHA COUNT-TES
+4 | Pitiless Plunderer | TESOURO MORTE FICHA OUTLAW
+4 | Revel in Riches | TESOURO MORTE FICHA COUNT-TES
+4 | Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel | MORTE COMBATE COMPRA DRENO
+4 | Smaug the Magnificent | TESOURO FICHA COMBATE COUNT-TES
+5 | Grim Hireling | TESOURO SAC-OUT FICHA COUNT-TES OUTLAW
+5 | Olivia, Opulent Outlaw | TESOURO SAC-OUT FICHA COUNT-TES OUTLAW
+6 | Kellogg, Dangerous Mind | TESOURO SAC-OUT FICHA COMBATE COUNT-TES OUTLAW
+6 | Mari, the Killing Quill | TESOURO MORTE FICHA COMBATE COMPRA OUTLAW
+
+######## OLIVIA
+0 | Alibou, Ancient Witness | 
+0 | Arcane Signet | 
+0 | Boros Charm | 
+0 | Boros Signet | 
+0 | Orzhov Signet | 
+0 | Paladin Class | 
+0 | Purphoros, Bronze-Blooded | 
+0 | Rakdos Signet | 
+0 | Sol Ring | 
+0 | Teysa Karlov | 
+1 | Austere Command | REMOCAO
+1 | Author of Shadows | OUTLAW
+1 | Bold Plagiarist | OUTLAW
+1 | Laughing Jasper Flint | OUTLAW
+1 | Marshland Bloodcaster | OUTLAW
+1 | Maskwood Nexus | FICHA
+1 | Rabble Rousing | FICHA
+1 | Reconnaissance | COMBATE
+1 | Structural Assault | REMOCAO
+1 | Swords to Plowshares | REMOCAO
+2 | Anguished Unmaking | REMOCAO DRENO
+2 | Anointed Procession | MULT FICHA
+2 | Bennie Bracks, Zoologist | FICHA COMPRA
+2 | Breena, the Demagogue | COMBATE OUTLAW
+2 | Caretaker's Talent | FICHA COMPRA
+2 | Dihada, Binder of Wills | TESOURO FICHA
+2 | Hell to Pay | TESOURO FICHA
+2 | Kambal, Profiteering Mayor | FICHA DRENO
+2 | Layla Hassan | RECURSAO OUTLAW
+2 | Mahadi, Emporium Master | TESOURO FICHA
+2 | Monologue Tax | TESOURO FICHA
+2 | Nadier's Nightblade | FICHA DRENO
+2 | Port Razer | COMBATE OUTLAW
+2 | Queen Marchesa | FICHA OUTLAW
+2 | Rose Room Treasurer | TESOURO FICHA
+2 | Smothering Tithe | TESOURO FICHA
+2 | Spiteful Repossession | TESOURO FICHA
+2 | Vincent, Vengeful Atoner | COMBATE OUTLAW
+3 | Alchemist's Talent | TESOURO FICHA COUNT-TES
+3 | Aya of Alexandria | FICHA COMBATE OUTLAW
+3 | Burakos, Party Leader | TESOURO FICHA COMBATE
+3 | Discerning Financier | TESOURO FICHA COMPRA
+3 | Great Train Heist | TESOURO FICHA COMBATE
+3 | Hoard Hauler | TESOURO FICHA COMBATE
+3 | Jan Jansen, Chaos Crafter | TESOURO SAC-OUT FICHA
+3 | Kalain, Reclusive Painter | TESOURO FICHA COUNT-TES
+3 | Lobelia Sackville-Baggins | TESOURO FICHA REMOCAO
+3 | Marionette Master | MORTE FICHA DRENO
+3 | Orochi Soul-Reaver | TESOURO FICHA OUTLAW
+3 | Seize the Spotlight | TESOURO FICHA COMPRA
+3 | Smuggler's Share | TESOURO FICHA COMPRA
+3 | The Reaver Cleaver | TESOURO FICHA COMBATE
+3 | Vincent Valentine // Galian Beast | MORTE COMBATE OUTLAW
+3 | Zulaport Cutthroat | MORTE DRENO OUTLAW
+4 | Black Market Connections | TESOURO FICHA COMPRA DRENO
+4 | Captain Lannery Storm | TESOURO FICHA COMBATE OUTLAW
+4 | Charming Scoundrel | TESOURO FICHA COMPRA OUTLAW
+4 | Lotho, Corrupt Shirriff | TESOURO FICHA DRENO OUTLAW
+4 | Moonstone Eulogist | MORTE FICHA COMPRA OUTLAW
+5 | Grim Hireling | TESOURO SAC-OUT FICHA COUNT-TES OUTLAW
+5 | Misfortune Teller | TESOURO FICHA COMBATE REMOCAO OUTLAW
+5 | Olivia, Opulent Outlaw | TESOURO SAC-OUT FICHA COUNT-TES OUTLAW
+5 | Ragavan, Nimble Pilferer | TESOURO FICHA COMBATE COMPRA OUTLAW
+6 | Mari, the Killing Quill | TESOURO MORTE FICHA COMBATE COMPRA OUTLAW
+
+######## ENUMERACOES POR SCRIPT (condicoes das candidatas)
+[NOSSA] gatilhos de MORTE de criatura (Teysa dobra): 10 -> ['Agent of the Iron Throne', 'Dictate of Erebos', 'Life Insurance', 'Mari, the Killing Quill', 'Marionette Master', "Nadier's Nightblade", 'Pitiless Plunderer', 'Revel in Riches', 'Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel', 'Zulaport Cutthroat']
+[NOSSA] compartilham TIPO de criatura (Maskwood): 2 -> ['Black Market Connections', 'Shared Animosity']
+[NOSSA] cria ou sacrifica FICHA (Maskwood/Bats): 37 -> ['Academy Manufactor', 'Anointed Procession', 'Aya of Alexandria', 'Big Score', 'Black Market Connections', 'Captain Lannery Storm', "Caretaker's Talent", 'Deadly Derision', 'Deadly Dispute', 'Gleaming Splendor', 'Goldspan Dragon', 'Grim Hireling', 'Inspired Tinkering', 'Jan Jansen, Chaos Crafter', 'Kambal, Profiteering Mayor', 'Kellogg, Dangerous Mind', 'Life Insurance', 'Lotho, Corrupt Shirriff', 'Magda, the Hoardmaster', 'Mahadi, Emporium Master', 'Mari, the Killing Quill', 'Marionette Master', 'Mirkwood Bats', 'Monologue Tax', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Pitiless Plunderer', 'Professional Face-Breaker', 'Prosper, Tome-Bound', 'Rain of Riches', 'Revel in Riches', 'Smaug the Magnificent', 'Smothering Tithe', 'The Reaver Cleaver', 'Unexpected Windfall', "Urabrask's Forge", 'Xorn']
+[NOSSA] historicas (Layla: lendaria|artefato|Saga) NAO-terreno: 24 -> ['Academy Manufactor', 'Agent of the Iron Throne', 'Arcane Signet', "Ashnod's Altar", 'Aya of Alexandria', 'Captain Lannery Storm', 'Grenzo, Havoc Raiser', 'Jan Jansen, Chaos Crafter', 'Kambal, Profiteering Mayor', 'Kellogg, Dangerous Mind', 'Krark-Clan Ironworks', 'Laughing Jasper Flint', 'Lotho, Corrupt Shirriff', 'Magda, the Hoardmaster', 'Mahadi, Emporium Master', 'Mari, the Killing Quill', 'Olivia, Opulent Outlaw', 'Prosper, Tome-Bound', 'Sentinel Sarah Lyons', 'Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel', 'Smaug the Magnificent', 'Sol Ring', 'The Reaver Cleaver', "Urabrask's Forge"]
+[NOSSA] outlaw por type_line: 14 -> ['Aya of Alexandria', 'Captain Lannery Storm', 'Grenzo, Havoc Raiser', 'Grim Hireling', 'Kellogg, Dangerous Mind', 'Laughing Jasper Flint', 'Lotho, Corrupt Shirriff', 'Mari, the Killing Quill', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Pitiless Plunderer', 'Prosper, Tome-Bound', 'Witch of the Moors', 'Zulaport Cutthroat']
+[NOSSA] custo de {R}{R} ou mais (pips): 0 -> []
+[OLIVIA] gatilhos de MORTE de criatura (Teysa dobra): 6 -> ['Mari, the Killing Quill', 'Marionette Master', 'Moonstone Eulogist', "Nadier's Nightblade", 'Vincent Valentine // Galian Beast', 'Zulaport Cutthroat']
+[OLIVIA] compartilham TIPO de criatura (Maskwood): 2 -> ['Black Market Connections', 'Maskwood Nexus']
+[OLIVIA] cria ou sacrifica FICHA (Maskwood/Bats): 38 -> ["Alchemist's Talent", 'Anointed Procession', 'Aya of Alexandria', 'Bennie Bracks, Zoologist', 'Black Market Connections', 'Burakos, Party Leader', 'Captain Lannery Storm', "Caretaker's Talent", 'Charming Scoundrel', 'Dihada, Binder of Wills', 'Discerning Financier', 'Great Train Heist', 'Grim Hireling', 'Hell to Pay', 'Hoard Hauler', 'Jan Jansen, Chaos Crafter', 'Kalain, Reclusive Painter', 'Kambal, Profiteering Mayor', 'Lobelia Sackville-Baggins', 'Lotho, Corrupt Shirriff', 'Mahadi, Emporium Master', 'Mari, the Killing Quill', 'Marionette Master', 'Maskwood Nexus', 'Misfortune Teller', 'Monologue Tax', 'Moonstone Eulogist', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Queen Marchesa', 'Rabble Rousing', 'Ragavan, Nimble Pilferer', 'Rose Room Treasurer', 'Seize the Spotlight', 'Smothering Tithe', "Smuggler's Share", 'Spiteful Repossession', 'The Reaver Cleaver']
+[OLIVIA] historicas (Layla: lendaria|artefato|Saga) NAO-terreno: 31 -> ['Alibou, Ancient Witness', 'Arcane Signet', 'Aya of Alexandria', 'Bennie Bracks, Zoologist', 'Boros Signet', 'Breena, the Demagogue', 'Burakos, Party Leader', 'Captain Lannery Storm', 'Dihada, Binder of Wills', 'Hoard Hauler', 'Jan Jansen, Chaos Crafter', 'Kalain, Reclusive Painter', 'Kambal, Profiteering Mayor', 'Laughing Jasper Flint', 'Layla Hassan', 'Lobelia Sackville-Baggins', 'Lotho, Corrupt Shirriff', 'Mahadi, Emporium Master', 'Mari, the Killing Quill', 'Maskwood Nexus', 'Olivia, Opulent Outlaw', 'Orzhov Signet', 'Purphoros, Bronze-Blooded', 'Queen Marchesa', 'Ragavan, Nimble Pilferer', 'Rakdos Signet', 'Sol Ring', 'Teysa Karlov', 'The Reaver Cleaver', 'Vincent Valentine // Galian Beast', 'Vincent, Vengeful Atoner']
+[OLIVIA] outlaw por type_line: 22 -> ['Author of Shadows', 'Aya of Alexandria', 'Bold Plagiarist', 'Breena, the Demagogue', 'Captain Lannery Storm', 'Charming Scoundrel', 'Grim Hireling', 'Laughing Jasper Flint', 'Layla Hassan', 'Lotho, Corrupt Shirriff', 'Mari, the Killing Quill', 'Marshland Bloodcaster', 'Misfortune Teller', 'Moonstone Eulogist', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Port Razer', 'Queen Marchesa', 'Ragavan, Nimble Pilferer', 'Vincent Valentine // Galian Beast', 'Vincent, Vengeful Atoner', 'Zulaport Cutthroat']
+[OLIVIA] custo de {R}{R} ou mais (pips): 0 -> []

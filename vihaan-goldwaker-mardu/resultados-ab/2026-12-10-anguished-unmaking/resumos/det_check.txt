@@ -1,0 +1,4 @@
+modo padrao: PYTHONHASHSEED 0 x 1 IDENTICO (1214817 bytes de dados brutos)
+modo padrao: PYTHONHASHSEED 0 x 12345 IDENTICO (1214817 bytes de dados brutos)
+modo resiliencia: PYTHONHASHSEED 0 x 1 IDENTICO (1205216 bytes de dados brutos)
+modo resiliencia: PYTHONHASHSEED 0 x 12345 IDENTICO (1205216 bytes de dados brutos)

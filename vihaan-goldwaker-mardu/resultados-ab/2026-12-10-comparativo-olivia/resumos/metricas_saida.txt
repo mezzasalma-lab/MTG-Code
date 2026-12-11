@@ -1,0 +1,28 @@
+
+######## NOSSA
+terrenos: 35 (basicos 9; nao-basicos 26) | nao-terrenos: 64
+fontes de cor (heuristica; fetches contam nas 2 cores): {'R': 17, 'W': 14, 'B': 21}
+terrenos SEM cor R/W/B (conferir): ['Command Beacon', 'Demolition Field', 'High Market', "Rogue's Passage", 'Treasure Vault']
+nao-terrenos por tipo principal: {'Creature': 29, 'Enchantment': 13, 'Artifact': 6, 'Sorcery': 8, 'Instant': 8}
+MV medio dos nao-terrenos: 3.42
+curva (MV: qtd): {1: 4, 2: 9, 3: 25, 4: 14, 5: 9, '6+': 3}
+cartas que CRIAM Treasure (regex + Academy/Xorn que duplicam): 30: ['Academy Manufactor', 'Big Score', 'Black Market Connections', 'Captain Lannery Storm', 'Deadly Derision', 'Deadly Dispute', 'Gleaming Splendor', 'Goldspan Dragon', 'Grim Hireling', 'Inspired Tinkering', 'Jan Jansen, Chaos Crafter', 'Kellogg, Dangerous Mind', 'Life Insurance', 'Lotho, Corrupt Shirriff', 'Magda, the Hoardmaster', 'Mahadi, Emporium Master', 'Mari, the Killing Quill', 'Monologue Tax', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Pitiless Plunderer', 'Professional Face-Breaker', 'Prosper, Tome-Bound', 'Rain of Riches', 'Revel in Riches', 'Smaug the Magnificent', 'Smothering Tithe', 'The Reaver Cleaver', 'Unexpected Windfall', 'Xorn']
+criaturas outlaw por type_line (+Vihaan, que e' Warlock): 14: ['Aya of Alexandria', 'Captain Lannery Storm', 'Grenzo, Havoc Raiser', 'Grim Hireling', 'Kellogg, Dangerous Mind', 'Laughing Jasper Flint', 'Lotho, Corrupt Shirriff', 'Mari, the Killing Quill', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Pitiless Plunderer', 'Prosper, Tome-Bound', 'Witch of the Moors', 'Zulaport Cutthroat']
+criaturas Assassin por type_line: 3: ['Aya of Alexandria', 'Mari, the Killing Quill', 'Olivia, Opulent Outlaw']
+changeling/'every creature type' no texto: ['Black Market Connections']
+total de criaturas (face da frente): 29 | lendarias: 18
+rochas/artefatos de mana: ['Arcane Signet', "Ashnod's Altar", 'Krark-Clan Ironworks', 'Sol Ring']
+
+######## OLIVIA
+terrenos: 35 (basicos 16; nao-basicos 19) | nao-terrenos: 64
+fontes de cor (heuristica; fetches contam nas 2 cores): {'R': 14, 'W': 19, 'B': 16}
+terrenos SEM cor R/W/B (conferir): ['Westvale Abbey // Ormendahl, Profane Prince', 'Urborg, Tomb of Yawgmoth']
+nao-terrenos por tipo principal: {'Artifact': 8, 'Enchantment': 10, 'Instant': 4, 'Creature': 36, 'Sorcery': 5, 'Planeswalker': 1}
+MV medio dos nao-terrenos: 3.34
+curva (MV: qtd): {1: 7, 2: 9, 3: 18, 4: 18, 5: 9, '6+': 3}
+cartas que CRIAM Treasure (regex + Academy/Xorn que duplicam): 28: ["Alchemist's Talent", 'Black Market Connections', 'Burakos, Party Leader', 'Captain Lannery Storm', 'Charming Scoundrel', 'Dihada, Binder of Wills', 'Discerning Financier', 'Great Train Heist', 'Grim Hireling', 'Hell to Pay', 'Hoard Hauler', 'Jan Jansen, Chaos Crafter', 'Kalain, Reclusive Painter', 'Lobelia Sackville-Baggins', 'Lotho, Corrupt Shirriff', 'Mahadi, Emporium Master', 'Mari, the Killing Quill', 'Misfortune Teller', 'Monologue Tax', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Ragavan, Nimble Pilferer', 'Rose Room Treasurer', 'Seize the Spotlight', 'Smothering Tithe', "Smuggler's Share", 'Spiteful Repossession', 'The Reaver Cleaver']
+criaturas outlaw por type_line (+Vihaan, que e' Warlock): 22: ['Author of Shadows', 'Aya of Alexandria', 'Bold Plagiarist', 'Breena, the Demagogue', 'Captain Lannery Storm', 'Charming Scoundrel', 'Grim Hireling', 'Laughing Jasper Flint', 'Layla Hassan', 'Lotho, Corrupt Shirriff', 'Mari, the Killing Quill', 'Marshland Bloodcaster', 'Misfortune Teller', 'Moonstone Eulogist', 'Olivia, Opulent Outlaw', 'Orochi Soul-Reaver', 'Port Razer', 'Queen Marchesa', 'Ragavan, Nimble Pilferer', 'Vincent Valentine // Galian Beast', 'Vincent, Vengeful Atoner', 'Zulaport Cutthroat']
+criaturas Assassin por type_line: 7: ['Aya of Alexandria', 'Layla Hassan', 'Mari, the Killing Quill', 'Olivia, Opulent Outlaw', 'Queen Marchesa', 'Vincent Valentine // Galian Beast', 'Vincent, Vengeful Atoner']
+changeling/'every creature type' no texto: ['Black Market Connections', 'Maskwood Nexus']
+total de criaturas (face da frente): 36 | lendarias: 24
+rochas/artefatos de mana: ['Arcane Signet', 'Boros Signet', 'Orzhov Signet', 'Rakdos Signet', 'Sol Ring']

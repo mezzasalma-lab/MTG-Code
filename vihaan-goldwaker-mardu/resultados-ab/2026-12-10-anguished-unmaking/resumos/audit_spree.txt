@@ -1,0 +1,22 @@
+cartas Spree no cache: 7
+
+kutzil-selesnya | simulador: ['kutzil_goldfish_v1.py']
+  Requisition Raid         custo impresso {W} (MV 1) | modos custam [1, 1, 1] | MINIMO REAL = 2
+      kutzil_goldfish_v1.py:228  add("Requisition Raid", 1, "sorcery", {"interaction", "requisition_raid_counters"}, pips={"W": 1})
+      kutzil_goldfish_v1.py:576  if name == "Requisition Raid":
+      kutzil_goldfish_v1.py:1215  if name == "Requisition Raid":
+
+nekusar-grixis | simulador: ['nekusar_goldfish_v1.py']
+  Return the Favor         custo impresso {R}{R} (MV 2) | modos custam [1, 1] | MINIMO REAL = 3
+      nekusar_goldfish_v1.py:245  add("Return the Favor", 3, "instant", {"interaction"})
+
+vihaan-goldwaker-mardu | simulador: ['vihaan_goldfish_v1.py']
+  Requisition Raid         custo impresso {W} (MV 1) | modos custam [1, 1, 1] | MINIMO REAL = 2
+      vihaan_goldfish_v1.py:305  add("Requisition Raid", 1, "sorcery", {"removal"})
+      vihaan_goldfish_v1.py:1266  if REQUISITION_RAID_SPREE_COST_ENABLED and name == "Requisition Raid":
+
+wise-mothman-sultai | simulador: ['mothman_goldfish_v1.py']
+  Smuggler's Surprise      custo impresso {G} (MV 1) | modos custam [1, 2, 5] | MINIMO REAL = 2
+      mothman_goldfish_v1.py:239  add("Smuggler's Surprise", "{G}", {"instant"}, {"smugglers_surprise"})
+
+TOTAL de (deck, carta Spree): 4
