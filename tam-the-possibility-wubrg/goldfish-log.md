@@ -2,6 +2,8 @@
 
 > **Atualização 2026-11-11 (§12): o terreno que libera o comandante (Great Hall, Plaza, etc.) — bug do simulador, corrigido e validado** (comandante até o T3 **81,0% → 90,2%**, +9,16 ±0,57 pontos; A/B, regressão, bit-identidade e determinismo): [`resultados-ab/2026-11-11-terreno-comandante/LEIAME.md`](resultados-ab/2026-11-11-terreno-comandante/LEIAME.md)
 
+> **Goldfish manual #7 (2026-12-11, 6 turnos, ABERTO: aguardando as respostas do usuário às 8 dúvidas; nada compilado) — bruto, rulings ao vivo e perguntas:** [`resultados-ab/2026-12-11-goldfish-manual-7/LEIAME.md`](resultados-ab/2026-12-11-goldfish-manual-7/LEIAME.md).
+
 > **Goldfish manual #6 (2026-10-23, compilado em 2026-10-28, corrigido em 2026-10-29) — bruto, linha do tempo, 19 testes, replays e como reproduzir:** [`resultados-ab/2026-10-23-goldfish-manual-6/LEIAME.md`](resultados-ab/2026-10-23-goldfish-manual-6/LEIAME.md) (§11 deste log).
 
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
