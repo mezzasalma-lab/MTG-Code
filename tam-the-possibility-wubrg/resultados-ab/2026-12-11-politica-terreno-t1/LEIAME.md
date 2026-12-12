@@ -2,6 +2,8 @@
 
 Arquivo da Regra #8 (`CLAUDE.md`). **Status: implementada, validada e arquivada em 2026-12-11; padrão LIGADO; só o simulador do Tam** (os outros 19 não foram alterados nem medidos). Origem: pergunta 2 do relatório do goldfish manual #7 (`../2026-12-11-goldfish-manual-7/LEIAME.md`: "corrigir a política de terreno T1–T2?") e a decisão dele, em 2026-12-11, registrada como **Regra 23** de `references/user-standing-rules.md`. O que NÃO foi coberto está em "Não coberto". Simulador validado: `tam_goldfish_v1.py` com sha256 `ade8685ea02da1fa5997b1ba1ce5898b2aa581e418bb3fc43c638b3f2f28b777` (`resumos/sha_simulador_lote2.txt`; o arquivo não mudou durante a bateria).
 
+**Commits do código:** o simulador do lote 2 (`ade8685e…b777`), os testes e esta pasta entraram no commit `3910548` (branch `claude/goldfish-simulator-vjg1ey`); o lote 1 (superado) foi commitado antes, como WIP, em `a71d2bb` (cópia em `codigo/tam_goldfish_v1_LOTE1_sem_fetch.py`); o simulador anterior à política é o `a62dc75` (cópia em `codigo/tam_goldfish_v1_ANTES_a62dc75.py`).
+
 ## O pedido (literal)
 *"Quero que o terreno no T1 seja sempre tapped a não ser que não haja deste tipo (triomas, etc), no simulador. Se houver um terreno que entra desvirado e uma magia importante para o T1 (ex: Esper Sentinel, Authority of the consuls, etc), isso tb é prioridade. Caso contrario, sempre jogue um terreno virado no T1 para permitir jogar cartas melhores no T2 (especialmente geradores de mana, sejam criartuas, artefatos ou o que for!)."*
 
