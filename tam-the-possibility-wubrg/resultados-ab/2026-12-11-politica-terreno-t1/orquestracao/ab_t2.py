@@ -1,7 +1,7 @@
 """A/B SUPLEMENTAR da politica de terreno T1-T2 do Tam: o desenvolvimento ate o T2-T6 (geradores de mana em campo, magias conjuradas, mana gasto, permanentes nao-terreno).
 Existe porque o `antes` do A/B principal e' o SNAPSHOT a62dc75, que NAO tem as metricas novas (`gens_T*`, `spells_T*`, `spent_T*`, `perms_T*`, `tam_cast_by_T2`): `tabela_pareada` as omite (interseccao de campos). Aqui o
 baseline e' o arquivo VIVO com as duas chaves DESLIGADAS (`chaves_off`), que a bit-identidade (resumos/bitident_20000.txt) prova ser identico ao a62dc75 partida a partida e que carrega as metricas novas.
-Variantes: chaves_off | depois (as duas ligadas) | so_T1 (so' T1_TAPPED_LAND_FIRST) | so_T2 (so' UNTAPPED_ENABLING_PICK) | T1_sem_geradores (geradores NAO sao "importantes" no T1).
+Variantes: chaves_off | depois (as tres ligadas) | sem_fetch (so' FETCH_TARGET_AS_LAND desligada = o lote 1) | so_T1 (so' T1_TAPPED_LAND_FIRST) | so_T2 (so' UNTAPPED_ENABLING_PICK) | T1_sem_geradores (geradores NAO sao "importantes" no T1).
 Uso:  python3 ab_t2.py run   -> roda e grava dados/raw_t2_{N}{,_resiliencia}.json.xz e resumos/ab_t2_{N}{,_resiliencia}.txt   (N=10000 padrao, sementes 3_000_000+i; N=10000 resiliencia)
       python3 ab_t2.py sum   -> refaz as tabelas SO' dos brutos arquivados (e' o que `verificar_reproducao.sh` compara por cmp)"""
 import json, os, sys
@@ -21,13 +21,14 @@ EXTRA = tuple(cfg["extra"]) if cfg.get("extra") is not None else None
 IGNORA = tuple(cfg.get("ignora_campos", []))
 MODOS = ("padrao", "resiliencia")
 N, SEED0 = 10000, 3_000_000
-TODAS = {"T1_TAPPED_LAND_FIRST", "UNTAPPED_ENABLING_PICK", "T1_MANA_GENERATORS_IMPORTANT", "T1_ALL_ONE_DROPS_IMPORTANT"}
-VARIANTES = {                                                                 # cada variante lista as 4 chaves (Regra #10, item 4: as chaves que ela nao cita herdam o padrao do arquivo, que e' LIGADO)
-    "chaves_off":       dict(T1_TAPPED_LAND_FIRST=False, UNTAPPED_ENABLING_PICK=False, T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
-    "depois":           dict(T1_TAPPED_LAND_FIRST=True,  UNTAPPED_ENABLING_PICK=True,  T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
-    "so_T1":            dict(T1_TAPPED_LAND_FIRST=True,  UNTAPPED_ENABLING_PICK=False, T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
-    "so_T2":            dict(T1_TAPPED_LAND_FIRST=False, UNTAPPED_ENABLING_PICK=True,  T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
-    "T1_sem_geradores": dict(T1_TAPPED_LAND_FIRST=True,  UNTAPPED_ENABLING_PICK=True,  T1_MANA_GENERATORS_IMPORTANT=False, T1_ALL_ONE_DROPS_IMPORTANT=False),
+TODAS = {"T1_TAPPED_LAND_FIRST", "UNTAPPED_ENABLING_PICK", "FETCH_TARGET_AS_LAND", "T1_MANA_GENERATORS_IMPORTANT", "T1_ALL_ONE_DROPS_IMPORTANT"}
+VARIANTES = {
+    "chaves_off":       dict(T1_TAPPED_LAND_FIRST=False, UNTAPPED_ENABLING_PICK=False, FETCH_TARGET_AS_LAND=False, T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
+    "depois":           dict(T1_TAPPED_LAND_FIRST=True,  UNTAPPED_ENABLING_PICK=True,  FETCH_TARGET_AS_LAND=True,  T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
+    "sem_fetch":        dict(T1_TAPPED_LAND_FIRST=True,  UNTAPPED_ENABLING_PICK=True,  FETCH_TARGET_AS_LAND=False, T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
+    "so_T1":            dict(T1_TAPPED_LAND_FIRST=True,  UNTAPPED_ENABLING_PICK=False, FETCH_TARGET_AS_LAND=True,  T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
+    "so_T2":            dict(T1_TAPPED_LAND_FIRST=False, UNTAPPED_ENABLING_PICK=True,  FETCH_TARGET_AS_LAND=True,  T1_MANA_GENERATORS_IMPORTANT=True, T1_ALL_ONE_DROPS_IMPORTANT=False),
+    "T1_sem_geradores": dict(T1_TAPPED_LAND_FIRST=True,  UNTAPPED_ENABLING_PICK=True,  FETCH_TARGET_AS_LAND=True,  T1_MANA_GENERATORS_IMPORTANT=False, T1_ALL_ONE_DROPS_IMPORTANT=False),
 }
 assert all(set(v) == TODAS for v in VARIANTES.values())
 DEST = ["tam_cast_by_T2", "commander_cast_turn__ate_T2", "tam_cast_by_T3", "tam_cast_by_T4",

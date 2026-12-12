@@ -1,5 +1,5 @@
 #!/bin/bash
-# Validacao da politica de terreno de T1-T2 do Tam (T1_TAPPED_LAND_FIRST + UNTAPPED_ENABLING_PICK) (CLAUDE.md Regras #1 e #10). NAO edite tam_goldfish_v1.py enquanto roda (re-simula o arquivo VIVO).
+# Validacao da politica de terreno de T1-T2 do Tam (T1_TAPPED_LAND_FIRST + UNTAPPED_ENABLING_PICK + FETCH_TARGET_AS_LAND) (CLAUDE.md Regras #1 e #10). NAO edite tam_goldfish_v1.py enquanto roda (re-simula o arquivo VIVO).
 # Espera o sinal ESPERA (arquivo) antes de comecar, para nao disputar os 4 nucleos com outra cadeia. Saidas em ../resumos/ e ../dados/.
 cd "$(dirname "$0")" || exit 2
 R=$(cd .. && pwd); ST="$R/resumos/status.txt"; LOG="$R/resumos/log_driver.txt"

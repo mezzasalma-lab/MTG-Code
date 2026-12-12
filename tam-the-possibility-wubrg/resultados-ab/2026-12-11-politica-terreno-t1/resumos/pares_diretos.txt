@@ -1,0 +1,289 @@
+== raw_ab_10000  (N=10000)
+   partidas identicas entre sem_fetch e depois: 7366 de 10000
+[depois - sem_fetch] N=10000 | partidas com resultado IDENTICO ao da base: 7366 (73.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1658       0.1785      +0.0127 ±0.0022  
+   commander_cast_turn__ate_T3                  0.8981       0.9003      +0.0022 ±0.0023  
+   commander_cast_turn__ate_T4                  0.9582       0.9575      -0.0007 ±0.0008  
+  *mana_T3                                      2.7458       2.7769      +0.0311 ±0.0050  
+  *hand_T3                                      6.1230       6.0723      -0.0507 ±0.0058  
+  *pws_T3                                       0.2071       0.2243      +0.0172 ±0.0031  
+  *pws_T4                                       1.0287       1.0654      +0.0367 ±0.0062  
+  *pws_T6                                       3.2218       3.2444      +0.0226 ±0.0121  
+  *first_pw_by_T4                               0.6229       0.6396      +0.0167 ±0.0042  
+  *cleared_T8                                   0.1666       0.1709      +0.0043 ±0.0034  
+  *cleared_T10                                  0.7009       0.7069      +0.0060 ±0.0041  
+   partidas identicas entre so_T1 e depois: 8560 de 10000
+[depois - so_T1] N=10000 | partidas com resultado IDENTICO ao da base: 8560 (85.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1782       0.1785      +0.0003 ±0.0003  
+  *commander_cast_turn__ate_T3                  0.9071       0.9003      -0.0068 ±0.0019  
+   commander_cast_turn__ate_T4                  0.9577       0.9575      -0.0002 ±0.0004  
+  *mana_T3                                      2.7373       2.7769      +0.0396 ±0.0044  
+  *hand_T3                                      6.1146       6.0723      -0.0423 ±0.0045  
+  *pws_T3                                       0.2121       0.2243      +0.0122 ±0.0025  
+  *pws_T4                                       1.0470       1.0654      +0.0184 ±0.0042  
+  *pws_T6                                       3.2344       3.2444      +0.0100 ±0.0071  
+  *first_pw_by_T4                               0.6317       0.6396      +0.0079 ±0.0029  
+  *cleared_T8                                   0.1683       0.1709      +0.0026 ±0.0019  
+  *cleared_T10                                  0.7030       0.7069      +0.0039 ±0.0024  
+   partidas identicas entre so_T2 e depois: 8230 de 10000
+[depois - so_T2] N=10000 | partidas com resultado IDENTICO ao da base: 8230 (82.3%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1784       0.1785      +0.0001 ±0.0002  
+  *commander_cast_turn__ate_T3                  0.8886       0.9003      +0.0117 ±0.0024  
+   commander_cast_turn__ate_T4                  0.9579       0.9575      -0.0004 ±0.0008  
+   mana_T3                                      2.7769       2.7769      +0.0000 ±0.0036  
+   hand_T3                                      6.0735       6.0723      -0.0012 ±0.0033  
+   pws_T3                                       0.2240       0.2243      +0.0003 ±0.0019  
+  *pws_T4                                       1.0495       1.0654      +0.0159 ±0.0048  
+  *pws_T6                                       3.2288       3.2444      +0.0156 ±0.0104  
+  *first_pw_by_T4                               0.6290       0.6396      +0.0106 ±0.0037  
+   cleared_T8                                   0.1710       0.1709      -0.0001 ±0.0027  
+  *cleared_T10                                  0.7027       0.7069      +0.0042 ±0.0038  
+   partidas identicas entre T1_sem_geradores e depois: 8661 de 10000
+[depois - T1_sem_geradores] N=10000 | partidas com resultado IDENTICO ao da base: 8661 (86.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0835       0.1785      +0.0950 ±0.0057  
+  *commander_cast_turn__ate_T3                  0.9024       0.9003      -0.0021 ±0.0012  
+   commander_cast_turn__ate_T4                  0.9575       0.9575      +0.0000 ±0.0004  
+   mana_T3                                      2.7733       2.7769      +0.0036 ±0.0041  
+  *hand_T3                                      6.1411       6.0723      -0.0688 ±0.0065  
+  *pws_T3                                       0.1728       0.2243      +0.0515 ±0.0049  
+  *pws_T4                                       1.0171       1.0654      +0.0483 ±0.0063  
+  *pws_T6                                       3.2170       3.2444      +0.0274 ±0.0107  
+  *first_pw_by_T4                               0.6261       0.6396      +0.0135 ±0.0032  
+  *cleared_T8                                   0.1627       0.1709      +0.0082 ±0.0033  
+  *cleared_T10                                  0.7022       0.7069      +0.0047 ±0.0031  
+   partidas identicas entre so_T2 e T1_todos_1drops: 8492 de 10000
+[T1_todos_1drops - so_T2] N=10000 | partidas com resultado IDENTICO ao da base: 8492 (84.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1784       0.1785      +0.0001 ±0.0002  
+  *commander_cast_turn__ate_T3                  0.8886       0.8981      +0.0095 ±0.0021  
+   commander_cast_turn__ate_T4                  0.9579       0.9576      -0.0003 ±0.0007  
+   mana_T3                                      2.7769       2.7761      -0.0008 ±0.0031  
+  *hand_T3                                      6.0735       6.0698      -0.0037 ±0.0029  
+   pws_T3                                       0.2240       0.2256      +0.0016 ±0.0016  
+  *pws_T4                                       1.0495       1.0631      +0.0136 ±0.0044  
+  *pws_T6                                       3.2288       3.2395      +0.0107 ±0.0093  
+  *first_pw_by_T4                               0.6290       0.6376      +0.0086 ±0.0033  
+   cleared_T8                                   0.1710       0.1704      -0.0006 ±0.0024  
+  *cleared_T10                                  0.7027       0.7064      +0.0037 ±0.0034  
+
+== raw_ab_10000_resiliencia  (N=10000)
+   partidas identicas entre sem_fetch e depois: 7366 de 10000
+[depois - sem_fetch] N=10000 | partidas com resultado IDENTICO ao da base: 7366 (73.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1658       0.1785      +0.0127 ±0.0022  
+   commander_cast_turn__ate_T3                  0.8981       0.9003      +0.0022 ±0.0023  
+   commander_cast_turn__ate_T4                  0.9561       0.9556      -0.0005 ±0.0008  
+  *mana_T3                                      2.7458       2.7769      +0.0311 ±0.0050  
+  *hand_T3                                      6.1202       6.0692      -0.0510 ±0.0057  
+  *pws_T3                                       0.1941       0.2111      +0.0170 ±0.0030  
+  *pws_T4                                       0.7943       0.8192      +0.0249 ±0.0055  
+  *pws_T6                                       1.6636       1.6774      +0.0138 ±0.0106  
+  *first_pw_by_T4                               0.5075       0.5205      +0.0130 ±0.0042  
+   cleared_T8                                   0.0052       0.0053      +0.0001 ±0.0007  
+  *cleared_T10                                  0.0503       0.0527      +0.0024 ±0.0022  
+   partidas identicas entre so_T1 e depois: 8560 de 10000
+[depois - so_T1] N=10000 | partidas com resultado IDENTICO ao da base: 8560 (85.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1782       0.1785      +0.0003 ±0.0003  
+  *commander_cast_turn__ate_T3                  0.9071       0.9003      -0.0068 ±0.0019  
+  *commander_cast_turn__ate_T4                  0.9560       0.9556      -0.0004 ±0.0004  
+  *mana_T3                                      2.7373       2.7769      +0.0396 ±0.0044  
+  *hand_T3                                      6.1119       6.0692      -0.0427 ±0.0044  
+  *pws_T3                                       0.1987       0.2111      +0.0124 ±0.0024  
+  *pws_T4                                       0.8080       0.8192      +0.0112 ±0.0038  
+   pws_T6                                       1.6745       1.6774      +0.0029 ±0.0065  
+  *first_pw_by_T4                               0.5162       0.5205      +0.0043 ±0.0027  
+   cleared_T8                                   0.0053       0.0053      +0.0000 ±0.0005  
+   cleared_T10                                  0.0518       0.0527      +0.0009 ±0.0012  
+   partidas identicas entre so_T2 e depois: 8230 de 10000
+[depois - so_T2] N=10000 | partidas com resultado IDENTICO ao da base: 8230 (82.3%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1784       0.1785      +0.0001 ±0.0002  
+  *commander_cast_turn__ate_T3                  0.8886       0.9003      +0.0117 ±0.0024  
+   commander_cast_turn__ate_T4                  0.9557       0.9556      -0.0001 ±0.0009  
+   mana_T3                                      2.7769       2.7769      +0.0000 ±0.0036  
+   hand_T3                                      6.0704       6.0692      -0.0012 ±0.0033  
+   pws_T3                                       0.2109       0.2111      +0.0002 ±0.0018  
+  *pws_T4                                       0.8052       0.8192      +0.0140 ±0.0046  
+   pws_T6                                       1.6687       1.6774      +0.0087 ±0.0091  
+  *first_pw_by_T4                               0.5110       0.5205      +0.0095 ±0.0036  
+   cleared_T8                                   0.0055       0.0053      -0.0002 ±0.0005  
+   cleared_T10                                  0.0517       0.0527      +0.0010 ±0.0018  
+   partidas identicas entre T1_sem_geradores e depois: 8661 de 10000
+[depois - T1_sem_geradores] N=10000 | partidas com resultado IDENTICO ao da base: 8661 (86.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0835       0.1785      +0.0950 ±0.0057  
+  *commander_cast_turn__ate_T3                  0.9024       0.9003      -0.0021 ±0.0012  
+   commander_cast_turn__ate_T4                  0.9557       0.9556      -0.0001 ±0.0004  
+   mana_T3                                      2.7733       2.7769      +0.0036 ±0.0041  
+  *hand_T3                                      6.1396       6.0692      -0.0704 ±0.0065  
+  *pws_T3                                       0.1628       0.2111      +0.0483 ±0.0048  
+  *pws_T4                                       0.7797       0.8192      +0.0395 ±0.0062  
+  *pws_T6                                       1.6633       1.6774      +0.0141 ±0.0102  
+  *first_pw_by_T4                               0.5012       0.5205      +0.0193 ±0.0038  
+  *cleared_T8                                   0.0041       0.0053      +0.0012 ±0.0008  
+   cleared_T10                                  0.0520       0.0527      +0.0007 ±0.0022  
+   partidas identicas entre so_T2 e T1_todos_1drops: 8492 de 10000
+[T1_todos_1drops - so_T2] N=10000 | partidas com resultado IDENTICO ao da base: 8492 (84.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1784       0.1785      +0.0001 ±0.0002  
+  *commander_cast_turn__ate_T3                  0.8886       0.8981      +0.0095 ±0.0021  
+   commander_cast_turn__ate_T4                  0.9557       0.9556      -0.0001 ±0.0007  
+   mana_T3                                      2.7769       2.7761      -0.0008 ±0.0031  
+  *hand_T3                                      6.0704       6.0667      -0.0037 ±0.0029  
+   pws_T3                                       0.2109       0.2124      +0.0015 ±0.0016  
+  *pws_T4                                       0.8052       0.8171      +0.0119 ±0.0042  
+   pws_T6                                       1.6687       1.6755      +0.0068 ±0.0083  
+  *first_pw_by_T4                               0.5110       0.5189      +0.0079 ±0.0033  
+   cleared_T8                                   0.0055       0.0055      +0.0000 ±0.0004  
+   cleared_T10                                  0.0517       0.0521      +0.0004 ±0.0016  
+
+== raw_ab_2000  (N=2000)
+   partidas identicas entre sem_fetch e depois: 1457 de 2000
+[depois - sem_fetch] N=2000 | partidas com resultado IDENTICO ao da base: 1457 (72.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1645       0.1790      +0.0145 ±0.0052  
+   commander_cast_turn__ate_T3                  0.9020       0.9070      +0.0050 ±0.0057  
+  *commander_cast_turn__ate_T4                  0.9590       0.9620      +0.0030 ±0.0024  
+  *mana_T3                                      2.7590       2.7925      +0.0335 ±0.0114  
+  *hand_T3                                      6.1085       6.0585      -0.0500 ±0.0132  
+  *pws_T3                                       0.2100       0.2260      +0.0160 ±0.0068  
+  *pws_T4                                       1.0360       1.0615      +0.0255 ±0.0134  
+  *pws_T6                                       3.1995       3.2270      +0.0275 ±0.0263  
+   first_pw_by_T4                               0.6310       0.6370      +0.0060 ±0.0097  
+   cleared_T8                                   0.1750       0.1815      +0.0065 ±0.0077  
+   cleared_T10                                  0.7050       0.7090      +0.0040 ±0.0100  
+   partidas identicas entre so_T1 e depois: 1699 de 2000
+[depois - so_T1] N=2000 | partidas com resultado IDENTICO ao da base: 1699 (85.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1780       0.1790      +0.0010 ±0.0014  
+  *commander_cast_turn__ate_T3                  0.9130       0.9070      -0.0060 ±0.0044  
+   commander_cast_turn__ate_T4                  0.9605       0.9620      +0.0015 ±0.0017  
+  *mana_T3                                      2.7630       2.7925      +0.0295 ±0.0086  
+  *hand_T3                                      6.0960       6.0585      -0.0375 ±0.0098  
+  *pws_T3                                       0.2150       0.2260      +0.0110 ±0.0050  
+  *pws_T4                                       1.0515       1.0615      +0.0100 ±0.0082  
+   pws_T6                                       3.2200       3.2270      +0.0070 ±0.0167  
+   first_pw_by_T4                               0.6395       0.6370      -0.0025 ±0.0066  
+   cleared_T8                                   0.1815       0.1815      +0.0000 ±0.0042  
+   cleared_T10                                  0.7110       0.7090      -0.0020 ±0.0048  
+   partidas identicas entre so_T2 e depois: 1636 de 2000
+[depois - so_T2] N=2000 | partidas com resultado IDENTICO ao da base: 1636 (81.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1800       0.1790      -0.0010 ±0.0014  
+  *commander_cast_turn__ate_T3                  0.8945       0.9070      +0.0125 ±0.0054  
+  *commander_cast_turn__ate_T4                  0.9595       0.9620      +0.0025 ±0.0022  
+   mana_T3                                      2.7850       2.7925      +0.0075 ±0.0086  
+  *hand_T3                                      6.0685       6.0585      -0.0100 ±0.0080  
+   pws_T3                                       0.2280       0.2260      -0.0020 ±0.0039  
+  *pws_T4                                       1.0505       1.0615      +0.0110 ±0.0103  
+  *pws_T6                                       3.2055       3.2270      +0.0215 ±0.0205  
+   first_pw_by_T4                               0.6315       0.6370      +0.0055 ±0.0080  
+   cleared_T8                                   0.1780       0.1815      +0.0035 ±0.0066  
+   cleared_T10                                  0.7070       0.7090      +0.0020 ±0.0089  
+   partidas identicas entre T1_sem_geradores e depois: 1718 de 2000
+[depois - T1_sem_geradores] N=2000 | partidas com resultado IDENTICO ao da base: 1718 (85.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0835       0.1790      +0.0955 ±0.0129  
+   commander_cast_turn__ate_T3                  0.9085       0.9070      -0.0015 ±0.0026  
+   commander_cast_turn__ate_T4                  0.9620       0.9620      +0.0000 ±0.0014  
+   mana_T3                                      2.7945       2.7925      -0.0020 ±0.0097  
+  *hand_T3                                      6.1230       6.0585      -0.0645 ±0.0153  
+  *pws_T3                                       0.1785       0.2260      +0.0475 ±0.0107  
+  *pws_T4                                       1.0195       1.0615      +0.0420 ±0.0144  
+  *pws_T6                                       3.1980       3.2270      +0.0290 ±0.0265  
+  *first_pw_by_T4                               0.6290       0.6370      +0.0080 ±0.0076  
+   cleared_T8                                   0.1755       0.1815      +0.0060 ±0.0078  
+   cleared_T10                                  0.7065       0.7090      +0.0025 ±0.0077  
+   partidas identicas entre so_T2 e T1_todos_1drops: 1678 de 2000
+[T1_todos_1drops - so_T2] N=2000 | partidas com resultado IDENTICO ao da base: 1678 (83.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1800       0.1790      -0.0010 ±0.0014  
+  *commander_cast_turn__ate_T3                  0.8945       0.9050      +0.0105 ±0.0049  
+  *commander_cast_turn__ate_T4                  0.9595       0.9620      +0.0025 ±0.0022  
+   mana_T3                                      2.7850       2.7925      +0.0075 ±0.0078  
+  *hand_T3                                      6.0685       6.0585      -0.0100 ±0.0075  
+   pws_T3                                       0.2280       0.2265      -0.0015 ±0.0038  
+   pws_T4                                       1.0505       1.0575      +0.0070 ±0.0091  
+   pws_T6                                       3.2055       3.2210      +0.0155 ±0.0186  
+   first_pw_by_T4                               0.6315       0.6355      +0.0040 ±0.0072  
+   cleared_T8                                   0.1780       0.1825      +0.0045 ±0.0060  
+   cleared_T10                                  0.7070       0.7090      +0.0020 ±0.0082  
+
+== raw_ab_2000_resiliencia  (N=2000)
+   partidas identicas entre sem_fetch e depois: 1457 de 2000
+[depois - sem_fetch] N=2000 | partidas com resultado IDENTICO ao da base: 1457 (72.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1645       0.1790      +0.0145 ±0.0052  
+   commander_cast_turn__ate_T3                  0.9020       0.9070      +0.0050 ±0.0057  
+  *commander_cast_turn__ate_T4                  0.9575       0.9605      +0.0030 ±0.0024  
+  *mana_T3                                      2.7590       2.7925      +0.0335 ±0.0114  
+  *hand_T3                                      6.1060       6.0560      -0.0500 ±0.0132  
+  *pws_T3                                       0.1980       0.2125      +0.0145 ±0.0065  
+  *pws_T4                                       0.8085       0.8335      +0.0250 ±0.0134  
+   pws_T6                                       1.6740       1.6945      +0.0205 ±0.0239  
+   first_pw_by_T4                               0.5250       0.5305      +0.0055 ±0.0093  
+   cleared_T8                                   0.0060       0.0065      +0.0005 ±0.0022  
+   cleared_T10                                  0.0555       0.0575      +0.0020 ±0.0050  
+   partidas identicas entre so_T1 e depois: 1699 de 2000
+[depois - so_T1] N=2000 | partidas com resultado IDENTICO ao da base: 1699 (85.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1780       0.1790      +0.0010 ±0.0014  
+  *commander_cast_turn__ate_T3                  0.9130       0.9070      -0.0060 ±0.0044  
+   commander_cast_turn__ate_T4                  0.9590       0.9605      +0.0015 ±0.0017  
+  *mana_T3                                      2.7630       2.7925      +0.0295 ±0.0086  
+  *hand_T3                                      6.0935       6.0560      -0.0375 ±0.0098  
+  *pws_T3                                       0.2015       0.2125      +0.0110 ±0.0050  
+   pws_T4                                       0.8255       0.8335      +0.0080 ±0.0081  
+   pws_T6                                       1.6930       1.6945      +0.0015 ±0.0144  
+   first_pw_by_T4                               0.5335       0.5305      -0.0030 ±0.0060  
+   cleared_T8                                   0.0060       0.0065      +0.0005 ±0.0010  
+   cleared_T10                                  0.0570       0.0575      +0.0005 ±0.0029  
+   partidas identicas entre so_T2 e depois: 1636 de 2000
+[depois - so_T2] N=2000 | partidas com resultado IDENTICO ao da base: 1636 (81.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1800       0.1790      -0.0010 ±0.0014  
+  *commander_cast_turn__ate_T3                  0.8945       0.9070      +0.0125 ±0.0054  
+  *commander_cast_turn__ate_T4                  0.9580       0.9605      +0.0025 ±0.0022  
+   mana_T3                                      2.7850       2.7925      +0.0075 ±0.0086  
+  *hand_T3                                      6.0660       6.0560      -0.0100 ±0.0080  
+   pws_T3                                       0.2145       0.2125      -0.0020 ±0.0039  
+  *pws_T4                                       0.8200       0.8335      +0.0135 ±0.0104  
+   pws_T6                                       1.6750       1.6945      +0.0195 ±0.0203  
+   first_pw_by_T4                               0.5270       0.5305      +0.0035 ±0.0078  
+   cleared_T8                                   0.0060       0.0065      +0.0005 ±0.0017  
+   cleared_T10                                  0.0570       0.0575      +0.0005 ±0.0043  
+   partidas identicas entre T1_sem_geradores e depois: 1718 de 2000
+[depois - T1_sem_geradores] N=2000 | partidas com resultado IDENTICO ao da base: 1718 (85.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0835       0.1790      +0.0955 ±0.0129  
+   commander_cast_turn__ate_T3                  0.9085       0.9070      -0.0015 ±0.0026  
+   commander_cast_turn__ate_T4                  0.9605       0.9605      +0.0000 ±0.0014  
+   mana_T3                                      2.7945       2.7925      -0.0020 ±0.0097  
+  *hand_T3                                      6.1245       6.0560      -0.0685 ±0.0152  
+  *pws_T3                                       0.1685       0.2125      +0.0440 ±0.0104  
+  *pws_T4                                       0.7980       0.8335      +0.0355 ±0.0137  
+   pws_T6                                       1.6760       1.6945      +0.0185 ±0.0241  
+  *first_pw_by_T4                               0.5140       0.5305      +0.0165 ±0.0091  
+   cleared_T8                                   0.0055       0.0065      +0.0010 ±0.0024  
+   cleared_T10                                  0.0550       0.0575      +0.0025 ±0.0055  
+   partidas identicas entre so_T2 e T1_todos_1drops: 1678 de 2000
+[T1_todos_1drops - so_T2] N=2000 | partidas com resultado IDENTICO ao da base: 1678 (83.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1800       0.1790      -0.0010 ±0.0014  
+  *commander_cast_turn__ate_T3                  0.8945       0.9050      +0.0105 ±0.0049  
+  *commander_cast_turn__ate_T4                  0.9580       0.9605      +0.0025 ±0.0022  
+   mana_T3                                      2.7850       2.7925      +0.0075 ±0.0078  
+  *hand_T3                                      6.0660       6.0560      -0.0100 ±0.0075  
+   pws_T3                                       0.2145       0.2130      -0.0015 ±0.0038  
+  *pws_T4                                       0.8200       0.8300      +0.0100 ±0.0091  
+   pws_T6                                       1.6750       1.6885      +0.0135 ±0.0185  
+   first_pw_by_T4                               0.5270       0.5300      +0.0030 ±0.0068  
+   cleared_T8                                   0.0060       0.0065      +0.0005 ±0.0017  
+   cleared_T10                                  0.0570       0.0575      +0.0005 ±0.0040  
+
+pares comparados: 20

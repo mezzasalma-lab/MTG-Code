@@ -1,4 +1,4 @@
-"""Bit-identidade da politica de terreno de T1-T2 do Tam (T1_TAPPED_LAND_FIRST + UNTAPPED_ENABLING_PICK; CLAUDE.md Regras #1 e #10), no mesmo desenho de `2026-11-11-terreno-comandante/orquestracao/bitident_tam.py`:
+"""Bit-identidade da politica de terreno de T1-T2 do Tam (T1_TAPPED_LAND_FIRST + UNTAPPED_ENABLING_PICK + FETCH_TARGET_AS_LAND; CLAUDE.md Regras #1 e #10), no mesmo desenho de `2026-11-11-terreno-comandante/orquestracao/bitident_tam.py`:
 (1) com as chaves novas DESLIGADAS o simulador vivo == o snapshot a62dc75 (`../codigo/`), impressao digital do resultado INTEIRO (so' os campos novos de `config.json::ignora_campos` ignorados), N sementes x 2 modos;
 (2) com as chaves LIGADAS (`flags_depois`), toda partida em que a escolha do terreno NUNCA diferiu da de a62dc75 em estado nenhum (`LAND_POLICY_CHANGES_ANYWHERE == 0`: inclui copias de ensaio a seco que rodem `play_land_phase`) e' IDENTICA a do a62dc75; so' as que diferem podem divergir.
 Uso: PYTHONHASHSEED=0 python3 bitident_tam.py N [semente0] [config.json]   (codigo de saida != 0 se algo diverge; confere que ha > 0 partidas em cada grupo)"""

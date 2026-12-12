@@ -60,6 +60,7 @@ T1_IMPORTANT_SPELLS = frozenset({"Esper Sentinel", "Authority of the Consuls"}) 
 T1_MANA_GENERATORS_IMPORTANT = True     # POLITICA MINHA (o usuario nao disse): geradores de mana (tag dork/rock) conjuraveis com o terreno desvirado contam como "importantes de T1" (Birds, Noble/Ignoble Hierarch, Sol Ring); False = so' T1_IMPORTANT_SPELLS (sensibilidade)
 T1_ALL_ONE_DROPS_IMPORTANT = False      # sensibilidade: QUALQUER magia nao-terreno conjuravel com o terreno desvirado conta (inclui Oath of Nissa) = a regra antiga de T1 (`count_castable` sobe), mas jogando o terreno que de fato libera a magia
 UNTAPPED_ENABLING_PICK = True           # True (padrao desde 2026-12-11) = em T1-T2, quando algum terreno DESVIRADO da mao libera mais magias, JOGA o de maior pontuacao entre os que liberam (antes devolvia None e o fallback por pontuacao ainda podia escolher o VIRADO: goldfish manual #7, T2: Spara's virado em vez do Undergrowth Stadium, e o Bloom Tender nao saia); False = a62dc75, bit a bit
+FETCH_TARGET_AS_LAND = True            # True (padrao desde 2026-12-11) = a politica de terreno de T1-T2 trata a FETCH como o terreno que ela poria em campo (o MESMO alvo que `crack_fetch` escolhe): fetch->triome e' um terreno VIRADO (conta na regra do T1) e fetch->terreno desvirado pode liberar a magia importante; no T2 a fetch que busca terreno virado nao passa na frente de um terreno desvirado que libera magia. False = o lote 1 desta rodada (a politica so' olha terrenos da mao e a fetch conta como desvirada sem mana). So' tem efeito com T1_TAPPED_LAND_FIRST ou UNTAPPED_ENABLING_PICK ligada
 TAPPED_LAND_FIRST_GHOST = False         # so' validacao: roda o ensaio mas joga o padrao (a chave ligada + GHOST == chave desligada prova que o ensaio nao tem efeito colateral)
 NUM_OPPONENTS = 3
 OPP_START_LIFE = 40
@@ -1704,15 +1705,45 @@ def count_castable(state: GameState) -> int:
     return n
 
 
+def fetch_landing(state: GameState, name: str) -> Optional[str]:
+    """FETCH_TARGET_AS_LAND: o terreno que a fetch `name` poria em campo se fosse jogada agora (o MESMO alvo que `crack_fetch` escolhe: `best_fetch_pick` sobre a biblioteca, busca por SUBTIPO);
+    None se a fetch nao quebra (fetch desligada, vida <= 3, sem alvo). So' le o estado."""
+    if not (FETCH_LANDS_ENABLED and state.life > 3):
+        return None
+    types = set(LANDS[name]["ftypes"])
+    cands = []
+    for c in dict.fromkeys(state.library):
+        cc = CARD_DB[c]
+        if "land" in cc.types and (cc.land_types & types):
+            cands.append(c)
+    return best_fetch_pick(state, cands)
+
+
+def land_probe(state: GameState, c: str) -> Optional[str]:
+    """O terreno que representa `c` no ensaio a seco (entra em campo so' para a checagem): o proprio `c`; com FETCH_TARGET_AS_LAND, o alvo da fetch. None = nao da' mana no ensaio (fetch fora, ou sem alvo)."""
+    if LANDS[c]["kind"] == "fetch":
+        return fetch_landing(state, c) if FETCH_TARGET_AS_LAND else None
+    return c
+
+
+def land_play_enters_tapped(state: GameState, c: str) -> bool:
+    """O terreno que ENTRA virado ao jogar `c` da mao: o proprio `c`; com FETCH_TARGET_AS_LAND, o alvo da fetch (fetch->triome = virado). Chave desligada = `land_enters_tapped(c)` de sempre."""
+    if FETCH_TARGET_AS_LAND and LANDS[c]["kind"] == "fetch":
+        t = fetch_landing(state, c)
+        return t is not None and land_enters_tapped(state, t)
+    return land_enters_tapped(state, c)
+
+
 def untapped_enabling_land(state: GameState, untapped: list, base: int) -> Optional[str]:
     """UNTAPPED_ENABLING_PICK: entre os terrenos que entram DESVIRADOS (fetch fora: nao da' mana no ensaio), o de maior `land_play_score` cuja presenca em campo faz `count_castable` subir acima de `base`; None se nenhum.
     Ensaio a seco (CLAUDE.md Regra #10): o terreno entra so' para a checagem e sai em seguida, com `next_uid` restaurado; nao dispara landfall nem mexe em contador."""
     ok = []
     for c in untapped:
-        if LANDS[c]["kind"] == "fetch":
+        probe = land_probe(state, c)
+        if probe is None:
             continue
         uid0 = state.next_uid
-        tmp = mk_perm(state, c)
+        tmp = mk_perm(state, probe)
         state.battlefield.append(tmp)
         try:
             n = count_castable(state)
@@ -1729,9 +1760,14 @@ def tapped_first_pick(state: GameState, cands: list, count: bool = True) -> Opti
     UNTAPPED_ENABLING_PICK: quando algum terreno desvirado libera mais magias, DEVOLVE esse terreno (o de maior pontuacao entre os que liberam; antes devolvia None e o fallback por pontuacao podia escolher o virado).
     `count=False`: nao mexe em contador (so' para comparar com a politica nova sem efeito colateral)."""
     tapped = [c for c in cands if land_enters_tapped(state, c)]
-    if not tapped:
+    fetch_virada = []
+    if UNTAPPED_ENABLING_PICK and FETCH_TARGET_AS_LAND:
+        # FETCH_TARGET_AS_LAND: fetch que busca terreno VIRADO e' um terreno virado em disfarce; so' a protejo contra "jogar a fetch e perder o terreno desvirado que libera magia"
+        # (sem terreno virado da mao, a escolha de sempre por pontuacao segue valendo: o tapped-first de a62dc75 nunca olhou fetch)
+        fetch_virada = [c for c in cands if LANDS[c]["kind"] == "fetch" and land_play_enters_tapped(state, c)]
+    if not tapped and not fetch_virada:
         return None
-    untapped = [c for c in cands if c not in tapped]
+    untapped = [c for c in cands if c not in tapped and c not in fetch_virada]
     if not untapped:
         return None
     base = count_castable(state)
@@ -1742,6 +1778,8 @@ def tapped_first_pick(state: GameState, cands: list, count: bool = True) -> Opti
                 state.m["tapped_land_skipped_for_play"] += 1
                 state.lpm["enabling_untapped_plays"] += 1
             return alt
+        if not tapped:
+            return None
         pick = max(tapped, key=lambda c: (land_play_score(state, c), c))
         if count:
             state.m["tapped_land_first_plays"] += 1
@@ -1779,7 +1817,7 @@ def t1_land_pick(state: GameState, cands: list) -> Optional[str]:
     """T1_TAPPED_LAND_FIRST (pedido do usuario, 2026-12-11): "o terreno no T1 [sempre] tapped a nao ser que nao haja deste tipo; se houver um terreno que entra desvirado e uma magia importante para o T1, isso tb e' prioridade;
     caso contrario, sempre um terreno virado no T1 para permitir jogar cartas melhores no T2". Devolve: o terreno DESVIRADO de maior pontuacao que libera uma magia importante agora (ensaio a seco: o terreno entra em campo so' para
     a checagem, `next_uid` restaurado), senao o terreno VIRADO de maior pontuacao; None se a mao nao tem os dois tipos (segue a pontuacao de sempre)."""
-    tapped = [c for c in cands if land_enters_tapped(state, c)]
+    tapped = [c for c in cands if land_play_enters_tapped(state, c)]
     if not tapped:
         return None
     untapped = [c for c in cands if c not in tapped]
@@ -1788,10 +1826,11 @@ def t1_land_pick(state: GameState, cands: list) -> Optional[str]:
     ja = {n for n in dict.fromkeys(state.hand) if t1_important_spell(n) and can_cast_name(state, n)}      # ja' conjuraveis sem o terreno (mana de fora)
     ok = []
     for c in untapped:
-        if LANDS[c]["kind"] == "fetch":
+        probe = land_probe(state, c)                       # FETCH_TARGET_AS_LAND: a fetch vale pelo terreno que ela poria em campo; chave desligada: fetch fora do ensaio
+        if probe is None:
             continue
         uid0 = state.next_uid
-        tmp = mk_perm(state, c)
+        tmp = mk_perm(state, probe)
         state.battlefield.append(tmp)
         try:
             libera = any(n not in ja and t1_important_spell(n) and can_cast_name(state, n) for n in dict.fromkeys(state.hand))
@@ -1831,13 +1870,13 @@ def turn_land_pick(state: GameState, cands: list) -> Optional[str]:
 
 def _legacy_land_pick(state: GameState, cands: list) -> str:
     """O que a62dc75 jogaria (so' para o diagnostico `LAND_POLICY_CHANGES_ANYWHERE`): `tapped_first_pick` de a62dc75 sem contador, depois o fallback por pontuacao. Chaves novas desligadas durante a chamada, sem tocar o estado."""
-    global T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK
-    k1, k2 = T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK
-    T1_TAPPED_LAND_FIRST = UNTAPPED_ENABLING_PICK = False
+    global T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK, FETCH_TARGET_AS_LAND
+    k1, k2, k3 = T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK, FETCH_TARGET_AS_LAND
+    T1_TAPPED_LAND_FIRST = UNTAPPED_ENABLING_PICK = FETCH_TARGET_AS_LAND = False
     try:
         pick = tapped_first_pick(state, cands, count=False)
     finally:
-        T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK = k1, k2
+        T1_TAPPED_LAND_FIRST, UNTAPPED_ENABLING_PICK, FETCH_TARGET_AS_LAND = k1, k2, k3
     return pick if pick is not None else max(cands, key=lambda c: (land_play_score(state, c), c))
 
 

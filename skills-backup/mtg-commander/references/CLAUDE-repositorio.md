@@ -732,6 +732,35 @@ no `play_land`/`play_turn`/mulligan):**
    **Não lidos:** as habilidades ativadas dos terrenos (Boseiju, Takenuma, Eiganjo, Spawning Bed,
    Urza's Cave, Cabal Coffers, Crypt of Agadeem, Big Apple etc.) além das linhas de acúmulo de
    mana, e a classe (o) nos 17 simuladores acima.
+   **Classe nova, achada no Tam (2026-12-11), ao implementar a Regra 23 (pedido do usuário depois do goldfish
+   manual #7: *"Quero que o terreno no T1 seja sempre tapped a não ser que não haja deste tipo [...]"*):**
+   (r) **política de escolha de terreno que só olha o terreno JOGADO e ignora o que o outro terreno da mão
+   ou o terreno BUSCADO faz com o resto da mão**: o fallback `max(land_play_score)` do T1–T2 podia jogar o
+   virado (Spara's) com um desvirado na mão que liberava o Bloom Tender, e a 1ª versão da política nova (lote 1)
+   tratava a **fetch** como "desvirada, sem mana": **108 das 138 ocasiões perdidas em 2.000 partidas eram uma
+   fetch buscando um triome enquanto um terreno desvirado da mão liberava uma magia** (T1 importante 38, T1 não
+   importante 5, T2 65). **Escapou dos 18 testes dirigidos, da bit-identidade, da regressão e do A/B pareado do
+   lote 1; só a medição DESCRITIVA do replay do manual #7 (contar as ocasiões em que um desvirado liberava
+   magia e o simulador jogou um virado) a mostrou**, e a previsão da política passou a ser testada contra o
+   terreno que o `crack_fetch` de fato busca (915 de 915 quebras em 3.000 sementes). Chave `FETCH_TARGET_AS_LAND`;
+   o lote 1 ficou arquivado e MARCADO como superado (comandante até o T2 +3,82 → **+5,09 ±0,43 pontos**; até o T3
+   −0,37 → −0,15 ±0,28, n.s.; ocasiões 309 → 138 → 48). **Lição de método:** teste dirigido e A/B pareado provam
+   que a política faz o que EU previ; só uma medição de "quantas vezes o simulador viola a regra do usuário" prova
+   que ela cobre os casos que EU não previ. Outra lição, do mesmo A/B: a linha "partidas com resultado idêntico"
+   (63,5%) **superestima** a diferença porque `len(m)` e contadores de política mudam sem a jogada mudar; o
+   número útil é o de partidas que diferem em campo de JOGO (21,7%, `jogo_difere.py`). Nem toda decisão da
+   regra é do usuário: **contar os geradores de mana MV ≤ 1 como "magia importante do T1" foi decisão MINHA**,
+   declarada, com variante de sensibilidade (`T1_sem_geradores`: −4,41 ±0,40 pontos de comandante até o T2 contra
+   o `antes`, ou seja, a decisão vale +9,50 ±0,57), e o `UNTAPPED_ENABLING_PICK` (conserto associado, não pedido
+   literalmente) **custa −0,68 ±0,19 pontos de comandante até o T3** sobre a regra do T1 sozinha, medido à parte.
+   **Escopo declarado (Regra #7): só o Tam.** **NÃO medido:** os outros 19 simuladores (a mesma classe de política
+   pode estar em todos; o `audit_terreno_comandante*.py` só cobre o comandante); a escolha do ALVO da fetch não
+   considera castabilidade; T3 em diante. **Achado fora do escopo, NÃO corrigido:** o conversor guloso do solver de
+   mana (`_plan`) alimenta filtros (`pay1`, Mossfire Valley) com a unidade menos flexível e julga o Tam `{1}{G}{U}`
+   não conjurável com Breeding Pool + Mossfire Valley + Ignoble Hierarch embora o pagamento seja legal; **frequência
+   não medida** (`tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/achado_conversor_guloso.txt`).
+   Números, validação (bit-identidade 40.000/40.000, regressão 20.000 × 2 × 2, determinismo 0, 285 testes,
+   reprodução 33 conferências ok) e arquivo: `tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/LEIAME.md`.
 3. **Determinismo entre processos.** Os `driver.py` das pastas de resultados
    fixam `PYTHONHASHSEED=0` (senão nada reproduz byte a byte), e por isso **não
    enxergam** dependência de ordem de hash. A única checagem que enxerga é

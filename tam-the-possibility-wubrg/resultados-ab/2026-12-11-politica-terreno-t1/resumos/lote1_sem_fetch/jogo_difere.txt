@@ -1,0 +1,33 @@
+== raw_ab_10000  (N=10000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                        849 (  8.5%)           1081 ( 10.8%)
+   so_T1                         582 (  5.8%)            709 (  7.1%)
+   so_T2                         893 (  8.9%)           1067 ( 10.7%)
+   T1_sem_geradores              618 (  6.2%)           1176 ( 11.8%)
+   T1_todos_1drops               893 (  8.9%)           1067 ( 10.7%)
+
+== raw_ab_10000_resiliencia  (N=10000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                        853 (  8.5%)           1080 ( 10.8%)
+   so_T1                         585 (  5.8%)            709 (  7.1%)
+   so_T2                         893 (  8.9%)           1065 ( 10.7%)
+   T1_sem_geradores              623 (  6.2%)           1175 ( 11.8%)
+   T1_todos_1drops               893 (  8.9%)           1065 ( 10.7%)
+
+== raw_ab_2000  (N=2000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                        177 (  8.8%)            233 ( 11.7%)
+   so_T1                         120 (  6.0%)            148 (  7.4%)
+   so_T2                         186 (  9.3%)            230 ( 11.5%)
+   T1_sem_geradores              124 (  6.2%)            245 ( 12.2%)
+   T1_todos_1drops               186 (  9.3%)            230 ( 11.5%)
+
+== raw_ab_2000_resiliencia  (N=2000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                        178 (  8.9%)            233 ( 11.7%)
+   so_T1                         120 (  6.0%)            148 (  7.4%)
+   so_T2                         187 (  9.3%)            230 ( 11.5%)
+   T1_sem_geradores              125 (  6.2%)            245 ( 12.2%)
+   T1_todos_1drops               187 (  9.3%)            230 ( 11.5%)
+
+pares (antes, variante) comparados: 120000

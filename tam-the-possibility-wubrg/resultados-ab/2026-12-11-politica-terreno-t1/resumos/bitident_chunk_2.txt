@@ -1,0 +1,1 @@
+N = 5000 x 2 modos (sementes 5010000..5014999): chaves DESLIGADAS identicas ao a62dc75 em 10000 partidas; chaves LIGADAS: 7522 sem troca e identicas, 2478 com troca (podem diferir; 2470 diferem de fato); divergencias: 0

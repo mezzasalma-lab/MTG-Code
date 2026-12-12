@@ -1,0 +1,38 @@
+== LOTE 2 (vale)
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/raw_ab_10000.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/raw_ab_10000_resiliencia.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/raw_ab_2000.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/raw_ab_2000_resiliencia.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/raw_t2_10000.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/raw_t2_10000_resiliencia.json.xz
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/ab_2000.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/ab_10000.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/ab_2000_resiliencia.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/ab_10000_resiliencia.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/ab_t2_10000.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/ab_t2_10000_resiliencia.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/variantes_diferem.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/transicoes_comandante.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/jogo_difere.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/pares_diretos.txt
+== LOTE 1 (superado)
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/lote1_sem_fetch/raw_ab_10000.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/lote1_sem_fetch/raw_ab_10000_resiliencia.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/lote1_sem_fetch/raw_ab_2000.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/lote1_sem_fetch/raw_ab_2000_resiliencia.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/lote1_sem_fetch/raw_t2_10000.json.xz
+XZ ok   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/dados/lote1_sem_fetch/raw_t2_10000_resiliencia.json.xz
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/ab_2000.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/ab_10000.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/ab_2000_resiliencia.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/ab_10000_resiliencia.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/ab_t2_10000.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/ab_t2_10000_resiliencia.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/variantes_diferem.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/transicoes_comandante.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/jogo_difere.txt
+IGUAL   | /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/lote1_sem_fetch/pares_diretos.txt
+SHA256  | SHA256SUMS confere
+---
+33 conferencias ok, 0 falhas
+rc=0

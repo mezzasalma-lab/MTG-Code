@@ -1,11 +1,13 @@
 {
  "flags_off": {
   "T1_TAPPED_LAND_FIRST": false,
-  "UNTAPPED_ENABLING_PICK": false
+  "UNTAPPED_ENABLING_PICK": false,
+  "FETCH_TARGET_AS_LAND": false
  },
  "flags_depois": {
   "T1_TAPPED_LAND_FIRST": true,
   "UNTAPPED_ENABLING_PICK": true,
+  "FETCH_TARGET_AS_LAND": true,
   "T1_MANA_GENERATORS_IMPORTANT": true,
   "T1_ALL_ONE_DROPS_IMPORTANT": false
  },
@@ -49,25 +51,36 @@
    "T1_TAPPED_LAND_FIRST": true,
    "UNTAPPED_ENABLING_PICK": false,
    "T1_MANA_GENERATORS_IMPORTANT": true,
-   "T1_ALL_ONE_DROPS_IMPORTANT": false
+   "T1_ALL_ONE_DROPS_IMPORTANT": false,
+   "FETCH_TARGET_AS_LAND": true
   },
   "so_T2": {
    "T1_TAPPED_LAND_FIRST": false,
    "UNTAPPED_ENABLING_PICK": true,
    "T1_MANA_GENERATORS_IMPORTANT": true,
-   "T1_ALL_ONE_DROPS_IMPORTANT": false
+   "T1_ALL_ONE_DROPS_IMPORTANT": false,
+   "FETCH_TARGET_AS_LAND": true
   },
   "T1_sem_geradores": {
    "T1_TAPPED_LAND_FIRST": true,
    "UNTAPPED_ENABLING_PICK": true,
    "T1_MANA_GENERATORS_IMPORTANT": false,
-   "T1_ALL_ONE_DROPS_IMPORTANT": false
+   "T1_ALL_ONE_DROPS_IMPORTANT": false,
+   "FETCH_TARGET_AS_LAND": true
   },
   "T1_todos_1drops": {
    "T1_TAPPED_LAND_FIRST": true,
    "UNTAPPED_ENABLING_PICK": true,
    "T1_MANA_GENERATORS_IMPORTANT": true,
-   "T1_ALL_ONE_DROPS_IMPORTANT": true
+   "T1_ALL_ONE_DROPS_IMPORTANT": true,
+   "FETCH_TARGET_AS_LAND": true
+  },
+  "sem_fetch": {
+   "T1_TAPPED_LAND_FIRST": true,
+   "UNTAPPED_ENABLING_PICK": true,
+   "FETCH_TARGET_AS_LAND": false,
+   "T1_MANA_GENERATORS_IMPORTANT": true,
+   "T1_ALL_ONE_DROPS_IMPORTANT": false
   }
  },
  "turns": 12,

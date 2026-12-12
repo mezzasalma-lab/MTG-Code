@@ -1,0 +1,37 @@
+== raw_ab_10000  (N=10000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                       2167 ( 21.7%)           3592 ( 35.9%)
+   so_T1                        1687 ( 16.9%)           2862 ( 28.6%)
+   so_T2                        1563 ( 15.6%)           2465 ( 24.6%)
+   T1_sem_geradores             2024 ( 20.2%)           3716 ( 37.2%)
+   T1_todos_1drops              2207 ( 22.1%)           3573 ( 35.7%)
+   sem_fetch                     849 (  8.5%)           1081 ( 10.8%)
+
+== raw_ab_10000_resiliencia  (N=10000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                       2171 ( 21.7%)           3592 ( 35.9%)
+   so_T1                        1690 ( 16.9%)           2862 ( 28.6%)
+   so_T2                        1563 ( 15.6%)           2464 ( 24.6%)
+   T1_sem_geradores             2028 ( 20.3%)           3716 ( 37.2%)
+   T1_todos_1drops              2207 ( 22.1%)           3572 ( 35.7%)
+   sem_fetch                     853 (  8.5%)           1080 ( 10.8%)
+
+== raw_ab_2000  (N=2000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                        451 ( 22.6%)            750 ( 37.5%)
+   so_T1                         356 ( 17.8%)            606 ( 30.3%)
+   so_T2                         312 ( 15.6%)            491 ( 24.6%)
+   T1_sem_geradores              404 ( 20.2%)            772 ( 38.6%)
+   T1_todos_1drops               457 ( 22.9%)            746 ( 37.3%)
+   sem_fetch                     177 (  8.8%)            233 ( 11.7%)
+
+== raw_ab_2000_resiliencia  (N=2000)
+   variante              difere em campo de JOGO   difere em QUALQUER campo
+   depois                        452 ( 22.6%)            750 ( 37.5%)
+   so_T1                         356 ( 17.8%)            606 ( 30.3%)
+   so_T2                         313 ( 15.7%)            491 ( 24.6%)
+   T1_sem_geradores              405 ( 20.2%)            772 ( 38.6%)
+   T1_todos_1drops               458 ( 22.9%)            746 ( 37.3%)
+   sem_fetch                     178 (  8.9%)            233 ( 11.7%)
+
+pares (antes, variante) comparados: 144000
