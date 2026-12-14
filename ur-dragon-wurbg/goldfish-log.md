@@ -1,5 +1,7 @@
 # Goldfish Log — The Ur-Dragon
 
+> **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
+
 > **Atualização 2026-11-11 (§ "Proxy da Exotic Orchard"): decisão do usuário aplicada** (comandante no padrão, em pontos: até T3 0,00 (idêntico: 0,11%), T4 +0,08 ±0,08, T5 +0,20 ±0,15, T6 +0,37 ±0,19): [`resultados-ab/2026-11-11-exotic-orchard/LEIAME.md`](resultados-ab/2026-11-11-exotic-orchard/LEIAME.md)
 
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
@@ -566,6 +568,15 @@ Dados, scripts e escopo: `resultados-ab/2026-11-11-exotic-orchard/LEIAME.md`.
   - resiliência: `color_screw_turns` 1,0217 → 0,8600 (**-0,1617 ±0,0187 turnos com falta de cor por partida**); partidas que NUNCA tiveram falta de cor 72,94% → 76,34% (**3,40 ±0,36 pontos**); falta de cor até o T4 -2,67 ±0,32 pontos.
   Leitura: a Exotic Orchard em campo deixa de ser terreno sem cor num deck de 5 cores. Em partidas sem ela o resultado é idêntico (bit-identidade).
 - **Os números anteriores do deck foram medidos com a Orchard sem cor** (em campo em 19% das partidas); linha de base não refeita. É um proxy de decisão do usuário, não a regra.
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23 do usuário, estendida a este simulador: "Sim, sempre")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
+- **Regra:** no T1, o terreno que não dá mana neste turno (virado, ou fetch que busca virado; medido no ensaio a seco) vem primeiro, salvo magia importante que o desvirado libera (Esper Sentinel, Authority of the Consuls, e os geradores de mana de MV ≤ 1, esta última parte decisão minha). T2 inalterado.
+- **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T2 **0,00 (nenhuma partida difere) / 0,00 (nenhuma partida difere)**, até T3 **0,00 (nenhuma partida difere) / 0,00 (nenhuma partida difere)**, até T4 +0,05 ±0,05 / +0,03 ±0,04; partidas idênticas ao antes 91,8% / 91,8%; a política escolheu diferente da antiga em 6,59% das execuções.
+- **Leitura honesta:** o comandante (MV 9) só se move a partir do T5 (+0,41 ±0,14 padrão / +0,33 ±0,14 resiliência; T6 +0,42 ±0,17 / +0,30 ±0,18); `color_screw_turns` 0,7857 → 0,7586 (−0,0271 ±0,0075 por partida); 91,8% das partidas idênticas ao antes; a política difere em 6,59% das execuções; o mecanismo não foi investigado.
+- **Validação:** smoke 99 cartas; 30 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 37.364 sem troca idênticas e 2.636 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
+- **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.
 
 ## Partida #1 — AAAA-MM-DD
 
