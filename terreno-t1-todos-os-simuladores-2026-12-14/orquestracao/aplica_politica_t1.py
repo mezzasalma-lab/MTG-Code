@@ -14,6 +14,8 @@ PARAMS = {
     "azula-grixis": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
     "captain-storm-izzet": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
     "ms-bumbleflower-bant": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
+    "nekusar-grixis": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
+    "prismatic-bridge-wurbg": dict(probe="total_mana(sim)", fetch="True", land="is_land(name)"),
 }
 
 BLOCO_CHAVES = '''

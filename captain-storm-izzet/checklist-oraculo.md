@@ -359,3 +359,7 @@ cópias de Bloodforged Battle-Axe** no campo até o turno 10, rodando em
 - **✅ ~55 cartas/cláusulas com efeito real implementado e testado.**
 - **📊 ~7 cartas/cláusulas estruturais confirmadas** (opponent-dependent
   genuíno, mesma convenção de toda a sessão).
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23, estendida)
+
+Não é carta nova nem texto de oráculo: é política de escolha do terreno do T1 no simulador (Regra #10 do `CLAUDE.md`, motor e não carta). Números, escopo e o que não foi coberto: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md` e `goldfish-log.md` (seção de 2026-12-14).

@@ -1,5 +1,7 @@
 # Goldfish Log — Captain Storm, Cosmium Raider
 
+> **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
+
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
 
 > **Rodada 2026-10-05 (Terreno virado primeiro em T1/T2 + Izzet Boilerworks entra virado (varredura de 2026-10-05)) — dados brutos e reprodução:** [`resultados-ab/2026-10-05-terreno-virado-primeiro/LEIAME.md`](resultados-ab/2026-10-05-terreno-virado-primeiro/LEIAME.md)
@@ -126,6 +128,14 @@ exceções, 0 comandantes presos/uid obsoleto, 46,11% das partidas com
 recast pagando a taxa CR 903.8 + 25 testes dirigidos.
 
 ---
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23 do usuário, estendida a este simulador: "Sim, sempre")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
+- **Regra:** no T1, o terreno que não dá mana neste turno (virado, ou fetch que busca virado; medido no ensaio a seco) vem primeiro, salvo magia importante que o desvirado libera (Esper Sentinel, Authority of the Consuls, e os geradores de mana de MV ≤ 1, esta última parte decisão minha). T2 inalterado.
+- **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T2 **+9,27 ±0,57 / +9,27 ±0,57**, até T3 **+1,20 ±0,23 / +1,81 ±0,27**, até T4 +0,33 ±0,11 / +0,57 ±0,15; partidas idênticas ao antes 88,8% / 88,8%; a política escolheu diferente da antiga em 10,88% das execuções.
+- **Validação:** smoke 98 cartas; 17 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 35.646 sem troca idênticas e 4.354 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
+- **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.
 
 ## Partida #1 — AAAA-MM-DD
 
@@ -267,4 +277,3 @@ Equipment quanto a cauda explosiva dependia — a média caiu bem mais
 (325.9→201.3) porque a correção do Equip atinge justamente os jogos em
 que múltiplas peças caras (Embercleave, Sword of Once and Future,
 Dragonfire Blade) estavam sendo empilhadas de graça.
-

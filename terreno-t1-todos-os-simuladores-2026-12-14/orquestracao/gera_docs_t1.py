@@ -78,7 +78,7 @@ tes = lo("testes_dirigidos.txt"); ntes = re.search(r"(\d+) testes OK, (\d+) falh
 assert off > 0 and sem > 0 and com > 0 and diag > 0 and len(detn) == 2 and all(x == 0 for x in detn) and div == 0 and off == diag == 40000, (off, diag, sem, com, div, detn)
 assert ntes and int(ntes.group(2)) == 0 and int(ntes.group(1)) > 0, "testes dirigidos"
 assert exc == 0, exc
-inv = "0 carta acima do baralho" if all(a == 0 for a in acima) else f"**invariante 'carta acima do baralho' dispara ({acima}): conferir contra a chave desligada antes de ler**"
+inv = "0 carta acima do baralho" if all(a == 0 for a in acima) else (f"o invariante genérico 'carta acima do baralho' dispara em {acima[0]} (padrão) e {acima[1]} (resiliência) das 20.000 partidas com a chave LIGADA e em {acima[2]} e {acima[3]} com a DESLIGADA (ordem das linhas de `regressao_20000.txt`): **não vem da política** (a diferença é de {abs(acima[0]-acima[2])} e {abs(acima[1]-acima[3])} partidas); causa lida em `orquestracao/notas_deck.md` (falso positivo pré-existente das cópias-ficha da lista; só 0 exceções e 0 contadores negativos são provados aqui)" if max(abs(acima[0]-acima[2]), abs(acima[1]-acima[3])) <= 0.02 * max(acima) else f"**invariante 'carta acima do baralho' dispara ({acima}) e DIFERE entre a chave ligada e a desligada: investigar antes de commitar**")
 frac_troca = 100.0 * com / (com + sem)
 frac_txt = f"{frac_troca:.2f}".replace(".", ",")
 ger = ", ".join(sorted(GER["geradores"])) or "(nenhum)"
