@@ -1,5 +1,7 @@
 # Goldfish Log — Toph (Naya)
 
+> **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
+
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
 
 > **Rodada 2026-10-07 (Payoff de landfall antes do terreno) — dados brutos e reprodução:** [`resultados-ab/2026-10-07-landfall-payoff-primeiro/LEIAME.md`](resultados-ab/2026-10-07-landfall-payoff-primeiro/LEIAME.md)
@@ -1699,3 +1701,12 @@ não é evidência.
 ---
 
 <!-- Copie o bloco acima para cada nova partida -->
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23 do usuário, estendida a este simulador: "Sim, sempre")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
+- **Regra:** no T1, o terreno que não dá mana neste turno (virado, ou fetch que busca virado; medido no ensaio a seco) vem primeiro, salvo magia importante que o desvirado libera (Esper Sentinel, Authority of the Consuls, e os geradores de mana de MV ≤ 1, esta última parte decisão minha). T2 inalterado.
+- **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T2 **+0,02 ±0,03 / +0,02 ±0,03**, até T3 **+0,03 ±0,27 / +0,01 ±0,25**, até T4 +1,73 ±0,35 / +1,45 ±0,36; partidas idênticas ao antes 78,5% / 78,7%; a política escolheu diferente da antiga em 20,43% das execuções.
+- **Leitura honesta:** o comandante (MV 4) só se move a partir do T4 (+1,73 ±0,35 padrão / +1,45 ±0,36 resiliência; T5 +0,68 ±0,24 / +0,83 ±0,29); **quase todo o ganho vem da extensão da fetch (decisão minha, `T1_FETCH_IN_POLICY`): sem ela (`T1_sem_fetch`) T4 +0,05 ±0,19**; 78,5% das partidas idênticas ao antes; o mecanismo do ganho não foi investigado.
+- **Validação:** smoke 99 cartas; 45 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 31.828 sem troca idênticas e 8.172 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
+- **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.

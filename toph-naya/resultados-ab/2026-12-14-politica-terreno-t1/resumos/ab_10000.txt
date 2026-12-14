@@ -1,0 +1,108 @@
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo padrao
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 7855 (78.5%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.0021       0.0023      +0.0002 ±0.0003  
+   commander_cast_turn__ate_T3                  0.1444       0.1447      +0.0003 ±0.0027  
+  *commander_cast_turn__ate_T4                  0.5433       0.5606      +0.0173 ±0.0035  
+  *commander_cast_turn__ate_T5                  0.7596       0.7664      +0.0068 ±0.0024  
+  *commander_cast_turn__ate_T6                  0.8635       0.8667      +0.0032 ±0.0016  
+   commander_cast_turn__nunca                   0.0460       0.0456      -0.0004 ±0.0008  
+  *tapped_land_first_plays_total                0.4427       0.5875      +0.1448 ±0.0077  
+  *tapped_land_skipped_for_play_total           0.3609       0.2329      -0.1280 ±0.0086  
+   len_battlefield                             43.4931      43.5332      +0.0401 ±0.2995  
+   len_hand                                     2.6596       2.6647      +0.0051 ±0.0102  
+  *attacks_total                                4.6841       4.6670      -0.0171 ±0.0072  
+  *cycled                                       0.0176       0.0160      -0.0016 ±0.0010  
+  *commander_damage_win                         0.0917       0.0940      +0.0023 ±0.0017  
+  *lethal_turn__ate_T6                          0.0127       0.0136      +0.0009 ±0.0008  
+   earthbend_applications                       6.5927       6.6204      +0.0277 ±0.0280  
+   scheduled_draws                              0.0579       0.0559      -0.0020 ±0.0021  
+   interaction_plays                            0.5457       0.5434      -0.0023 ±0.0024  
+   spells_cast_total                           11.6116      11.5854      -0.0262 ±0.0274  
+   interaction_held_turns                       2.5303       2.5267      -0.0036 ±0.0038  
+   token_cap_hits                             110.4831     106.0697      -4.4134 ±4.7327  
+   scute_swarm_cap_hits                       108.4957     104.1551      -4.3406 ±4.6572  
+   payoff_first_casts                           0.8668       0.8718      +0.0050 ±0.0058  
+   impending_casts                              0.0508       0.0494      -0.0014 ±0.0016  
+   conduit_lockout                              0.0153       0.0144      -0.0009 ±0.0011  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 7569 (75.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0021       0.0016      -0.0005 ±0.0004  
+   commander_cast_turn__ate_T3                  0.1444       0.1454      +0.0010 ±0.0029  
+  *commander_cast_turn__ate_T4                  0.5433       0.5597      +0.0164 ±0.0037  
+  *commander_cast_turn__ate_T5                  0.7596       0.7661      +0.0065 ±0.0025  
+  *commander_cast_turn__ate_T6                  0.8635       0.8664      +0.0029 ±0.0017  
+   commander_cast_turn__nunca                   0.0460       0.0456      -0.0004 ±0.0008  
+  *tapped_land_first_plays_total                0.4427       0.6120      +0.1693 ±0.0081  
+  *tapped_land_skipped_for_play_total           0.3609       0.1964      -0.1645 ±0.0090  
+   len_battlefield                             43.4931      43.4440      -0.0491 ±0.3175  
+   len_hand                                     2.6596       2.6648      +0.0052 ±0.0109  
+  *attacks_total                                4.6841       4.6570      -0.0271 ±0.0076  
+  *cycled                                       0.0176       0.0155      -0.0021 ±0.0013  
+  *urza_saga_chapter3_tutors                    0.1635       0.1623      -0.0012 ±0.0009  
+  *first_finisher_turn__ate_T3                  0.0401       0.0383      -0.0018 ±0.0014  
+  *first_finisher_turn__ate_T2                  0.0038       0.0031      -0.0007 ±0.0006  
+  *interaction_held_turns                       2.5303       2.5257      -0.0046 ±0.0040  
+  *spells_cast_total                           11.6116      11.5799      -0.0317 ±0.0295  
+  *commander_damage_win                         0.0917       0.0937      +0.0020 ±0.0019  
+   len_graveyard                                3.3057       3.2677      -0.0380 ±0.0382  
+   landfalls_this_turn                          3.9776       4.0326      +0.0550 ±0.0560  
+   coffin_activations                           0.2075       0.2040      -0.0035 ±0.0037  
+   first_finisher_turn__ate_T4                  0.0954       0.0936      -0.0018 ±0.0019  
+   impending_casts                              0.0508       0.0492      -0.0016 ±0.0017  
+   scute_swarm_cap_hits                       108.4957     103.9500      -4.5457 ±4.9371  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8540 (85.4%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.0021       0.0023      +0.0002 ±0.0003  
+  *commander_cast_turn__ate_T3                  0.1444       0.1495      +0.0051 ±0.0022  
+  *commander_cast_turn__ate_T4                  0.5433       0.5577      +0.0144 ±0.0028  
+  *commander_cast_turn__ate_T5                  0.7596       0.7654      +0.0058 ±0.0020  
+  *commander_cast_turn__ate_T6                  0.8635       0.8658      +0.0023 ±0.0012  
+   commander_cast_turn__nunca                   0.0460       0.0461      +0.0001 ±0.0006  
+  *tapped_land_first_plays_total                0.4427       0.5073      +0.0646 ±0.0056  
+  *tapped_land_skipped_for_play_total           0.3609       0.3437      -0.0172 ±0.0056  
+  *len_battlefield                             43.4931      43.7324      +0.2393 ±0.2113  
+   len_hand                                     2.6596       2.6653      +0.0057 ±0.0077  
+  *attacks_total                                4.6841       4.7075      +0.0234 ±0.0053  
+  *earthbend_applications                       6.5927       6.6316      +0.0389 ±0.0165  
+  *first_finisher_turn__ate_T6                  0.4163       0.4207      +0.0044 ±0.0019  
+  *lethal_turn__nunca                           0.7055       0.7009      -0.0046 ±0.0022  
+  *commander_damage_win                         0.0917       0.0944      +0.0027 ±0.0015  
+  *first_finisher_turn__ate_T5                  0.2215       0.2245      +0.0030 ±0.0018  
+  *lethal_turn__ate_T6                          0.0127       0.0138      +0.0011 ±0.0006  
+  *landfall_triggers_fired                     15.5179      15.5665      +0.0486 ±0.0310  
+  *bf_version                                  75.9108      76.2848      +0.3740 ±0.2746  
+  *motor16_recursions                           2.1121       2.1325      +0.0204 ±0.0154  
+  *next_uid                                    52.0300      52.3112      +0.2812 ±0.2237  
+  *tokens_created                              28.5904      28.8408      +0.2504 ±0.2103  
+  *zuran_orb_sacrifices                         0.4692       0.4749      +0.0057 ±0.0054  
+   first_finisher_turn__ate_T4                  0.0954       0.0967      +0.0013 ±0.0013  
+
+[T1_sem_fetch - antes] N=10000 | partidas com resultado IDENTICO ao da base: 9280 (92.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T3                  0.1444       0.1411      -0.0033 ±0.0014  
+   commander_cast_turn__ate_T4                  0.5433       0.5438      +0.0005 ±0.0019  
+   commander_cast_turn__ate_T5                  0.7596       0.7588      -0.0008 ±0.0013  
+   commander_cast_turn__ate_T6                  0.8635       0.8636      +0.0001 ±0.0008  
+   commander_cast_turn__nunca                   0.0460       0.0456      -0.0004 ±0.0005  
+  *tapped_land_first_plays_total                0.4427       0.5005      +0.0578 ±0.0056  
+  *tapped_land_skipped_for_play_total           0.3609       0.2801      -0.0808 ±0.0072  
+   len_battlefield                             43.4931      43.5066      +0.0135 ±0.1847  
+   len_hand                                     2.6596       2.6615      +0.0019 ±0.0061  
+  *attacks_total                                4.6841       4.6594      -0.0247 ±0.0046  
+  *first_finisher_turn__ate_T5                  0.2215       0.2191      -0.0024 ±0.0012  
+  *first_finisher_turn__ate_T4                  0.0954       0.0939      -0.0015 ±0.0009  
+  *first_finisher_turn__ate_T3                  0.0401       0.0389      -0.0012 ±0.0007  
+  *first_finisher_turn__ate_T6                  0.4163       0.4142      -0.0021 ±0.0013  
+  *conduit_reanimations                         0.0237       0.0225      -0.0012 ±0.0008  
+  *obelisk_activations                          0.1417       0.1394      -0.0023 ±0.0017  
+  *payoff_first_casts                           0.8668       0.8713      +0.0045 ±0.0032  
+  *crucible_land_replays                        0.1696       0.1680      -0.0016 ±0.0012  
+  *conduit_lockout                              0.0153       0.0146      -0.0007 ±0.0006  
+   coffin_activations                           0.2075       0.2061      -0.0014 ±0.0014  
+   urza_saga_chapter3_tutors                    0.1635       0.1630      -0.0005 ±0.0005  
+   spells_cast_this_turn                        2.3785       2.3938      +0.0153 ±0.0166  
+   len_graveyard                                3.3057       3.2823      -0.0234 ±0.0260  
