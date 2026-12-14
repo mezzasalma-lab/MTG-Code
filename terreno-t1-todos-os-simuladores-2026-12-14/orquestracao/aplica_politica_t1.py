@@ -12,6 +12,8 @@ GER = json.load(open(os.path.join(AQUI, "..", "resumos", "geradores_t1.json"), e
 PARAMS = {
     "hei-bai-wurbg": dict(probe="total_mana(sim)", fetch="n in FETCH_TYPES", land="n in LAND_NAMES"),
     "azula-grixis": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
+    "captain-storm-izzet": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
+    "ms-bumbleflower-bant": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
 }
 
 BLOCO_CHAVES = '''

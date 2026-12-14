@@ -404,3 +404,7 @@ inclusive uma sweep final de 20.000 partidas, ~18.5s, 0 exceções).
 ## 2026-11-11 — Exotic Orchard: conferência do oráculo contra o simulador
 
 Oráculo (scryfall-cache): `{T}: Add one mana of any color that a land an opponent controls could produce.` 🐛 **proxy aplicado por decisão do usuário** (`EXOTIC_ORCHARD_PROXY`: fonte das cores da identidade, U, B, R); antes: o simulador tratava a Exotic Orchard como terreno SEM cor nenhuma (`produces=set()`, leitura literal do oráculo com 0 terrenos de oponente). Números e validação: `goldfish-log.md` (seção de 2026-11-11).
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23, estendida)
+
+Não é carta nova nem texto de oráculo: é política de escolha do terreno do T1 no simulador (Regra #10 do `CLAUDE.md`, motor e não carta). Números, escopo e o que não foi coberto: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md` e `goldfish-log.md` (seção de 2026-12-14).

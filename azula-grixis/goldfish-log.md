@@ -1,5 +1,7 @@
 # Goldfish Log — Fire Lord Azula
 
+> **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
+
 > **Atualização 2026-11-11 (§ "Proxy da Exotic Orchard"): decisão do usuário aplicada** (comandante até T3 +0,63 ±0,16 pontos no padrão): [`resultados-ab/2026-11-11-exotic-orchard/LEIAME.md`](resultados-ab/2026-11-11-exotic-orchard/LEIAME.md)
 
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
@@ -153,6 +155,14 @@ Dados, scripts e escopo: `resultados-ab/2026-11-11-exotic-orchard/LEIAME.md`.
 - **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T3 **+0,63 ±0,16 / +0,59 ±0,16**, até T4 **+2,46 ±0,32 / +2,26 ±0,32**, até T5 +1,92 ±0,28 / +1,92 ±0,29; nunca conjurar -0,62 ±0,15 / -0,68 ±0,16; partidas idênticas ao antes 91,2% / 91,6%.
 - **Validação:** smoke 99 cartas; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 32.098 sem a Orchard em campo idênticas e 7.902 com ela, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
 - **Os números anteriores do deck foram medidos com a Orchard sem cor** (em campo em 20% das partidas); linha de base não refeita. É um proxy de decisão do usuário, não a regra.
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23 do usuário, estendida a este simulador: "Sim, sempre")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
+- **Regra:** no T1, o terreno que não dá mana neste turno (virado, ou fetch que busca virado; medido no ensaio a seco) vem primeiro, salvo magia importante que o desvirado libera (Esper Sentinel, Authority of the Consuls, e os geradores de mana de MV ≤ 1, esta última parte decisão minha). T2 inalterado.
+- **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T2 **+0,03 ±0,03 / +0,03 ±0,03**, até T3 **+0,56 ±0,19 / +0,54 ±0,18**, até T4 +0,17 ±0,28 / +0,09 ±0,29; partidas idênticas ao antes 87,1% / 87,1%; a política escolheu diferente da antiga em 11,00% das execuções.
+- **Validação:** smoke 99 cartas; 17 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 35.600 sem troca idênticas e 4.400 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
+- **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.
 
 ## Partida #1 — AAAA-MM-DD
 
