@@ -1,5 +1,7 @@
 # Tom Bombadil — goldfish log
 
+> **Comparação com a lista do commandertemplate "Ho, Tom Bombadillo!" (2026-12-14) — 54 cartas em comum, Game Changers, combos do Spellbook e probabilidades; simulador NÃO rodado na lista de lá:** [`resultados-ab/2026-12-14-comparacao-commandertemplate/LEIAME.md`](resultados-ab/2026-12-14-comparacao-commandertemplate/LEIAME.md)
+
 > **Partida manual #13 (2026-11-11) — bruto, 3 ledgers, 15 testes, rulings e regras conferidas:** [`resultados-ab/2026-11-11-partida-manual-13/LEIAME.md`](resultados-ab/2026-11-11-partida-manual-13/LEIAME.md)
 
 > **Partida manual #12 (2026-11-05) — bruto, ledgers, 19 testes, rulings e regras conferidas:** [`resultados-ab/2026-11-05-partida-manual-12/LEIAME.md`](resultados-ab/2026-11-05-partida-manual-12/LEIAME.md)

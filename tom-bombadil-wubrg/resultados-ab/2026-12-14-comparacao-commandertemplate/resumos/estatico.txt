@@ -1,0 +1,24 @@
+COMPARACAO ESTATICA (cache de oraculo + lista-vigente de Game Changers de 2026-12-14)
+em comum (nome da frente, sem comandante): 54 | so no repo: 45 | so no template: 45
+
+== REPO tom-bombadil-wubrg/lista.md (99 cartas fora o comandante)
+tipos (uma carta pode contar em mais de um): Land 36, Creature 22, Enchantment 39, Artifact 5, Instant 6, Sorcery 3, Planeswalker 0, Saga 25
+nao-terrenos: 63 | MV medio dos nao-terrenos: 3.349
+Game Changers (lista vigente): 3 -> ["Teferi's Protection", 'Enlightened Tutor', "Serra's Sanctum"]
+Permanent Fast Mana entre eles: 1 -> ["Serra's Sanctum"]
+regex turno extra (triagem): []
+regex mass land denial (triagem, ler a mao): ['The Kami War // O-Kagachi Made Manifest', 'Binding the Old Gods', 'Awaken the Honored Dead', 'The Coming of Galactus', 'Leyline Binding']
+
+== TEMPLATE commandertemplate (99 cartas fora o comandante)
+tipos (uma carta pode contar em mais de um): Land 38, Creature 22, Enchantment 37, Artifact 3, Instant 6, Sorcery 4, Planeswalker 0, Saga 29
+nao-terrenos: 61 | MV medio dos nao-terrenos: 3.164
+Game Changers (lista vigente): 0 -> []
+Permanent Fast Mana entre eles: 0 -> []
+regex turno extra (triagem): []
+regex mass land denial (triagem, ler a mao): ['The Kami War // O-Kagachi Made Manifest', 'Awaken the Honored Dead']
+
+SO NO REPO (45): Arcane Signet; Battle at the Helvault; Binding the Old Gods; City of Brass; Eidolon of Blossoms; Elspeth Conquers Death; Enchantress's Presence; Enduring Vitality; Enlightened Tutor; Faeburrow Elder; Farseek; Femeref Enchantress; Fertile Ground; Flux Channeler; Godless Shrine; Hex Parasite; Historian's Boon; In the Darkness Bind Them; Leyline Binding; Mana Confluence; Nexus Mentality; Power Conduit; Prismatic Omen; Raffine's Tower; Raugrin Triome; Resourceful Defense; Resurgent Belief; Ripples of Potential; Savai Triome; Serra's Sanctum; Song of Eärendil; Starfield of Nyx; Strionic Resonator; Summon: Knights of Round; Summon: Primal Odin; Summon: Yojimbo; Swords to Plowshares; Teferi's Protection; The Coming of Galactus; The Creation of Avacyn; The Eldest Reborn; The First Iroan Games; The World Tree; Urza's Saga; Ziatora's Proving Ground
+
+SO NO TEMPLATE (45): Abundant Growth; Arid Mesa; Bala Ged Recovery; Ballad of the Black Flag; Bloodstained Mire; Bombadil's Song; Boseiju, Who Endures; City of Death; Clash of the Eikons; Firja's Retribution; Heaven Sent; Heroic Intervention; Jukai Naturalist; Kardur's Vicious Return; Lightning Greaves; Marsh Flats; Monumental Henge; Muddle the Mixture; One Ring to Rule Them All; Path of Ancestry; Patrolling Peacemaker; Polluted Delta; Sacred Foundry; Scalding Tarn; Search for Glory; Sigurd, Jarl of Ravensthorpe; Steam Vents; Sterling Grove; Strength of the Harvest; Strix Serenade; Summon: Brynhildr; Summon: Esper Valigarmanda; Summon: Titan; Swan Song; Terra, Magical Adept; The Apprentice's Folly; The Flux; The Horus Heresy; The Legend of Yangchen; The Misty Mountains Cold; Three Blind Mice; World War Hulk; Yavimaya, Cradle of Growth; Yenna, Redtooth Regent; Yuna, Hope of Spira
+
+maybeboard do template que ESTA na lista do repo: Battle at the Helvault; Binding the Old Gods; Eidolon of Blossoms; Elspeth Conquers Death; Historian's Boon; In the Darkness Bind Them; Resourceful Defense; Song of Eärendil; Summon: Knights of Round; Summon: Primal Odin; Summon: Yojimbo; The Coming of Galactus; The Eldest Reborn; The First Iroan Games

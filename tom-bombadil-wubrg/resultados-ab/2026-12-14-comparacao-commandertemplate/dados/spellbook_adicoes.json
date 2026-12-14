@@ -1,0 +1,175 @@
+{
+ "data": "2026-12-14",
+ "base": [
+  "Clockspinning + There and Back Again"
+ ],
+ "adicoes": {
+  "Terra, Magical Adept // Esper Terra": {
+   "novos": {
+    "Estrid's Invocation + Terra, Magical Adept // Esper Terra": {
+     "id": "4948-6575",
+     "bracketTag": "R",
+     "n_cartas": 2,
+     "produz": [
+      "Infinite creature LTB",
+      "Infinite creature ETB",
+      "Infinite colored mana",
+      "Infinite creature sacrifice triggers",
+      "Infinite death triggers"
+     ],
+     "prerequisitos": ""
+    }
+   }
+  },
+  "Ballad of the Black Flag": {
+   "novos": {}
+  },
+  "City of Death": {
+   "novos": {}
+  },
+  "Clash of the Eikons": {
+   "novos": {}
+  },
+  "Firja's Retribution": {
+   "novos": {}
+  },
+  "Jukai Naturalist": {
+   "novos": {}
+  },
+  "One Ring to Rule Them All": {
+   "novos": {}
+  },
+  "Arid Mesa": {
+   "novos": {}
+  },
+  "Sacred Foundry": {
+   "novos": {}
+  },
+  "Marsh Flats": {
+   "novos": {}
+  },
+  "The Flux": {
+   "novos": {}
+  },
+  "Steam Vents": {
+   "novos": {}
+  },
+  "Polluted Delta": {
+   "novos": {}
+  },
+  "Monumental Henge": {
+   "novos": {}
+  },
+  "Boseiju, Who Endures": {
+   "novos": {}
+  },
+  "Heroic Intervention": {
+   "novos": {}
+  },
+  "Bombadil's Song": {
+   "novos": {}
+  },
+  "The Horus Heresy": {
+   "novos": {}
+  },
+  "Heaven Sent": {
+   "novos": {}
+  },
+  "Patrolling Peacemaker": {
+   "novos": {}
+  },
+  "The Apprentice's Folly": {
+   "novos": {}
+  },
+  "Sterling Grove": {
+   "novos": {}
+  },
+  "The Legend of Yangchen // Avatar Yangchen": {
+   "novos": {}
+  },
+  "Strength of the Harvest // Haven of the Harvest": {
+   "novos": {}
+  },
+  "Summon: Titan": {
+   "novos": {}
+  },
+  "Bloodstained Mire": {
+   "novos": {}
+  },
+  "Three Blind Mice": {
+   "novos": {}
+  },
+  "Lightning Greaves": {
+   "novos": {}
+  },
+  "Yenna, Redtooth Regent": {
+   "novos": {}
+  },
+  "The Misty Mountains Cold": {
+   "novos": {}
+  },
+  "World War Hulk": {
+   "novos": {}
+  },
+  "Sigurd, Jarl of Ravensthorpe": {
+   "novos": {}
+  },
+  "Search for Glory": {
+   "novos": {}
+  },
+  "Yuna, Hope of Spira": {
+   "novos": {}
+  },
+  "Summon: Esper Valigarmanda": {
+   "novos": {
+    "Replenish + Resourceful Defense + Summon: Esper Valigarmanda": {
+     "id": "4153-6577-6622--114",
+     "bracketTag": "E",
+     "n_cartas": 3,
+     "produz": [
+      "Infinite creature LTB",
+      "Infinite creature ETB",
+      "Infinite creature sacrifice triggers",
+      "Infinite death triggers",
+      "Infinite storm count",
+      "Infinite red mana",
+      "Infinite magecraft triggers",
+      "Infinite recursion of enchantment cards in your graveyard",
+      "Infinite casts of instant and sorcery cards in opponents' graveyards"
+     ],
+     "prerequisitos": ""
+    }
+   }
+  },
+  "Summon: Brynhildr": {
+   "novos": {}
+  },
+  "Kardur's Vicious Return": {
+   "novos": {}
+  },
+  "Muddle the Mixture": {
+   "novos": {}
+  },
+  "Strix Serenade": {
+   "novos": {}
+  },
+  "Swan Song": {
+   "novos": {}
+  },
+  "Abundant Growth": {
+   "novos": {}
+  },
+  "Scalding Tarn": {
+   "novos": {}
+  },
+  "Path of Ancestry": {
+   "novos": {}
+  },
+  "Yavimaya, Cradle of Growth": {
+   "novos": {}
+  },
+  "Bala Ged Recovery // Bala Ged Sanctuary": {
+   "novos": {}
+  }
+ }
+}

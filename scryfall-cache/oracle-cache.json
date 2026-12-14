@@ -309646,5 +309646,2427 @@
     "toughness": "4",
     "type_line": "Creature — Bat Warlock",
     "game_changer": false
+  },
+  "Ballad of the Black Flag": {
+    "cmc": 3.0,
+    "collector_number": "13",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "keywords": [
+      "Mill"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}{U}{U}",
+    "name": "Ballad of the Black Flag",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)\nI, II, III — Mill three cards. You may put a historic card from among them into your hand. (Artifacts, legendaries, and Sagas are historic.)\nIV — Historic spells you cast this turn cost {2} less to cast.",
+    "prices": {
+      "usd": "0.33",
+      "usd_foil": "0.35",
+      "usd_etched": null,
+      "eur": "0.17",
+      "eur_foil": "0.22",
+      "tix": "1.77"
+    },
+    "released_at": "2024-07-05",
+    "scryfall_uri": "https://scryfall.com/card/acr/13/ballad-of-the-black-flag?utm_source=api",
+    "set": "acr",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "City of Death": {
+    "cmc": 3.0,
+    "collector_number": "99",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [
+      "Treasure"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{G}",
+    "name": "City of Death",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after VI.)\nI — Create a Treasure token.\nII, III, IV, V, VI — Create a token that's a copy of target non-Saga token you control.",
+    "prices": {
+      "usd": "3.26",
+      "usd_foil": "5.46",
+      "usd_etched": null,
+      "eur": "1.85",
+      "eur_foil": "3.20",
+      "tix": null
+    },
+    "released_at": "2023-10-13",
+    "scryfall_uri": "https://scryfall.com/card/who/99/city-of-death?utm_source=api",
+    "set": "who",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Clash of the Eikons": {
+    "cmc": 1.0,
+    "collector_number": "180",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [
+      "Fight"
+    ],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{G}",
+    "name": "Clash of the Eikons",
+    "oracle_text": "Choose one or more —\n• Target creature you control fights target creature an opponent controls.\n• Remove a lore counter from target Saga you control. (Removing lore counters doesn't cause chapter abilities to trigger.)\n• Put a lore counter on target Saga you control.",
+    "prices": {
+      "usd": "0.17",
+      "usd_foil": "0.24",
+      "usd_etched": null,
+      "eur": "0.11",
+      "eur_foil": "0.09",
+      "tix": "0.03"
+    },
+    "released_at": "2025-06-13",
+    "scryfall_uri": "https://scryfall.com/card/fin/180/clash-of-the-eikons?utm_source=api",
+    "set": "fin",
+    "type_line": "Sorcery",
+    "game_changer": false
+  },
+  "Firja's Retribution": {
+    "cmc": 4.0,
+    "collector_number": "846",
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "colors": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{1}{W}{W}{B}",
+    "name": "Firja's Retribution",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Create a 4/4 white Angel Warrior creature token with flying and vigilance.\nII — Until end of turn, Angels you control gain \"{T}: Destroy target creature with power less than this creature's power.\"\nIII — Angels you control gain double strike until end of turn.",
+    "prices": {
+      "usd": "0.36",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "0.29",
+      "eur_foil": null,
+      "tix": null
+    },
+    "released_at": "2022-06-10",
+    "scryfall_uri": "https://scryfall.com/card/clb/846/firjas-retribution?utm_source=api",
+    "set": "clb",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "One Ring to Rule Them All": {
+    "cmc": 4.0,
+    "collector_number": "102",
+    "color_identity": [
+      "B"
+    ],
+    "colors": [
+      "B"
+    ],
+    "keywords": [
+      "Mill"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{B}{B}",
+    "name": "One Ring to Rule Them All",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — The Ring tempts you, then each player mills cards equal to your Ring-bearer's power.\nII — Destroy all nonlegendary creatures.\nIII — Each opponent loses 1 life for each creature card in that player's graveyard.",
+    "prices": {
+      "usd": "2.36",
+      "usd_foil": "3.20",
+      "usd_etched": null,
+      "eur": "1.35",
+      "eur_foil": "2.26",
+      "tix": "0.02"
+    },
+    "released_at": "2023-06-23",
+    "scryfall_uri": "https://scryfall.com/card/ltr/102/one-ring-to-rule-them-all?utm_source=api",
+    "set": "ltr",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "The Flux": {
+    "cmc": 4.0,
+    "collector_number": "86",
+    "color_identity": [
+      "R"
+    ],
+    "colors": [
+      "R"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{R}{R}",
+    "name": "The Flux",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after VI.)\nI — This Saga deals 4 damage to target creature an opponent controls.\nII, III, IV, V — Exile the top card of your library. You may play that card this turn.\nVI — Add six {R}.",
+    "prices": {
+      "usd": "0.38",
+      "usd_foil": "1.27",
+      "usd_etched": null,
+      "eur": "0.29",
+      "eur_foil": "1.36",
+      "tix": null
+    },
+    "released_at": "2023-10-13",
+    "scryfall_uri": "https://scryfall.com/card/who/86/the-flux?utm_source=api",
+    "set": "who",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Bombadil's Song": {
+    "cmc": 2.0,
+    "collector_number": "154",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}{G}",
+    "name": "Bombadil's Song",
+    "oracle_text": "Target creature you control gets +1/+1 and gains hexproof until end of turn. The Ring tempts you. (A creature with hexproof can't be the target of spells or abilities your opponents control.)",
+    "prices": {
+      "usd": "0.27",
+      "usd_foil": "0.29",
+      "usd_etched": null,
+      "eur": "0.07",
+      "eur_foil": "0.17",
+      "tix": "0.03"
+    },
+    "released_at": "2023-06-23",
+    "scryfall_uri": "https://scryfall.com/card/ltr/154/bombadils-song?utm_source=api",
+    "set": "ltr",
+    "type_line": "Instant",
+    "game_changer": false
+  },
+  "Heaven Sent": {
+    "cmc": 2.0,
+    "collector_number": "134",
+    "color_identity": [
+      "R",
+      "U"
+    ],
+    "colors": [
+      "R",
+      "U"
+    ],
+    "keywords": [
+      "Investigate"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{U}{R}",
+    "name": "Heaven Sent",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI, II — Investigate.\nIII — This Saga deals 1 damage to each opponent. Then if an opponent has 0 or less life, draw seven cards. Otherwise, exile this Saga and you may cast it this turn.",
+    "prices": {
+      "usd": "0.30",
+      "usd_foil": "0.74",
+      "usd_etched": null,
+      "eur": "0.26",
+      "eur_foil": "0.53",
+      "tix": null
+    },
+    "released_at": "2023-10-13",
+    "scryfall_uri": "https://scryfall.com/card/who/134/heaven-sent?utm_source=api",
+    "set": "who",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "The Apprentice's Folly": {
+    "cmc": 4.0,
+    "collector_number": "200",
+    "color_identity": [
+      "R",
+      "U"
+    ],
+    "colors": [
+      "R",
+      "U"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{U}{R}",
+    "name": "The Apprentice's Folly",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI, II — Choose target nontoken creature you control that doesn't have the same name as a token you control. Create a token that's a copy of it, except it isn't legendary, is a Reflection in addition to its other types, and has haste.\nIII — Sacrifice all Reflections you control.",
+    "prices": {
+      "usd": "0.30",
+      "usd_foil": "0.35",
+      "usd_etched": null,
+      "eur": "0.23",
+      "eur_foil": "0.28",
+      "tix": "0.02"
+    },
+    "released_at": "2023-09-08",
+    "scryfall_uri": "https://scryfall.com/card/woe/200/the-apprentices-folly?utm_source=api",
+    "set": "woe",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Summon: Titan": {
+    "cmc": 5.0,
+    "collector_number": "204",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [
+      "Reach",
+      "Trample",
+      "Mill"
+    ],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{3}{G}{G}",
+    "name": "Summon: Titan",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Mill five cards.\nII — Return all land cards from your graveyard to the battlefield tapped.\nIII — Until end of turn, another target creature you control gains trample and gets +X/+X, where X is the number of lands you control.\nReach, trample",
+    "power": "7",
+    "prices": {
+      "usd": "2.31",
+      "usd_foil": "2.94",
+      "usd_etched": null,
+      "eur": "1.43",
+      "eur_foil": "1.87",
+      "tix": "0.02"
+    },
+    "released_at": "2025-06-13",
+    "scryfall_uri": "https://scryfall.com/card/fin/204/summon:-titan?utm_source=api",
+    "set": "fin",
+    "toughness": "7",
+    "type_line": "Enchantment Creature — Saga Giant",
+    "game_changer": false
+  },
+  "Three Blind Mice": {
+    "cmc": 3.0,
+    "collector_number": "35",
+    "color_identity": [
+      "W"
+    ],
+    "colors": [
+      "W"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{W}",
+    "name": "Three Blind Mice",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)\nI — Create a 1/1 white Mouse creature token.\nII, III — Create a token that's a copy of target token you control.\nIV — Creatures you control get +1/+1 and gain vigilance until end of turn.",
+    "prices": {
+      "usd": "0.32",
+      "usd_foil": "0.48",
+      "usd_etched": null,
+      "eur": "0.46",
+      "eur_foil": "0.75",
+      "tix": "0.02"
+    },
+    "released_at": "2023-09-08",
+    "scryfall_uri": "https://scryfall.com/card/woe/35/three-blind-mice?utm_source=api",
+    "set": "woe",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Yenna, Redtooth Regent": {
+    "cmc": 4.0,
+    "collector_number": "219",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "colors": [
+      "G",
+      "W"
+    ],
+    "keywords": [
+      "Scry"
+    ],
+    "legalities": {
+      "standard": "legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{G}{W}",
+    "name": "Yenna, Redtooth Regent",
+    "oracle_text": "{2}, {T}: Choose target enchantment you control that doesn't have the same name as another permanent you control. Create a token that's a copy of it, except it isn't legendary. If the token is an Aura, untap Yenna, then scry 2. Activate only as a sorcery.",
+    "power": "4",
+    "prices": {
+      "usd": "2.09",
+      "usd_foil": "2.42",
+      "usd_etched": null,
+      "eur": "2.14",
+      "eur_foil": "2.32",
+      "tix": "0.02"
+    },
+    "released_at": "2023-09-08",
+    "scryfall_uri": "https://scryfall.com/card/woe/219/yenna-redtooth-regent?utm_source=api",
+    "set": "woe",
+    "toughness": "4",
+    "type_line": "Legendary Creature — Elf Noble",
+    "game_changer": false
+  },
+  "The Misty Mountains Cold": {
+    "cmc": 3.0,
+    "collector_number": "104",
+    "color_identity": [
+      "R"
+    ],
+    "colors": [
+      "R"
+    ],
+    "keywords": [
+      "Treasure"
+    ],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{R}",
+    "name": "The Misty Mountains Cold",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)\nI, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+    "prices": {
+      "usd": "0.30",
+      "usd_foil": "0.30",
+      "usd_etched": null,
+      "eur": "0.35",
+      "eur_foil": "0.43",
+      "tix": "0.17"
+    },
+    "released_at": "2026-08-14",
+    "scryfall_uri": "https://scryfall.com/card/hob/104/the-misty-mountains-cold?utm_source=api",
+    "set": "hob",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Sigurd, Jarl of Ravensthorpe": {
+    "cmc": 3.0,
+    "collector_number": "66",
+    "color_identity": [
+      "G",
+      "R",
+      "W"
+    ],
+    "colors": [
+      "G",
+      "R",
+      "W"
+    ],
+    "keywords": [
+      "Lifelink",
+      "Vigilance",
+      "Boast",
+      "Trample"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{R}{G}{W}",
+    "name": "Sigurd, Jarl of Ravensthorpe",
+    "oracle_text": "Vigilance, trample, lifelink\nBoast — {1}: Put a lore counter on target Saga you control or remove one from it. (Activate only if this creature attacked this turn and only once each turn.)\nWhenever you put a lore counter on a Saga you control, put a +1/+1 counter on up to one other target creature.",
+    "power": "3",
+    "prices": {
+      "usd": "0.36",
+      "usd_foil": "0.45",
+      "usd_etched": null,
+      "eur": "0.50",
+      "eur_foil": "0.73",
+      "tix": "0.02"
+    },
+    "released_at": "2024-07-05",
+    "scryfall_uri": "https://scryfall.com/card/acr/66/sigurd-jarl-of-ravensthorpe?utm_source=api",
+    "set": "acr",
+    "toughness": "3",
+    "type_line": "Legendary Creature — Human Warrior",
+    "game_changer": false
+  },
+  "Yuna, Hope of Spira": {
+    "cmc": 5.0,
+    "collector_number": "250",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "colors": [
+      "G",
+      "W"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{3}{G}{W}",
+    "name": "Yuna, Hope of Spira",
+    "oracle_text": "During your turn, Yuna and enchantment creatures you control have trample, lifelink, and ward {2}.\nAt the beginning of your end step, return up to one target enchantment card from your graveyard to the battlefield with a finality counter on it. (If a permanent with a finality counter on it would be put into a graveyard from the battlefield, exile it instead.)",
+    "power": "3",
+    "prices": {
+      "usd": "3.39",
+      "usd_foil": "5.14",
+      "usd_etched": null,
+      "eur": "5.30",
+      "eur_foil": "5.84",
+      "tix": "0.03"
+    },
+    "released_at": "2025-06-13",
+    "scryfall_uri": "https://scryfall.com/card/fin/250/yuna-hope-of-spira?utm_source=api",
+    "set": "fin",
+    "toughness": "5",
+    "type_line": "Legendary Creature — Human Cleric",
+    "game_changer": false
+  },
+  "Summon: Brynhildr": {
+    "cmc": 2.0,
+    "collector_number": "160",
+    "color_identity": [
+      "R"
+    ],
+    "colors": [
+      "R"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}{R}",
+    "name": "Summon: Brynhildr",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Chain — Exile the top card of your library. During any turn you put a lore counter on this Saga, you may play that card.\nII, III — Gestalt Mode — When you next cast a creature spell this turn, it gains haste until end of turn.",
+    "power": "2",
+    "prices": {
+      "usd": "0.32",
+      "usd_foil": "0.72",
+      "usd_etched": null,
+      "eur": "0.30",
+      "eur_foil": "0.65",
+      "tix": "0.02"
+    },
+    "released_at": "2025-06-13",
+    "scryfall_uri": "https://scryfall.com/card/fin/160/summon:-brynhildr?utm_source=api",
+    "set": "fin",
+    "toughness": "1",
+    "type_line": "Enchantment Creature — Saga Knight",
+    "game_changer": false
+  },
+  "Kardur's Vicious Return": {
+    "cmc": 4.0,
+    "collector_number": "217",
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{B}{R}",
+    "name": "Kardur's Vicious Return",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — You may sacrifice a creature. When you do, this Saga deals 3 damage to any target.\nII — Each player discards a card.\nIII — Return target creature card from your graveyard to the battlefield. Put a +1/+1 counter on it. It gains haste until your next turn.",
+    "prices": {
+      "usd": "0.24",
+      "usd_foil": "0.34",
+      "usd_etched": null,
+      "eur": "0.13",
+      "eur_foil": "0.18",
+      "tix": "0.03"
+    },
+    "released_at": "2021-02-05",
+    "scryfall_uri": "https://scryfall.com/card/khm/217/kardurs-vicious-return?utm_source=api",
+    "set": "khm",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Tale of Tinúviel": {
+    "cmc": 5.0,
+    "collector_number": "34",
+    "color_identity": [
+      "W"
+    ],
+    "colors": [
+      "W"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{3}{W}{W}",
+    "name": "Tale of Tinúviel",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Target creature you control gains indestructible for as long as you control this Saga.\nII — Return target creature card from your graveyard to the battlefield.\nIII — Up to two target creatures you control each gain lifelink until end of turn.",
+    "prices": {
+      "usd": "0.23",
+      "usd_foil": "0.26",
+      "usd_etched": null,
+      "eur": "0.10",
+      "eur_foil": "0.22",
+      "tix": "0.03"
+    },
+    "released_at": "2023-06-23",
+    "scryfall_uri": "https://scryfall.com/card/ltr/34/tale-of-tin%C3%BAviel?utm_source=api",
+    "set": "ltr",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "The Trickster-God's Heist": {
+    "cmc": 4.0,
+    "collector_number": "232",
+    "color_identity": [
+      "B",
+      "U"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{U}{B}",
+    "name": "The Trickster-God's Heist",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — You may exchange control of two target creatures.\nII — You may exchange control of two target nonbasic, noncreature permanents that share a card type.\nIII — Target player loses 3 life and you gain 3 life.",
+    "prices": {
+      "usd": "0.23",
+      "usd_foil": "0.34",
+      "usd_etched": null,
+      "eur": "0.11",
+      "eur_foil": "0.34",
+      "tix": "0.03"
+    },
+    "released_at": "2021-02-05",
+    "scryfall_uri": "https://scryfall.com/card/khm/232/the-trickster-gods-heist?utm_source=api",
+    "set": "khm",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Elspeth's Nightmare": {
+    "cmc": 3.0,
+    "collector_number": "91",
+    "color_identity": [
+      "B"
+    ],
+    "colors": [
+      "B"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{B}",
+    "name": "Elspeth's Nightmare",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Destroy target creature an opponent controls with power 2 or less.\nII — Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.\nIII — Exile target opponent's graveyard.",
+    "prices": {
+      "usd": "0.18",
+      "usd_foil": "0.36",
+      "usd_etched": null,
+      "eur": "0.26",
+      "eur_foil": "0.32",
+      "tix": "0.03"
+    },
+    "released_at": "2020-01-24",
+    "scryfall_uri": "https://scryfall.com/card/thb/91/elspeths-nightmare?utm_source=api",
+    "set": "thb",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Shield of the Oversoul": {
+    "cmc": 3.0,
+    "collector_number": "242",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "colors": [
+      "G",
+      "W"
+    ],
+    "keywords": [
+      "Enchant"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{G/W}",
+    "name": "Shield of the Oversoul",
+    "oracle_text": "Enchant creature\nAs long as enchanted creature is green, it gets +1/+1 and has indestructible. (Damage and effects that say \"destroy\" don't destroy it. If its toughness is 0 or less, it still dies.)\nAs long as enchanted creature is white, it gets +1/+1 and has flying.",
+    "prices": {
+      "usd": "1.68",
+      "usd_foil": "30.00",
+      "usd_etched": null,
+      "eur": "1.00",
+      "eur_foil": "7.50",
+      "tix": "0.03"
+    },
+    "released_at": "2008-05-02",
+    "scryfall_uri": "https://scryfall.com/card/shm/242/shield-of-the-oversoul?utm_source=api",
+    "set": "shm",
+    "type_line": "Enchantment — Aura",
+    "game_changer": false
+  },
+  "Vault 11: Voter's Dilemma": {
+    "cmc": 4.0,
+    "collector_number": "121",
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "colors": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{W}{B}",
+    "name": "Vault 11: Voter's Dilemma",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — For each opponent, you create a 1/1 white Human Soldier creature token.\nII, III — Each player secretly votes for up to one creature, then those votes are revealed. If no creature got votes, each player draws a card. Otherwise, destroy each creature with the most votes or tied for most votes.",
+    "prices": {
+      "usd": "0.27",
+      "usd_foil": "0.61",
+      "usd_etched": null,
+      "eur": "0.14",
+      "eur_foil": "0.46",
+      "tix": "1.53"
+    },
+    "released_at": "2024-03-08",
+    "scryfall_uri": "https://scryfall.com/card/pip/121/vault-11:-voters-dilemma?utm_source=api",
+    "set": "pip",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "The Akroan War": {
+    "cmc": 4.0,
+    "collector_number": "777",
+    "color_identity": [
+      "R"
+    ],
+    "colors": [
+      "R"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{3}{R}",
+    "name": "The Akroan War",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Gain control of target creature for as long as this Saga remains on the battlefield.\nII — Until your next turn, creatures your opponents control attack each combat if able.\nIII — Each tapped creature deals damage to itself equal to its power.",
+    "prices": {
+      "usd": "0.25",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "0.45",
+      "eur_foil": null,
+      "tix": null
+    },
+    "released_at": "2022-06-10",
+    "scryfall_uri": "https://scryfall.com/card/clb/777/the-akroan-war?utm_source=api",
+    "set": "clb",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Garnet, Princess of Alexandria": {
+    "cmc": 2.0,
+    "collector_number": "222",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "colors": [
+      "G",
+      "W"
+    ],
+    "keywords": [
+      "Lifelink"
+    ],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{G}{W}",
+    "name": "Garnet, Princess of Alexandria",
+    "oracle_text": "Lifelink\nWhenever Garnet attacks, you may remove a lore counter from each of any number of Sagas you control. Put a +1/+1 counter on Garnet for each lore counter removed this way.",
+    "power": "2",
+    "prices": {
+      "usd": "0.28",
+      "usd_foil": "0.32",
+      "usd_etched": null,
+      "eur": "0.23",
+      "eur_foil": "0.27",
+      "tix": "0.03"
+    },
+    "released_at": "2025-06-13",
+    "scryfall_uri": "https://scryfall.com/card/fin/222/garnet-princess-of-alexandria?utm_source=api",
+    "set": "fin",
+    "toughness": "2",
+    "type_line": "Legendary Creature — Human Noble Cleric",
+    "game_changer": false
+  },
+  "Song of Freyalise": {
+    "cmc": 2.0,
+    "collector_number": "179",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}{G}",
+    "name": "Song of Freyalise",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI, II — Until your next turn, creatures you control gain \"{T}: Add one mana of any color.\"\nIII — Put a +1/+1 counter on each creature you control. Those creatures gain vigilance, trample, and indestructible until end of turn.",
+    "prices": {
+      "usd": "0.36",
+      "usd_foil": "9.16",
+      "usd_etched": null,
+      "eur": "0.45",
+      "eur_foil": "2.42",
+      "tix": "0.03"
+    },
+    "released_at": "2018-04-27",
+    "scryfall_uri": "https://scryfall.com/card/dom/179/song-of-freyalise?utm_source=api",
+    "set": "dom",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Fall of Gil-galad": {
+    "cmc": 2.0,
+    "collector_number": "165",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [
+      "Fight",
+      "Scry"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}{G}",
+    "name": "Fall of Gil-galad",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Scry 2.\nII — Put two +1/+1 counters on target creature you control.\nIII — Until end of turn, target creature you control gains \"When this creature dies, draw two cards.\" Then that creature fights up to one other target creature.",
+    "prices": {
+      "usd": "0.35",
+      "usd_foil": "0.43",
+      "usd_etched": null,
+      "eur": "0.33",
+      "eur_foil": "0.79",
+      "tix": "0.02"
+    },
+    "released_at": "2023-06-23",
+    "scryfall_uri": "https://scryfall.com/card/ltr/165/fall-of-gil-galad?utm_source=api",
+    "set": "ltr",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Dance of the Manse": {
+    "cmc": 2.0,
+    "collector_number": "136",
+    "color_identity": [
+      "U",
+      "W"
+    ],
+    "colors": [
+      "U",
+      "W"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{X}{W}{U}",
+    "name": "Dance of the Manse",
+    "oracle_text": "Return up to X target artifact and/or non-Aura enchantment cards each with mana value X or less from your graveyard to the battlefield. If X is 6 or more, those permanents are 4/4 creatures in addition to their other types.",
+    "prices": {
+      "usd": "0.77",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "0.48",
+      "eur_foil": null,
+      "tix": null
+    },
+    "released_at": "2022-02-18",
+    "scryfall_uri": "https://scryfall.com/card/nec/136/dance-of-the-manse?utm_source=api",
+    "set": "nec",
+    "type_line": "Sorcery",
+    "game_changer": false
+  },
+  "Helm of the Gods": {
+    "cmc": 1.0,
+    "collector_number": "230",
+    "color_identity": [],
+    "colors": [],
+    "keywords": [
+      "Equip"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}",
+    "name": "Helm of the Gods",
+    "oracle_text": "Equipped creature gets +1/+1 for each enchantment you control.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+    "prices": {
+      "usd": "2.85",
+      "usd_foil": "7.19",
+      "usd_etched": null,
+      "eur": "2.33",
+      "eur_foil": "5.41",
+      "tix": "0.02"
+    },
+    "released_at": "2015-07-17",
+    "scryfall_uri": "https://scryfall.com/card/ori/230/helm-of-the-gods?utm_source=api",
+    "set": "ori",
+    "type_line": "Artifact — Equipment",
+    "game_changer": false
+  },
+  "The Huntsman's Redemption": {
+    "cmc": 3.0,
+    "collector_number": "176",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{G}",
+    "name": "The Huntsman's Redemption",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Create a 3/3 green Beast creature token.\nII — You may sacrifice a creature. If you do, search your library for a creature or basic land card, reveal it, put it into your hand, then shuffle.\nIII — Up to two target creatures each get +2/+2 and gain trample until end of turn.",
+    "prices": {
+      "usd": "0.30",
+      "usd_foil": "0.35",
+      "usd_etched": null,
+      "eur": "0.30",
+      "eur_foil": "0.56",
+      "tix": "0.02"
+    },
+    "released_at": "2023-09-08",
+    "scryfall_uri": "https://scryfall.com/card/woe/176/the-huntsmans-redemption?utm_source=api",
+    "set": "woe",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Calix, Guided by Fate": {
+    "cmc": 3.0,
+    "collector_number": "26",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "colors": [
+      "G",
+      "W"
+    ],
+    "keywords": [
+      "Constellation"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}{G}{W}",
+    "name": "Calix, Guided by Fate",
+    "oracle_text": "Constellation — Whenever Calix or another enchantment you control enters, put a +1/+1 counter on target creature.\nWhenever Calix or an enchanted creature you control deals combat damage to a player, you may create a token that's a copy of a nonlegendary enchantment you control. Do this only once each turn.",
+    "power": "2",
+    "prices": {
+      "usd": "11.04",
+      "usd_foil": "11.80",
+      "usd_etched": null,
+      "eur": "12.23",
+      "eur_foil": "14.00",
+      "tix": "0.02"
+    },
+    "released_at": "2023-05-12",
+    "scryfall_uri": "https://scryfall.com/card/mat/26/calix-guided-by-fate?utm_source=api",
+    "set": "mat",
+    "toughness": "2",
+    "type_line": "Legendary Enchantment Creature — Human Druid",
+    "game_changer": false
+  },
+  "The Mirari Conjecture": {
+    "cmc": 5.0,
+    "collector_number": "57",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{4}{U}",
+    "name": "The Mirari Conjecture",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Return target instant card from your graveyard to your hand.\nII — Return target sorcery card from your graveyard to your hand.\nIII — Until end of turn, whenever you cast an instant or sorcery spell, copy it. You may choose new targets for the copy.",
+    "prices": {
+      "usd": "0.22",
+      "usd_foil": "0.94",
+      "usd_etched": null,
+      "eur": "0.15",
+      "eur_foil": "0.60",
+      "tix": "0.02"
+    },
+    "released_at": "2018-04-27",
+    "scryfall_uri": "https://scryfall.com/card/dom/57/the-mirari-conjecture?utm_source=api",
+    "set": "dom",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "The Aesir Escape Valhalla": {
+    "cmc": 3.0,
+    "collector_number": "39",
+    "color_identity": [
+      "G"
+    ],
+    "colors": [
+      "G"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{G}",
+    "name": "The Aesir Escape Valhalla",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI — Exile a permanent card from your graveyard. You gain life equal to its mana value.\nII — Put a number of +1/+1 counters on target creature you control equal to the mana value of the exiled card.\nIII — Return this Saga and the exiled card to their owner's hand.",
+    "prices": {
+      "usd": "0.32",
+      "usd_foil": "0.34",
+      "usd_etched": null,
+      "eur": "0.18",
+      "eur_foil": "0.38",
+      "tix": "1.43"
+    },
+    "released_at": "2024-07-05",
+    "scryfall_uri": "https://scryfall.com/card/acr/39/the-aesir-escape-valhalla?utm_source=api",
+    "set": "acr",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Lunar Force": {
+    "cmc": 3.0,
+    "collector_number": "68",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{2}{U}",
+    "name": "Lunar Force",
+    "oracle_text": "When an opponent casts a spell, sacrifice this enchantment and counter that spell.",
+    "prices": {
+      "usd": "0.22",
+      "usd_foil": "0.43",
+      "usd_etched": null,
+      "eur": "0.15",
+      "eur_foil": "0.34",
+      "tix": "0.03"
+    },
+    "released_at": "2016-07-22",
+    "scryfall_uri": "https://scryfall.com/card/emn/68/lunar-force?utm_source=api",
+    "set": "emn",
+    "type_line": "Enchantment",
+    "game_changer": false
+  },
+  "Standstill": {
+    "cmc": 2.0,
+    "collector_number": "102",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "legal",
+      "predh": "legal",
+      "tlr": "legal"
+    },
+    "mana_cost": "{1}{U}",
+    "name": "Standstill",
+    "oracle_text": "When a player casts a spell, sacrifice this enchantment. If you do, each of that player's opponents draws three cards.",
+    "prices": {
+      "usd": "7.96",
+      "usd_foil": "85.00",
+      "usd_etched": null,
+      "eur": "7.18",
+      "eur_foil": "52.22",
+      "tix": "6.46"
+    },
+    "released_at": "2001-10-01",
+    "scryfall_uri": "https://scryfall.com/card/ody/102/standstill?utm_source=api",
+    "set": "ody",
+    "type_line": "Enchantment",
+    "game_changer": false
+  },
+  "Step Through": {
+    "cmc": 5.0,
+    "collector_number": "66",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "keywords": [
+      "Wizardcycling",
+      "Typecycling",
+      "Cycling"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{3}{U}{U}",
+    "name": "Step Through",
+    "oracle_text": "Return two target creatures to their owners' hands.\nWizardcycling {2} ({2}, Discard this card: Search your library for a Wizard card, reveal it, put it into your hand, then shuffle.)",
+    "prices": {
+      "usd": "0.23",
+      "usd_foil": "0.34",
+      "usd_etched": null,
+      "eur": "0.14",
+      "eur_foil": "0.31",
+      "tix": "0.03"
+    },
+    "released_at": "2021-06-18",
+    "scryfall_uri": "https://scryfall.com/card/mh2/66/step-through?utm_source=api",
+    "set": "mh2",
+    "type_line": "Sorcery",
+    "game_changer": false
+  },
+  "Micromancer": {
+    "cmc": 4.0,
+    "collector_number": "158",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{3}{U}",
+    "name": "Micromancer",
+    "oracle_text": "When this creature enters, you may search your library for an instant or sorcery card with mana value 1, reveal it, put it into your hand, then shuffle.",
+    "power": "3",
+    "prices": {
+      "usd": "0.20",
+      "usd_foil": "0.23",
+      "usd_etched": null,
+      "eur": "0.08",
+      "eur_foil": "0.28",
+      "tix": "0.03"
+    },
+    "released_at": "2024-11-15",
+    "scryfall_uri": "https://scryfall.com/card/fdn/158/micromancer?utm_source=api",
+    "set": "fdn",
+    "toughness": "3",
+    "type_line": "Creature — Human Wizard",
+    "game_changer": false
+  },
+  "Phyrexian Scriptures": {
+    "cmc": 4.0,
+    "collector_number": "266",
+    "color_identity": [
+      "B"
+    ],
+    "colors": [
+      "B"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "mana_cost": "{2}{B}{B}",
+    "name": "Phyrexian Scriptures",
+    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Put a +1/+1 counter on up to one target creature. That creature becomes an artifact in addition to its other types.\nII — Destroy all nonartifact creatures.\nIII — Exile all opponents' graveyards.",
+    "prices": {
+      "usd": "1.19",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "1.69",
+      "eur_foil": null,
+      "tix": "0.90"
+    },
+    "released_at": "2023-04-21",
+    "scryfall_uri": "https://scryfall.com/card/moc/266/phyrexian-scriptures?utm_source=api",
+    "set": "moc",
+    "type_line": "Enchantment — Saga",
+    "game_changer": false
+  },
+  "Strength of the Harvest // Haven of the Harvest": {
+    "cmc": 3.0,
+    "collector_number": "258",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "keywords": [
+      "Enchant"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "name": "Strength of the Harvest // Haven of the Harvest",
+    "prices": {
+      "usd": "0.31",
+      "usd_foil": "1.31",
+      "usd_etched": null,
+      "eur": "0.26",
+      "eur_foil": "0.50",
+      "tix": "0.03"
+    },
+    "released_at": "2024-06-14",
+    "scryfall_uri": "https://scryfall.com/card/mh3/258/strength-of-the-harvest-haven-of-the-harvest?utm_source=api",
+    "set": "mh3",
+    "type_line": "Enchantment — Aura // Land",
+    "card_faces": [
+      {
+        "name": "Strength of the Harvest",
+        "mana_cost": "{2}{G/W}",
+        "type_line": "Enchantment — Aura",
+        "oracle_text": "Enchant creature\nEnchanted creature gets +1/+1 for each creature and/or enchantment you control.",
+        "power": null,
+        "toughness": null
+      },
+      {
+        "name": "Haven of the Harvest",
+        "mana_cost": "",
+        "type_line": "Land",
+        "oracle_text": "This land enters tapped.\n{T}: Add {G} or {W}.",
+        "power": null,
+        "toughness": null
+      }
+    ],
+    "oracle_text": "Strength of the Harvest ({2}{G/W}): Enchant creature\nEnchanted creature gets +1/+1 for each creature and/or enchantment you control.\n // \nHaven of the Harvest (): This land enters tapped.\n{T}: Add {G} or {W}.",
+    "mana_cost": "{2}{G/W}",
+    "game_changer": false
+  },
+  "Boseiju Reaches Skyward // Branch of Boseiju": {
+    "cmc": 4.0,
+    "collector_number": "177",
+    "color_identity": [
+      "G"
+    ],
+    "keywords": [
+      "Reach",
+      "Transform"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "name": "Boseiju Reaches Skyward // Branch of Boseiju",
+    "prices": {
+      "usd": "0.32",
+      "usd_foil": "0.34",
+      "usd_etched": null,
+      "eur": "0.14",
+      "eur_foil": "0.08",
+      "tix": "0.03"
+    },
+    "released_at": "2022-02-18",
+    "scryfall_uri": "https://scryfall.com/card/neo/177/boseiju-reaches-skyward-branch-of-boseiju?utm_source=api",
+    "set": "neo",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Plant",
+    "card_faces": [
+      {
+        "name": "Boseiju Reaches Skyward",
+        "mana_cost": "{3}{G}",
+        "type_line": "Enchantment — Saga",
+        "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI — Search your library for up to two basic Forest cards, reveal them, put them into your hand, then shuffle.\nII — Put up to one target land card from your graveyard on top of your library.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+        "power": null,
+        "toughness": null
+      },
+      {
+        "name": "Branch of Boseiju",
+        "mana_cost": "",
+        "type_line": "Enchantment Creature — Plant",
+        "oracle_text": "Reach\nThis creature gets +1/+1 for each land you control.",
+        "power": "0",
+        "toughness": "0"
+      }
+    ],
+    "oracle_text": "Boseiju Reaches Skyward ({3}{G}): (As this Saga enters and after your draw step, add a lore counter.)\nI — Search your library for up to two basic Forest cards, reveal them, put them into your hand, then shuffle.\nII — Put up to one target land card from your graveyard on top of your library.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.\n // \nBranch of Boseiju (): Reach\nThis creature gets +1/+1 for each land you control.",
+    "mana_cost": "{3}{G}",
+    "game_changer": false
+  },
+  "Michiko's Reign of Truth // Portrait of Michiko": {
+    "cmc": 2.0,
+    "collector_number": "29",
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [
+      "Transform"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "name": "Michiko's Reign of Truth // Portrait of Michiko",
+    "prices": {
+      "usd": "0.34",
+      "usd_foil": "0.33",
+      "usd_etched": null,
+      "eur": "0.19",
+      "eur_foil": "0.36",
+      "tix": "0.03"
+    },
+    "released_at": "2022-02-18",
+    "scryfall_uri": "https://scryfall.com/card/neo/29/michikos-reign-of-truth-portrait-of-michiko?utm_source=api",
+    "set": "neo",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Human Noble",
+    "card_faces": [
+      {
+        "name": "Michiko's Reign of Truth",
+        "mana_cost": "{1}{W}",
+        "type_line": "Enchantment — Saga",
+        "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI, II — Target creature gets +1/+1 until end of turn for each artifact and/or enchantment you control.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+        "power": null,
+        "toughness": null
+      },
+      {
+        "name": "Portrait of Michiko",
+        "mana_cost": "",
+        "type_line": "Enchantment Creature — Human Noble",
+        "oracle_text": "This creature gets +1/+1 for each artifact and/or enchantment you control.",
+        "power": "0",
+        "toughness": "0"
+      }
+    ],
+    "oracle_text": "Michiko's Reign of Truth ({1}{W}): (As this Saga enters and after your draw step, add a lore counter.)\nI, II — Target creature gets +1/+1 until end of turn for each artifact and/or enchantment you control.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.\n // \nPortrait of Michiko (): This creature gets +1/+1 for each artifact and/or enchantment you control.",
+    "mana_cost": "{1}{W}",
+    "game_changer": false
+  },
+  "The Restoration of Eiganjo // Architect of Restoration": {
+    "cmc": 3.0,
+    "collector_number": "34",
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [
+      "Vigilance",
+      "Transform"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "name": "The Restoration of Eiganjo // Architect of Restoration",
+    "prices": {
+      "usd": "0.36",
+      "usd_foil": "0.90",
+      "usd_etched": null,
+      "eur": "0.75",
+      "eur_foil": "1.25",
+      "tix": "0.02"
+    },
+    "released_at": "2022-02-18",
+    "scryfall_uri": "https://scryfall.com/card/neo/34/the-restoration-of-eiganjo-architect-of-restoration?utm_source=api",
+    "set": "neo",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Fox Monk",
+    "card_faces": [
+      {
+        "name": "The Restoration of Eiganjo",
+        "mana_cost": "{2}{W}",
+        "type_line": "Enchantment — Saga",
+        "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI — Search your library for a basic Plains card, reveal it, put it into your hand, then shuffle.\nII — You may discard a card. When you do, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+        "power": null,
+        "toughness": null
+      },
+      {
+        "name": "Architect of Restoration",
+        "mana_cost": "",
+        "type_line": "Enchantment Creature — Fox Monk",
+        "oracle_text": "Vigilance\nWhenever this creature attacks or blocks, create a 1/1 colorless Spirit creature token.",
+        "power": "3",
+        "toughness": "4"
+      }
+    ],
+    "oracle_text": "The Restoration of Eiganjo ({2}{W}): (As this Saga enters and after your draw step, add a lore counter.)\nI — Search your library for a basic Plains card, reveal it, put it into your hand, then shuffle.\nII — You may discard a card. When you do, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.\n // \nArchitect of Restoration (): Vigilance\nWhenever this creature attacks or blocks, create a 1/1 colorless Spirit creature token.",
+    "mana_cost": "{2}{W}",
+    "game_changer": false
+  },
+  "The Legend of Kuruk // Avatar Kuruk": {
+    "cmc": 4.0,
+    "collector_number": "61",
+    "color_identity": [
+      "U"
+    ],
+    "keywords": [
+      "Transform",
+      "Exhaust",
+      "Waterbend",
+      "Scry"
+    ],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "name": "The Legend of Kuruk // Avatar Kuruk",
+    "prices": {
+      "usd": "2.72",
+      "usd_foil": "2.59",
+      "usd_etched": null,
+      "eur": "3.01",
+      "eur_foil": "4.06",
+      "tix": "1.00"
+    },
+    "released_at": "2025-11-21",
+    "scryfall_uri": "https://scryfall.com/card/tla/61/the-legend-of-kuruk-avatar-kuruk?utm_source=api",
+    "set": "tla",
+    "type_line": "Enchantment — Saga // Legendary Creature — Avatar",
+    "card_faces": [
+      {
+        "name": "The Legend of Kuruk",
+        "mana_cost": "{2}{U}{U}",
+        "type_line": "Enchantment — Saga",
+        "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI, II — Scry 2, then draw a card.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+        "power": null,
+        "toughness": null
+      },
+      {
+        "name": "Avatar Kuruk",
+        "mana_cost": "",
+        "type_line": "Legendary Creature — Avatar",
+        "oracle_text": "Whenever you cast a spell, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\"\nExhaust — Waterbend {20}: Take an extra turn after this one. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}. Activate each exhaust ability only once.)",
+        "power": "4",
+        "toughness": "3"
+      }
+    ],
+    "oracle_text": "The Legend of Kuruk ({2}{U}{U}): (As this Saga enters and after your draw step, add a lore counter.)\nI, II — Scry 2, then draw a card.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.\n // \nAvatar Kuruk (): Whenever you cast a spell, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\"\nExhaust — Waterbend {20}: Take an extra turn after this one. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}. Activate each exhaust ability only once.)",
+    "mana_cost": "{2}{U}{U}",
+    "game_changer": false
+  },
+  "Azusa's Many Journeys // Likeness of the Seeker": {
+    "cmc": 2.0,
+    "collector_number": "172",
+    "color_identity": [
+      "G"
+    ],
+    "keywords": [
+      "Transform"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "name": "Azusa's Many Journeys // Likeness of the Seeker",
+    "prices": {
+      "usd": "0.32",
+      "usd_foil": "0.37",
+      "usd_etched": null,
+      "eur": "0.14",
+      "eur_foil": "0.29",
+      "tix": "0.03"
+    },
+    "released_at": "2022-02-18",
+    "scryfall_uri": "https://scryfall.com/card/neo/172/azusas-many-journeys-likeness-of-the-seeker?utm_source=api",
+    "set": "neo",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Human Monk",
+    "card_faces": [
+      {
+        "name": "Azusa's Many Journeys",
+        "mana_cost": "{1}{G}",
+        "type_line": "Enchantment — Saga",
+        "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI — You may play an additional land this turn.\nII — You gain 3 life.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+        "power": null,
+        "toughness": null
+      },
+      {
+        "name": "Likeness of the Seeker",
+        "mana_cost": "",
+        "type_line": "Enchantment Creature — Human Monk",
+        "oracle_text": "Whenever this creature becomes blocked, untap up to three lands you control.",
+        "power": "3",
+        "toughness": "3"
+      }
+    ],
+    "oracle_text": "Azusa's Many Journeys ({1}{G}): (As this Saga enters and after your draw step, add a lore counter.)\nI — You may play an additional land this turn.\nII — You gain 3 life.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.\n // \nLikeness of the Seeker (): Whenever this creature becomes blocked, untap up to three lands you control.",
+    "mana_cost": "{1}{G}",
+    "game_changer": false
   }
 }
