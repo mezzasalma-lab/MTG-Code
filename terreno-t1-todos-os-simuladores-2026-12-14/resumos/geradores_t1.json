@@ -1,0 +1,333 @@
+{
+ "azula-grixis": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "beorn-fierce": {
+  "geradores": {
+   "Birds of Paradise": {
+    "linha": "{T}: Add one mana of any color.",
+    "mv": 1.0,
+    "tipo": "Creature — Bird"
+   },
+   "Llanowar Elves": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "captain-storm-izzet": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "edgar-markov-mardu": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "hei-bai-wurbg": {
+  "geradores": {
+   "Birds of Paradise": {
+    "linha": "{T}: Add one mana of any color.",
+    "mv": 1.0,
+    "tipo": "Creature — Bird"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "kutzil-selesnya": {
+  "geradores": {
+   "Avacyn's Pilgrim": {
+    "linha": "{T}: Add {W}.",
+    "mv": 1.0,
+    "tipo": "Creature — Human Monk"
+   },
+   "Birds of Paradise": {
+    "linha": "{T}: Add one mana of any color.",
+    "mv": 1.0,
+    "tipo": "Creature — Bird"
+   },
+   "Delighted Halfling": {
+    "linha": "{T}: Add {C}.",
+    "mv": 1.0,
+    "tipo": "Creature — Halfling Citizen"
+   },
+   "Fyndhorn Elves": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Llanowar Elves": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [
+   "Esper Sentinel"
+  ],
+  "nomes_fora_do_cache": []
+ },
+ "maralen-sultai": {
+  "geradores": {
+   "Birds of Paradise": {
+    "linha": "{T}: Add one mana of any color.",
+    "mv": 1.0,
+    "tipo": "Creature — Bird"
+   },
+   "Elvish Mystic": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Llanowar Elves": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "megatron-tyrant-mardu": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "ms-bumbleflower-bant": {
+  "geradores": {
+   "Birds of Paradise": {
+    "linha": "{T}: Add one mana of any color.",
+    "mv": 1.0,
+    "tipo": "Creature — Bird"
+   },
+   "Elvish Mystic": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [
+   "Esper Sentinel"
+  ],
+  "nomes_fora_do_cache": []
+ },
+ "nekusar-grixis": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "prismatic-bridge-wurbg": {
+  "geradores": {
+   "Delighted Halfling": {
+    "linha": "{T}: Add {C}.",
+    "mv": 1.0,
+    "tipo": "Creature — Halfling Citizen"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "rat-king-verminister": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "tam-the-possibility-wubrg": {
+  "geradores": {
+   "Birds of Paradise": {
+    "linha": "{T}: Add one mana of any color.",
+    "mv": 1.0,
+    "tipo": "Creature — Bird"
+   },
+   "Ignoble Hierarch": {
+    "linha": "{T}: Add {B}, {R}, or {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Goblin Shaman"
+   },
+   "Noble Hierarch": {
+    "linha": "{T}: Add {G}, {W}, or {U}.",
+    "mv": 1.0,
+    "tipo": "Creature — Human Druid"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "thranduil-sultai": {
+  "geradores": {
+   "Elves of Deep Shadow": {
+    "linha": "{T}: Add {B}. This creature deals 1 damage to you.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Elvish Mystic": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Llanowar Elves": {
+    "linha": "{T}: Add {G}.",
+    "mv": 1.0,
+    "tipo": "Creature — Elf Druid"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "tom-bombadil-wubrg": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "toph-naya": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [
+   "Esper Sentinel"
+  ],
+  "nomes_fora_do_cache": []
+ },
+ "ulalek-wurbg": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "ur-dragon-wurbg": {
+  "geradores": {
+   "Birds of Paradise": {
+    "linha": "{T}: Add one mana of any color.",
+    "mv": 1.0,
+    "tipo": "Creature — Bird"
+   },
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "vihaan-goldwaker-mardu": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ },
+ "wise-mothman-sultai": {
+  "geradores": {
+   "Sol Ring": {
+    "linha": "{T}: Add {C}{C}.",
+    "mv": 1.0,
+    "tipo": "Artifact"
+   }
+  },
+  "nomeadas_na_lista": [],
+  "nomes_fora_do_cache": []
+ }
+}

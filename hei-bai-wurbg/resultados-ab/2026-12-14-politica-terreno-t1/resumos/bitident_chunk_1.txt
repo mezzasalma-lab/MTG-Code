@@ -1,0 +1,1 @@
+N = 5000 x 2 modos (sementes 5005000..5009999): chave DESLIGADA identica ao snapshot em 10000 partidas; diagnostico sem efeito em 10000; chave LIGADA: 9706 sem troca de decisao e identicas (ignorando ['tapped_land_first_plays_total', 'tapped_land_skipped_for_play_total']), 294 com troca (podem diferir); divergencias: 0

@@ -1,5 +1,7 @@
 # Goldfish Log — Hei-Bai, Forest Guardian
 
+> **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
+
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
 
 > **Rodada 2026-10-05 (Fetchlands reais (varredura de 2026-10-05)) — dados brutos e reprodução:** [`resultados-ab/2026-10-05-fetchlands-reais/LEIAME.md`](resultados-ab/2026-10-05-fetchlands-reais/LEIAME.md)
@@ -1288,6 +1290,14 @@ tem nenhum planeswalker na lista — categoria 12 é **N/A por decklist**.
 Nenhuma mudança de código necessária.
 
 ---
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23 do usuário, estendida a este simulador: "Sim, sempre")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
+- **Regra:** no T1, o terreno que não dá mana neste turno (virado, ou fetch que busca virado; medido no ensaio a seco) vem primeiro, salvo magia importante que o desvirado libera (Esper Sentinel, Authority of the Consuls, e os geradores de mana de MV ≤ 1, esta última parte decisão minha). T2 inalterado.
+- **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T2 **0,00 (nenhuma partida difere) / 0,00 (nenhuma partida difere)**, até T3 **+0,35 ±0,15 / +0,32 ±0,14**, até T4 +0,11 ±0,09 / +0,15 ±0,11; partidas idênticas ao antes 97,2% / 97,2%; a política escolheu diferente da antiga em 2,83% das execuções.
+- **Validação:** smoke 99 cartas; 19 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 38.866 sem troca idênticas e 1.134 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
+- **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.
 
 ## Partida #1 — AAAA-MM-DD
 

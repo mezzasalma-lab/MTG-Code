@@ -613,3 +613,7 @@ Este foi o único dos decks auditados até agora (Toph, Beorn, Edgar
 Markov, Hei Bai) em que a releitura linha-a-linha não achou nenhum gap
 funcional novo — consistente com o nível de detalhe já presente no
 docstring do arquivo antes desta rodada.
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23, estendida)
+
+Não é carta nova nem texto de oráculo: é política de escolha do terreno do T1 no simulador (Regra #10 do `CLAUDE.md`, motor e não carta). Números, escopo e o que não foi coberto: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md` e `goldfish-log.md` (seção de 2026-12-14).
