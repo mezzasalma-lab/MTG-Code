@@ -1,0 +1,57 @@
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo padrao
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8798 (88.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.0993       0.0997      +0.0004 ±0.0007  
+  *commander_cast_turn__ate_T4                  0.3055       0.3076      +0.0021 ±0.0018  
+  *commander_cast_turn__ate_T5                  0.7084       0.7132      +0.0048 ±0.0023  
+  *commander_cast_turn__ate_T6                  0.8117       0.8155      +0.0038 ±0.0019  
+  *commander_cast_turn__nunca                   0.0815       0.0780      -0.0035 ±0.0015  
+  *tapped_land_first_plays_total                0.1641       0.2701      +0.1060 ±0.0063  
+  *tapped_land_skipped_for_play_total           0.2397       0.0622      -0.1775 ±0.0101  
+  *len_battlefield                             14.8322      14.8710      +0.0388 ±0.0254  
+   len_hand                                     5.3323       5.3311      -0.0012 ±0.0089  
+  *sensei_top_draws_total                       2.2868       2.2436      -0.0432 ±0.0123  
+  *commander_cast_count                         0.9185       0.9220      +0.0035 ±0.0015  
+  *commander_in_play                            0.9185       0.9220      +0.0035 ±0.0015  
+  *len_tapped_lands_this_turn                   0.0428       0.0447      +0.0019 ±0.0012  
+  *self_damage_total                           13.7990      13.9410      +0.1420 ±0.1052  
+  *lands_played_this_turn                       0.7579       0.7610      +0.0031 ±0.0025  
+  *len_creature_cast_turn                       3.2153       3.2248      +0.0095 ±0.0084  
+  *puzzle_box_events_total                      0.4632       0.4671      +0.0039 ±0.0037  
+   surveil_mills_total                          0.0275       0.0268      -0.0007 ±0.0008  
+   full_wheels_total                            2.0905       2.0978      +0.0073 ±0.0091  
+   life                                        28.2174      28.1462      -0.0712 ±0.1193  
+   spells_cast_this_turn                        4.3883       4.4079      +0.0196 ±0.0376  
+   tutors_used_total                            0.9353       0.9334      -0.0019 ±0.0038  
+   mana_spent_this_turn                        11.5078      11.5654      +0.0576 ±0.1256  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8565 (85.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0161       0.0155      -0.0006 ±0.0005  
+  *commander_cast_turn__ate_T3                  0.0993       0.1027      +0.0034 ±0.0016  
+  *commander_cast_turn__ate_T4                  0.3055       0.3073      +0.0018 ±0.0018  
+  *commander_cast_turn__ate_T5                  0.7084       0.7132      +0.0048 ±0.0023  
+  *commander_cast_turn__ate_T6                  0.8117       0.8156      +0.0039 ±0.0019  
+  *commander_cast_turn__nunca                   0.0815       0.0780      -0.0035 ±0.0015  
+  *tapped_land_first_plays_total                0.1641       0.2833      +0.1192 ±0.0066  
+  *tapped_land_skipped_for_play_total           0.2397       0.0331      -0.2066 ±0.0106  
+   len_battlefield                             14.8322      14.8567      +0.0245 ±0.0278  
+   len_hand                                     5.3323       5.3296      -0.0027 ±0.0098  
+  *sensei_top_draws_total                       2.2868       2.2324      -0.0544 ±0.0138  
+  *commander_cast_count                         0.9185       0.9220      +0.0035 ±0.0015  
+  *commander_in_play                            0.9185       0.9220      +0.0035 ±0.0015  
+  *surveil_mills_total                          0.0275       0.0260      -0.0015 ±0.0011  
+  *len_tapped_lands_this_turn                   0.0428       0.0446      +0.0018 ±0.0014  
+  *lands_played_this_turn                       0.7579       0.7609      +0.0030 ±0.0027  
+   tutors_used_total                            0.9353       0.9319      -0.0034 ±0.0045  
+   len_creature_cast_turn                       3.2153       3.2218      +0.0065 ±0.0092  
+   spells_cast_this_turn                        4.3883       4.4183      +0.0300 ±0.0427  
+   mana_spent_this_turn                        11.5078      11.6022      +0.0944 ±0.1392  
+   faerie_mastermind_draws_total                1.0437       1.0359      -0.0078 ±0.0116  
+   fetch_no_target_total                        0.0108       0.0102      -0.0006 ±0.0010  
+   bonus_mana_pool                              4.0339       4.1272      +0.0933 ±0.1550  
+   small_wheel_lands_used_total                 0.2834       0.2817      -0.0017 ±0.0031  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 10000 (100.0%)
+   campo                                          base     variante dif. pareada (IC95%)

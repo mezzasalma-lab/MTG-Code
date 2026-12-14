@@ -365,3 +365,7 @@ trabalho anterior já estava completo, em vez de achar gaps.
 - **🐛 Corrigido nesta rodada:** 0 — confirmado que as 2 rodadas
   anteriores (auditoria.md 2026-08-20 + checklist obrigatória
   2026-08-28) já tinham fechado as lacunas reais deste deck.
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23, estendida)
+
+Não é carta nova nem texto de oráculo: é política de escolha do terreno do T1 no simulador (Regra #10 do `CLAUDE.md`, motor e não carta). Números, escopo e o que não foi coberto: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md` e `goldfish-log.md` (seção de 2026-12-14).
