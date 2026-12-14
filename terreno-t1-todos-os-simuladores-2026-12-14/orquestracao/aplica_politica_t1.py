@@ -16,6 +16,8 @@ PARAMS = {
     "ms-bumbleflower-bant": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
     "nekusar-grixis": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
     "prismatic-bridge-wurbg": dict(probe="total_mana(sim)", fetch="True", land="is_land(name)"),
+    # Toph: `play_land` roda dentro de `main_phase(first=True)` (nao ha chamada de `play_land` no ensaio): o mana do 1o terreno do ensaio e' gravado em `state._tl_probe` por `play_land` quando `_TL_FORCED` esta' ligado
+    "toph-naya": dict(probe_mode="attr", probe_state="available_mana(state)", fetch="True", land="n in LAND_NAMES", extra="toph_fetch", land_hook="        enter_battlefield(state, lp, log)  # landfall da propria fetch (antes: nunca disparava); quebra em enter_battlefield\n"),
 }
 
 BLOCO_CHAVES = '''
@@ -100,6 +102,45 @@ def unico(s, velho, novo, rot):
     return s.replace(velho, novo)
 
 
+EXTRA_TOPH_CHAVE = """T1_FETCH_IN_POLICY = True            # Toph: a fetch (prioridade fixa em `pick_land_to_play`: 2 landfalls) entra como candidata da politica do T1 (o que conta e' o mana medido: fetch que busca basico desvirado = terreno que da' mana). False = a fetch continua tendo prioridade fixa, bit a bit
+"""
+
+EXTRA_TOPH_FETCH_VELHO = """    fetches = [n for n in lands if "fetch" in CARD_DB[n].tags]
+    if fetches:
+        return fetches[0]  # 2 landfalls (a propria fetch + o que ela busca)
+"""
+
+EXTRA_TOPH_FETCH_NOVO = """    fetches = [n for n in lands if "fetch" in CARD_DB[n].tags]
+    if fetches:
+        if T1_TAPPED_LAND_FIRST and T1_FETCH_IN_POLICY and state.turn == 1 and any(n not in fetches for n in lands):
+            # T1_FETCH_IN_POLICY: no T1, com fetch E outro terreno na mao, a fetch deixa de ter prioridade fixa e disputa pela politica do T1 (mana medido no ensaio; o padrao antigo = a fetch)
+            if _TL_FORCED is not None and _TL_FORCED in lands:
+                return _TL_FORCED
+            if not _TL_BUSY:
+                def key1(n):
+                    bounce = "bounceland" in CARD_DB[n].tags
+                    return (bounce and not any(p.card.ctype == "land" for p in bf(state)), _land_tapped_now(state, n), bounce)
+                pool1 = sorted(lands, key=key1)
+                if not any(p.card.ctype == "land" for p in bf(state)):
+                    pool1 = [n for n in pool1 if "bounceland" not in CARD_DB[n].tags] or pool1
+                return _t1_land_pick(state, pool1, fetches[0], legacy=fetches[0])
+        return fetches[0]  # 2 landfalls (a propria fetch + o que ela busca)
+"""
+
+
+def extra_toph_fetch(s):
+    """Toph: inclui a fetch na politica do T1 (chave `T1_FETCH_IN_POLICY`). Roda DEPOIS do patch generico (que ja' pos `_t1_land_pick`)."""
+    s = unico(s, "T1_POLICY_CHANGES_ANYWHERE = 0\n", "T1_POLICY_CHANGES_ANYWHERE = 0\n" + EXTRA_TOPH_CHAVE, "chave T1_FETCH_IN_POLICY")
+    s = unico(s, "def _t1_land_pick(state, lands_in_hand: list, default: str) -> str:", "def _t1_land_pick(state, lands_in_hand: list, default: str, legacy=None) -> str:", "assinatura _t1_land_pick")
+    s = unico(s, "    if T1_POLICY_DIAG and not _TL_BUSY and pick != _t1_legacy_pick(state, lands_in_hand):\n",
+              "    if T1_POLICY_DIAG and not _TL_BUSY and pick != (legacy if legacy is not None else _t1_legacy_pick(state, lands_in_hand)):\n", "DIAG com legado dado")
+    s = unico(s, EXTRA_TOPH_FETCH_VELHO, EXTRA_TOPH_FETCH_NOVO, "pick_land_to_play com fetch")
+    return s
+
+
+EXTRAS = {"toph_fetch": extra_toph_fetch}
+
+
 def aplica(deck, arq, dry=False):
     p = PARAMS[deck]
     caminho = os.path.join(RAIZ, deck, arq)
@@ -116,10 +157,16 @@ def aplica(deck, arq, dry=False):
     corpo = m.group(0)
     novo = corpo.replace("def _tl_dry_run_mv(state, land: str) -> int:", "def _tl_dry_run(state, land: str):", 1)
     linhas = novo.split("\n")
-    # a chamada de play_land do ensaio: a unica linha `        play_land(sim...)` dentro do try
-    idx = [i for i, l in enumerate(linhas) if re.match(r"^        play_land\(sim", l)]
-    assert len(idx) == 1, f"chamada de play_land no ensaio: {len(idx)}"
-    linhas.insert(idx[0] + 1, f"        mana_depois = {p['probe']}   # T1_TAPPED_LAND_FIRST: o mana que o terreno recem-jogado da' neste turno (0 = virado)")
+    if p.get("probe_mode") == "attr":
+        # simuladores em que `play_land` faz parte de `main_phase` (Toph): o ensaio roda a fase inteira e `play_land` grava o mana do 1o terreno em `state._tl_probe` (so' quando `_TL_FORCED` esta' ligado, ou seja, so' em copias de ensaio)
+        idx = [i for i, l in enumerate(linhas) if l.strip() == "_tl_develop(sim, [])"]
+        assert len(idx) == 1, f"_tl_develop no ensaio: {len(idx)}"
+        linhas.insert(idx[0] + 1, "        mana_depois = sim._tl_probe if hasattr(sim, '_tl_probe') else -1   # T1_TAPPED_LAND_FIRST: o mana que o 1o terreno do ensaio da' neste turno (0 = virado; -1 = nenhum terreno foi jogado: nao classifica)")
+    else:
+        # a chamada de play_land do ensaio: a unica linha `        play_land(sim...)` dentro do try
+        idx = [i for i, l in enumerate(linhas) if re.match(r"^        play_land\(sim", l)]
+        assert len(idx) == 1, f"chamada de play_land no ensaio: {len(idx)}"
+        linhas.insert(idx[0] + 1, f"        mana_depois = {p['probe']}   # T1_TAPPED_LAND_FIRST: o mana que o terreno recem-jogado da' neste turno (0 = virado)")
     novo = "\n".join(linhas)
     ret = "    return sum(CARD_DB[c].mv for c in saiu.elements() if c in CARD_DB)"
     assert novo.count(ret) == 1, "return do ensaio"
@@ -134,6 +181,11 @@ def aplica(deck, arq, dry=False):
               BLOCO_FUNCOES % dict(land_nome=p["land"].replace("n in", "name in"), fetch=p["fetch"]) + "def tapped_first_pick(state, lands_in_hand: list) -> str:", "def tapped_first_pick")
     velho = "    if not TAPPED_LAND_FIRST_ENABLED or _TL_BUSY or state.turn > TAPPED_LAND_FIRST_MAX_TURN:\n        return default\n"
     s = unico(s, velho, velho + "    if T1_TAPPED_LAND_FIRST and state.turn == 1:\n        return _t1_land_pick(state, lands_in_hand, default)\n", "ramo T1")
+    if p.get("probe_mode") == "attr":
+        hook = p["land_hook"]
+        s = unico(s, hook, hook + "        if _TL_FORCED is not None and not hasattr(state, '_tl_probe'):\n            state._tl_probe = %s   # T1_TAPPED_LAND_FIRST: o mana que o 1o terreno do ensaio da' neste turno (so' em copias de ensaio)\n" % p["probe_state"], "gancho do probe em play_land")
+    if p.get("extra"):
+        s = EXTRAS[p["extra"]](s)
     if not dry:
         open(caminho, "w", encoding="utf-8").write(s)
     return len(s)

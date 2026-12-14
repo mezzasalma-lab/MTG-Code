@@ -444,3 +444,9 @@ Oráculo (scryfall-cache): `{T}: Add {C}.` 🐛 **corrigido**: o terreno era con
 ## 2026-11-11 — Exotic Orchard: conferência do oráculo contra o simulador
 
 Oráculo (scryfall-cache): `{T}: Add one mana of any color that a land an opponent controls could produce.` 🐛 **proxy aplicado por decisão do usuário** (`EXOTIC_ORCHARD_PROXY`: fonte das cores da identidade, G, W, U); antes: o simulador tratava a Exotic Orchard como terreno SEM cor nenhuma (`produces=set()`, tag `opponent_dependent`, leitura literal do oráculo com 0 terrenos de oponente). Números e validação: `goldfish-log.md` (seção de 2026-11-11).
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23, estendida)
+
+Não é carta nova nem texto de oráculo: é política de escolha do terreno do T1 no simulador (Regra #10 do `CLAUDE.md`, motor e não carta). Números, escopo e o que não foi coberto: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md` e `goldfish-log.md` (seção de 2026-12-14).
+
+**Achado fora do escopo, NÃO corrigido (pendente de decisão do usuário): Tranquil Landscape.** Oráculo (scryfall-cache): `{T}, Sacrifice this land: Search your library for a basic Forest, Island, or Plains card, put it onto the battlefield tapped.` A linha 11 desta lista marca a carta como "✅ já modelado (busca básico, entra virado)", mas a execução mostra que o básico buscado entra com `tapped=True` e **mesmo assim dá mana no próprio turno** (`play_land` não marca `tapped_land_this_turn` e `lands_available` conta todo permanente de `LAND_NAMES`; mão `[Tranquil Landscape]` no T1 → `total_mana = 1`). É "mana fantasma" (classe da Regra #1) e a política do T1 trata essa fetch como desvirada por causa disso. Detalhe e teste F1: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
