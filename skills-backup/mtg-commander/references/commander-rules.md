@@ -28,58 +28,13 @@
 
 ---
 
-## Banlist Commander (atualizado 2025)
+## Banlist Commander (vigente em 2026-12-14) {#banlist}
 
-As seguintes cartas são **banidas** em Commander:
+**81 cartas banidas.** Fonte: Scryfall `banned:commander` (83 cartas em 2026-12-14) menos Griselbrand e Sylvan Primordial, desbanidas pela Wizards em 2026-12-14 (https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026). Esta lista é gerada de `game-changers/lista-vigente.json`; a versão digitada à mão que estava aqui antes tinha 13 nomes que não são banidos (Gaea's Cradle, Serra's Sanctum, Biorhythm, Coalition Victory, Panoptic Mirror, Gifts Ungiven, Braids...) e não tinha 47 banidos (Mana Crypt, Dockside Extortionist, Jeweled Lotus, Nadu...).
 
-### Terrenos banidos
-- Tolarian Academy
-- Gaea's Cradle
-- Serra's Sanctum
-- Karakas
+Adriana's Valor; Advantageous Proclamation; Amulet of Quoz; Ancestral Recall; Assemble the Rank and Vile; Backup Plan; Balance; Black Lotus; Brago's Favor; Bronze Tablet; Channel; Chaos Orb; Cleanse; Contract from Below; Crusade; Darkpact; Demonic Attorney; Dockside Extortionist; Double Stroke; Echoing Boon; Emissary's Ploy; Emrakul, the Aeons Torn; Erayo, Soratami Ascendant // Erayo's Essence; Falling Star; Fastbond; Flash; Golos, Tireless Pilgrim; Hired Heist; Hold the Perimeter; Hullbreacher; Hymn of the Wilds; Immediate Action; Imprison; Incendiary Dissent; Invoke Prejudice; Iona, Shield of Emeria; Iterative Analysis; Jeweled Bird; Jeweled Lotus; Jihad; Karakas; Leovold, Emissary of Trest; Library of Alexandria; Limited Resources; Mana Crypt; Mox Emerald; Mox Jet; Mox Pearl; Mox Ruby; Mox Sapphire; Muzzio's Preparations; Nadu, Winged Wisdom; Natural Unity; Paradox Engine; Power Play; Pradesh Gypsies; Primeval Titan; Prophet of Kruphix; Rebirth; Recurring Nightmare; Rofellos, Llanowar Emissary; Secret Summoning; Secrets of Paradise; Sentinel Dispatch; Shahrazad; Sovereign's Realm; Stone-Throwing Devils; Summoner's Bond; Sundering Titan; Tempest Efreet; Time Vault; Time Walk; Timmerian Fiends; Tinker; Tolarian Academy; Trade Secrets; Unexpected Potential; Upheaval; Weight Advantage; Worldknit; Yawgmoth's Bargain.
 
-### Feitiços/Mágicas banidas
-- Ancestral Recall
-- Balance
-- Biorhythm
-- Black Lotus
-- Braids, Cabal Minion (como comandante apenas)
-- Channel
-- Coalition Victory
-- Contract from Below
-- Crush of Tentacles (não, esta não é banida — exemplo incorreto, remover)
-- Emrakul, the Aeons Torn
-- Erayo, Soratami Ascendant
-- Fastbond
-- Flash
-- Gifts Ungiven
-- Golos, Tireless Pilgrim
-- Hullbreacher
-- Iona, Shield of Emeria
-- Leovold, Emissary of Trest
-- Library of Alexandria
-- Limited Resources
-- Lutri, the Spellchaser (como companheiro apenas)
-- Mox Emerald / Jet / Pearl / Ruby / Sapphire
-- Panoptic Mirror
-- Paradox Engine
-- Primeval Titan
-- Prophet of Kruphix
-- Recurring Nightmare
-- Rofellos, Llanowar Emissary
-- Sway of the Stars
-- Sundering Titan
-- Sylvan Primordial
-- Time Vault
-- Time Walk
-- Tinker
-- Tolaria West (não banida — verificar fonte)
-- Trade Secrets
-- Upheaval
-- Worldfire
-- Yawgmoth's Bargain
-
-> ⚠️ Sempre verificar a banlist atualizada via Scryfall (`legalities.commander`) ou https://mtgcommander.net/index.php/banned-list/
+> Sempre conferir `legalities.commander` no `scryfall-cache/oracle-cache.json` (ou no Scryfall) e aplicar este overlay: o Scryfall pode atrasar em relação ao anúncio. Iona, Sundering Titan, Jeweled Lotus e Rhystic Study foram discutidos em 2026-12-14 e não mudaram (Jeweled Lotus só volta à pauta em 4 out 2027). Próximas datas oficiais: 8 mar, 21 jun, 4 out e 13 dez de 2027.
 
 ---
 
@@ -104,16 +59,16 @@ As seguintes cartas são **banidas** em Commander:
 - [ ] Picos de mana — muitas cartas de 5+ CMC sem aceleração é problema
 
 ### Passo 4: Ramp (Aceleração de Mana)
-Mínimo recomendado por Bracket:
-- Bracket 2: 8-10 peças de ramp, CMC médio do ramp até 3
-- Bracket 3: 10-12 peças, incluindo rocks de 2 manas (Arcane Signet, Mind Stone)
-- Bracket 4: 12+ peças, fast mana incluída (Mana Crypt, Chrome Mox, etc.)
+Mínimo recomendado por Bracket (nomes oficiais desde 2026-12-14; ver `references/game-changers-brackets.md`):
+- Bracket 2 (Battlecruiser): 8-10 peças de ramp, CMC médio do ramp até 3
+- Bracket 3 (Clash): 10-12 peças, incluindo rocks de 2 manas (Arcane Signet, Mind Stone); **nenhuma Permanent Fast Mana da lista de Game Changers**
+- Bracket 4 (High-Power): 12+ peças; até 3 Permanent Fast Mana de Game Changer (Chrome Mox, Mana Vault, Mox Diamond etc.); Mana Crypt e Jeweled Lotus são BANIDAS
 
 Tipos de ramp:
 - **Mana rocks**: Sol Ring, Arcane Signet, Fellwar Stone, Thought Vessel
 - **Mana dorks**: Llanowar Elves, Birds of Paradise (verde)
 - **Ramp de terra**: Cultivate, Kodama's Reach, Farseek, Skyshroud Claim
-- **Fast mana** (Bracket 4): Mana Crypt, Mana Vault, Chrome Mox, Mox Diamond
+- **Permanent Fast Mana** (categoria oficial de Game Changer; proibida no Bracket 3, até 3 no Bracket 4): Ancient Tomb, Chrome Mox, Gaea's Cradle, Gemstone Caverns, Grim Monolith, Lion's Eye Diamond, Mana Vault, Mishra's Workshop, Mox Amber, Mox Diamond, Mox Opal, Serra's Sanctum. Sol Ring fica de fora de propósito ("every Commander deck gets a Sol Ring")
 
 ### Passo 5: Card Draw
 Mínimo: 10 fontes de draw/card advantage.
@@ -138,8 +93,8 @@ Remoções de referência:
 
 ### Passo 7: Win Conditions
 - Mínimo 2-3 win conditions distintas (para resiliência)
-- Para Bracket 3: combos de 3 peças são aceitáveis
-- Para Bracket 4: combos de 2 peças são esperados
+- Brackets 1-3 (Exhibition, Battlecruiser, Clash): **nenhum combo de 2 cartas** que o deck foi montado para fazer; a cláusula "antes do turno 6" acabou em 2026-12-14, então probabilidade/turno não decide mais o Bracket (a Regra 7 do usuário segue valendo para medir a viabilidade)
+- Bracket 4 (High-Power): combos de 2 peças e turnos extras liberados; Bracket 5 (Unlimited): sem restrições
 - Sempre avaliar: quantos tutores o deck tem para encontrar as peças?
 
 ### Passo 8: Sinergia
@@ -162,7 +117,7 @@ Remoções de referência:
 | Goodstuff | Deck sem tema específico, só boas cartas |
 | Stompy | Deck de criaturas grandes e agressivo |
 | Wheel | Cartas que fazem todos descartarem e comprarem novas mãos |
-| Fast mana | Mana acceleration muito eficiente (Bracket 4) |
+| Fast mana | Mana acceleration muito eficiente; a categoria oficial "Permanent Fast Mana" dos Game Changers limita o Bracket 3 (nenhuma) e o 4 (até 3) |
 | Cantrip | Mágica que substitui a si mesma comprar uma carta |
 | Nonbo | Duas cartas que se contradizem/atrapalham |
 | Toolbox | Deck com muitos tutores e soluções situacionais |

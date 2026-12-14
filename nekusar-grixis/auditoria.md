@@ -162,3 +162,23 @@ O deck está extremamente bem construído pro que se propõe — não há gap es
 - EDHREC: https://edhrec.com/commanders/nekusar-the-mindrazer
 - Tema Wheels: https://edhrec.com/themes/wheels
 - Moxfield (criar/comparar): https://moxfield.com/decks/new
+<!-- bracket-2026-12-14 -->
+
+---
+
+## Adendo de 2026-12-14: Game Changers e Brackets oficiais novos
+
+> **O Bracket declarado acima NÃO foi alterado e nenhuma carta da lista foi trocada.** Este adendo só registra o que o anúncio da Wizards de 2026-12-14 muda para este deck; a decisão (subir o Bracket declarado ou trocar cartas) é do usuário.
+
+- **Bracket declarado (escala antiga, Optimized):** 4, fonte: lista.md:3 'Bracket declarado pelo piloto: Bracket 4'.
+- **Game Changers (lista antiga → nova):** 8 → 11 (Cyclonic Rift, Demonic Tutor, Force of Will, Gemstone Caverns, Imperial Seal, Mana Drain, Mox Opal, Orcish Bowmasters, The One Ring, Underworld Breach, Vampiric Tutor).
+- **Entraram hoje na lista e estão neste deck:** Gemstone Caverns, Mana Drain, Mox Opal.
+- **Permanent Fast Mana entre os Game Changers:** Gemstone Caverns, Mox Opal.
+- **Cartas de turno extra próprias (regex no oráculo, leitura à mão dos acertos):** nenhuma.
+- **Combos de 2 cartas no Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 1: Bloodchief Ascension + Mindcrank.
+
+- **Pelo critério duro, o deck exige no mínimo o Bracket 5 (Unlimited):** o Bracket 4 (High-Power) admite até 6 Game Changers e o deck tem 11; os antigos 4 e 5 viraram o Bracket 5 (Unlimited).
+- **Duas saídas, as duas suas:** declarar o deck como Bracket 5 (Unlimited) ou trocar as cartas que passam do limite. Nenhuma troca foi feita; a Regra #4 do repositório exige a análise completa (motores, combos, Spellbook antes/depois) antes de qualquer sugestão de corte.
+
+Detalhes e fatos por script: `nekusar-grixis/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
+**Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).

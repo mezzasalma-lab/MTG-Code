@@ -240,3 +240,24 @@ Análise de correlação real (`prismatic_bridge_goldfish_v1.py`, presença de c
 
 - EDHREC: https://edhrec.com/commanders/esika-god-of-the-tree
 - Scryfall Game Changers (fonte usada): https://api.scryfall.com/cards/search?q=is:gamechanger
+<!-- bracket-2026-12-14 -->
+
+---
+
+## Adendo de 2026-12-14: Game Changers e Brackets oficiais novos
+
+> **O Bracket declarado acima NÃO foi alterado e nenhuma carta da lista foi trocada.** Este adendo só registra o que o anúncio da Wizards de 2026-12-14 muda para este deck; a decisão (subir o Bracket declarado ou trocar cartas) é do usuário.
+
+- **Bracket declarado (escala antiga, Upgraded):** 3, fonte: auditoria.md §11 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3), com ressalva'.
+- **Game Changers (lista antiga → nova):** 3 → 4 (Farewell, Mana Drain, Narset, Parter of Veils, Rhystic Study).
+- **Entraram hoje na lista e estão neste deck:** Mana Drain.
+- **Permanent Fast Mana entre os Game Changers:** nenhuma.
+- **Cartas de turno extra próprias (regex no oráculo, leitura à mão dos acertos):** Ichormoon Gauntlet.
+- **Combos de 2 cartas no Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 5: Vorinclex, Monstrous Raider + Vraska, Betrayal's Sting; Teferi, Temporal Archmage + The Chain Veil; Innkeeper's Talent + Vraska, Betrayal's Sting; Teferi, Who Slows the Sunset + The Chain Veil; Teferi, Who Slows the Sunset + The Peregrine Dynamo.
+- **Sinal de mass land denial:** Liliana, Dreadhorde General (ver `game-changers/2026-12-14-atualizacao-oficial/dados/mld_lido_a_mao.json`).
+
+- **Pelo critério duro, o deck exige no mínimo o Bracket 4 (High-Power):** o Bracket 3 admite até 3 Game Changers e o deck tem 4.
+- **Duas saídas, as duas suas:** declarar o deck como Bracket 4 (High-Power) ou trocar as cartas que passam do limite. Nenhuma troca foi feita; a Regra #4 do repositório exige a análise completa (motores, combos, Spellbook antes/depois) antes de qualquer sugestão de corte.
+
+Detalhes e fatos por script: `prismatic-bridge-wurbg/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
+**Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).

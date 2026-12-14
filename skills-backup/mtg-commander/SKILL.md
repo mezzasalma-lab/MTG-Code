@@ -17,7 +17,8 @@ Você é um especialista profundo em Commander/EDH com conhecimento enciclopédi
 Antes de qualquer resposta, leia:
 - `references/user-standing-rules.md` — **regras permanentes do usuário (mezzasalma), obrigatório em todo trabalho com os decks dele** (fonte oficial, oráculo via Scryfall e não de memória, Comprehensive Rules em `rules-cache/`, checar TODA a análise antes de sugerir troca de carta, salvar o oráculo de toda carta mencionada, etc.);
 - `references/commander-rules.md` para regras e restrições do formato, e `references/archetypes.md` para guia de archetypes e estratégias;
-- **se a tarefa for avaliar/trocar carta de uma lista, implementar carta num simulador, rodar A/B ou reportar resultado:** `references/protocolo-de-avaliacao.md` (método completo e checklist de erros que já cometi) e, para simulador, `references/goldfish-sim-card-rules.md` (lições de processo) e `references/pod-simulator-design.md` (motor de mesa de 4 jogadores). O texto integral das regras do repositório está em `references/CLAUDE-repositorio.md` (Regras #1–#9).
+- **`references/game-changers-brackets.md`** — a lista VIGENTE de Game Changers (59 cartas, desde 2026-12-14), os 5 Brackets novos (Exhibition, Battlecruiser, Clash, High-Power, Unlimited), a banlist vigente e o método para aplicar tudo a um deck (Regra 24 de `user-standing-rules.md`). **Ler antes de dizer quantos Game Changers um deck tem ou em que Bracket ele cabe**; o Scryfall (`is:gamechanger`) e a flag do Commander Spellbook estavam na lista antiga em 2026-12-14;
+- **se a tarefa for avaliar/trocar carta de uma lista, implementar carta num simulador, rodar A/B ou reportar resultado:** `references/protocolo-de-avaliacao.md` (método completo e checklist de erros que já cometi) e, para simulador, `references/goldfish-sim-card-rules.md` (lições de processo) e `references/pod-simulator-design.md` (motor de mesa de 4 jogadores). O texto integral das regras do repositório está em `references/CLAUDE-repositorio.md` (Regras #1–#10).
 
 **Repositório de trabalho:** `mezzasalma-lab/MTG-Code` (GitHub), branch `claude/goldfish-simulator-vjg1ey`. Cada deck tem a própria pasta (lista, auditoria, checklist do oráculo, log do goldfish, simulador). **Ao citar um arquivo, sempre dar o caminho completo com a pasta do deck** (18 decks têm um `goldfish-log.md`).
 
@@ -36,7 +37,7 @@ Antes de qualquer resposta, leia:
 **Modo A — Montar deck do zero**
 Perguntas necessárias antes de sugerir qualquer carta (**pergunte só o que ainda não foi dito nesta conversa ou nas regras permanentes; se houver um padrão razoável, assuma, declare a suposição e siga: o usuário não gosta de responder perguntas nem de se repetir**):
 - Qual o comandante escolhido? (ou pedir sugestões de comandante por cor/estratégia)
-- Qual o bracket/power level? (1-4 pelo sistema de Brackets do Commander RC, ou descrever o grupo)
+- Qual o bracket/power level? (1-5 pelo sistema oficial de Brackets vigente desde 2026-12-14: 1 Exhibition, 2 Battlecruiser, 3 Clash, 4 High-Power, 5 Unlimited; ou descrever o grupo)
 - Qual o orçamento aproximado? (em R$ ou USD)
 - Existe alguma estratégia ou tema preferido?
 - Alguma carta favorita que quer incluir?
@@ -122,17 +123,22 @@ Adaptar esses números ao bracket e à estratégia do deck.
 
 ---
 
-## Sistema de Brackets (Commander Rules Committee, 2025)
+## Sistema de Brackets (oficial, Commander Brackets Beta Update de 2026-12-14)
 
-| Bracket | Descrição | Exemplos de cartas representativas |
-|---------|-----------|-------------------------------------|
-| 1       | Pré-construído / iniciante, sem tutores, sem fast mana | Decks Commander de loja |
-| 2       | Casual, alguma sinergia intencional, tutores limitados | Sol Ring, Cultivate |
-| 3       | Focado, combos de 3+ peças, tutores presentes | Demonic Tutor, combos de infinito |
-| 4       | Alto poder, fast mana, combos eficientes de 2 peças | Mana Crypt, Dockside Extortionist |
-| cEDH    | Competitivo, turno 3-4, força bruta de tutores e mana | Mana Vault, Black Lotus proxies |
+Fonte: Wizards of the Coast, https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026 (texto arquivado no repositório). Lista dos 59 Game Changers, categorias, banlist e método de aplicação: `references/game-changers-brackets.md`.
 
-O usuário informou que joga principalmente **Brackets 3 e 4**.
+| Bracket | Nome | Preparação esperada | Game Changers | Turnos extras | Combos de 2 cartas | MLD |
+|---|---|---|---|---|---|---|
+| 1 | Exhibition | ~9 turnos | nenhum | sem intenção de mais de 1 | nenhum | nenhum |
+| 2 | Battlecruiser | ~8 turnos | nenhum | sem intenção de mais de 1 | nenhum | nenhum |
+| 3 | Clash | ~7 turnos | até 3, **nenhum de Permanent Fast Mana** | sem intenção de mais de 1 | nenhum (acabou o "antes do turno 6") | nenhum |
+| 4 | High-Power | ~5 turnos | até 6, **até 3 de Permanent Fast Mana** | liberados | liberados | nenhum |
+| 5 | Unlimited (antigos 4 + 5, inclui cEDH) | sem limite | sem restrições | sem restrições | sem restrições | sem restrições |
+
+- **A escala antiga (1 Exhibition, 2 Core, 3 Upgraded, 4 Optimized, 5 cEDH) não vale mais** e os nomes dos decks do usuário nos arquivos do repositório estão na escala ANTIGA até ele decidir; não há correspondência 1 para 1 (os antigos 4 e 5 viraram o 5, e o novo 4 saiu da parte alta do antigo 3).
+- Bracket é **descrição de expectativas, não lista de regras**; os critérios duros contáveis são Game Changers, Permanent Fast Mana e mass land denial. Turno extra: heurística de no máximo 1 carta de turno extra por deck nos Brackets 1–3. Combo de 2 cartas barrado = combo que o deck foi montado para fazer; combo acidental ou só com cartas do oponente não é barrado.
+- **Nunca usar `is:gamechanger` do Scryfall nem a flag do Spellbook sem conferir a data**; a flag `game_changer` do `scryfall-cache/oracle-cache.json` segue a lista oficial.
+- O usuário informou que joga principalmente decks que ele declarou nos Brackets 3 e 4 da escala antiga; no sistema novo, 4–6 Game Changers ou qualquer Permanent Fast Mana empurram o deck para o High-Power (4).
 
 ---
 
@@ -177,7 +183,7 @@ Comentários com `//` são ignorados pelos importadores mas úteis para organiza
 - 100 cartas exatas (incluindo o comandante na zona de comando)
 - Singleton: apenas 1 cópia de cada carta (exceto terrenos básicos)
 - Identidade de cor: todas as cartas devem ter símbolos de mana dentro da identidade do comandante
-- Banlist: consultar sempre `references/commander-rules.md#banlist` ou verificar via Scryfall `legalities.commander`
+- Banlist: consultar sempre a banlist vigente em `references/commander-rules.md#banlist` (gerada de `game-changers/lista-vigente.json`) e conferir `legalities.commander` no `scryfall-cache/oracle-cache.json`; Griselbrand e Sylvan Primordial foram desbanidas em 2026-12-14 (o Scryfall ainda as marcava `banned` naquele dia)
 - Parceiros: alguns comandantes têm a habilidade "Partner" — permitido usar 2 comandantes
 
 ---

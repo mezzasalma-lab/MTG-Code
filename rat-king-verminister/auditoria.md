@@ -227,3 +227,22 @@ Arquivo: `resultados-ab/2026-10-25-rodada3-spellbook-rulings-e-correcoes/` (`res
 - EDHREC: https://edhrec.com/commanders/rat-king-verminister
 - Tribo Rat: https://edhrec.com/tribes/rat
 - Moxfield (criar/comparar): https://moxfield.com/decks/new
+<!-- bracket-2026-12-14 -->
+
+---
+
+## Adendo de 2026-12-14: Game Changers e Brackets oficiais novos
+
+> **O Bracket declarado acima NÃO foi alterado e nenhuma carta da lista foi trocada.** Este adendo só registra o que o anúncio da Wizards de 2026-12-14 muda para este deck; a decisão (subir o Bracket declarado ou trocar cartas) é do usuário.
+
+- **Bracket declarado (escala antiga, Core):** 2, fonte: decisao do usuario em 2026-10-28 ('Bracket 2'), user-standing-rules.md §21.
+- **Game Changers (lista antiga → nova):** 0 → 0 (nenhum).
+- **Permanent Fast Mana entre os Game Changers:** nenhuma.
+- **Cartas de turno extra próprias (regex no oráculo, leitura à mão dos acertos):** nenhuma.
+- **Combos de 2 cartas no Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 2: Ayara, First of Locthwain + Plague of Vermin; Marrow-Gnawer + Thornbite Staff.
+
+- **O critério duro não muda** (Game Changers e Permanent Fast Mana cabem no Bracket declarado), mas **a cláusula "antes do turno 6" do Bracket 3 acabou**: o texto novo diz que os Brackets 1–3 não têm combo de 2 cartas que o deck foi montado para fazer (combo acidental ou só com cartas do oponente não é barrado, e a recomendação é trocar a carta ao descobrir).
+- **Intenção é decisão sua:** esses combos fazem parte do plano do deck (então o deck é Bracket 4 pelo texto) ou são acidentais (então o texto não os barra)? Nenhuma carta foi trocada.
+
+Detalhes e fatos por script: `rat-king-verminister/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
+**Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).

@@ -205,3 +205,22 @@ Base: 3 Game Changers, sem negação de terras em massa, sem turno extra, sem co
 
 - EDHREC: https://edhrec.com/commanders/the-ur-dragon
 - Scryfall Game Changers (fonte usada): https://api.scryfall.com/cards/search?q=is:gamechanger
+<!-- bracket-2026-12-14 -->
+
+---
+
+## Adendo de 2026-12-14: Game Changers e Brackets oficiais novos
+
+> **O Bracket declarado acima NÃO foi alterado e nenhuma carta da lista foi trocada.** Este adendo só registra o que o anúncio da Wizards de 2026-12-14 muda para este deck; a decisão (subir o Bracket declarado ou trocar cartas) é do usuário.
+
+- **Bracket declarado (escala antiga, Upgraded):** 3, fonte: auditoria.md §5 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3)'.
+- **Game Changers (lista antiga → nova):** 3 → 3 (Ancient Tomb, Smothering Tithe, Teferi's Protection).
+- **Permanent Fast Mana entre os Game Changers:** Ancient Tomb.
+- **Cartas de turno extra próprias (regex no oráculo, leitura à mão dos acertos):** nenhuma.
+- **Combos de 2 cartas no Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 2: Ancient Gold Dragon + Dragon Tempest; Hellkite Charger + Old Gnawbone.
+
+- **Pelo critério duro, o deck exige no mínimo o Bracket 4 (High-Power):** o texto do Bracket 3 (Clash) não admite Permanent Fast Mana de Game Changer e o deck tem 1 (Ancient Tomb).
+- **Duas saídas, as duas suas:** declarar o deck como Bracket 4 (High-Power) ou trocar as cartas que passam do limite. Nenhuma troca foi feita; a Regra #4 do repositório exige a análise completa (motores, combos, Spellbook antes/depois) antes de qualquer sugestão de corte.
+
+Detalhes e fatos por script: `ur-dragon-wurbg/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
+**Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).

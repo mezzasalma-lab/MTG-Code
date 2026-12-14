@@ -260,6 +260,18 @@ os "motores" de memória, e combo não entrou na lista. O passo 2 acima não
    "aceitável" a "não vale". Regra #3 vale também pra avaliar cartas, não
    só pra auditar o simulador.
 
+5. **Bracket e Game Changers (2026-12-14):** a lista de Game Changers e os Brackets
+   vigentes são os do anúncio oficial da Wizards de 2026-12-14 (59 cartas; Brackets
+   Exhibition, Battlecruiser, Clash, High-Power, Unlimited), em
+   `game-changers/LISTA-VIGENTE.md`. **Scryfall `is:gamechanger` e a flag do
+   Commander Spellbook estavam na lista antiga nesse dia**; a flag `game_changer` do
+   `scryfall-cache/oracle-cache.json` segue a Wizards. Antes de dizer quantos Game
+   Changers um deck tem, ler a lista vigente (Regra 24 de
+   `references/user-standing-rules.md`). Nos Brackets 1–3 a cláusula "antes do turno
+   6" acabou: combo de 2 cartas pretendido barra o Bracket independentemente da
+   probabilidade. Nunca trocar carta nem mudar o Bracket declarado sem o usuário;
+   reconferir nos check-ins de 2027 (8 mar, 21 jun, 4 out, 13 dez).
+
 ## Regra #5 (obrigatória): a análise prioriza o DECK real (oráculo + regras + jogo real), o simulador é evidência de apoio, nunca a fonte da verdade
 
 Achado real em 2026-09-17 (deck Megatron): pedi 3 candidatas a corte e

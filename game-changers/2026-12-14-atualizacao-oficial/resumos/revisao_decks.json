@@ -1,0 +1,2270 @@
+{
+ "azula-grixis": {
+  "deck": "azula-grixis",
+  "total_cartas": 100,
+  "declarado": 2,
+  "fonte_declaracao": "auditoria.md §5 'Bracket 2 (Core)'",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Narset's Reversal + Reiterate": {
+    "produz": [
+     "Infinite magecraft triggers"
+    ],
+    "tag": "E",
+    "id": "11-3368"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Narset's Reversal + Reiterate"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "REVISAR (intencao): combo(s) de 2 cartas presente(s); B1-3 barram sem a clausula do turno 6",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "beorn-fierce": {
+  "deck": "beorn-fierce",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §11 'Bracket 3'",
+  "gc_antigo": [
+   "Natural Order"
+  ],
+  "gc_novo": [
+   "Natural Order"
+  ],
+  "gc_novo_por_categoria": {
+   "Tutors": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [
+   "Lumra, Bellow of the Woods"
+  ],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {
+   "Lumra, Bellow of the Woods": "nao_mld"
+  },
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Natural Order"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [],
+  "veredito": "MANTEM",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "P"
+  ]
+ },
+ "captain-storm-izzet": {
+  "deck": "captain-storm-izzet",
+  "total_cartas": 99,
+  "declarado": 2,
+  "fonte_declaracao": "auditoria.md §9 'Bracket 2 (Core)'",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "MANTEM",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E"
+  ]
+ },
+ "edgar-markov-mardu": {
+  "deck": "edgar-markov-mardu",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §12 'Bracket 3 (Upgraded)' (revertida de 4 em 2026-08-21 com base na clausula 'combo de 2 pecas ANTES DO TURNO 6' + simulacao)",
+  "gc_antigo": [
+   "Smothering Tithe",
+   "Teferi's Protection",
+   "Vampiric Tutor"
+  ],
+  "gc_novo": [
+   "Smothering Tithe",
+   "Teferi's Protection",
+   "Vampiric Tutor"
+  ],
+  "gc_novo_por_categoria": {
+   "Resource Advantage": 1,
+   "Disruption": 1,
+   "Tutors": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Exquisite Blood + Vito, Thorn of the Dusk Rose": {
+    "produz": [
+     "Infinite lifegain triggers",
+     "Infinite lifeloss",
+     "Infinite lifegain"
+    ],
+    "tag": "S",
+    "id": "314-3966"
+   },
+   "Bloodthirsty Conqueror + Vito, Thorn of the Dusk Rose": {
+    "produz": [
+     "Infinite lifegain triggers",
+     "Infinite lifeloss",
+     "Infinite lifegain"
+    ],
+    "tag": "S",
+    "id": "314-6191"
+   },
+   "Enduring Tenacity + Exquisite Blood": {
+    "produz": [
+     "Infinite lifegain triggers",
+     "Infinite lifeloss",
+     "Infinite lifegain"
+    ],
+    "tag": "S",
+    "id": "3966-5755"
+   },
+   "Bloodthirsty Conqueror + Enduring Tenacity": {
+    "produz": [
+     "Infinite lifegain triggers",
+     "Infinite lifeloss",
+     "Infinite lifegain"
+    ],
+    "tag": "S",
+    "id": "5755-6191"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Bloodthirsty Conqueror + Enduring Tenacity",
+   "Bloodthirsty Conqueror + Vito, Thorn of the Dusk Rose",
+   "Enduring Tenacity + Exquisite Blood",
+   "Exquisite Blood + Vito, Thorn of the Dusk Rose"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Smothering Tithe",
+   "Teferi's Protection",
+   "Vampiric Tutor"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [
+   "4 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "REVISAR (intencao): combo(s) de 2 cartas presente(s); B1-3 barram sem a clausula do turno 6",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S"
+  ]
+ },
+ "edge-of-eternities-counter-intelligence": {
+  "deck": "edge-of-eternities-counter-intelligence",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E"
+  ]
+ },
+ "edge-of-eternities-world-shaper": {
+  "deck": "edge-of-eternities-world-shaper",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [
+   "Aftermath Analyst",
+   "Multani, Yavimaya's Avatar",
+   "Splendid Reclamation"
+  ],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {
+   "Aftermath Analyst": "nao_mld",
+   "Multani, Yavimaya's Avatar": "nao_mld",
+   "Splendid Reclamation": "nao_mld"
+  },
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Dakmor Salvage + The Gitrog Monster": {
+    "produz": [
+     "Infinite self-mill",
+     "Near-infinite self-discard triggers"
+    ],
+    "tag": "S",
+    "id": "250-779"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Dakmor Salvage + The Gitrog Monster"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S"
+  ]
+ },
+ "enduring-enchantments-abzan": {
+  "deck": "enduring-enchantments-abzan",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [
+   "The Mending of Dominaria"
+  ],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {
+   "The Mending of Dominaria": "nao_mld"
+  },
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "final-fantasy-counter-blitz": {
+  "deck": "final-fantasy-counter-blitz",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [
+   "Farewell"
+  ],
+  "gc_novo": [
+   "Farewell"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Farewell"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "P",
+   "P"
+  ]
+ },
+ "final-fantasy-limit-break": {
+  "deck": "final-fantasy-limit-break",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "final-fantasy-revival-trance": {
+  "deck": "final-fantasy-revival-trance",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "final-fantasy-scions-spellcraft": {
+  "deck": "final-fantasy-scions-spellcraft",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "hei-bai-wurbg": {
+  "deck": "hei-bai-wurbg",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §11 'Bracket 3 (Upgraded), no teto exato'",
+  "gc_antigo": [
+   "Aura Shards",
+   "Seedborn Muse",
+   "Teferi's Protection"
+  ],
+  "gc_novo": [
+   "Aura Shards",
+   "Displacer Kitten",
+   "Seedborn Muse",
+   "Teferi's Protection"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 2,
+   "Combo Pieces": 1,
+   "Resource Advantage": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [
+   "Displacer Kitten"
+  ],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Aura Shards",
+   "Seedborn Muse",
+   "Teferi's Protection"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 4,
+  "sinais_de_intencao": [],
+  "veredito": "MUDA (criterio duro): o deck declarado B3 exige no minimo B4 pela regra nova",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "P"
+  ]
+ },
+ "kutzil-selesnya": {
+  "deck": "kutzil-selesnya",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §11 'Bracket 3, com tendencia a 3.5'",
+  "gc_antigo": [
+   "Field of the Dead",
+   "Teferi's Protection"
+  ],
+  "gc_novo": [
+   "Field of the Dead",
+   "Teferi's Protection"
+  ],
+  "gc_novo_por_categoria": {
+   "Resource Advantage": 1,
+   "Disruption": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Field of the Dead",
+   "Teferi's Protection"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [],
+  "veredito": "MANTEM",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "P"
+  ]
+ },
+ "lorwyn-eclipsed-blight-curse": {
+  "deck": "lorwyn-eclipsed-blight-curse",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Blowfly Infestation + Flourishing Defenses": {
+    "produz": [
+     "Infinite creature ETB",
+     "Infinite creature LTB",
+     "Infinite death triggers"
+    ],
+    "tag": "E",
+    "id": "1084-4994"
+   },
+   "Blowfly Infestation + Hapatra, Vizier of Poisons": {
+    "produz": [
+     "Infinite death triggers",
+     "Infinite creature ETB",
+     "Infinite creature LTB"
+    ],
+    "tag": "E",
+    "id": "2228-4994"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Blowfly Infestation + Flourishing Defenses",
+   "Blowfly Infestation + Hapatra, Vizier of Poisons"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [
+   "2 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E"
+  ]
+ },
+ "lorwyn-eclipsed-dance-of-elements": {
+  "deck": "lorwyn-eclipsed-dance-of-elements",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E"
+  ]
+ },
+ "lotr-elven-council": {
+  "deck": "lotr-elven-council",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [
+   "Plea for Power"
+  ],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [
+   "Plea for Power"
+  ],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "C",
+   "C"
+  ]
+ },
+ "lotr-food-and-fellowship": {
+  "deck": "lotr-food-and-fellowship",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "lotr-hosts-of-mordor": {
+  "deck": "lotr-hosts-of-mordor",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [
+   "Notion Thief"
+  ],
+  "gc_novo": [
+   "Notion Thief"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Notion Thief"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "P",
+   "P"
+  ]
+ },
+ "lotr-riders-of-rohan": {
+  "deck": "lotr-riders-of-rohan",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Gilraen, Dúnedain Protector + Village Bell-Ringer": {
+    "produz": [
+     "Infinite creature ETB",
+     "Infinite creature LTB",
+     "Infinite mana creatures you control can produce",
+     "Infinite untap of creatures you control"
+    ],
+    "tag": "S",
+    "id": "847-2059"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Gilraen, Dúnedain Protector + Village Bell-Ringer"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S",
+   "S"
+  ]
+ },
+ "maralen-sultai": {
+  "deck": "maralen-sultai",
+  "total_cartas": 100,
+  "declarado": 4,
+  "fonte_declaracao": "auditoria.md §11 'Bracket 4' (3/3 GC + combo de 2 pecas Umbral Mantle + dork)",
+  "gc_antigo": [
+   "Cyclonic Rift",
+   "Rhystic Study",
+   "Seedborn Muse"
+  ],
+  "gc_novo": [
+   "Cyclonic Rift",
+   "Rhystic Study",
+   "Seedborn Muse"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 1,
+   "Resource Advantage": 2
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Priest of Titania + Staff of Domination": {
+    "produz": [
+     "Tap all creatures opponents control",
+     "Infinite card draw",
+     "Infinite draw triggers",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite untap of creatures you control",
+     "Infinite mana creatures you control can produce",
+     "Infinite green mana"
+    ],
+    "tag": "S",
+    "id": "1376-2645"
+   },
+   "Elvish Archdruid + Staff of Domination": {
+    "produz": [
+     "Tap all creatures opponents control",
+     "Infinite card draw",
+     "Infinite draw triggers",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite untap of creatures you control",
+     "Infinite mana creatures you control can produce",
+     "Infinite green mana"
+    ],
+    "tag": "S",
+    "id": "2645-3151"
+   },
+   "Marwyn, the Nurturer + Staff of Domination": {
+    "produz": [
+     "Tap all creatures opponents control",
+     "Infinite card draw",
+     "Infinite draw triggers",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite mana creatures you control can produce",
+     "Infinite untap of creatures you control",
+     "Infinite green mana"
+    ],
+    "tag": "S",
+    "id": "2436-2645"
+   },
+   "Circle of Dreams Druid + Staff of Domination": {
+    "produz": [
+     "Tap all creatures opponents control",
+     "Infinite card draw",
+     "Infinite draw triggers",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite mana creatures you control can produce",
+     "Infinite untap of creatures you control",
+     "Infinite green mana"
+    ],
+    "tag": "S",
+    "id": "1526-2645"
+   },
+   "Priest of Titania + Umbral Mantle": {
+    "produz": [
+     "Infinite green mana",
+     "Infinitely large creature until end of turn",
+     "Infinite untap of creatures you control",
+     "Infinite mana creatures you control can produce"
+    ],
+    "tag": "S",
+    "id": "1376-2816"
+   },
+   "Elvish Archdruid + Umbral Mantle": {
+    "produz": [
+     "Infinite green mana",
+     "Infinitely large creature until end of turn",
+     "Infinite untap of creatures you control",
+     "Infinite mana creatures you control can produce"
+    ],
+    "tag": "S",
+    "id": "2816-3151"
+   },
+   "Marwyn, the Nurturer + Umbral Mantle": {
+    "produz": [
+     "Infinite green mana",
+     "Infinitely large creature until end of turn",
+     "Infinite untap of creatures you control",
+     "Infinite mana creatures you control can produce"
+    ],
+    "tag": "S",
+    "id": "2436-2816"
+   },
+   "Circle of Dreams Druid + Umbral Mantle": {
+    "produz": [
+     "Infinite green mana",
+     "Infinitely large creature until end of turn",
+     "Infinite untap of creatures you control",
+     "Infinite mana creatures you control can produce"
+    ],
+    "tag": "S",
+    "id": "1526-2816"
+   },
+   "Bloom Tender + Staff of Domination": {
+    "produz": [
+     "Tap all creatures opponents control",
+     "Infinite lifegain triggers",
+     "Infinite lifegain",
+     "Infinite card draw",
+     "Infinite untap of creatures you control",
+     "Infinite draw triggers",
+     "Infinite mana creatures you control can produce",
+     "Infinite colored mana"
+    ],
+    "tag": "S",
+    "id": "2645-5168"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Bloom Tender + Staff of Domination",
+   "Circle of Dreams Druid + Staff of Domination",
+   "Circle of Dreams Druid + Umbral Mantle",
+   "Elvish Archdruid + Staff of Domination",
+   "Elvish Archdruid + Umbral Mantle",
+   "Marwyn, the Nurturer + Staff of Domination",
+   "Marwyn, the Nurturer + Umbral Mantle",
+   "Priest of Titania + Staff of Domination",
+   "Priest of Titania + Umbral Mantle"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Cyclonic Rift",
+   "Rhystic Study",
+   "Seedborn Muse"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [
+   "9 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "MANTEM",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S"
+  ]
+ },
+ "marvel-avengers-assemble": {
+  "deck": "marvel-avengers-assemble",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "marvel-doom-prevails": {
+  "deck": "marvel-doom-prevails",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "marvel-fantastic-four": {
+  "deck": "marvel-fantastic-four",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E",
+   "E",
+   "E"
+  ]
+ },
+ "marvel-wakanda-forever": {
+  "deck": "marvel-wakanda-forever",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "megatron-tyrant-mardu": {
+  "deck": "megatron-tyrant-mardu",
+  "total_cartas": 100,
+  "declarado": 2,
+  "fonte_declaracao": "goldfish-log.md 'Parte 2 — Bracket 2' (2026-09-02, pedido do usuario: 'Pode tirar os 3 GCs, quero ele B2')",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Blightsteel Colossus + Chandra's Ignition": {
+    "produz": [
+     "Each opponent loses the game"
+    ],
+    "tag": "R",
+    "id": "1571-2560"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Blightsteel Colossus + Chandra's Ignition"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "REVISAR (intencao): combo(s) de 2 cartas presente(s); B1-3 barram sem a clausula do turno 6",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "ms-bumbleflower-bant": {
+  "deck": "ms-bumbleflower-bant",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada em lista/auditoria/log (so' a tag do Spellbook de 2026-10-28)",
+  "gc_antigo": [
+   "Cyclonic Rift",
+   "Rhystic Study",
+   "Smothering Tithe"
+  ],
+  "gc_novo": [
+   "Cyclonic Rift",
+   "Rhystic Study",
+   "Smothering Tithe"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 1,
+   "Resource Advantage": 2
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Heliod, Sun-Crowned + Walking Ballista": {
+    "produz": [
+     "Infinite damage",
+     "Infinite lifegain",
+     "Infinite lifegain triggers"
+    ],
+    "tag": "S",
+    "id": "1274-3693"
+   },
+   "Devoted Druid + Swift Reconfiguration": {
+    "produz": [
+     "Infinite green mana"
+    ],
+    "tag": "S",
+    "id": "3807-4762"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Devoted Druid + Swift Reconfiguration",
+   "Heliod, Sun-Crowned + Walking Ballista"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Cyclonic Rift",
+   "Rhystic Study",
+   "Smothering Tithe"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [
+   "2 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S"
+  ]
+ },
+ "nekusar-grixis": {
+  "deck": "nekusar-grixis",
+  "total_cartas": 100,
+  "declarado": 4,
+  "fonte_declaracao": "lista.md:3 'Bracket declarado pelo piloto: Bracket 4'",
+  "gc_antigo": [
+   "Cyclonic Rift",
+   "Demonic Tutor",
+   "Force of Will",
+   "Imperial Seal",
+   "Orcish Bowmasters",
+   "The One Ring",
+   "Underworld Breach",
+   "Vampiric Tutor"
+  ],
+  "gc_novo": [
+   "Cyclonic Rift",
+   "Demonic Tutor",
+   "Force of Will",
+   "Gemstone Caverns",
+   "Imperial Seal",
+   "Mana Drain",
+   "Mox Opal",
+   "Orcish Bowmasters",
+   "The One Ring",
+   "Underworld Breach",
+   "Vampiric Tutor"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 3,
+   "Tutors": 3,
+   "Permanent Fast Mana": 2,
+   "Resource Advantage": 2,
+   "Combo Pieces": 1
+  },
+  "fast_mana_gc": [
+   "Gemstone Caverns",
+   "Mox Opal"
+  ],
+  "adicoes_hoje_no_deck": [
+   "Gemstone Caverns",
+   "Mana Drain",
+   "Mox Opal"
+  ],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Bloodchief Ascension + Mindcrank": {
+    "produz": [
+     "Infinite mill",
+     "Near-infinite lifegain",
+     "Near-infinite lifegain triggers",
+     "Near-infinite lifeloss"
+    ],
+    "tag": "S",
+    "id": "936-1290"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Bloodchief Ascension + Mindcrank"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Cyclonic Rift",
+   "Demonic Tutor",
+   "Force of Will",
+   "Imperial Seal",
+   "Orcish Bowmasters",
+   "The One Ring",
+   "Underworld Breach",
+   "Vampiric Tutor"
+  ],
+  "piso_duro_antigo": 4,
+  "piso_duro_novo": 5,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "MUDA (criterio duro): o deck declarado B4 exige no minimo B5 pela regra nova",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "prismatic-bridge-wurbg": {
+  "deck": "prismatic-bridge-wurbg",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §11 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3), com ressalva'",
+  "gc_antigo": [
+   "Farewell",
+   "Narset, Parter of Veils",
+   "Rhystic Study"
+  ],
+  "gc_novo": [
+   "Farewell",
+   "Mana Drain",
+   "Narset, Parter of Veils",
+   "Rhystic Study"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 2,
+   "Resource Advantage": 2
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [
+   "Mana Drain"
+  ],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [
+   "Ichormoon Gauntlet"
+  ],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [
+   "Ichormoon Gauntlet"
+  ],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [
+   "Liliana, Dreadhorde General"
+  ],
+  "mld_lido_a_mao": {
+   "Liliana, Dreadhorde General": "sinal"
+  },
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Vorinclex, Monstrous Raider + Vraska, Betrayal's Sting": {
+    "produz": [
+     "Target opponent loses the game"
+    ],
+    "tag": "S",
+    "id": "1529-1887"
+   },
+   "Teferi, Temporal Archmage + The Chain Veil": {
+    "produz": [
+     "Infinite card draw",
+     "Infinite colored mana",
+     "Infinite colorless mana",
+     "Infinite planeswalker activations"
+    ],
+    "tag": "S",
+    "id": "787-1124"
+   },
+   "Innkeeper's Talent + Vraska, Betrayal's Sting": {
+    "produz": [
+     "Target opponent loses the game"
+    ],
+    "tag": "S",
+    "id": "1529-5902"
+   },
+   "Teferi, Who Slows the Sunset + The Chain Veil": {
+    "produz": [
+     "Infinite activations of most planeswalkers",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite mana permanents you control can produce"
+    ],
+    "tag": "S",
+    "id": "1124-2696"
+   },
+   "Teferi, Who Slows the Sunset + The Peregrine Dynamo": {
+    "produz": [
+     "Infinite untap of permanents you control",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite mana permanents you control can produce"
+    ],
+    "tag": "S",
+    "id": "2341-2696"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Innkeeper's Talent + Vraska, Betrayal's Sting",
+   "Teferi, Temporal Archmage + The Chain Veil",
+   "Teferi, Who Slows the Sunset + The Chain Veil",
+   "Teferi, Who Slows the Sunset + The Peregrine Dynamo",
+   "Vorinclex, Monstrous Raider + Vraska, Betrayal's Sting"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Farewell",
+   "Narset, Parter of Veils",
+   "Rhystic Study"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 4,
+  "sinais_de_intencao": [
+   "5 combo(s) de 2 cartas no Spellbook",
+   "sinal de mass land denial (nao entra no piso duro): Liliana, Dreadhorde General"
+  ],
+  "veredito": "MUDA (criterio duro): o deck declarado B3 exige no minimo B4 pela regra nova",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "rat-king-verminister": {
+  "deck": "rat-king-verminister",
+  "total_cartas": 100,
+  "declarado": 2,
+  "fonte_declaracao": "decisao do usuario em 2026-10-28 ('Bracket 2'), user-standing-rules.md §21",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Ayara, First of Locthwain + Plague of Vermin": {
+    "produz": [
+     "Near-infinite creature tokens for all players",
+     "Near-infinite creature ETB",
+     "Near-infinite lifegain",
+     "Near-infinite lifegain triggers",
+     "Near-infinite lifeloss"
+    ],
+    "tag": "O",
+    "id": "884-5035"
+   },
+   "Marrow-Gnawer + Thornbite Staff": {
+    "produz": [
+     "Infinite creature tokens",
+     "Infinite creature ETB",
+     "Infinite creature LTB",
+     "Infinite creature sacrifice triggers",
+     "Infinite death triggers"
+    ],
+    "tag": "R",
+    "id": "2178-3126"
+   }
+  },
+  "combos_2_cartas_2026_10_28": null,
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [
+   "2 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "REVISAR (intencao): combo(s) de 2 cartas presente(s); B1-3 barram sem a clausula do turno 6",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "secrets-strixhaven-lorehold": {
+  "deck": "secrets-strixhaven-lorehold",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [
+   "Lotus Field"
+  ],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {
+   "Lotus Field": "nao_mld"
+  },
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "secrets-strixhaven-prismari": {
+  "deck": "secrets-strixhaven-prismari",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "secrets-strixhaven-quandrix": {
+  "deck": "secrets-strixhaven-quandrix",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "secrets-strixhaven-silverquill": {
+  "deck": "secrets-strixhaven-silverquill",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "secrets-strixhaven-witherbloom": {
+  "deck": "secrets-strixhaven-witherbloom",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "tam-the-possibility-wubrg": {
+  "deck": "tam-the-possibility-wubrg",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §7 'Estimativa de trabalho: Bracket 3; confirmar com o texto oficial' (estimativa, nao decisao)",
+  "gc_antigo": [],
+  "gc_novo": [
+   "Displacer Kitten"
+  ],
+  "gc_novo_por_categoria": {
+   "Combo Pieces": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [
+   "Displacer Kitten"
+  ],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [
+   "Ichormoon Gauntlet"
+  ],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [
+   "Ichormoon Gauntlet"
+  ],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Teferi, Temporal Archmage + The Chain Veil": {
+    "produz": [
+     "Infinite card draw",
+     "Infinite colored mana",
+     "Infinite colorless mana",
+     "Infinite planeswalker activations"
+    ],
+    "tag": "S",
+    "id": "787-1124"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Teferi, Temporal Archmage + The Chain Veil"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "REVISAR (intencao): combo(s) de 2 cartas presente(s); B1-3 barram sem a clausula do turno 6",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S"
+  ]
+ },
+ "tarkir-dragonstorm-sultai-arisen": {
+  "deck": "tarkir-dragonstorm-sultai-arisen",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [
+   "Multani, Yavimaya's Avatar",
+   "Will of the Sultai"
+  ],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {
+   "Multani, Yavimaya's Avatar": "nao_mld",
+   "Will of the Sultai": "nao_mld"
+  },
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "thranduil-sultai": {
+  "deck": "thranduil-sultai",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §11 'Bracket 3, tendendo a 3.5-4'",
+  "gc_antigo": [
+   "Rhystic Study"
+  ],
+  "gc_novo": [
+   "Rhystic Study"
+  ],
+  "gc_novo_por_categoria": {
+   "Resource Advantage": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Devoted Druid + Tyvar, the Pummeler": {
+    "produz": [
+     "Infinite green mana",
+     "Infinitely large creatures you control until end of turn"
+    ],
+    "tag": "P",
+    "id": "4762-6189"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Devoted Druid + Tyvar, the Pummeler"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Rhystic Study"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "REVISAR (intencao): combo(s) de 2 cartas presente(s); B1-3 barram sem a clausula do turno 6",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "tom-bombadil-wubrg": {
+  "deck": "tom-bombadil-wubrg",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "lista.md:1 'Bracket 3' (3 Game Changers declarados)",
+  "gc_antigo": [
+   "Enlightened Tutor",
+   "Serra's Sanctum",
+   "Teferi's Protection"
+  ],
+  "gc_novo": [
+   "Enlightened Tutor",
+   "Serra's Sanctum",
+   "Teferi's Protection"
+  ],
+  "gc_novo_por_categoria": {
+   "Tutors": 1,
+   "Permanent Fast Mana": 1,
+   "Disruption": 1
+  },
+  "fast_mana_gc": [
+   "Serra's Sanctum"
+  ],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Clockspinning + There and Back Again": {
+    "produz": [
+     "Infinite artifact tokens",
+     "Infinite artifact ETB",
+     "Infinite artifact LTB",
+     "Infinite artifact sacrifice triggers",
+     "Infinite death triggers",
+     "Infinite creature LTB",
+     "Infinite creature ETB",
+     "Infinite colored mana",
+     "Infinite storm count",
+     "Infinite magecraft triggers",
+     "Infinite Treasure tokens",
+     "Put all Mountains from your library onto the battlefield"
+    ],
+    "tag": "C",
+    "id": "112-974"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Clockspinning + There and Back Again"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Enlightened Tutor",
+   "Serra's Sanctum",
+   "Teferi's Protection"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 4,
+  "sinais_de_intencao": [
+   "1 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "MUDA (criterio duro): o deck declarado B3 exige no minimo B4 pela regra nova",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "P"
+  ]
+ },
+ "toph-naya": {
+  "deck": "toph-naya",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "lista.md:2 'Bracket 3 estrito', auditoria.md §12",
+  "gc_antigo": [
+   "Enlightened Tutor",
+   "Field of the Dead",
+   "Teferi's Protection"
+  ],
+  "gc_novo": [
+   "Enlightened Tutor",
+   "Field of the Dead",
+   "Mox Opal",
+   "Teferi's Protection"
+  ],
+  "gc_novo_por_categoria": {
+   "Tutors": 1,
+   "Resource Advantage": 1,
+   "Permanent Fast Mana": 1,
+   "Disruption": 1
+  },
+  "fast_mana_gc": [
+   "Mox Opal"
+  ],
+  "adicoes_hoje_no_deck": [
+   "Mox Opal"
+  ],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [
+   "Planar Engineering"
+  ],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {
+   "Planar Engineering": "nao_mld"
+  },
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Springheart Nantuko + Tireless Provisioner": {
+    "produz": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite tapped land tokens"
+    ],
+    "tag": "E",
+    "id": "3875-5702--143"
+   },
+   "Lotus Cobra + Springheart Nantuko": {
+    "produz": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite tapped land tokens"
+    ],
+    "tag": "E",
+    "id": "3470-5702--143"
+   },
+   "Nissa, Resurgent Animist + Springheart Nantuko": {
+    "produz": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite tapped land tokens"
+    ],
+    "tag": "S",
+    "id": "2653-5702--143"
+   },
+   "The Stasis Coffin + Toph, the First Metalbender": {
+    "produz": [
+     "Prevent all damage that would be dealt to you",
+     "You have protection from everything during your opponents' turns",
+     "Lock"
+    ],
+    "tag": "S",
+    "id": "4155-6871"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Lotus Cobra + Springheart Nantuko",
+   "Nissa, Resurgent Animist + Springheart Nantuko",
+   "Springheart Nantuko + Tireless Provisioner",
+   "The Stasis Coffin + Toph, the First Metalbender"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Enlightened Tutor",
+   "Field of the Dead",
+   "Teferi's Protection"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 4,
+  "sinais_de_intencao": [
+   "4 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "MUDA (criterio duro): o deck declarado B3 exige no minimo B4 pela regra nova",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "ulalek-wurbg": {
+  "deck": "ulalek-wurbg",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §5 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3)'",
+  "gc_antigo": [
+   "Ancient Tomb",
+   "Rhystic Study",
+   "The One Ring"
+  ],
+  "gc_novo": [
+   "Ancient Tomb",
+   "Rhystic Study",
+   "The One Ring"
+  ],
+  "gc_novo_por_categoria": {
+   "Permanent Fast Mana": 1,
+   "Resource Advantage": 2
+  },
+  "fast_mana_gc": [
+   "Ancient Tomb"
+  ],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [
+   "Emrakul, the Promised End"
+  ],
+  "turno_extra_spellbook": [
+   "Emrakul, the Promised End"
+  ],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Ancient Tomb",
+   "Rhystic Study",
+   "The One Ring"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 4,
+  "sinais_de_intencao": [],
+  "veredito": "MUDA (criterio duro): o deck declarado B3 exige no minimo B4 pela regra nova",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "R"
+  ]
+ },
+ "ur-dragon-wurbg": {
+  "deck": "ur-dragon-wurbg",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §5 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3)'",
+  "gc_antigo": [
+   "Ancient Tomb",
+   "Smothering Tithe",
+   "Teferi's Protection"
+  ],
+  "gc_novo": [
+   "Ancient Tomb",
+   "Smothering Tithe",
+   "Teferi's Protection"
+  ],
+  "gc_novo_por_categoria": {
+   "Permanent Fast Mana": 1,
+   "Resource Advantage": 1,
+   "Disruption": 1
+  },
+  "fast_mana_gc": [
+   "Ancient Tomb"
+  ],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Ancient Gold Dragon + Dragon Tempest": {
+    "produz": [
+     "Near-infinite damage"
+    ],
+    "tag": "S",
+    "id": "2855-5982"
+   },
+   "Hellkite Charger + Old Gnawbone": {
+    "produz": [
+     "Infinite artifact ETB",
+     "Infinite artifact LTB",
+     "Infinite artifact sacrifice triggers",
+     "Infinite artifact tokens",
+     "Infinite colored mana",
+     "Infinite combat damage",
+     "Infinite combat phases",
+     "Infinite Treasure tokens"
+    ],
+    "tag": "O",
+    "id": "1800-3398"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Ancient Gold Dragon + Dragon Tempest",
+   "Hellkite Charger + Old Gnawbone"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Ancient Tomb",
+   "Smothering Tithe",
+   "Teferi's Protection"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 4,
+  "sinais_de_intencao": [
+   "2 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "MUDA (criterio duro): o deck declarado B3 exige no minimo B4 pela regra nova",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S"
+  ]
+ },
+ "vihaan-goldwaker-mardu": {
+  "deck": "vihaan-goldwaker-mardu",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §11 'Bracket 3 (Upgraded)', 2 de 3 GC",
+  "gc_antigo": [
+   "Smothering Tithe",
+   "Teferi's Protection"
+  ],
+  "gc_novo": [
+   "Smothering Tithe",
+   "Teferi's Protection"
+  ],
+  "gc_novo_por_categoria": {
+   "Resource Advantage": 1,
+   "Disruption": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Smothering Tithe",
+   "Teferi's Protection"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [],
+  "veredito": "MANTEM",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "P"
+  ]
+ },
+ "wh40k-forces-of-imperium": {
+  "deck": "wh40k-forces-of-imperium",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "wh40k-necron-dynasties": {
+  "deck": "wh40k-necron-dynasties",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "wh40k-ruinous-powers": {
+  "deck": "wh40k-ruinous-powers",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "wh40k-tyranid-swarm": {
+  "deck": "wh40k-tyranid-swarm",
+  "total_cartas": 100,
+  "declarado": null,
+  "fonte_declaracao": "nenhuma declaracao encontrada (precon ou sem registro)",
+  "gc_antigo": [],
+  "gc_novo": [],
+  "gc_novo_por_categoria": {},
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {},
+  "combos_2_cartas_2026_10_28": [],
+  "gc_marcados_pelo_spellbook_hoje": [],
+  "piso_duro_antigo": null,
+  "piso_duro_novo": null,
+  "sinais_de_intencao": [],
+  "veredito": "SEM DECLARACAO",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "E",
+   "E"
+  ]
+ },
+ "wise-mothman-sultai": {
+  "deck": "wise-mothman-sultai",
+  "total_cartas": 100,
+  "declarado": 3,
+  "fonte_declaracao": "auditoria.md §6 'e Bracket 3' (pela tabela da skill; texto oficial nao relido na epoca)",
+  "gc_antigo": [
+   "Fierce Guardianship"
+  ],
+  "gc_novo": [
+   "Fierce Guardianship"
+  ],
+  "gc_novo_por_categoria": {
+   "Disruption": 1
+  },
+  "fast_mana_gc": [],
+  "adicoes_hoje_no_deck": [],
+  "remocoes_hoje_no_deck": [],
+  "turno_extra_cartas": [],
+  "turno_extra_do_oponente_nao_conta": [],
+  "turno_extra_spellbook": [],
+  "mld_candidatas_regex": [],
+  "mld_spellbook": [],
+  "mld_lido_a_mao": {},
+  "mld_nao_lidas": [],
+  "combos_2_cartas": {
+   "Bloodchief Ascension + Mindcrank": {
+    "produz": [
+     "Infinite mill",
+     "Near-infinite lifegain",
+     "Near-infinite lifegain triggers",
+     "Near-infinite lifeloss"
+    ],
+    "tag": "S",
+    "id": "936-1290"
+   },
+   "Altar of Dementia + The Great Henge": {
+    "produz": [
+     "Infinite self-mill",
+     "Infinite creature ETB",
+     "Infinite creature LTB",
+     "Infinite death triggers",
+     "Infinite mill",
+     "Infinite creature sacrifice triggers"
+    ],
+    "tag": "E",
+    "id": "3139-5256--5"
+   }
+  },
+  "combos_2_cartas_2026_10_28": [
+   "Altar of Dementia + The Great Henge",
+   "Bloodchief Ascension + Mindcrank"
+  ],
+  "gc_marcados_pelo_spellbook_hoje": [
+   "Fierce Guardianship"
+  ],
+  "piso_duro_antigo": 3,
+  "piso_duro_novo": 3,
+  "sinais_de_intencao": [
+   "2 combo(s) de 2 cartas no Spellbook"
+  ],
+  "veredito": "REVISAR (intencao): combo(s) de 2 cartas presente(s); B1-3 barram sem a clausula do turno 6",
+  "cartas_sem_entrada_no_cache": [],
+  "bracket_tag_spellbook": [
+   "S"
+  ]
+ }
+}

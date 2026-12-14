@@ -1,0 +1,23 @@
+{
+  "_nota": "Bracket DECLARADO hoje em cada deck, lido a mao das lista.md/auditoria.md/goldfish-log.md em 2026-12-14 (sem declaracao = null). Os numeros sao da ESCALA ANTIGA (1 Exhibition, 2 Core, 3 Upgraded, 4 Optimized, 5 cEDH); na nova, 2=Battlecruiser, 3=Clash, 4=High-Power, 5=Unlimited (antigos 4+5).",
+  "azula-grixis": {"bracket": 2, "fonte": "auditoria.md §5 'Bracket 2 (Core)'"},
+  "beorn-fierce": {"bracket": 3, "fonte": "auditoria.md §11 'Bracket 3'"},
+  "captain-storm-izzet": {"bracket": 2, "fonte": "auditoria.md §9 'Bracket 2 (Core)'"},
+  "edgar-markov-mardu": {"bracket": 3, "fonte": "auditoria.md §12 'Bracket 3 (Upgraded)' (revertida de 4 em 2026-08-21 com base na clausula 'combo de 2 pecas ANTES DO TURNO 6' + simulacao)"},
+  "hei-bai-wurbg": {"bracket": 3, "fonte": "auditoria.md §11 'Bracket 3 (Upgraded), no teto exato'"},
+  "kutzil-selesnya": {"bracket": 3, "fonte": "auditoria.md §11 'Bracket 3, com tendencia a 3.5'"},
+  "maralen-sultai": {"bracket": 4, "fonte": "auditoria.md §11 'Bracket 4' (3/3 GC + combo de 2 pecas Umbral Mantle + dork)"},
+  "megatron-tyrant-mardu": {"bracket": 2, "fonte": "goldfish-log.md 'Parte 2 — Bracket 2' (2026-09-02, pedido do usuario: 'Pode tirar os 3 GCs, quero ele B2')"},
+  "nekusar-grixis": {"bracket": 4, "fonte": "lista.md:3 'Bracket declarado pelo piloto: Bracket 4'"},
+  "prismatic-bridge-wurbg": {"bracket": 3, "fonte": "auditoria.md §11 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3), com ressalva'"},
+  "rat-king-verminister": {"bracket": 2, "fonte": "decisao do usuario em 2026-10-28 ('Bracket 2'), user-standing-rules.md §21"},
+  "tam-the-possibility-wubrg": {"bracket": 3, "fonte": "auditoria.md §7 'Estimativa de trabalho: Bracket 3; confirmar com o texto oficial' (estimativa, nao decisao)"},
+  "thranduil-sultai": {"bracket": 3, "fonte": "auditoria.md §11 'Bracket 3, tendendo a 3.5-4'"},
+  "tom-bombadil-wubrg": {"bracket": 3, "fonte": "lista.md:1 'Bracket 3' (3 Game Changers declarados)"},
+  "toph-naya": {"bracket": 3, "fonte": "lista.md:2 'Bracket 3 estrito', auditoria.md §12"},
+  "ulalek-wurbg": {"bracket": 3, "fonte": "auditoria.md §5 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3)'"},
+  "ur-dragon-wurbg": {"bracket": 3, "fonte": "auditoria.md §5 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3)'"},
+  "vihaan-goldwaker-mardu": {"bracket": 3, "fonte": "auditoria.md §11 'Bracket 3 (Upgraded)', 2 de 3 GC"},
+  "wise-mothman-sultai": {"bracket": 3, "fonte": "auditoria.md §6 'e Bracket 3' (pela tabela da skill; texto oficial nao relido na epoca)"},
+  "ms-bumbleflower-bant": {"bracket": null, "fonte": "nenhuma declaracao encontrada em lista/auditoria/log (so' a tag do Spellbook de 2026-10-28)"}
+}

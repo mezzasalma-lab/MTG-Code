@@ -1,0 +1,481 @@
+{
+ "fonte": "Wizards of the Coast, Commander Brackets Beta Update, 2026-12-14",
+ "data": "2026-12-14",
+ "total": 59,
+ "cartas": [
+  {
+   "nome": "Ad Nauseam",
+   "cor": "Black",
+   "categoria": "Combo Pieces",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Ancient Tomb",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Aura Shards",
+   "cor": "Multicolor",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Bolas's Citadel",
+   "cor": "Black",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Braids, Cabal Minion",
+   "cor": "Black",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Chrome Mox",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Crop Rotation",
+   "cor": "Green",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Cyclonic Rift",
+   "cor": "Blue",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Demonic Consultation",
+   "cor": "Black",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Demonic Tutor",
+   "cor": "Black",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Displacer Kitten",
+   "cor": "Blue",
+   "categoria": "Combo Pieces",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Drannith Magistrate",
+   "cor": "White",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Enlightened Tutor",
+   "cor": "White",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Entomb",
+   "cor": "Black",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Farewell",
+   "cor": "White",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Field of the Dead",
+   "cor": "Colorless",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Fierce Guardianship",
+   "cor": "Blue",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Force of Will",
+   "cor": "Blue",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Gaea's Cradle",
+   "cor": "Green",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Gamble",
+   "cor": "Red",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Gemstone Caverns",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Gifts Ungiven",
+   "cor": "Blue",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Glacial Chasm",
+   "cor": "Colorless",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Grand Arbiter Augustin IV",
+   "cor": "Multicolor",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Grim Monolith",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Griselbrand",
+   "cor": "Black",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Humility",
+   "cor": "White",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Imperial Seal",
+   "cor": "Black",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Intuition",
+   "cor": "Blue",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Jeska's Will",
+   "cor": "Red",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Lion's Eye Diamond",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Mana Drain",
+   "cor": "Blue",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Mana Vault",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Mishra's Workshop",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Mox Amber",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Mox Diamond",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Mox Opal",
+   "cor": "Colorless",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Mystical Tutor",
+   "cor": "Blue",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Narset, Parter of Veils",
+   "cor": "Blue",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Natural Order",
+   "cor": "Green",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Necropotence",
+   "cor": "Black",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Notion Thief",
+   "cor": "Multicolor",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Opposition Agent",
+   "cor": "Black",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Orcish Bowmasters",
+   "cor": "Black",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Rhystic Study",
+   "cor": "Blue",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Seedborn Muse",
+   "cor": "Green",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Serra's Sanctum",
+   "cor": "White",
+   "categoria": "Permanent Fast Mana",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Smothering Tithe",
+   "cor": "White",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Survival of the Fittest",
+   "cor": "Green",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Sylvan Primordial",
+   "cor": "Green",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Tainted Pact",
+   "cor": "Black",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": true
+  },
+  {
+   "nome": "Teferi's Protection",
+   "cor": "White",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Tergrid, God of Fright",
+   "cor": "Black",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Thassa's Oracle",
+   "cor": "Blue",
+   "categoria": "Combo Pieces",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "The One Ring",
+   "cor": "Colorless",
+   "categoria": "Resource Advantage",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "The Tabernacle at Pendrell Vale",
+   "cor": "Colorless",
+   "categoria": "Disruption",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Underworld Breach",
+   "cor": "Red",
+   "categoria": "Combo Pieces",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Vampiric Tutor",
+   "cor": "Black",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  },
+  {
+   "nome": "Worldly Tutor",
+   "cor": "Green",
+   "categoria": "Tutors",
+   "entrou_em_2026_12_14": false
+  }
+ ],
+ "removidas_em_2026_12_14": [
+  "Biorhythm",
+  "Coalition Victory",
+  "Consecrated Sphinx",
+  "Panoptic Mirror"
+ ],
+ "desbanidas_em_2026_12_14": [
+  "Griselbrand",
+  "Sylvan Primordial"
+ ],
+ "brackets": {
+  "1": {
+   "nome": "Exhibition",
+   "max_game_changers": 0,
+   "max_fast_mana_gc": 0
+  },
+  "2": {
+   "nome": "Battlecruiser",
+   "max_game_changers": 0,
+   "max_fast_mana_gc": 0
+  },
+  "3": {
+   "nome": "Clash",
+   "max_game_changers": 3,
+   "max_fast_mana_gc": 0
+  },
+  "4": {
+   "nome": "High-Power",
+   "max_game_changers": 6,
+   "max_fast_mana_gc": 3
+  },
+  "5": {
+   "nome": "Unlimited",
+   "max_game_changers": null,
+   "max_fast_mana_gc": null
+  }
+ },
+ "banidas_vigente": [
+  "Adriana's Valor",
+  "Advantageous Proclamation",
+  "Amulet of Quoz",
+  "Ancestral Recall",
+  "Assemble the Rank and Vile",
+  "Backup Plan",
+  "Balance",
+  "Black Lotus",
+  "Brago's Favor",
+  "Bronze Tablet",
+  "Channel",
+  "Chaos Orb",
+  "Cleanse",
+  "Contract from Below",
+  "Crusade",
+  "Darkpact",
+  "Demonic Attorney",
+  "Dockside Extortionist",
+  "Double Stroke",
+  "Echoing Boon",
+  "Emissary's Ploy",
+  "Emrakul, the Aeons Torn",
+  "Erayo, Soratami Ascendant // Erayo's Essence",
+  "Falling Star",
+  "Fastbond",
+  "Flash",
+  "Golos, Tireless Pilgrim",
+  "Hired Heist",
+  "Hold the Perimeter",
+  "Hullbreacher",
+  "Hymn of the Wilds",
+  "Immediate Action",
+  "Imprison",
+  "Incendiary Dissent",
+  "Invoke Prejudice",
+  "Iona, Shield of Emeria",
+  "Iterative Analysis",
+  "Jeweled Bird",
+  "Jeweled Lotus",
+  "Jihad",
+  "Karakas",
+  "Leovold, Emissary of Trest",
+  "Library of Alexandria",
+  "Limited Resources",
+  "Mana Crypt",
+  "Mox Emerald",
+  "Mox Jet",
+  "Mox Pearl",
+  "Mox Ruby",
+  "Mox Sapphire",
+  "Muzzio's Preparations",
+  "Nadu, Winged Wisdom",
+  "Natural Unity",
+  "Paradox Engine",
+  "Power Play",
+  "Pradesh Gypsies",
+  "Primeval Titan",
+  "Prophet of Kruphix",
+  "Rebirth",
+  "Recurring Nightmare",
+  "Rofellos, Llanowar Emissary",
+  "Secret Summoning",
+  "Secrets of Paradise",
+  "Sentinel Dispatch",
+  "Shahrazad",
+  "Sovereign's Realm",
+  "Stone-Throwing Devils",
+  "Summoner's Bond",
+  "Sundering Titan",
+  "Tempest Efreet",
+  "Time Vault",
+  "Time Walk",
+  "Timmerian Fiends",
+  "Tinker",
+  "Tolarian Academy",
+  "Trade Secrets",
+  "Unexpected Potential",
+  "Upheaval",
+  "Weight Advantage",
+  "Worldknit",
+  "Yawgmoth's Bargain"
+ ]
+}
