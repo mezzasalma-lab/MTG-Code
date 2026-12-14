@@ -1,5 +1,7 @@
 # Goldfish Log — Ulalek, Fused Atrocity
 
+> **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
+
 > **Atualização 2026-11-11 (§ "Eldrazi Temple e Shrine"): os dois terrenos contavam 1 mana — corrigido e validado** (comandante até o T4 **+3,31 ±0,35 pontos**; finisher nunca resolvido −2,20 ±0,30): [`resultados-ab/2026-11-11-terrenos-restritos/LEIAME.md`](resultados-ab/2026-11-11-terrenos-restritos/LEIAME.md)
 
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
@@ -1185,6 +1187,15 @@ Origem: o pedido do usuário *"revisar e corrigir o Plaza e demais terrenos em t
 - **Validação:** smoke 99 cartas; **regressão 20.000 × 2 modos × 2 configurações: 0 exceções** (o invariante genérico "carta acima do baralho" dispara em ~70%/55% das partidas com a chave ligada **e** desligada e já disparava assim em 2026-10-05: limite do invariante neste simulador, provavelmente por causa das cópias de feitiço; não prova que nenhuma carta passa do baralho); **bit-identidade 20.000 × 2: chave desligada idêntica ao `f9b8905` em 40.000 de 40.000; ligada, 29.515 sem desconto idênticas e 10.485 com desconto; 0 divergências**; **determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes**.
 - **Os números anteriores do Ulalek foram medidos com 1 mana por Temple/Shrine**: subestimam o deck quando eles estavam em campo (~26% das partidas, 10.485 de 40.000). **Não refiz** a linha de base inteira.
 - **Não coberto:** as ativadas de Eldrazi incolor pagas com o `{C}{C}` do Temple; Cascading Cataracts, Corrupted Crossroads e a vida dos painlands/City of Brass/Mana Confluence (não alterados).
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23 do usuário, estendida a este simulador: "Sim, sempre")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
+- **Regra:** no T1, o terreno que não dá mana neste turno (virado, ou fetch que busca virado; medido no ensaio a seco) vem primeiro, salvo magia importante que o desvirado libera (Esper Sentinel, Authority of the Consuls, e os geradores de mana de MV ≤ 1, esta última parte decisão minha). T2 inalterado.
+- **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T2 **0,00 (nenhuma partida difere) / 0,00 (nenhuma partida difere)**, até T3 **+0,08 ±0,07 / +0,09 ±0,06**, até T4 +0,07 ±0,06 / +0,08 ±0,07; partidas idênticas ao antes 96,8% / 96,8%; a política escolheu diferente da antiga em 2,98% das execuções.
+- **Leitura honesta:** efeito desprezível (comandante até T3 +0,08 ±0,07, até T4 +0,07 ±0,06; 96,8% das partidas idênticas ao antes; a política difere em 2,98% das execuções, coerente com só a Ruins of Oran-Rief entrar virada e a lista só ter o Sol Ring como gerador de MV ≤ 1; o mecanismo não foi investigado).
+- **Validação:** smoke 99 cartas; 23 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 38.808 sem troca idênticas e 1.192 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
+- **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.
 
 ## Partida #2 — AAAA-MM-DD
 

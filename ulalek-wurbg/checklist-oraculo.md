@@ -457,3 +457,6 @@ of Oran-Rief avg 0.66 contadores/partida.
 **Shrine of the Forsaken Gods:** `{T}: Add {C}.` ✅ · `{T}: Add {C}{C}. Spend this mana only to cast colorless spells. Activate only if you control seven or more lands.` 🐛 **corrigido para magias incolores com 7+ terrenos**; ativadas incolores: não modeladas.
 Números e validação: `goldfish-log.md` (seção de 2026-11-11).
 
+## 2026-12-14 — Política do terreno do T1 (Regra 23, estendida)
+
+Não é carta nova nem texto de oráculo: é política de escolha do terreno do T1 no simulador (Regra #10 do `CLAUDE.md`, motor e não carta). Números, escopo e o que não foi coberto: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md` e `goldfish-log.md` (seção de 2026-12-14).
