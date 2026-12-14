@@ -1,0 +1,73 @@
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo padrao
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1738 (86.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T4                  0.0630       0.0625      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T5                  0.1810       0.1805      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T6                  0.5210       0.5195      -0.0015 ±0.0017  
+   commander_cast_turn__nunca                   0.2195       0.2205      +0.0010 ±0.0014  
+  *tapped_land_first_plays_total                0.2665       0.3745      +0.1080 ±0.0141  
+  *tapped_land_skipped_for_play_total           0.1125       0.0600      -0.0525 ±0.0135  
+   lands_played_total                           6.4305       6.4285      -0.0020 ±0.0031  
+   ramp_pieces_cast                             0.6430       0.6435      +0.0005 ±0.0010  
+  *black_market_treasures                       0.4110       0.4055      -0.0055 ±0.0035  
+  *pw_activations_total                         0.6350       0.6260      -0.0090 ±0.0059  
+  *creatures_sacrificed_total                   2.6860       2.6735      -0.0125 ±0.0095  
+  *lifegain_total                               4.0140       3.9795      -0.0345 ±0.0275  
+  *token_doubler_events                         0.4425       0.4365      -0.0060 ±0.0050  
+  *edgar_attack_turns                           1.4615       1.4580      -0.0035 ±0.0029  
+  *drain_total                                  6.1145       6.0590      -0.0555 ±0.0469  
+  *warleaders_call_damage_total                 0.5295       0.5180      -0.0115 ±0.0097  
+  *edgar_attack_counters_total                  7.2645       7.2335      -0.0310 ±0.0270  
+  *late_pw_activations_total                    0.2030       0.2005      -0.0025 ±0.0022  
+  *unholy_annex_draws                           0.5350       0.5320      -0.0030 ±0.0028  
+  *elspeth_in_play                              0.0610       0.0590      -0.0020 ±0.0020  
+  *death_trigger_events                         2.3755       2.3575      -0.0180 ±0.0176  
+   welcoming_vampire_draws                      0.3495       0.3465      -0.0030 ±0.0034  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1688 (84.4%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.0085       0.0080      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T4                  0.0630       0.0630      +0.0000 ±0.0014  
+   commander_cast_turn__ate_T5                  0.1810       0.1805      -0.0005 ±0.0010  
+  *commander_cast_turn__ate_T6                  0.5210       0.5190      -0.0020 ±0.0020  
+   commander_cast_turn__nunca                   0.2195       0.2205      +0.0010 ±0.0014  
+  *tapped_land_first_plays_total                0.2665       0.3870      +0.1205 ±0.0147  
+  *tapped_land_skipped_for_play_total           0.1125       0.0270      -0.0855 ±0.0155  
+  *lands_played_total                           6.4305       6.4265      -0.0040 ±0.0037  
+   ramp_pieces_cast                             0.6430       0.6440      +0.0010 ±0.0014  
+  *black_market_treasures                       0.4110       0.4020      -0.0090 ±0.0052  
+  *drain_total                                  6.1145       6.0265      -0.0880 ±0.0509  
+  *edgar_attack_counters_total                  7.2645       7.2080      -0.0565 ±0.0361  
+  *creatures_sacrificed_total                   2.6860       2.6710      -0.0150 ±0.0101  
+  *lifegain_total                               4.0140       3.9635      -0.0505 ±0.0339  
+  *eminence_tokens_created                      2.9725       2.9610      -0.0115 ±0.0079  
+  *token_doubler_events                         0.4425       0.4355      -0.0070 ±0.0052  
+  *pw_activations_total                         0.6350       0.6270      -0.0080 ±0.0062  
+  *unholy_annex_draws                           0.5350       0.5305      -0.0045 ±0.0035  
+  *exsanguinate_x_total                         0.2300       0.2205      -0.0095 ±0.0076  
+  *death_trigger_events                         2.3755       2.3530      -0.0225 ±0.0190  
+  *edgar_attack_turns                           1.4615       1.4575      -0.0040 ±0.0034  
+  *exsanguinate_casts                           0.0770       0.0730      -0.0040 ±0.0034  
+  *late_pw_activations_total                    0.2030       0.2005      -0.0025 ±0.0022  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1793 (89.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T4                  0.0630       0.0625      -0.0005 ±0.0010  
+  *tapped_land_first_plays_total                0.2665       0.3225      +0.0560 ±0.0114  
+  *tapped_land_skipped_for_play_total           0.1125       0.1600      +0.0475 ±0.0108  
+   lands_played_total                           6.4305       6.4300      -0.0005 ±0.0017  
+  *unholy_annex_draws                           0.5350       0.5330      -0.0020 ±0.0020  
+   minas_tirith_draws                           0.1425       0.1395      -0.0030 ±0.0031  
+   emeritus_of_woe_tutors                       0.0600       0.0625      +0.0025 ±0.0026  
+   tutors_used_total                            0.3700       0.3725      +0.0025 ±0.0026  
+   plumb_the_forbidden_draws                    0.2345       0.2365      +0.0020 ±0.0024  
+   welcoming_vampire_draws                      0.3495       0.3465      -0.0030 ±0.0037  
+   bastion_of_remembrance_tokens                0.1655       0.1645      -0.0010 ±0.0014  
+   fountainport_treasures                       0.1115       0.1105      -0.0010 ±0.0014  
+   legion_landing_transformed                   0.1015       0.1025      +0.0010 ±0.0014  
+   voldaren_estate_blood_tokens                 0.2915       0.2905      -0.0010 ±0.0014  
+   black_market_treasures                       0.4110       0.4095      -0.0015 ±0.0022  
+   purphoros_damage_total                       0.4940       0.5070      +0.0130 ±0.0193  
+   exsanguinate_x_total                         0.2300       0.2265      -0.0035 ±0.0053  
+   sanctum_seeker_drains                        0.9790       0.9560      -0.0230 ±0.0378  

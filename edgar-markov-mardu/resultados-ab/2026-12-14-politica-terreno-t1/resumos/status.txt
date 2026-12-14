@@ -1,0 +1,4 @@
+23:51:51 inicio
+23:51:52 smoke fim
+23:53:09 ab fim
+23:53:44 regressao fim
