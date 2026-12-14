@@ -16,6 +16,8 @@ PARAMS = {
     "ms-bumbleflower-bant": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
     "nekusar-grixis": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),
     "prismatic-bridge-wurbg": dict(probe="total_mana(sim)", fetch="True", land="is_land(name)"),
+    "ur-dragon-wurbg": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),   # a fetch ja' vai na lista de `tapped_first_pick` (ordenada com a fetch na frente): o ensaio mede o terreno que `crack_fetch` de fato busca
+    "ulalek-wurbg": dict(probe="total_mana(sim)", fetch="True", land="n in LAND_NAMES"),   # modelo de mana agregado (battlefield = lista de nomes); Ruins of Oran-Rief e' o unico terreno virado (`tapped_phantom_mana_this_turn`)
     # Toph: `play_land` roda dentro de `main_phase(first=True)` (nao ha chamada de `play_land` no ensaio): o mana do 1o terreno do ensaio e' gravado em `state._tl_probe` por `play_land` quando `_TL_FORCED` esta' ligado
     "toph-naya": dict(probe_mode="attr", probe_state="available_mana(state)", fetch="True", land="n in LAND_NAMES", extra="toph_fetch", land_hook="        enter_battlefield(state, lp, log)  # landfall da propria fetch (antes: nunca disparava); quebra em enter_battlefield\n"),
 }

@@ -50,11 +50,17 @@ def pts(x, campo_destaque=True):
     return f"{x[2]*100:+.2f} ±{x[3]*100:.2f}".replace(".", ",")
 
 
-CAMPOS = [f"commander_cast_turn__ate_T{k}" for k in (2, 3, 4, 5, 6)]
+# prefixo do indicador de comandante = o do 1o campo `..__ate_T2` de `destaque` (PB usa `bridge_cast_turn`, Tom `tom_cast_turn`, os demais `commander_cast_turn`).
+# Campo ausente da tabela vale "diferenca exatamente 0" SO se o campo existe nos dados: `destaque` vem de `numericos` (prepara_deck_t1.py), entao existe por construcao; um prefixo errado daria 0 de mentira.
+_pref = [d for d in cfg["destaque"] if d.endswith("__ate_T2")]
+assert len(_pref) == 1, ("prefixo do comandante ambiguo/ausente em destaque", cfg["destaque"])
+PREF = _pref[0][: -len("__ate_T2")]
+assert f"{PREF}__nunca" in cfg["destaque"] and all(f"{PREF}__ate_T{k}" in cfg["destaque"] for k in (2, 3, 4, 5, 6)), PREF
+CAMPOS = [f"{PREF}__ate_T{k}" for k in (2, 3, 4, 5, 6)]
 lotes = {}
 for N, suf, modo in ((10000, "", "10.000, padrão"), (10000, "_resiliencia", "10.000, resiliência"), (2000, "", "2.000, padrão"), (2000, "_resiliencia", "2.000, resiliência")):
     t = lo(f"ab_{N}{suf}.txt"); s = secoes(t)
-    lotes[modo] = {rot: (ident(sec), [linha(sec, c) for c in CAMPOS], linha(sec, "commander_cast_turn__nunca"), sec) for rot, sec in s.items()}
+    lotes[modo] = {rot: (ident(sec), [linha(sec, c) for c in CAMPOS], linha(sec, f"{PREF}__nunca"), sec) for rot, sec in s.items()}
 assert all("depois" in v for v in lotes.values()), "secao `depois` ausente"
 tab = "| N, modo | partidas idênticas ao antes | comandante até T2 | até T3 | até T4 | até T5 | até T6 | nunca conjurar |\n|---|---|---|---|---|---|---|---|\n"
 for modo, v in lotes.items():

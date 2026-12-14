@@ -966,3 +966,7 @@ Classe do motor (Regra #6/#10), não da carta: `prismatic_bridge_goldfish_v1.py`
   Gauntlet (ambos exigiriam reestruturar a arquitetura hardcoded de
   planeswalker deste arquivo especificamente, não um julgamento de
   valor sobre a carta em si).
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23, estendida)
+
+Não é carta nova nem texto de oráculo: é política de escolha do terreno do T1 no simulador (Regra #10 do `CLAUDE.md`, motor e não carta). Números, escopo e o que não foi coberto: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md` e `goldfish-log.md` (seção de 2026-12-14).

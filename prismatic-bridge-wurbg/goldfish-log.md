@@ -1,5 +1,7 @@
 # Goldfish Log — Esika, God of the Tree // The Prismatic Bridge
 
+> **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
+
 > **Atualização 2026-11-11 (§ "O terreno que libera o comandante"): a Plaza of Heroes nunca era escolhida para liberar a Bridge — bug do simulador, corrigido e validado** (4,15% / 4,10% das partidas afetadas; Bridge até o T3 +0,56 ±0,15 pontos): [`resultados-ab/2026-11-11-terreno-comandante/LEIAME.md`](resultados-ab/2026-11-11-terreno-comandante/LEIAME.md)
 
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
@@ -2335,3 +2337,12 @@ Origem: partida manual #3 do Mothman (`../wise-mothman-sultai/goldfish-log.md` �
 - **O que funcionou bem:**
 - **O que travou o deck:**
 - **Ajustes a considerar:**
+
+## 2026-12-14 — Política do terreno do T1 (Regra 23 do usuário, estendida a este simulador: "Sim, sempre")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`.
+- **Regra:** no T1, o terreno que não dá mana neste turno (virado, ou fetch que busca virado; medido no ensaio a seco) vem primeiro, salvo magia importante que o desvirado libera (Esper Sentinel, Authority of the Consuls, e os geradores de mana de MV ≤ 1, esta última parte decisão minha). T2 inalterado.
+- **Efeito** (pareado, N = 10.000, padrão / resiliência, em pontos): comandante até T2 **0,00 (nenhuma partida difere) / 0,00 (nenhuma partida difere)**, até T3 **+0,06 ±0,06 / +0,39 ±0,13**, até T4 +0,05 ±0,20 / +0,37 ±0,25; partidas idênticas ao antes 44,0% / 44,7%; a política escolheu diferente da antiga em 33,23% das execuções.
+- **Leitura honesta:** efeito pequeno; comandante até T3 +0,06 ±0,06 (padrão, n.s. no limite) / **+0,39 ±0,13 (resiliência)**, T4 +0,05 ±0,20 / +0,37 ±0,25 (n.s.); a decisão minha sobre geradores não muda a conclusão; causa do ganho no T3 não investigada.
+- **Validação:** smoke 99 cartas; 28 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 26.707 sem troca idênticas e 13.293 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
+- **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.
