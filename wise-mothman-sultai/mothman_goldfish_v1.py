@@ -82,6 +82,31 @@ LANDFALL_GUARD_DRYRUN = True             # True (padrao desde 2026-10-07) = o pa
 COMMANDER_LAND_OVERRIDES_ANYWHERE = 0   # diagnostico: trocas de terreno aplicadas EM QUALQUER ESTADO, inclusive nas copias do ensaio a seco da guarda do landfall (o contador do estado real nao as ve); nao afeta o jogo
 PLAZA_ENABLES_COMMANDER = True         # True (padrao desde 2026-11-11) = se o comandante esta no comando, NAO e' conjuravel agora e um terreno da mao/cemiterio (nao fetch, nao entra virado) o deixaria conjuravel NESTE turno (ensaio a seco com o terreno em campo e remocao imediata), joga esse terreno em vez do de maior pontuacao: a linha que o usuario errou no T4 da partida manual #3 (Plaza of Heroes da {B} so' para magia lendaria; o simulador a pontuava -4 e jogava um terreno G/U, 6,7% das partidas); False = o comportamento de c59226f, bit a bit
 
+# ---------------------------------------------------------------------------
+# Regra 23 (`references/user-standing-rules.md`): politica do terreno do T1. Pedido literal do usuario (2026-12-11, simulador do Tam): "Quero que o terreno no T1 seja sempre tapped a nao ser que nao
+# haja deste tipo (triomas, etc), no simulador. Se houver um terreno que entra desvirado e uma magia importante para o T1 (ex: Esper Sentinel, Authority of the consuls, etc), isso tb e' prioridade.
+# Caso contrario, sempre jogue um terreno virado no T1 para permitir jogar cartas melhores no T2 (especialmente geradores de mana, sejam criartuas, artefatos ou o que for!)." Estendida a este simulador em
+# 2026-12-14 (pedido do usuario: "Sim, sempre"). Chaves (todas as `T1_*` desligadas = o comportamento anterior, bit a bit):
+#   T1_TAPPED_LAND_FIRST (padrao ligada): no T1, havendo na mao/cemiterio terreno que NAO da' mana neste turno (entra virado, ou FETCH que busca terreno virado: o que conta e' o mana medido no ensaio a seco) e terreno
+#     que da' mana, joga o primeiro, SALVO se um terreno que da' mana faz sair da mao uma magia IMPORTANTE que o virado nao faz sair: ai' joga esse. Sem os dois tipos na mao, o comportamento de sempre.
+#   T1_IMPORTANT_SPELLS: os dois nomes que o usuario deu (so' conta se a lista os tiver; nenhum esta' na lista deste deck).
+#   T1_MANA_GENERATORS / T1_MANA_GENERATORS_IMPORTANT: DECISAO MINHA, nao dele: os geradores de mana (permanente nao-terreno de MV <= 1 com `{T}: Add` reutilizavel; lista derivada do oraculo por
+#     `terreno-t1-todos-os-simuladores-2026-12-14/orquestracao/gera_geradores_t1.py`) contam como "magia importante do T1", porque o objetivo declarado e' o T2 forte "especialmente geradores de mana".
+#   T1_ALL_ONE_DROPS_IMPORTANT (desligada): sensibilidade, qualquer magia nao-terreno que o terreno desvirado faca sair da mao conta.
+#   T1_POLICY_GHOST / T1_POLICY_DIAG: so' validacao (GHOST = roda os ensaios e ignora o resultado, deve dar o mesmo que a chave desligada; DIAG = conta em T1_POLICY_CHANGES_ANYWHERE as escolhas em que a politica nova
+#     difere da anterior, inclusive em copias de ensaio a seco). Nao mudam o jogo.
+# Nao muda o T2 (a regra de T2 deste simulador e' a de 2026-10-05, `tapped_first_pick` por `count_castable`).
+T1_TAPPED_LAND_FIRST = True
+T1_IMPORTANT_SPELLS = frozenset({"Esper Sentinel", "Authority of the Consuls"})
+T1_MANA_GENERATORS = frozenset(('Sol Ring',))
+T1_MANA_GENERATORS_IMPORTANT = True
+T1_ALL_ONE_DROPS_IMPORTANT = False
+T1_POLICY_GHOST = False
+T1_POLICY_DIAG = False
+T1_POLICY_CHANGES_ANYWHERE = 0
+_T1_FORCED = None   # terreno imposto ao 1o `play_land_phase` do ensaio a seco
+_T1_BUSY = False    # trava de recursao: o ensaio chama `play_land_phase` de novo
+
 # =========================================================
 # CARD DATABASE
 # =========================================================
@@ -2620,7 +2645,72 @@ def land_play_candidates(state: GameState):
     return hand_lands, cands
 
 
+def _t1_important(name: str) -> bool:
+    """T1_TAPPED_LAND_FIRST: o que conta como 'magia importante do T1' (ver as chaves T1_* no topo do bloco)."""
+    if "land" in CARD_DB[name].types:
+        return False
+    if T1_ALL_ONE_DROPS_IMPORTANT:
+        return True
+    if name in T1_IMPORTANT_SPELLS:
+        return True
+    return T1_MANA_GENERATORS_IMPORTANT and name in T1_MANA_GENERATORS
+
+
+def _t1_dry_run(state: GameState, land: str):
+    """Ensaio a seco do T1 com `land` como o terreno jogado: (Counter do que SAIU da mao no resto da fase pre-combate, mana disponivel logo depois de o terreno entrar, ja' com a fetch quebrada).
+    Copia profunda; `random` global restaurado; nao muta `state`."""
+    global _T1_FORCED, _T1_BUSY
+    saved = random.getstate()
+    sim = copy.deepcopy(state)
+    mao0 = collections.Counter(sim.hand)
+    _T1_FORCED, _T1_BUSY = land, True
+    try:
+        play_land_phase(sim)
+        mana_depois = available_mana(sim)
+        for _ in range(12):
+            if sim.game_over:
+                break
+            fp = _fingerprint(sim)
+            cast_loop(sim, "main1")
+            play_land_phase(sim)
+            use_spare_mana(sim, "main1")
+            if _fingerprint(sim) == fp:
+                break
+    finally:
+        _T1_FORCED, _T1_BUSY = None, False
+        random.setstate(saved)
+    return mao0 - collections.Counter(sim.hand), mana_depois
+
+
+def _t1_land_pick(state: GameState, cands: list, default: str) -> str:
+    """T1_TAPPED_LAND_FIRST. Ensaio a seco para CADA terreno distinto (mao + cemiterio): o que sai da mao e o mana que o terreno da' neste turno (0 = entra virado, ou fetch que busca terreno virado).
+    Sem terreno de cada tipo, `default` (o que o simulador jogaria sem esta politica)."""
+    global T1_POLICY_CHANGES_ANYWHERE
+    cand = list(dict.fromkeys(cands))
+    if len(cand) < 2:
+        pick = default
+    else:
+        info = {n: _t1_dry_run(state, n) for n in cand}
+        tapped = [n for n in cand if info[n][1] == 0]
+        untapped = [n for n in cand if info[n][1] > 0]
+        if T1_POLICY_GHOST or not tapped or not untapped:
+            pick = default
+        else:
+            base = info[tapped[0]][0]
+            ok = [n for n in untapped if any(_t1_important(c) for c in (info[n][0] - base).elements())]
+            if ok:
+                state.tapped_land_skipped_for_play_total += 1
+                pick = ok[0]
+            else:
+                state.tapped_land_first_plays_total += 1
+                pick = tapped[0]
+    if T1_POLICY_DIAG and not _T1_BUSY and pick != default:
+        T1_POLICY_CHANGES_ANYWHERE += 1
+    return pick
+
+
 def play_land_phase(state: GameState):
+    global _T1_FORCED
     while state.lands_played_this_turn < land_drops_available(state) and not state.game_over:
         hand_lands, cands = land_play_candidates(state)
         if not cands:
@@ -2632,7 +2722,13 @@ def play_land_phase(state: GameState):
                 pick = None
         if pick is None:
             pick = max(cands, key=lambda c: (land_play_score(state, c), c))
-        if PLAZA_ENABLES_COMMANDER:
+        forcado = _T1_FORCED is not None and _T1_FORCED in cands
+        if forcado:
+            pick = _T1_FORCED                                  # ensaio a seco do T1: o terreno imposto, so' na 1a jogada de terreno do ensaio
+            _T1_FORCED = None
+        elif T1_TAPPED_LAND_FIRST and state.turn == 1 and not _T1_BUSY:
+            pick = _t1_land_pick(state, cands, pick)
+        if PLAZA_ENABLES_COMMANDER and not forcado:
             alt = commander_enabling_land(state, cands)
             if alt is not None and alt != pick and not state.ghost:       # modo ghost: o ensaio roda, o resultado e' ignorado (prova que ele nao tem efeito colateral)
                 state.commander_land_overrides_total += 1
