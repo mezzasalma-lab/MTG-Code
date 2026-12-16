@@ -128,6 +128,14 @@ Estado anterior da skill (2026-09-26): `SKILL.md` + 3 referências. Agora:
 - `references/user-standing-rules.md`: **seção 24 nova** e nota de atualização na seção 7 (a cláusula "antes do turno 6" acabou; a probabilidade de montar o combo deixou de decidir o Bracket 1–3). `CLAUDE.md`: item 5 no adendo da Regra #4.
 - **Como foi feito (Regra #9):** `SKILL.md`, `commander-rules.md` e `game-changers-brackets.md` editados por `game-changers/2026-12-14-atualizacao-oficial/orquestracao/atualiza_skill.py` aplicado nas DUAS cópias (pasta viva e backup; `cmp` igual nos 2 arquivos de `references/`; corpo do `SKILL.md` igual, só o frontmatter da `description` difere como antes); os 4 espelhos pelo `--para-skill` + cópia ao backup; **não** rodei `--para-backup`. `SHA256SUMS` (conferem) e `mtg-commander.zip` refeitos do backup. **A skill da conta NÃO foi atualizada** (alterações na pasta viva não são gravadas na conta e o próximo sync pode sobrescrevê-las); só o usuário consegue reenviar `mtg-commander.zip`.
 
+## O que mudou na atualização de 2026-12-16 (classe (s) de motor, achada no Toph ao medir o substituto do Mox Opal)
+
+- **Pedido do usuário:** *"Me ajude a achar um substituto pra Mana Drain na Prismatic Bridge, e pra Mox opal no Toph"* (e, na mesma rodada, o substituto do Ancient Tomb no Ur-Dragon). Nenhuma carta foi trocada e nenhum Bracket mudou.
+- `CLAUDE.md` (espelho `references/CLAUDE-repositorio.md`): **Regra #10, classe (s)** nova: a carta que está sendo conjurada sai da mão DEPOIS do pagamento (CR 601.2a/601.2h); chave `CAST_LEAVES_ZONE_BEFORE_PAY` no Toph; **escopo declarado: só o Toph corrigido**, triagem estática marca 23 funções em 15 arquivos de outros simuladores e não varre 4 (nada executado nem corrigido).
+- `references/user-standing-rules.md`: bullet novo na seção 21 (classe (s), o proxy da Fellwar Stone como extensão minha por analogia com a Exotic Orchard e a reincidência da Regra #3 nos rulings das candidatas).
+- `varredura-2026-10-05/scripts/audit_cast_remove_depois_do_pay.py` (script novo, com controle positivo) e saída em `varredura-2026-10-05/resumos/audit_cast_remove_depois_do_pay_2026-12-16.txt`.
+- **Como foi feito (Regra #9):** `--para-skill` (os 4 espelhos já estavam iguais na skill viva) e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: não toquei). `SHA256SUMS` regenerado. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.**
+
 ## Como restaurar / reinstalar
 
 1. **Claude Code (pasta de skills):** copie `skills-backup/mtg-commander/` inteira para `~/.claude/skills/mtg-commander/`.

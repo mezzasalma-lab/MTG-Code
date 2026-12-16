@@ -1,0 +1,18 @@
+azula-grixis/azula_goldfish_v1.py                       L1172  def cast_card(state: GameState, name: str, log: li REMOVE DEPOIS DO PAY
+beorn-fierce/beorn_goldfish_v1.py                       L1945  def cast_spell(state: GameState, card: str, log: L sem pay/remove na funcao
+hei-bai-wurbg/heibai_goldfish_v1.py                     L1178  def cast_card(state: GameState, name: str, pay_cos REMOVE DEPOIS DO PAY
+kutzil-selesnya/kutzil_goldfish_v1.py                   L980   def cast_card(state: GameState, name: str, log: li REMOVE DEPOIS DO PAY
+maralen-sultai/maralen_goldfish_v1.py                   L1179  def resolve_cast(state: GameState, name: str, free sem pay/remove na funcao
+maralen-sultai/maralen_goldfish_v1.py                   L1248  def cast_card(state: GameState, name: str):        sem pay/remove na funcao
+megatron-tyrant-mardu/megatron_goldfish_v1.py           L2498  def cast_card(state: GameState, name: str):        REMOVE DEPOIS DO PAY
+nekusar-grixis/nekusar_goldfish_v1.py                   L969   def cast_card(state: GameState, name: str, from_ha REMOVE DEPOIS DO PAY
+rat-king-verminister/ratking_goldfish_v1.py             L1099  def resolve_cast(state: GameState, name: str, free sem pay/remove na funcao
+rat-king-verminister/ratking_goldfish_v1.py             L1837  def cast_card(state: GameState, name: str):        sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py            L2117  def cast_card(state: GameState, name: str, zone: s REMOVE DEPOIS DO PAY
+thranduil-sultai/thranduil_goldfish_v1.py               L1643  def cast_spell(state: GameState, card: str, log: L sem pay/remove na funcao
+toph-naya/toph_goldfish_v1.py                           L2350  def cast_spell(state: GameState, name: str, log: l REMOVE DEPOIS DO PAY
+ulalek-wurbg/ulalek_goldfish_v1.py                      L1253  def resolve_cast(state: GameState, name: str, free REMOVE DEPOIS DO PAY
+ulalek-wurbg/ulalek_goldfish_v1.py                      L1386  def cast_card(state: GameState, name: str):        sem pay/remove na funcao
+ur-dragon-wurbg/urdragon_goldfish_v1.py                 L2531  def cast_card(state: GameState, name: str):        REMOVE DEPOIS DO PAY
+vihaan-goldwaker-mardu/vihaan_goldfish_v1.py            L2012  def cast_card(state: GameState, name: str, from_zo REMOVE DEPOIS DO PAY
+wise-mothman-sultai/mothman_goldfish_v1.py              L2230  def cast_card(state: GameState, name: str, x: int  REMOVE DEPOIS DO PAY

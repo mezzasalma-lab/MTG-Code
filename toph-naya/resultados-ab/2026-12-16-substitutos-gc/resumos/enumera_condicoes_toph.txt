@@ -1,0 +1,22 @@
+Toph: Legendary Creature — Human Warrior Ally | Nontoken artifacts you control are lands in addition to their other types. (They don't gain the ability to {T} for mana.) / At the beginning of your end step, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)
+
+carta                      tipo                                     mv  GC   artefato(=terreno sob o Toph)  criatura
+Mox Opal                   Legendary Artifact                       0   True  True   False
+Fellwar Stone              Artifact                                 2   False True   False
+Birds of Paradise          Creature — Bird                          1   False False  True
+Ornithopter of Paradise    Artifact Creature — Thopter              2   False True   True
+Talisman of Conviction     Artifact                                 2   False True   False
+Talisman of Impulse        Artifact                                 2   False True   False
+Talisman of Unity          Artifact                                 2   False True   False
+Lotus Petal                Artifact                                 0   False True   False
+Mind Stone                 Artifact                                 2   False True   False
+Chromatic Lantern          Artifact                                 3   False True   False
+Commander's Sphere         Artifact                                 3   False True   False
+All-Fates Scroll           Artifact                                 3   False True   False
+Bender's Waterskin         Artifact                                 3   False True   False
+Joiner Adept               Creature — Elf Druid                     2   False False  True
+
+101 linhas de carta na lista.md do Toph
+gatilho de landfall (todo artefato entra como terreno sob o Toph): 12 -> ['Bristly Bill, Spine Sower', 'Earthbender Ascension', 'Felidar Retreat', 'Lotus Cobra', 'Mossborn Hydra', 'Nissa, Resurgent Animist', 'Sapling Nursery', 'Scute Swarm', 'Springheart Nantuko', 'Tannuk, Memorial Ensign', 'Toph, Earthbending Master', 'Tireless Provisioner']
+terrenos com nomes diferentes: 2 -> ['Field of the Dead', 'Field of the Dead']
+conta ou reage a artefatos: 6 -> ['Toph, the First Metalbender', 'Ichor Wellspring', "Inventors' Fair", 'Iron Spider, Stark Upgrade', 'Mox Opal', "Urza's Saga"]

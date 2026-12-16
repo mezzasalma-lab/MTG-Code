@@ -552,7 +552,8 @@ from typing import Optional
 # deixa-las paradas. Testada contra o baseline passivo em 2026-08-22 (ver
 # goldfish-log.md) -- default True.
 RECURRING_ARTIFACT_POLICY = True
-RECURRING_TARGETS = ("The Stasis Coffin", "Unstable Obelisk", "Ichor Wellspring", "Mishra's Bauble")
+RECURRING_TARGETS = ("The Stasis Coffin", "Unstable Obelisk", "Ichor Wellspring", "Mishra's Bauble",
+                     "Mind Stone", "Commander's Sphere", "All-Fates Scroll", "Lotus Petal")   # as 4 ultimas: candidatas ao lugar do Mox Opal (2026-12-16); inertes se nao estao na lista
 
 # Qual permanente o earthbend mira primeiro (ver `best_earthbend_target`).
 # "broad_artifact" (default, testado 2026-08-22), "narrow", "land_only".
@@ -764,6 +765,24 @@ add("Construct", "artifact_creature", token=True, pt=(0, 0), subtypes={"Construc
 add("Forest Dryad", "land", token=True, pt=(1, 1), subtypes={"Forest", "Dryad"}, tags={"always_creature"})
 add("Everywhere", "land", token=True, subtypes=set(BASIC_TYPES))
 
+# --- Candidatas ao lugar do Mox Opal (2026-12-16) -----------------------------------------------------------------------------------------------------------------
+# NUNCA estao em lista.md: so' entram por `library_with_swap` (A/B de `resultados-ab/2026-12-16-substitutos-gc`). Oraculo de cada uma: `scryfall-cache/oracle-cache.json`.
+# Nenhuma e' Game Changer nem Permanent Fast Mana pela lista vigente de 2026-12-14. "Control Blank Artifact" e' um controle SINTETICO (artefato de {2} sem habilidade), nao e' carta real.
+add("All-Fates Scroll", "artifact", "{3}")
+add("Bender's Waterskin", "artifact", "{3}")
+add("Chromatic Lantern", "artifact", "{3}")
+add("Commander's Sphere", "artifact", "{3}")
+add("Fellwar Stone", "artifact", "{2}")
+add("Lotus Petal", "artifact", "{0}")
+add("Mind Stone", "artifact", "{2}")
+add("Talisman of Conviction", "artifact", "{2}")
+add("Talisman of Impulse", "artifact", "{2}")
+add("Talisman of Unity", "artifact", "{2}")
+add("Ornithopter of Paradise", "artifact_creature", "{2}", {"flying"}, (0, 2), {"Thopter"})
+add("Birds of Paradise", "creature", "{G}", {"flying"}, (0, 1), {"Bird"})
+add("Joiner Adept", "creature", "{1}{G}", set(), (2, 1), {"Elf", "Druid"})
+add("Control Blank Artifact", "artifact", "{2}")
+
 LAND_NAMES = {n for n, c in CARD_DB.items() if c.ctype == "land" and not c.token}
 ARTIFACT_ISH = {"artifact", "artifact_creature"}
 CREATURE_ISH = {"creature", "artifact_creature", "enchantment_creature"}
@@ -788,10 +807,15 @@ OWN_MANA = {
     "Strip Mine": [COLORLESS], "Talon Gates of Madara": [COLORLESS], "Urza's Saga": [COLORLESS],
     "Sol Ring": [COLORLESS, COLORLESS], "Unstable Obelisk": [COLORLESS], "Liquimetal Torque": [COLORLESS],
     "The Great Henge": [frozenset("G"), frozenset("G")],
+    # candidatas ao lugar do Mox Opal (2026-12-16). Fellwar Stone e Commander's Sphere: qualquer cor da identidade (proxy, mesma convencao da Exotic Orchard); as que dizem "any color": ANY.
+    "Fellwar Stone": [_RGW], "Commander's Sphere": [_RGW], "Chromatic Lantern": [ANY], "Bender's Waterskin": [ANY], "All-Fates Scroll": [ANY],
+    "Mind Stone": [COLORLESS], "Birds of Paradise": [ANY], "Ornithopter of Paradise": [ANY],
+    "Talisman of Impulse": [frozenset("RG")], "Talisman of Unity": [frozenset("GW")], "Talisman of Conviction": [frozenset("RW")],
 }
+TALISMANS = frozenset({"Talisman of Impulse", "Talisman of Unity", "Talisman of Conviction"})   # "{T}: Add {C}." / "{T}: Add {R} or {G}. This artifact deals 1 damage to you."
 # Permanentes cujo {T} tambem serve pra outra habilidade -- so' viram mana
 # depois das fontes "so' mana" (prioridade 2 em `gather_packages`).
-TAP_ABILITY_CARDS = {"Urza's Saga", "Ba Sing Se", "Fountainport", "Inventors' Fair", "Conduit of Worlds",
+TAP_ABILITY_CARDS = {"Mind Stone", "All-Fates Scroll", "Urza's Saga", "Ba Sing Se", "Fountainport", "Inventors' Fair", "Conduit of Worlds",
                      "Liquimetal Coating", "Liquimetal Torque", "Strionic Resonator", "The Stasis Coffin",
                      "Unstable Obelisk", "Iron Spider, Stark Upgrade", "Strip Mine", "Oblivion Stone",
                      "Mishra's Bauble"}
@@ -803,10 +827,12 @@ FINISHER_CARDS = {"Avatar Kyoshi, Earthbender", "Toph, Earthbending Master", "Kr
 
 ARTIFACT_TUTOR_PRIORITY = ("Sol Ring", "The Great Henge", "Skullclamp", "Krark-Clan Ironworks",
                            "Sylvan Library", "Mycosynth Lattice", "Unstable Obelisk", "Mox Opal",
+                           "Chromatic Lantern", "Mind Stone", "Fellwar Stone", "Commander's Sphere", "Lotus Petal", "All-Fates Scroll",
+                           "Talisman of Impulse", "Talisman of Unity", "Talisman of Conviction", "Bender's Waterskin", "Ornithopter of Paradise", "Control Blank Artifact",
                            "Arcane Signet", "The Ozolith")
 # Urza's Saga III: "artifact card with mana cost {0} or {1}" -- CUSTO de
 # mana, nao valor de mana (ruling oficial): Esper Sentinel ({W}) nao entra.
-SAGA_TUTOR_PRIORITY = ("Sol Ring", "Skullclamp", "Mox Opal", "The Ozolith", "Haywire Mite",
+SAGA_TUTOR_PRIORITY = ("Sol Ring", "Skullclamp", "Mox Opal", "Lotus Petal", "The Ozolith", "Haywire Mite",
                        "Mishra's Bauble", "Zuran Orb")
 
 
@@ -909,6 +935,10 @@ class GameState:
     token_cap_hits: int = 0
     scute_swarm_cap_hits: int = 0
     obelisk_activations: int = 0
+    rock_sac_draws_total: int = 0      # candidatas de 2026-12-16: Mind Stone / Commander's Sphere / All-Fates Scroll sacrificados
+    rock_sac_cards_drawn: int = 0
+    cast_pay_hand_mutations: int = 0      # conjuracoes em que a MAO (sem a carta conjurada) mudou durante o pagamento (gatilho de mana: landfall -> Kodama); so' contagem
+    pain_damage_total: int = 0         # Talismans
     coffin_activations: int = 0
     kci_sacrifices_of_recurring: int = 0
     kci_sacrifices_broad: int = 0
@@ -1275,6 +1305,8 @@ def mana_units(perm: Permanent, state: GameState) -> list:
     creature = is_creature_type(perm, state)
     if land and has_card(state, "Wrenn and Realmbreaker"):
         options.append([ANY])  # "Lands you control have '{T}: Add one mana of any color.'"
+    if land and (has_card(state, "Chromatic Lantern") or has_card(state, "Joiner Adept")):
+        options.append([ANY])  # Chromatic Lantern / Joiner Adept: "Lands you control have '{T}: Add one mana of any color.'" (candidatas, 2026-12-16)
     if has_card(state, "Great Divide Guide") and (land or (creature and "Ally" in perm.card.subtypes)):
         options.append([ANY])  # "Each land and Ally you control has '{T}: Add one mana of any color.'"
     if creature and has_card(state, "Enduring Vitality"):
@@ -1292,6 +1324,7 @@ class Pkg:
     units_gen: list   # unidades se aberto pra pagar generico
     kind: str         # "tap" | "treasure" | "kci" | "talon"
     extra_generic_if_col: int = 0  # Talon Gates: "{1}, {T}: Add one mana of any color"
+    pain: int = 0                  # Talisman: dano a mim ao tocar PARA COR (o {C} nao causa dano)
 
 
 def gather_packages(state: GameState, exclude: set = frozenset()) -> list:
@@ -1306,7 +1339,14 @@ def gather_packages(state: GameState, exclude: set = frozenset()) -> list:
             # "{T}, Sacrifice: Add one mana of any color" -- ou KCI: {C}{C}
             pkgs.append(Pkg(4, p, [ANY], [COLORLESS, COLORLESS] if kci else [ANY], "treasure"))
             continue
+        if name == "Lotus Petal" and not p.tapped:
+            # "{T}, Sacrifice this artifact: Add one mana of any color." (candidata, 2026-12-16): como o Treasure, sacrificado ao pagar
+            pkgs.append(Pkg(4, p, [ANY], [ANY], "treasure"))
+            continue
         units = mana_units(p, state)
+        if units and name in TALISMANS:
+            pkgs.append(Pkg(1, p, units, [COLORLESS], "tap", pain=1))   # genérico: {C} sem dano; pip colorido: {R}/{G}... com 1 de dano
+            continue
         if units and name == "Talon Gates of Madara" and units == [COLORLESS]:
             # "{T}: Add {C}." ou "{1}, {T}: Add one mana of any color." (filtro: custa 1 a mais)
             pkgs.append(Pkg(2, p, [ANY], [COLORLESS], "tap", extra_generic_if_col=1))
@@ -1344,6 +1384,7 @@ def pay(state: GameState, generic: int, pips: tuple, log: list = None, exclude: 
     floating = list(state.floating)
     pkgs = gather_packages(state, exclude)
     opened = []
+    col_opened = []   # pacotes abertos para PIP colorido (so' estes causam o dano da Talisman)
 
     def ok(u, c):
         return myco or c in u
@@ -1374,6 +1415,7 @@ def pay(state: GameState, generic: int, pips: tuple, log: list = None, exclude: 
                 return False
             k = best[1]
             opened.append(k)
+            col_opened.append(k)
             floating.extend(k.units_col)
             generic += k.extra_generic_if_col
             cands = [i for i, u in enumerate(floating) if ok(u, c)]
@@ -1400,6 +1442,10 @@ def pay(state: GameState, generic: int, pips: tuple, log: list = None, exclude: 
         return True
     state.floating = floating
     state.mana_spent_total += generic + len(need)
+    for k in col_opened:
+        if k.pain:
+            state.life_total -= k.pain      # "This artifact deals 1 damage to you." (Talisman, candidata de 2026-12-16)
+            state.pain_damage_total += k.pain
     for k in opened:
         if k.kind == "tap":
             k.perm.tapped = True
@@ -2294,6 +2340,13 @@ HELD_SPELLS = {"Council's Judgment", "Swords to Plowshares", "Erode",   # 📊 a
                "Awaken the Woods"}                                     # X: por ultimo, com o que sobrar
 
 
+# CR 601.2a: conjurar move a carta para a PILHA antes de pagar os custos (601.2h). Os gatilhos de uma habilidade de mana usada no pagamento (sacrificar um artefato que o earthbend
+# trouxe de volta -> entra -> landfall -> ficha -> Kodama of the East Tree poe uma carta da MAO em campo) nao podem alcancar a carta que esta sendo conjurada. Achado em 2026-12-16 no A/B
+# N=10.000 do Lotus Petal (semente 3007522, padrao): `state.hand.remove(name)` depois do pagamento levantava ValueError porque o Kodama ja' tinha posto o Tannuk em campo.
+# Desligada = ordem antiga (remove depois de pagar), bit a bit.
+CAST_LEAVES_ZONE_BEFORE_PAY = True
+
+
 def cast_spell(state: GameState, name: str, log: list, mode: str = "normal", from_zone: str = "hand",
                x: int = 0) -> bool:
     g, p = cast_cost(state, name, mode)
@@ -2301,17 +2354,26 @@ def cast_spell(state: GameState, name: str, log: list, mode: str = "normal", fro
     if not pay(state, g, p, dry=True):
         return False
     spent_before = state.mana_spent_total
+    if CAST_LEAVES_ZONE_BEFORE_PAY:
+        if from_zone == "hand":
+            state.hand.remove(name)
+        elif from_zone == "graveyard":
+            state.graveyard.remove(name)
+        hand_antes = list(state.hand)
     pay(state, g, p, log)
+    if CAST_LEAVES_ZONE_BEFORE_PAY and list(state.hand) != hand_antes:
+        state.cast_pay_hand_mutations += 1
     spent = state.mana_spent_total - spent_before
     state.spells_cast_this_turn += 1
     state.spells_cast_total += 1
     card = CARD_DB[name]
     if card.tags & INTERACTION_TAGS:
         state.interaction_plays += 1
-    if from_zone == "hand":
-        state.hand.remove(name)
-    elif from_zone == "graveyard":
-        state.graveyard.remove(name)
+    if not CAST_LEAVES_ZONE_BEFORE_PAY:
+        if from_zone == "hand":
+            state.hand.remove(name)
+        elif from_zone == "graveyard":
+            state.graveyard.remove(name)
     if name == COMMANDER:
         state.commander_cast_count += 1
         if try_smart_opponent_counter(state):
@@ -2617,6 +2679,42 @@ def work_recurring_artifact_loop(state: GameState, log: list):
         state.coffin_activations += 1
         state.coffin_protected_until = state.turn  # "protection from everything until your next turn"
         leave_battlefield(state, coffin, log, reason="exile")
+
+
+# Mind Stone ("{1}, {T}, Sacrifice this artifact: Draw a card."), Commander's Sphere ("Sacrifice this artifact: Draw a card.") e All-Fates Scroll ("{7}, {T}, Sacrifice this
+# artifact: Draw X cards, where X is the number of differently named lands you control."): candidatas ao lugar do Mox Opal (2026-12-16). POLITICA MINHA, declarada: so' na 2a fase
+# principal (depois de a mana ter sido gasta nas magias), (a) se o permanente foi earthbendado (volta tapped e o dreno se repete, mesmo padrao do Ichor Wellspring) ou (b) tarde: a partir
+# do turno ROCK_SAC_LATE_TURN com a mao <= ROCK_SAC_LATE_HAND_MAX. ROCK_SAC_DRAW=False liga so' o lado de mana.
+ROCK_SAC_DRAW = True
+ROCK_SAC_LATE_TURN = 6
+ROCK_SAC_LATE_HAND_MAX = 3
+
+
+def work_rock_sacrifice_draws(state: GameState, log: list):
+    if not ROCK_SAC_DRAW or state.phase != "main2":
+        return
+    late = state.turn >= ROCK_SAC_LATE_TURN and len(state.hand) <= ROCK_SAC_LATE_HAND_MAX
+    for p in [q for q in bf(state) if q.card.name in ("Mind Stone", "Commander's Sphere", "All-Fates Scroll")]:
+        if p not in state.battlefield or not (p.earthbend_return or late):
+            continue
+        name = p.card.name
+        before = len(state.hand)
+        if name == "Mind Stone":
+            if not activate(state, p, 1, (), log):
+                continue
+            leave_battlefield(state, p, log, reason="sacrifice")
+            draw_cards(state, 1, log, source="Mind Stone (sacrifica)")
+        elif name == "Commander's Sphere":
+            leave_battlefield(state, p, log, reason="sacrifice")
+            draw_cards(state, 1, log, source="Commander's Sphere (sacrifica)")
+        else:
+            if not activate(state, p, 7, (), log):
+                continue
+            leave_battlefield(state, p, log, reason="sacrifice")
+            # X conta DEPOIS de o Scroll sair: se foi earthbendado ele volta (gatilho) antes de a habilidade resolver e conta como terreno (Toph)
+            draw_cards(state, len({q.card.name for q in bf(state) if is_land(q, state)}), log, source="All-Fates Scroll (sacrifica)")
+        state.rock_sac_draws_total += 1
+        state.rock_sac_cards_drawn += len(state.hand) - before
 
 
 def try_bristly_bill_double(state: GameState, log: list):
@@ -2992,6 +3090,7 @@ def main_phase(state: GameState, log: list, first: bool):
         skullclamp_loop(state, log)
         if RECURRING_ARTIFACT_POLICY:
             work_recurring_artifact_loop(state, log)
+            work_rock_sacrifice_draws(state, log)
         if first:
             bridgeworks_battle_spell_mode(state, log)
         after = (len(state.hand), len(state.battlefield), state.mana_spent_total)

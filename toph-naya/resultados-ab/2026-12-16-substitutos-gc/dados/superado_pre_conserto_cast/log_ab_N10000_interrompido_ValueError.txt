@@ -1,0 +1,54 @@
+    197s  padrao      base
+    427s  padrao      control_blank_artifact
+    733s  padrao      fellwar_stone
+   1021s  padrao      birds_of_paradise
+   1334s  padrao      talisman_of_conviction
+   1653s  padrao      ornithopter_of_paradise
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "/home/user/MTG-Code/toph-naya/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_toph.py", line 101, in _job
+    r = A.chama(m, modo, sd, TURNS, extra)
+  File "/home/user/MTG-Code/toph-naya/resultados-ab/2026-12-16-substitutos-gc/orquestracao/abgen.py", line 96, in chama
+    return fn(seed, turns, *extra)
+  File "/home/user/MTG-Code/toph-naya/toph_goldfish_v1.py", line 3380, in simulate_one
+    play_turn(state, log, is_first_turn=(t == 0), on_play=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MTG-Code/toph-naya/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_toph.py", line 60, in play_turn
+    r = orig(state, *a, **k)
+  File "/home/user/MTG-Code/toph-naya/toph_goldfish_v1.py", line 3261, in play_turn
+    main_phase(state, log, first=True)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MTG-Code/toph-naya/toph_goldfish_v1.py", line 3056, in main_phase
+    cast_loop(state, log, held)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/user/MTG-Code/toph-naya/toph_goldfish_v1.py", line 2516, in cast_loop
+    cast_spell(state, n, log)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/user/MTG-Code/toph-naya/toph_goldfish_v1.py", line 2357, in cast_spell
+    state.hand.remove(name)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+ValueError: list.remove(x): x not in list
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/MTG-Code/toph-naya/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_toph.py", line 155, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MTG-Code/toph-naya/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_toph.py", line 147, in main
+    rs = roda_variante(v, md, N, seed0)
+  File "/home/user/MTG-Code/toph-naya/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_toph.py", line 116, in roda_variante
+    partes = p.map(_job, args)
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 774, in get
+    raise self._value
+ValueError: list.remove(x): x not in list

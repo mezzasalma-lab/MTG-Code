@@ -1,0 +1,2 @@
+    225s  padrao      base
+    419s  padrao      control_blank_artifact

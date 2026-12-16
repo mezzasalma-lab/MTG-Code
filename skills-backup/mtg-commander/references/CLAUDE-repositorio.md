@@ -773,6 +773,27 @@ no `play_land`/`play_turn`/mulligan):**
    não medida** (`tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/resumos/achado_conversor_guloso.txt`).
    Números, validação (bit-identidade 40.000/40.000, regressão 20.000 × 2 × 2, determinismo 0, 285 testes,
    reprodução 33 conferências ok) e arquivo: `tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/LEIAME.md`.
+   **Classe nova, achada no Toph (2026-12-16), ao medir o substituto do Mox Opal (pedido do usuário: *"Me ajude a achar um
+   substituto pra Mana Drain na Prismatic Bridge, e pra Mox opal no Toph"*; nenhuma carta foi trocada):**
+   (s) **a carta que está sendo conjurada sai da mão DEPOIS do pagamento, não antes.** CR 601.2a: *"a player first moves that
+   card ... from where it is to the stack"*; CR 601.2h: *"The player pays the total cost"* (as duas lidas em
+   `rules-cache/comprehensive-rules.txt`). Logo o gatilho de uma habilidade de mana usada no pagamento (sacrificar um artefato,
+   earthbend, landfall) pode alcançar a PRÓPRIA carta que está sendo conjurada: com o Lotus Petal (sacrificado no pagamento, volta
+   por earthbend e dispara o landfall do Kodama of the East Tree, que põe da mão em campo a carta que estava sendo conjurada) o
+   `state.hand.remove(name)` seguinte quebrava com `ValueError` (semente 3.007.522, padrão). Não mora na carta: escapou das
+   auditorias carta-a-carta, da regressão e da bit-identidade da lista atual (onde é **latente**) e só apareceu num lote de
+   N=10.000 de uma variante com o Lotus Petal (o harness do A/B não tem `try/except`). Chave `CAST_LEAVES_ZONE_BEFORE_PAY` (padrão
+   ligada; contador só de leitura `cast_pay_hand_mutations`): > 0 em 17 de 10.000 partidas (padrão) e 11 de 10.000 (resiliência)
+   **só com o Lotus Petal**, 0 na lista atual e nas outras 9 variantes; bit-identidade 0 divergências em 40.000 e 0 de 60.000
+   partidas (6 variantes) diferem entre o lote anterior e o posterior à correção. Script
+   `varredura-2026-10-05/scripts/audit_cast_remove_depois_do_pay.py` (**triagem estática por regex**; controle positivo: o Toph antes
+   da correção é marcado e o corrigido não; saída em `varredura-2026-10-05/resumos/audit_cast_remove_depois_do_pay_2026-12-16.txt`).
+   **Escopo declarado (Regra #7): só o Toph foi corrigido.** A triagem marca `REMOVE DEPOIS DO PAY` em **23 funções de 15 arquivos**
+   (Azula, Captain Storm, Hei Bai, Kutzil, Maralen, Megatron, Mothman, Nekusar, Ms. Bumbleflower, Tam, Tom Bombadil, Ulalek,
+   Ur-Dragon em 2 arquivos, Vihaan) e **não varre 4** (Edgar, Prismatic Bridge, Rat King, Thranduil: o regex não achou a função);
+   **nenhum desses foi executado nem corrigido**, e a marca é estrutura, não prova que o defeito dispara (só dispara onde um
+   pagamento pode mexer na mão ou pôr a carta em campo). Números e arquivo:
+   `toph-naya/resultados-ab/2026-12-16-substitutos-gc/LEIAME.md`.
 3. **Determinismo entre processos.** Os `driver.py` das pastas de resultados
    fixam `PYTHONHASHSEED=0` (senão nada reproduz byte a byte), e por isso **não
    enxergam** dependência de ordem de hash. A única checagem que enxerga é

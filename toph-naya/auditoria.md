@@ -257,3 +257,13 @@ Base: 3 Game Changers (teto exato), sem negação de terras em massa, sem turnos
 
 Detalhes e fatos por script: `toph-naya/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
 **Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).
+
+## Adendo de 2026-12-16: substitutos do Mox Opal (Game Changer + Permanent Fast Mana)
+
+> **Nenhuma carta foi trocada e o Bracket declarado NÃO foi alterado.** Pedido do usuário: *"Me ajude a achar um substituto pra Mana Drain na Prismatic Bridge, e pra Mox opal no Toph"*. A decisão (trocar, qual candidata, e qual Bracket declarar) é dele.
+
+- **Sem o Mox Opal (lista vigente de Game Changers de 2026-12-14):** 3 Game Changers (Enlightened Tutor, Field of the Dead, Teferi's Protection) e **0 de Permanent Fast Mana**; o critério duro do Bracket 3 (Clash: até 3 Game Changers, nenhuma Permanent Fast Mana) passa a caber.
+- **Nenhuma das 13 candidatas medidas é Game Changer nem Permanent Fast Mana** (`resultados-ab/2026-12-16-substitutos-gc/resumos/candidatas_vs_game_changers.txt`).
+- **Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 29 combos; **nenhum envolve o Mox Opal** e **nenhuma candidata muda nenhum**. Os **4 combos de 2 cartas** (Springheart Nantuko + Tireless Provisioner; Lotus Cobra + Springheart Nantuko; Nissa, Resurgent Animist + Springheart Nantuko; The Stasis Coffin + Toph) continuam sendo pergunta de intenção do Bracket 3 (sem a cláusula do turno 6): **tirar o Mox Opal não os resolve**.
+- **Custo medido da saída do Mox Opal (padrão, N=10.000):** as que aceleram (Birds, Fellwar, Ornithopter, Talisman of Conviction) ganham +0,3 a +2,8 pontos de Toph em campo até T3–T5 mas perdem 0,4 a 0,6 ponto de finalizador até T6 e 0,3 a 0,7 de dano da mesa ≥ 40 no T8; a Fellwar Stone é a única sem perda significativa de dano da mesa na resiliência; detalhes no LEIAME da rodada.
+- **Não verificado:** intenção (combos, experiência na mesa), probabilidade/turno dos 4 combos de 2 cartas (não recalculada), candidatas fora da lista medida, o desvirar da Bender's Waterskin no turno do oponente (📊).
