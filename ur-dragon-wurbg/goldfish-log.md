@@ -1,5 +1,7 @@
 # Goldfish Log — The Ur-Dragon
 
+> **Rodada 2026-12-16 (Substitutos do Ancient Tomb, Game Changer + Permanent Fast Mana) — dados brutos e reprodução:** [`resultados-ab/2026-12-16-substitutos-gc/LEIAME.md`](resultados-ab/2026-12-16-substitutos-gc/LEIAME.md)
+
 > **Rodada 2026-12-14 (Política do terreno do T1, Regra 23 estendida) — dados brutos e reprodução:** [`resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md`](resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md)
 
 > **Atualização 2026-11-11 (§ "Proxy da Exotic Orchard"): decisão do usuário aplicada** (comandante no padrão, em pontos: até T3 0,00 (idêntico: 0,11%), T4 +0,08 ±0,08, T5 +0,20 ±0,15, T6 +0,37 ±0,19): [`resultados-ab/2026-11-11-exotic-orchard/LEIAME.md`](resultados-ab/2026-11-11-exotic-orchard/LEIAME.md)
@@ -577,6 +579,16 @@ Dados, scripts e escopo: `resultados-ab/2026-12-14-politica-terreno-t1/LEIAME.md
 - **Leitura honesta:** o comandante (MV 9) só se move a partir do T5 (+0,41 ±0,14 padrão / +0,33 ±0,14 resiliência; T6 +0,42 ±0,17 / +0,30 ±0,18); `color_screw_turns` 0,7857 → 0,7586 (−0,0271 ±0,0075 por partida); 91,8% das partidas idênticas ao antes; a política difere em 6,59% das execuções; o mecanismo não foi investigado.
 - **Validação:** smoke 99 cartas; 30 testes dirigidos OK; regressão 20.000 × 2 modos × 2 configurações: 0 exceções; bit-identidade 20.000 × 2: chave desligada idêntica em 40.000 de 40.000, ligada 37.364 sem troca idênticas e 2.636 com troca, 0 divergências; determinismo 3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos: 0 sementes divergentes.
 - **Não coberto:** T2 em diante, `UNTAPPED_ENABLING_PICK`, linha de base anterior não refeita; a definição de "importante" para geradores de mana é decisão minha.
+
+## 2026-12-16 — Substitutos do Ancient Tomb (pedido do usuário: "Tb preciso tirar o Ancient Tomb do Ur Dragon, procure alternativas nas listas disponíveis na internet e no EDHREC")
+
+Dados, scripts e escopo: `resultados-ab/2026-12-16-substitutos-gc/LEIAME.md`. **Nenhuma carta foi trocada nem o Bracket alterado** (decisão do usuário).
+- **Por quê:** o Ancient Tomb é Game Changer e Permanent Fast Mana (`game-changers/LISTA-VIGENTE.md`, 2026-12-14); sem ele o deck fica com 2 Game Changers (Smothering Tithe, Teferi's Protection) e 0 de Permanent Fast Mana.
+- **Método (Regras #1, #4, #10):** oráculo e rulings ao vivo antes do código; 40 candidatas + o controle `Wastes` registradas no simulador **só via `swap`** (jogo da lista atual bit-idêntico: 0 divergências em 40.000 partidas); A/B pareado com a candidata na MESMA posição da lista, N=2.000 (46 variantes) e N=10.000 (20 variantes), os dois modos; Spellbook antes/depois com controles (0 combos mudam); mercado = EDHREC + 40 listas do Archidekt.
+- **Resultado (padrão, N=10.000, comandante em campo, pontos):** **nenhuma candidata recupera o Tomb** (−1,62 a −2,70 até o T5; −2,17 a −3,27 até o T6; o Tomb vale ≈ +2,3 / +2,6 sobre um terreno incolor). Contra o controle incolor: **Fellwar Stone** +0,63 ±0,28 (T5) e −0,086 turno com falta de cor por partida; **Spire Garden** +0,19 ±0,12; **City of Brass / Forbidden Orchard** sem ganho de comandante significativo mas nunca faltar cor +2,56 ±0,31; **Maelstrom** letal proxy "nunca" −0,44 ±0,22 (o ganho é o tutor: `maelstrom_sem_tutor` ≈ controle); entradas viradas (Frontier Bivouac, Raugrin Triome) e as rochas de 3 de mana (Chromatic Lantern, Dragonstorm Globe, Commander's Sphere) ficam abaixo do controle em letal proxy.
+- **Leitura honesta:** Forbidden Orchard e Carnelian/Jade/Lapis Orb usam proxy ou limite superior declarados (o simulador não tem board de oponente nem sabe de qual fonte saiu cada mana), então aparecem melhores do que são; o Fellwar Stone usa o proxy de cor da Exotic Orchard (decisão do usuário de 2026-11-11). Políticas do Maelstrom/Crucible/Sphere/Lapis/Temple são minhas (só o Maelstrom tem sensibilidade medida).
+- **Validação:** bit-identidade 2.000 e 20.000 × 2 modos 0 divergências; regressão 20.000 × 2 (lista atual) e 2.000 × 2 por variante com 0 exceções; testes 28/28 (novos) e 98/98; tabelas refeitas dos brutos e conferidas por `cmp`; determinismo e a tentativa 1 INVÁLIDA (`det_check.sh` não aceita nome com espaço): ver LEIAME.
+- **Não coberto:** candidatas fora da lista medida (Herd Heirloom, Chromatic Orrery, Talismans, Timeless Lotus, Arena of Glory, Three Tree City etc.), probabilidade/turno dos dois combos de 2 cartas, os outros 19 simuladores.
 
 ## Partida #1 — AAAA-MM-DD
 

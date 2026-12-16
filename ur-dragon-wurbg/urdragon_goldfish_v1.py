@@ -380,6 +380,86 @@ LAND_BASIC_TYPES = {
     "Ziatora's Proving Ground": {"Forest", "Mountain", "Swamp"},
 }
 
+# ---------------------------------------------------------------------------
+# CANDIDATAS A SUBSTITUIR O ANCIENT TOMB (2026-12-16). Pedido do usuario: "Tb preciso tirar o Ancient Tomb do Ur Dragon, procure alternativas nas listas
+# disponiveis na internet e no EDHREC". O Ancient Tomb e' Game Changer e Permanent Fast Mana (lista vigente de 2026-12-14, `game-changers/LISTA-VIGENTE.md`),
+# o que leva o deck do Bracket 3 ao 4. NENHUMA destas cartas esta' na `lista.md`: so' entram em CARD_DB/tabelas e so' chegam ao jogo por
+# `simulate_one(seed, swap=("Ancient Tomb", X))`, entao o jogo da lista atual e' o mesmo, bit a bit (conferido em `resultados-ab/2026-12-16-substitutos-gc/`).
+# Oraculo de cada uma: `scryfall-cache/oracle-cache.json`; rulings lidas ANTES de escrever o codigo (`dados/rulings_candidatas.json`); arquetipo de cada terreno
+# conferido contra o oraculo por `test_candidatas_ur.py` (Regra 12). Cartas fora desta lista NAO foram medidas (declarado no LEIAME da rodada).
+# ---------------------------------------------------------------------------
+# Duais originais (sem restricao, com os tipos: uma fetch os alcanca) e Island (basica).
+CAND_ORIGINAL_DUALS = {
+    "Volcanic Island": ({"U", "R"}, {"Island", "Mountain"}), "Badlands": ({"B", "R"}, {"Swamp", "Mountain"}),
+    "Plateau": ({"R", "W"}, {"Mountain", "Plains"}), "Scrubland": ({"W", "B"}, {"Plains", "Swamp"}),
+    "Tundra": ({"W", "U"}, {"Plains", "Island"}), "Underground Sea": ({"U", "B"}, {"Island", "Swamp"}),
+}
+# Triomes (entram virados; Cycling {3}; tem os 3 tipos basicos).
+CAND_TRIOMES = {
+    "Savai Triome": ({"R", "W", "B"}, {"Mountain", "Plains", "Swamp"}), "Indatha Triome": ({"W", "B", "G"}, {"Plains", "Swamp", "Forest"}),
+    "Raugrin Triome": ({"U", "R", "W"}, {"Island", "Mountain", "Plains"}), "Spara's Headquarters": ({"G", "W", "U"}, {"Forest", "Plains", "Island"}),
+    "Xander's Lounge": ({"U", "B", "R"}, {"Island", "Swamp", "Mountain"}),
+}
+# "This land enters tapped." + 3 cores, sem tipos e sem ciclo.
+CAND_TAPPED_TRIS = {"Frontier Bivouac": {"G", "U", "R"}, "Opulent Palace": {"B", "G", "U"}, "Mystic Monastery": {"U", "R", "W"}, "Jungle Shrine": {"R", "G", "W"}}
+# "This land enters tapped unless you have two or more opponents." (Commander com 3 oponentes: desvirado.)
+CAND_MULTIPLAYER_DUALS = {"Spire Garden": {"R", "G"}}
+# Fetches ("{T}, Pay 1 life, Sacrifice: Search your library for a [tipo] or [tipo] card, put it onto the battlefield").
+CAND_FETCHES = {"Verdant Catacombs": {"Swamp", "Forest"}, "Scalding Tarn": {"Island", "Mountain"}, "Polluted Delta": {"Island", "Swamp"},
+                "Flooded Strand": {"Plains", "Island"}}
+for _n, (_c, _t) in CAND_ORIGINAL_DUALS.items():
+    add(_n, 0, "land", set(), produces=_c)
+    LAND_BASIC_TYPES[_n] = set(_t)
+for _n, (_c, _t) in CAND_TRIOMES.items():
+    add(_n, 0, "land", set(), produces=_c)
+    LAND_BASIC_TYPES[_n] = set(_t)
+    ETB_TAPPED_LANDS.add(_n)
+    CYCLING_TRIOMES.add(_n)
+for _n, _c in CAND_TAPPED_TRIS.items():
+    add(_n, 0, "land", set(), produces=_c)
+    ETB_TAPPED_LANDS.add(_n)
+for _n, _c in CAND_MULTIPLAYER_DUALS.items():
+    add(_n, 0, "land", set(), produces=_c)
+for _n, _t in CAND_FETCHES.items():
+    FETCH_TARGETS[_n] = set(_t)
+    add(_n, 0, "land", {"fetch"})
+BASIC_LAND_NAMES.add("Island")   # `Island` ja' estava em LAND_PRODUCES/LAND_BASIC_TYPES; so' nao era basica "desta lista" (a lista nao roda nenhuma)
+
+# Evolving Wilds: "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle." (sem vida)
+EVOLVING_LANDS = {"Evolving Wilds"}
+FETCH_TARGETS["Evolving Wilds"] = {"Forest", "Mountain", "Plains", "Swamp", "Island"}   # so' pertence ao conjunto pra os pontos `in FETCH_TARGETS`; a busca real e' por `BASIC_LAND_NAMES` (`crack_fetch`)
+add("Evolving Wilds", 0, "land", {"fetch"})
+
+# Terrenos com texto proprio.
+MAELSTROM = "Maelstrom of the Spirit Dragon"   # {T}: {C}; {T}: qualquer cor so' pra Dragao/Omen; {4},{T},Sacrifice: busca um Dragao pra mao
+UNCLAIMED = "Unclaimed Territory"              # {T}: {C}; {T}: qualquer cor so' pra criatura do tipo escolhido (Dragao); desvirado
+TEMPLE = "Temple of the Dragon Queen"          # entra virado, a menos que revele Dragao da mao ou controle um; escolhe uma cor; {T}: essa cor
+REFLECTING_POOL = "Reflecting Pool"            # {T}: qualquer tipo de mana que outro terreno meu PODERIA produzir (ignora restricao/custo)
+WORLD_TREE = "The World Tree"                  # entra virado; {T}: {G}; com 6+ terrenos todos os meus terrenos viram "qualquer cor"; ultima habilidade busca Deuses
+CHROMATIC_LANTERN = "Chromatic Lantern"        # {T}: qualquer cor; meus terrenos tem "{T}: qualquer cor"
+CRUCIBLE = "Crucible of the Spirit Dragon"     # {T}: {C}; {1},{T}: contador de armazenamento; {T}, remove X: X mana de qualquer cor so' pra Dragao
+add(MAELSTROM, 0, "land", set())
+add(UNCLAIMED, 0, "land", set())
+add(TEMPLE, 0, "land", set())
+add(REFLECTING_POOL, 0, "land", set())
+add(WORLD_TREE, 0, "land", set(), produces={"G"})
+add("Boseiju, Who Endures", 0, "land", set(), produces={"G"})
+add("Reliquary Tower", 0, "land", set())      # "You have no maximum hand size. {T}: Add {C}."
+add("Wastes", 0, "land", set())               # basico incolor: o CONTROLE (esperado pior); {T}: Add {C}
+add("Forbidden Orchard", 0, "land", set(), produces=set("WUBRG"))   # "Whenever you tap this land for mana, target opponent creates a 1/1 colorless Spirit"
+add(CRUCIBLE, 0, "land", set())
+ETB_TAPPED_LANDS.add(WORLD_TREE)
+DRAGON_ANY_COLOR_LANDS |= {MAELSTROM, UNCLAIMED}   # "Spend this mana only to cast a Dragon spell" / "a creature spell of the chosen type" (Dragao); a unica Dragao nao-criatura da lista e' o Firdoch Core, {3} sem pip colorido
+
+# Rochas candidatas (artefatos de mana). O oraculo de cada uma esta' em `test_candidatas_ur.py`.
+add("Chromatic Lantern", 3, "artifact", {"rock1"}, produces=set("WUBRG"))
+add("Fellwar Stone", 2, "artifact", {"rock1"}, produces=set("WUBRG"))   # PROXY (decisao do usuario pra Exotic Orchard em 2026-11-11): "any color that a land an opponent controls could produce" = qualquer cor da identidade
+add("Mox Jasper", 0, "artifact", {"rock1"}, produces=set("WUBRG"))      # "{T}: Add one mana of any color. Activate only if you control a Dragon." (condicional: `cand_produces`, `rocks_mana`)
+add("Dragonstorm Globe", 3, "artifact", {"rock1"}, produces=set("WUBRG"))   # + "Each Dragon you control enters with an additional +1/+1 counter" (`apply_globe_counter`)
+CAND_ORBS = {"Carnelian Orb of Dragonkind": "R", "Jade Orb of Dragonkind": "G", "Lapis Orb of Dragonkind": "U"}
+for _n, _c in CAND_ORBS.items():
+    add(_n, 3, "artifact", {"rock1"}, pips={_c: 1}, produces={_c})   # {2}{cor}; "{T}: Add {cor}" + gancho ao gastar o mana numa criatura Dragao (`apply_orb_rider`)
+
 # --- Ramp (busca terreno real) --------------------------------------------------
 add("Cultivate", 3, "sorcery", {"land_tutor2"}, pips={"G": 1})
 add("Farseek", 2, "sorcery", {"land_tutor1"}, pips={"G": 1})
@@ -755,6 +835,22 @@ class GameState:
     bonus_mana_pool: int = 0
     dragon_mana_pool: int = 0
     orb_dragonkind_used_this_turn: bool = False
+    # Candidatas a substituir o Ancient Tomb (2026-12-16); todos ficam em zero/vazio com a lista atual.
+    temple_color: Optional[str] = None            # Temple of the Dragon Queen: "As this land enters, choose a color"
+    cand_counters: dict = field(default_factory=dict)   # +1/+1 por nome: Dragonstorm Globe / Jade Orb ("enters with an additional +1/+1 counter")
+    carnelian_haste: set = field(default_factory=set)   # Dragoes conjurados com o mana da Carnelian Orb (haste ate o fim do turno)
+    orb_rider_turn: dict = field(default_factory=dict)  # orbe -> ultimo turno em que o mana dela foi gasto numa criatura Dragao
+    maelstrom_tutors_total: int = 0
+    crucible_counters: int = 0
+    crucible_tapped_turn: int = -1
+    crucible_mana_total: int = 0
+    pending_enter_counter: int = 0                # Jade Orb: +1/+1 que a magia em resolucao ja' entra com (consumido em enter_battlefield)
+    lapis_scry_bottoms_total: int = 0
+    orchard_tokens_given: int = 0                 # proxy: fichas 1/1 que os oponentes ganham da Forbidden Orchard (estado de oponente nao modelado)
+    evolving_cracked_total: int = 0
+    sphere_draws_total: int = 0
+    globe_counters_total: int = 0
+    lapis_scries_total: int = 0
     first_creature_used_this_turn: bool = False
     first_creature_discount_events_total: int = 0
     dragon_tokens: int = 0
@@ -985,6 +1081,7 @@ def effective_power(state: GameState, name: str) -> int:
         power += sources(state, "Morophon, the Boundless") - (1 if base == "Morophon, the Boundless" else 0)
     power += state.great_henge_counters.get(base, 0)
     power += state.riot_counters.get(base, 0)
+    power += state.cand_counters.get(base, 0)   # Dragonstorm Globe / Jade Orb
     if base != "Magda, Brazen Outlaw" and is_dwarf_perm(state, base):
         # Magda: "Other Dwarves you control get +1/+0" (uma por Magda em campo)
         power += state.battlefield.count("Magda, Brazen Outlaw")
@@ -1130,6 +1227,10 @@ def create_dragon_tokens(state: GameState, n: int, power: int, source: str, flyi
     if n > room:
         state.dragon_token_cap_hits += 1
         n = room
+    if "Dragonstorm Globe" in state.battlefield:
+        # "Each Dragon you control enters with an additional +1/+1 counter on it." (a ficha e' Dragao; ruling: so' vale para Dragoes que entram DEPOIS da Globe)
+        power += 1
+        state.globe_counters_total += n
     for _ in range(n):
         # [poder, turno em que entrou, voa, copia de (nome) ou None]
         state.dragon_token_list.append([power, state.turn if born_turn is None else born_turn, flying, copy_of])
@@ -1310,6 +1411,8 @@ def ready_creatures(state: GameState):
             return True
         if n in state.riot_haste and state.creature_cast_turn.get(n, -1) == state.turn:
             return True  # Rhythm of the Wild: escolheu haste ao entrar (ver `apply_riot`)
+        if n in state.carnelian_haste and state.creature_cast_turn.get(n, -1) == state.turn:
+            return True  # Carnelian Orb of Dragonkind: "it gains haste until end of turn"
         return False
 
     return [n for n in state.battlefield if is_creature_card(n) and is_ready(n)]
@@ -1363,6 +1466,19 @@ def rocks_mana(state: GameState) -> int:
         total += 1
     if "Dragon's Hoard" in state.battlefield:
         total += 1
+    # Rochas candidatas a substituir o Ancient Tomb (2026-12-16); rocha nao tem doenca de invocacao.
+    bf = state.battlefield
+    if CHROMATIC_LANTERN in bf:
+        total += 1   # "{T}: Add one mana of any color."
+    if "Fellwar Stone" in bf:
+        total += 1   # proxy: sempre ha' cor (ver o `add`)
+    if "Mox Jasper" in bf and dragon_count(state) > 0:
+        total += 1   # "Activate only if you control a Dragon."
+    if "Dragonstorm Globe" in bf:
+        total += 1   # "{T}: Add one mana of any color."
+    for orb in CAND_ORBS:
+        if orb in bf:
+            total += 1
     return total
 
 
@@ -1375,6 +1491,11 @@ def total_mana(state: GameState, include_stock: bool = True) -> int:
     if "Ancient Tomb" in state.battlefield and "Ancient Tomb" not in state.tapped_lands_this_turn:
         # CORRIGIDO 2026-09-28: "{T}: Add {C}{C}" -- contava 1 como todo terreno.
         lands += 1
+    # Candidatas a substituir o Ancient Tomb (2026-12-16): Reflecting Pool sozinha nao produz nada (ruling 2025-07-25); a Crucible virada pra guardar/gastar contador nao da' {C}.
+    if REFLECTING_POOL in state.battlefield and REFLECTING_POOL not in state.tapped_lands_this_turn and reflecting_pool_dead(state):
+        lands -= 1
+    if CRUCIBLE in state.battlefield and state.crucible_tapped_turn == state.turn and CRUCIBLE not in state.tapped_lands_this_turn:
+        lands -= 1
     base = lands + rocks_mana(state) + dork_mana(state) + state.bonus_mana_pool
     if include_stock:
         base += state.treasure_stock * treasure_mana_each(state)
@@ -1398,6 +1519,59 @@ def land_prod(name, default):
     return ORCHARD_PROXY_COLORS if (EXOTIC_ORCHARD_PROXY and name == "Exotic Orchard") else default
 
 
+# ---------------------------------------------------------------------------
+# Candidatas a substituir o Ancient Tomb: efeitos que mudam a COR/MANA de outros permanentes (2026-12-16). Tudo isto so' age se a carta esta' em campo.
+# ---------------------------------------------------------------------------
+def lands_any_color(state: GameState) -> bool:
+    """The World Tree: "As long as you control six or more lands, lands you control have '{T}: Add one mana of any color.'" (ruling de 2021-02-05: os terrenos nao perdem
+    nada). Chromatic Lantern: "Lands you control have '{T}: Add one mana of any color.'" (ruling de 2018-10-05: idem)."""
+    if CHROMATIC_LANTERN in state.battlefield:
+        return True
+    return WORLD_TREE in state.battlefield and sum(1 for n in state.battlefield if n in LAND_NAMES) >= 6
+
+
+def reflecting_pool_colors(state: GameState) -> set:
+    """Reflecting Pool: "{T}: Add one mana of any type that a land you control could produce." Rulings de 2025-07-25: confere os EFEITOS das habilidades de mana dos terrenos, nao custo
+    nem legalidade (terreno virado conta); NAO carrega a restricao do outro terreno (Cavern/Maelstrom/Unclaimed Territory dao qualquer cor sem restricao); duas Pools nao se ajudam;
+    sem outro terreno que produza, nao produz nada. Cor nenhuma = conjunto vazio."""
+    if lands_any_color(state):
+        return set("WUBRG")
+    out = set()
+    for n in state.battlefield:
+        if n not in LAND_NAMES or n == REFLECTING_POOL:
+            continue
+        if n in DRAGON_ANY_COLOR_LANDS:
+            out |= set("WUBRG")
+        elif n == TEMPLE:
+            if state.temple_color:
+                out.add(state.temple_color)
+        else:
+            out |= set(land_prod(n, CARD_DB[n].produces))
+    return out
+
+
+def reflecting_pool_dead(state: GameState) -> bool:
+    """A Pool so' tem mana se OUTRO terreno puder produzir algo; todo terreno desta lista produz pelo menos {C}, entao ela so' fica sem mana sozinha em campo."""
+    return REFLECTING_POOL in state.battlefield and not any(n in LAND_NAMES and n != REFLECTING_POOL for n in state.battlefield)
+
+
+CAND_SPECIAL_PRODUCERS = frozenset({"Mox Jasper", REFLECTING_POOL, TEMPLE})
+
+
+def cand_produces(state: GameState, base: str, produces, any_color_lands: bool):
+    """Cores que `base` produz, com os efeitos das candidatas aplicados. `any_color_lands` = `lands_any_color(state)`, calculado UMA vez pelo chamador (esta funcao roda em
+    todo calculo de cor). Quem chama so' a usa para `base` em CAND_SPECIAL_PRODUCERS ou, com `any_color_lands`, para terreno; a lista atual nunca entra aqui."""
+    if base == "Mox Jasper":
+        return produces if dragon_count(state) > 0 else frozenset()   # "Activate only if you control a Dragon"
+    if base == REFLECTING_POOL:
+        return reflecting_pool_colors(state)
+    if any_color_lands and base in LAND_NAMES:
+        return set("WUBRG")
+    if base == TEMPLE:
+        return {state.temple_color} if state.temple_color else frozenset()
+    return produces
+
+
 def color_sources(state: GameState, color: str, dragon_creature_spell: bool = False,
                    legendary_spell: bool = False) -> int:
     """Conta fontes de mana em campo que produzem `color` — terrenos
@@ -1418,6 +1592,7 @@ def color_sources(state: GameState, color: str, dragon_creature_spell: bool = Fa
     legendary spell"."""
     n = 0
     ready = set(ready_creatures(state))
+    any_c = lands_any_color(state)
     for card in state.battlefield:
         base = card.split(" (copia)")[0]
         if base not in CARD_DB:
@@ -1431,6 +1606,8 @@ def color_sources(state: GameState, color: str, dragon_creature_spell: bool = Fa
             produces = set("WUBRG")
         else:
             produces = land_prod(base, c.produces)
+            if base in CAND_SPECIAL_PRODUCERS or (any_c and base in LAND_NAMES):
+                produces = cand_produces(state, base, produces, any_c)
         if color not in produces:
             continue
         if is_creature_card(base) and card not in ready and base not in LAND_NAMES:
@@ -1517,6 +1694,7 @@ def source_color_sets(state: GameState, dragon_creature_spell: bool = False, leg
     `color_sources`): o conjunto de cores que ela pode produzir."""
     out = []
     ready = set(ready_creatures(state))
+    any_c = lands_any_color(state)
     for card in state.battlefield:
         base = card.split(" (copia)")[0]
         if base not in CARD_DB or base in state.tapped_lands_this_turn:
@@ -1528,6 +1706,8 @@ def source_color_sets(state: GameState, dragon_creature_spell: bool = False, leg
             produces = set("WUBRG")
         else:
             produces = set(land_prod(base, c.produces))
+            if base in CAND_SPECIAL_PRODUCERS or (any_c and base in LAND_NAMES):
+                produces = set(cand_produces(state, base, produces, any_c))
         if not produces:
             continue
         if is_creature_card(base) and card not in ready and base not in LAND_NAMES:
@@ -1646,11 +1826,32 @@ def land_enters(state: GameState, land: str, force_tapped: bool = False):
     o terreno que a Ur-Dragon poe da mao entrava sempre destravado, mesmo
     Triome/Path/slow land; o shock nunca cobrava os 2 de vida."""
     other_lands = sum(1 for n in state.battlefield if n in LAND_NAMES)
+    cand_tapped = False
+    if land == TEMPLE:
+        # "As this land enters, you may reveal a Dragon card from your hand. This land enters tapped unless you revealed a Dragon card this way or you control a Dragon.
+        # As this land enters, choose a color." (ruling 2021-07-23: carta Dragao = tipo de criatura Dragon; o nome "Dragon Queen" nao conta.) 📝 cor escolhida: a mais escassa em campo.
+        cand_tapped = not (any(is_dragon_card(n) for n in state.hand) or dragon_count(state) > 0)
+        state.temple_color = temple_choose_color(state)
+    elif land in CAND_MULTIPLAYER_DUALS:
+        cand_tapped = NUM_OPPONENTS < 2   # "enters tapped unless you have two or more opponents"
     state.battlefield.append(land)
-    if force_tapped or land in ETB_TAPPED_LANDS or (land in SLOW_LANDS and other_lands < 2):
+    if force_tapped or cand_tapped or land in ETB_TAPPED_LANDS or (land in SLOW_LANDS and other_lands < 2):
         state.tapped_lands_this_turn.append(land)
     elif land in SHOCK_LANDS:
         pay_life(state, 2, "shock")
+
+
+def temple_choose_color(state: GameState) -> str:
+    """Temple of the Dragon Queen: a cor com MENOS fontes agora (mesmo criterio do `crack_fetch`), desempate pela demanda de pips da mao (+ a comandante, se ainda nao entrou)."""
+    demand = Counter()
+    for n in state.hand:
+        if n in CARD_DB and n not in LAND_NAMES:
+            for c, k in CARD_DB[n].pips.items():
+                demand[c] += k
+    if not state.commander_in_play:
+        for c, k in CARD_DB[COMMANDER].pips.items():
+            demand[c] += k
+    return min("WUBRG", key=lambda c: (color_sources(state, c), -demand[c], "WUBRG".index(c)))
 
 
 def crack_fetch(state: GameState, fetch_name: str):
@@ -1661,6 +1862,16 @@ def crack_fetch(state: GameState, fetch_name: str):
     'tapped' no oraculo real dessas 6 fetches (Arid Mesa etc.), entra
     destravado."""
     searched = FETCH_TARGETS[fetch_name]
+    if fetch_name in EVOLVING_LANDS:
+        # Evolving Wilds: "Search your library for a BASIC land card, put it onto the battlefield TAPPED" -- sem vida, sem alcancar dual/triome.
+        basics = [n for n in state.library if n in BASIC_LAND_NAMES]
+        if not basics:
+            return
+        basics.sort(key=lambda land: min(color_sources(state, c) for c in CARD_DB[land].produces))
+        state.library.remove(basics[0])
+        state.evolving_cracked_total += 1
+        land_enters(state, basics[0], force_tapped=True)
+        return
     candidates = [n for n in state.library if n in LAND_BASIC_TYPES and (LAND_BASIC_TYPES[n] & searched)]
     if not candidates:
         return  # sem alvo (nao deveria acontecer com esta manabase, mas nao trava o jogo)
@@ -2197,9 +2408,20 @@ def enter_battlefield(state: GameState, name: str, from_hand: bool = True, count
             # marcar o turno da PRIMEIRA resolucao real.
             if state.commander_cast_turn is None:
                 state.commander_cast_turn = state.turn
+    extra_counter = state.pending_enter_counter
+    state.pending_enter_counter = 0
     if is_creature_card(name):
         state.creature_cast_turn[name] = state.turn
         apply_riot(state, name, has_haste_now=(name == COMMANDER and not count_as_cast))
+        # Dragonstorm Globe / Jade Orb: o contador ja' esta' na criatura quando ela entra (os gatilhos de entrada leem o poder com ele). Reentrada = contador novo.
+        entered_counters = extra_counter
+        if "Dragonstorm Globe" in state.battlefield and is_dragon_card(name):
+            entered_counters += 1
+            state.globe_counters_total += 1
+        if entered_counters:
+            state.cand_counters[name] = entered_counters
+        else:
+            state.cand_counters.pop(name, None)
     if name == "Firdoch Core":
         state.firdoch_entered_turn = state.turn
     if name == COMMANDER and not count_as_cast:
@@ -2273,6 +2495,39 @@ def path_scry(state: GameState):
         state.path_scry_bottoms_total += 1
 
 
+def apply_orb_riders(state: GameState, name: str, cost_paid: int) -> bool:
+    """Carnelian/Jade/Lapis Orb of Dragonkind: o bonus so' vale se a mana DA ORB foi gasta numa magia de criatura Dragao. Goldfish agregado nao sabe de qual fonte saiu cada mana: 📝 politica
+    (limite SUPERIOR, declarado): cada Orb em campo bonifica a 1a magia de criatura Dragao do turno que custou mana (> 0), no maximo uma vez por turno por Orb. Jade: o contador entra com a
+    criatura (`pending_enter_counter`; o hexproof nao tem efeito num goldfish sem oponente). Lapis: scry 2. Carnelian: devolve True (haste). Sem nenhuma Orb candidata em campo, nao faz nada."""
+    if cost_paid <= 0 or not (is_creature_card(name) and is_dragon_card(name)):
+        return False
+    haste = False
+    for orb in CAND_ORBS:
+        if orb not in state.battlefield or state.orb_rider_turn.get(orb) == state.turn:
+            continue
+        state.orb_rider_turn[orb] = state.turn
+        if orb.startswith("Carnelian"):
+            haste = True
+        elif orb.startswith("Jade"):
+            state.pending_enter_counter += 1
+        else:
+            lapis_scry(state)
+    return haste
+
+
+def lapis_scry(state: GameState):
+    """Lapis Orb: "scry 2". Mesma politica do `path_scry` (📝): terreno pro fundo com 8+ terrenos (campo + mao); magia pro fundo com menos de 4."""
+    state.lapis_scries_total += 1
+    top = state.library[:2]
+    lands = sum(1 for n in state.battlefield if n in LAND_NAMES) + sum(1 for n in state.hand if n in LAND_NAMES)
+    keep, bottom = [], []
+    for c in top:
+        (bottom if ((c in LAND_NAMES and lands >= 8) or (c not in LAND_NAMES and lands < 4)) else keep).append(c)
+    if bottom:
+        state.library = keep + state.library[len(top):] + bottom
+        state.lapis_scry_bottoms_total += len(bottom)
+
+
 def cast_card(state: GameState, name: str):
     card = CARD_DB[name]
     cost = effective_cost(state, name)
@@ -2338,7 +2593,10 @@ def cast_card(state: GameState, name: str):
         state.graveyard.append(name)
         return
 
+    orb_haste = apply_orb_riders(state, name, cost)
     enter_battlefield(state, name, from_hand=False)
+    if orb_haste:
+        state.carnelian_haste.add(name)
     if name == "Tiamat":
         state.tiamat_casts += 1
         # Roaming Throne (tipo Dragon): Tiamat e' "another creature you
@@ -2383,6 +2641,10 @@ T1_POLICY_CHANGES_ANYWHERE = 0
 
 
 def _tl_is_tapped(state, name: str) -> bool:
+    if name == TEMPLE:
+        return not (any(is_dragon_card(n) for n in state.hand if n != name) or dragon_count(state) > 0)
+    if name in CAND_MULTIPLAYER_DUALS:
+        return NUM_OPPONENTS < 2
     return name in ETB_TAPPED_LANDS or (name in SLOW_LANDS and sum(1 for n in state.battlefield if n in LAND_NAMES) < 2)
 
 
@@ -2545,6 +2807,8 @@ def check_color_screw(state: GameState):
 
 
 def main_phase(state: GameState):
+    if state.phase == "main1":
+        try_crucible_release(state)
     if not state.commander_in_play and not can_cast(state, COMMANDER):
         try_orb_mana_for_commander(state)
     if not state.commander_in_play and can_cast(state, COMMANDER):
@@ -2631,7 +2895,11 @@ def main_phase(state: GameState):
 
     try_magda_sacrifice(state)
     try_haven_recursion(state)
+    try_maelstrom_tutor(state)
     try_dragon_hoard_draw(state)
+    if state.phase == "main2":
+        try_crucible_store(state)
+        try_sphere_draw(state)
     if state.phase == "main1":
         # CORRIGIDO 2026-09-28: os pumps rodavam tambem no fim da main 2, depois
         # do combate -- mana gasta em nada.
@@ -2806,6 +3074,86 @@ def try_haven_recursion(state: GameState):
     state.graveyard.remove(best)
     state.hand.append(best)
     state.haven_recursion_total += 1
+
+
+# Maelstrom of the Spirit Dragon: "{4}, {T}, Sacrifice this land: Search your library for a Dragon card, reveal it, put it into your hand, then shuffle." (candidata a substituir o Ancient Tomb.)
+# 📝 politica minha (declarada, com sensibilidade no A/B): so' com mana SOBRANDO depois do loop de conjuracao (mesmo padrao do `try_haven_recursion`), `MAELSTROM_MIN_LANDS` terrenos em campo
+# (a rocha e o resto da manabase nao ficam comprometidos) e a biblioteca nao baixa. Custo liquido = {4} + o mana do proprio terreno (ele vira e some): `remaining_mana >= 5`.
+MAELSTROM_TUTOR = True
+MAELSTROM_MIN_LANDS = 5
+MAELSTROM_COMBO_AWARE = True
+MAELSTROM_LOOP_PIECES = ("Miirym, Sentinel Wyrm", "Bladewing the Risen", "Terror of the Peaks")   # infinito de 3 cartas (Commander Spellbook 380-1110-3362; o simulador o executa em `try_bladewing_loop`)
+
+
+def maelstrom_pick(state: GameState) -> Optional[str]:
+    targets = [n for n in dict.fromkeys(state.library) if is_dragon_card(n) and is_creature_card(n)]
+    if not targets:
+        return None
+    if MAELSTROM_COMBO_AWARE:
+        have = [n for n in MAELSTROM_LOOP_PIECES if n in state.battlefield or n in state.hand]
+        missing = [n for n in MAELSTROM_LOOP_PIECES if n not in have]
+        if len(missing) == 1 and missing[0] in targets:
+            return missing[0]   # a peca que fecha o infinito
+    next_mana = total_mana(state) - 1 + 1   # perde o proprio terreno, ganha o terreno do proximo turno
+    prio = {n: i for i, n in enumerate(TIAMAT_TUTOR_PRIORITY)}
+    castable = [n for n in targets if effective_cost(state, n) <= next_mana + state.treasure_stock]
+    pool = castable or sorted(targets, key=lambda n: CARD_DB[n].mv)[:1]
+    return min(pool, key=lambda n: (prio.get(n, len(prio)), -CARD_DB[n].mv))
+
+
+def try_maelstrom_tutor(state: GameState):
+    if not MAELSTROM_TUTOR or MAELSTROM not in state.battlefield or MAELSTROM in state.tapped_lands_this_turn:
+        return
+    lands_in_play = sum(1 for n in state.battlefield if n in LAND_NAMES)
+    if lands_in_play < MAELSTROM_MIN_LANDS or remaining_mana(state) < 5 or library_low(state):
+        return
+    pick = maelstrom_pick(state)
+    if pick is None:
+        return
+    spend_mana(state, 4)
+    state.battlefield.remove(MAELSTROM)
+    state.library.remove(pick)
+    state.hand.append(pick)
+    # "then shuffle": RNG local deterministico (o `dice_rng` e so do d20); mesmo padrao do `random.Random(turno...)` mais acima
+    random.Random(state.turn * 7919 + len(state.library) + 104729 * (state.maelstrom_tutors_total + 1)).shuffle(state.library)
+    state.maelstrom_tutors_total += 1
+    state.tutors_used_total += 1
+
+
+def try_crucible_store(state: GameState):
+    """Crucible of the Spirit Dragon: "{1}, {T}: Put a storage counter on this land." So' com mana sobrando no fim da fase 2 (📝): custa {1} + o {C} do proprio terreno (2 de mana por contador)."""
+    if CRUCIBLE not in state.battlefield or state.crucible_tapped_turn == state.turn or CRUCIBLE in state.tapped_lands_this_turn:
+        return
+    if remaining_mana(state) < 2:
+        return
+    spend_mana(state, 1)
+    state.crucible_tapped_turn = state.turn
+    state.crucible_counters += 1
+
+
+def try_crucible_release(state: GameState):
+    """"{T}, Remove X storage counters from this land: Add X mana in any combination of colors. Spend this mana only to cast Dragon spells or activate abilities of Dragons." 📝 libera no
+    comeco da fase 1 com 2+ contadores e um Dragao por jogar (mao ou comandante); entra no `dragon_mana_pool` (qualquer cor, so' Dragao)."""
+    if CRUCIBLE not in state.battlefield or state.crucible_counters < 2 or state.crucible_tapped_turn == state.turn or CRUCIBLE in state.tapped_lands_this_turn:
+        return
+    if not (any(is_dragon_card(n) for n in state.hand) or not state.commander_in_play):
+        return
+    x = state.crucible_counters
+    state.crucible_counters = 0
+    state.crucible_tapped_turn = state.turn
+    state.dragon_mana_pool += x
+    state.crucible_mana_total += x
+
+
+def try_sphere_draw(state: GameState):
+    """Commander's Sphere: "Sacrifice this artifact: Draw a card." 📝 politica: so' no fim da fase 2, com a comandante em campo e 6+ terrenos (a rocha ja' nao faz falta)."""
+    if "Commander's Sphere" not in state.battlefield or not state.commander_in_play or library_low(state):
+        return
+    if sum(1 for n in state.battlefield if n in LAND_NAMES) < 6:
+        return
+    state.battlefield.remove("Commander's Sphere")
+    draw_cards(state, 1)
+    state.sphere_draws_total += 1
 
 
 def try_dragon_hoard_draw(state: GameState):
@@ -3142,6 +3490,10 @@ def settle_mana_life(state: GameState):
         painful += 2
     if "Mana Confluence" in state.battlefield and "Mana Confluence" not in state.tapped_lands_this_turn:
         painful += 1
+    if "City of Brass" in state.battlefield and "City of Brass" not in state.tapped_lands_this_turn:
+        painful += 1   # "Whenever this land becomes tapped, it deals 1 damage to you." (mesmo modelo da Mana Confluence)
+    if "Forbidden Orchard" in state.battlefield and "Forbidden Orchard" not in state.tapped_lands_this_turn and state.mana_spent_this_turn > 0:
+        state.orchard_tokens_given += 1   # proxy: "target opponent creates a 1/1 colorless Spirit" (estado de oponente nao modelado); limite superior: conta todo turno em que gastei mana
     if painful:
         painless = total_mana(state) - painful
         pay_life(state, min(painful, max(0, state.mana_spent_this_turn - painless)), "ancient_tomb_confluence")
@@ -3181,7 +3533,7 @@ def end_step(state: GameState):
         protected = (not state.commander_in_play
                      and (n in LAND_NAMES or bool(CARD_DB[n].tags & SETUP_TAGS) or n == "Orb of Dragonkind"))
         return (protected, effective_cost(state, n) if n not in LAND_NAMES else 0)
-    while len(state.hand) > 7:
+    while len(state.hand) > 7 and "Reliquary Tower" not in state.battlefield:   # Reliquary Tower: "You have no maximum hand size."
         worst = min(state.hand, key=discard_key)
         state.hand.remove(worst)
         state.graveyard.append(worst)

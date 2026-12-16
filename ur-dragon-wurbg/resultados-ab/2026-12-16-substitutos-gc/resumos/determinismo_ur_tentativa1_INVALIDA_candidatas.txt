@@ -1,0 +1,31 @@
+### lista atual (Ancient Tomb)
+ur-dragon-wurbg            padrao       N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+ur-dragon-wurbg            resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Maelstrom of the Spirit Dragon
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: Fellwar Stone
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: Crucible of the Spirit Dragon
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: Dragonstorm Globe
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: Carnelian Orb of Dragonkind
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: Forbidden Orchard
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: Mox Jasper
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: The World Tree
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+### candidata: Raugrin Triome
+ur-dragon-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+ur-dragon-wurbg resiliencia ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+FIM
