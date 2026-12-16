@@ -261,3 +261,13 @@ Análise de correlação real (`prismatic_bridge_goldfish_v1.py`, presença de c
 
 Detalhes e fatos por script: `prismatic-bridge-wurbg/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
 **Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).
+
+## Adendo de 2026-12-16: substitutos da Mana Drain (Game Changer)
+
+> **Nenhuma carta foi trocada e o Bracket declarado NÃO foi alterado.** Pedido do usuário: *"Me ajude a achar um substituto pra Mana Drain na Prismatic Bridge, e pra Mox opal no Toph"*. A decisão (trocar, qual candidata, e qual Bracket declarar) é dele.
+
+- **Sem a Mana Drain (lista vigente de Game Changers de 2026-12-14):** 3 Game Changers (Farewell, Narset, Rhystic Study) e **0 de Permanent Fast Mana**; o critério duro do Bracket 3 (Clash: até 3 Game Changers, nenhuma Permanent Fast Mana) passa a caber.
+- **Nenhuma das 9 candidatas medidas é Game Changer nem Permanent Fast Mana** (`resultados-ab/2026-12-16-substitutos-gc/resumos/candidatas_vs_game_changers.txt`). **Fierce Guardianship e Force of Will** (as contramágicas mais citadas no mercado) **são Game Changers** e manteriam o deck em 4.
+- **Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** a lista atual tem 12 combos (5 de 2 cartas, os mesmos do adendo de 2026-12-14); a Mana Drain não está em nenhum e **nenhuma candidata muda nenhum**. Os 5 combos de 2 cartas, a Ichormoon Gauntlet (turno extra) e o sinal de mass land denial da Liliana, Dreadhorde General seguem como perguntas de **intenção** do Bracket 3 (sem a cláusula do turno 6), independentes da troca.
+- **Valor medido da Mana Drain neste simulador (resiliência, N=10.000):** pequeno (contra uma carta morta no mesmo slot, 1º ultimate até o T8 −0,27 ±0,23 pontos); a melhor candidata por papel é o Fellwar Stone (Bridge até o T4 +4,23 ±0,43 pontos), depois Pact of Negation e An Offer You Can't Refuse; o oponente do modo de resiliência não foi calibrado contra a mesa do usuário.
+- **Não verificado:** intenção (combos, experiência na mesa), probabilidade/turno dos combos de 2 cartas (não recalculada), candidatas fora da lista medida.

@@ -473,6 +473,19 @@ CREATURE_STATS = {
 CHUMP_OK = {"Soldier Token", "Zombie Token", "Elk Token", "Samurai Token", "Spirit Token",
             "Bloom Tender", "Delighted Halfling", "Silent Arbiter", "Wizard Token"}
 
+# -------- Candidatas a substituir a Mana Drain (pedido de 2026-12-16) --------
+# So' entram via `swap` no A/B (nunca na `lista.md`). Oraculo e custo: `scryfall-cache/oracle-cache.json`.
+add("Arcane Denial", 2, "Instant", colors={"U"}, produces=set(), tags={"counterspell"})          # {1}{U}
+add("An Offer You Can't Refuse", 1, "Instant", colors={"U"}, produces=set(), tags={"counterspell"})  # {U}
+add("Negate", 2, "Instant", colors={"U"}, produces=set(), tags={"counterspell"})                 # {1}{U}
+add("Disallow", 3, "Instant", colors={"U"}, produces=set(), tags={"counterspell"})               # {1}{U}{U}
+add("Force of Negation", 3, "Instant", colors={"U"}, produces=set(), tags={"counterspell"})      # {1}{U}{U}; alternativo: exilar carta azul (fora do meu turno)
+add("Counterflux", 3, "Instant", colors={"U", "R"}, produces=set(), tags={"counterspell"})       # {U}{U}{R}
+add("Pact of Negation", 0, "Instant", colors={"U"}, produces=set(), tags={"counterspell"})       # {0}; upkeep seguinte: {3}{U}{U} ou perde o jogo
+add("Heroic Intervention", 2, "Instant", colors={"G"}, produces=set(), tags={"protection_instant"})  # {1}{G}
+add("Fellwar Stone", 2, "Artifact", colors=set(), produces={"B", "G", "R", "U", "W"}, tags={"ramp"})  # proxy: qualquer cor da identidade
+add("Control Dead Card", 99, "Instant", colors={"U"}, produces=set(), tags=set())                 # controle: carta nunca conjuravel (fica morta na mao)
+
 def C(name: str) -> Card:
     return CARD_DB[name]
 
@@ -538,6 +551,8 @@ GENERIC_MANA = {
     "Tam, the Possibility": 1, "Loyal Tutor": 0, "Entrust the Spark": 3,
     "Dihada, Binder of Wills": 1, "Commodore Guff": 1, "Vronos, Masked Inquisitor": 3, "Sarkhan the Masterless": 3,
     "Sisay, Weatherlight Captain": 2,
+    "Arcane Denial": 1, "An Offer You Can't Refuse": 0, "Negate": 1, "Disallow": 1, "Force of Negation": 1,
+    "Counterflux": 0, "Pact of Negation": 0, "Heroic Intervention": 1, "Fellwar Stone": 2, "Control Dead Card": 99,
 }
 
 # Tipo de planeswalker (CR 205.3j) de cada PW da lista, do `type_line` real
@@ -814,6 +829,17 @@ class GameState:
     bridge_uncounterable: bool = False
     mana_drain_pending: int = 0
     our_counters_cast_total: int = 0
+    # Candidatas a substituir a Mana Drain (2026-12-16)
+    heroic_protected: Set[str] = field(default_factory=set)     # Heroic Intervention: hexproof + indestrutivel ate' o fim do turno
+    denial_draws_pending: int = 0                                # Arcane Denial: eu compro 1 no proximo upkeep
+    denial_cards_drawn_total: int = 0
+    opp_cards_gifted_total: int = 0                              # Arcane Denial: ate' 2 cartas do oponente (so' contagem: o oponente nao tem biblioteca)
+    opp_treasures_gifted_total: int = 0                          # An Offer You Can't Refuse: 2 Treasures do oponente (so' contagem)
+    force_pitched_total: int = 0                                 # Force of Negation conjurada pelo custo alternativo
+    heroic_saves_total: int = 0
+    pact_due: int = 0                                            # Pact of Negation: pagar {3}{U}{U} no proximo upkeep
+    pact_paid_total: int = 0
+    pact_losses_total: int = 0
     opp_spells_stopped_total: int = 0
     protective_instants_total: int = 0
     plaza_saves_total: int = 0
@@ -1095,7 +1121,8 @@ def can_cast(state: GameState, card: str) -> bool:
 # velocidade (custam carta+2 mana pra fazer o que 1 land drop ja faz de
 # graca), entao nao contam como equivalente a um rock pra decisao de
 # mulligan.
-FAST_RAMP_ROCKS_DORKS = {"Sol Ring", "Arcane Signet", "Chromatic Lantern", "Bloom Tender", "Delighted Halfling"}
+FAST_RAMP_ROCKS_DORKS = {"Sol Ring", "Arcane Signet", "Chromatic Lantern", "Bloom Tender", "Delighted Halfling",
+                         "Fellwar Stone"}   # Fellwar Stone (candidata 2026-12-16): mesma funcao do Arcane Signet no simulador
 
 def should_keep(hand: List[str]) -> bool:
     # Heuristico validado por dados (n=8000, 2026-08-21): 2 terrenos sem
@@ -4053,8 +4080,10 @@ def _main_phase_reserved(state: GameState) -> int:
     # Modo de resiliencia: segura mana pra resposta mais barata na mao
     # (contramagica/protecao) quando ha' algo pra proteger.
     if state.interaction_rng is not None and (state.bridge_in_play or state.loyalty):
-        costs = [RESPONSE_COUNTERS[c][0] for c in state.hand if c in RESPONSE_COUNTERS]
+        costs = [_reserve_cost(state, c) for c in state.hand if c in RESPONSE_COUNTERS]
         costs += [cost for n, cost, _ in PROTECTIVE_INSTANTS if n in state.hand]
+        if HEROIC_INTERVENTION[0] in state.hand:
+            costs.append(HEROIC_INTERVENTION[2 - 1])
         if costs:
             reserved += min(costs)
     return reserved
@@ -4323,6 +4352,7 @@ def play_turn(state: GameState, turn: int, game_log: List[List[Dict]], skip_lega
     state.chain_veil_copies_this_turn = 0
     state.phased_out = set()  # phasing in no MEU untap (ruling da Ripples)
     state.mutational_protected = set()
+    state.heroic_protected = set()
     state.bridge_uncounterable = False
     # Candidatas 2026-09-29: efeitos "until your next turn" / "until end of turn" acabam aqui.
     state.dihada_shield = None
@@ -4360,6 +4390,7 @@ def play_turn(state: GameState, turn: int, game_log: List[List[Dict]], skip_lega
     if not skip_legacy_removal:
         resolve_removal_round(state, log)
 
+    _pay_pact_of_negation(state, log)   # Pact of Negation: upkeep seguinte (so' com a carta em jogo; senao nao faz nada)
     try_loyal_tutor(state, log, window="upkeep")  # em resposta ao gatilho da Bridge (candidata FRA)
     if state.bridge_in_play:
         # Paradox Haze: ruling "If two Paradox Hazes enchant the same player,
@@ -4369,6 +4400,12 @@ def play_turn(state: GameState, turn: int, game_log: List[List[Dict]], skip_lega
         for _ in range(n_triggers):
             bridge_upkeep_trigger(state, log)
 
+    if state.denial_draws_pending:
+        # Arcane Denial: "You draw a card at the beginning of the next turn's upkeep." (aproximado: no MEU proximo upkeep)
+        n_denial = state.denial_draws_pending
+        state.denial_draws_pending = 0
+        state.draw(n_denial)
+        state.denial_cards_drawn_total += n_denial
     state.draw(1)
     if state.teferi_sunset_emblem:
         # Ultimate de Teferi, Who Slows the Sunset: "You draw a card during
@@ -4845,12 +4882,12 @@ def try_smart_opponent_removal(state: GameState, log: List[Dict], opp_index: Opt
     # Alvos legais: Kaya, Intangible Slayer tem HEXPROOF; permanente com
     # phasing (Ripples) nao existe pra fins de alvo (achados 2026-09-24).
     legal_pws = [pw for pw in state.loyalty if pw != "Kaya, Intangible Slayer" and pw not in state.phased_out
-                 and pw not in state.mutational_protected]
+                 and pw not in state.mutational_protected and pw not in state.heroic_protected]
     if legal_pws:
         target = max(legal_pws, key=lambda pw: state.loyalty[pw])
     else:
         target = next((n for n in NONPLANESWALKER_ENGINE_PRIORITY if n in state.battlefield
-                       and n not in state.mutational_protected), None)
+                       and n not in state.mutational_protected and n not in state.heroic_protected), None)
     if target is None:
         return None
     if C(target).type == "Enchantment":
@@ -4869,6 +4906,8 @@ def try_smart_opponent_removal(state: GameState, log: List[Dict], opp_index: Opt
         try_sterling_grove_tutor(state, log, forced=True)  # em resposta: a Grove morre de qualquer jeito
         if "Sterling Grove" not in state.battlefield:
             stopped = True
+    if not stopped and HEROIC_INTERVENTION[0] in state.hand:
+        stopped = _try_heroic_intervention(state, log)   # hexproof: a remocao perde o alvo
     if stopped:
         state.opp_spells_stopped_total += 1
         return None
@@ -4976,6 +5015,8 @@ def try_smart_opponent_wipe(state: GameState, log: List[Dict], opp_index: Option
             best = max(leg, key=lambda n: C(n).mv)
             if _try_plaza_protect(state, best):
                 targets = [n for n in targets if n != best]
+    if worth and HEROIC_INTERVENTION[0] in state.hand and not state.heroic_protected:
+        _try_heroic_intervention(state, log)   # indestrutivel: "destroy all" nao leva nada
     with_counters = [n for n in targets if state.creature_counters.get(n, 0) > 0 or
                      (n == "Urza Assembles the Titans" and state.urza_chapter > 0)]
     if len(with_counters) >= 2 and not state.mutational_protected:
@@ -4983,6 +5024,8 @@ def try_smart_opponent_wipe(state: GameState, log: List[Dict], opp_index: Option
             pass
     if state.mutational_protected:
         targets = [n for n in targets if n not in state.mutational_protected]
+    if state.heroic_protected:
+        targets = [n for n in targets if n not in state.heroic_protected]
     if state.dihada_shield is not None or state.vronos_constructs:
         # "Destroy all ..." nao leva indestrutivel: a criatura com o +2 da
         # Dihada (ate' meu proximo turno) e os Construct do Vronos -7.
@@ -5081,10 +5124,25 @@ RESPONSE_COUNTERS = {  # nome -> (custo, simbolos coloridos)
     "Mana Drain": (2, {"U": 2}),      # "Counter target spell. At the beginning of your next main phase, add {C} equal to that spell's mana value."
     "Counterspell": (2, {"U": 2}),    # "Counter target spell."
     "Dovin's Veto": (2, {"W": 1, "U": 1}),  # "This spell can't be countered. Counter target noncreature spell."
+    # Candidatas a substituir a Mana Drain (2026-12-16); so' entram na mao via `swap`.
+    "Arcane Denial": (2, {"U": 1}),                # {1}{U}: "Counter target spell. Its controller may draw up to two cards at the beginning of the next turn's upkeep. You draw a card at the beginning of the next turn's upkeep."
+    "An Offer You Can't Refuse": (1, {"U": 1}),    # {U}: "Counter target noncreature spell. Its controller creates two Treasure tokens."
+    "Negate": (2, {"U": 1}),                       # {1}{U}: "Counter target noncreature spell."
+    "Disallow": (3, {"U": 2}),                     # {1}{U}{U}: "Counter target spell, activated ability, or triggered ability." (so' magias: habilidade de oponente nao e' modelada)
+    "Force of Negation": (3, {"U": 2}),            # {1}{U}{U}: "If it's not your turn, you may exile a blue card from your hand rather than pay this spell's mana cost. Counter target noncreature spell."
+    "Counterflux": (3, {"U": 2, "R": 1}),          # {U}{U}{R}: "This spell can't be countered. Counter target spell you don't control." (overload nao muda nada contra 1 magia)
+    "Pact of Negation": (0, {}),                   # {0}: "Counter target spell. At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game."
 }
 ASSUMED_OPP_SPELL_MV = {"removal": 2, "wipe": 4, "counter": 2}
 PROTECTIVE_INSTANTS = (("Ripples of Potential", 2, {"U": 1}), ("Mutational Advantage", 3, {"G": 1, "U": 1}))
-HELD_RESPONSES = set(RESPONSE_COUNTERS) | {"Ripples of Potential", "Mutational Advantage", "Veil of Summer"}
+HEROIC_INTERVENTION = ("Heroic Intervention", 2, {"G": 1})   # {1}{G}: "Permanents you control gain hexproof and indestructible until end of turn."
+HELD_RESPONSES = set(RESPONSE_COUNTERS) | {"Ripples of Potential", "Mutational Advantage", "Veil of Summer", HEROIC_INTERVENTION[0]}
+# Ordem de tentativa: as 4 contramagicas da lista atual primeiro (identica ao codigo anterior), depois as candidatas.
+COUNTER_ORDER = ("Swan Song", "Mana Drain", "Counterspell", "Dovin's Veto",
+                 "An Offer You Can't Refuse", "Negate", "Arcane Denial", "Disallow", "Force of Negation", "Counterflux",
+                 "Pact of Negation")
+FORCE_OF_NEGATION_PITCH = True   # sensibilidade: False = so' paga mana
+PACT_MIN_MANA_SOURCES = 5        # politica minha: so' conjura o Pact com mana pra pagar {3}{U}{U} no upkeep seguinte
 
 
 def _held_for_response(state: GameState, card: str) -> bool:
@@ -5110,17 +5168,64 @@ def _cast_response(state: GameState, name: str, cost: int, our_turn: bool, log: 
     state.graveyard.append(name)
 
 
+def _force_pitch_card(state: GameState) -> Optional[str]:
+    """Force of Negation: "exile a blue card from your hand". Escolha MINHA (declarada): a carta azul de menor MV
+    que nao e' terreno, planeswalker nem resposta segurada (contramagica/protecao ainda util)."""
+    cands = [c for c in state.hand if c != "Force of Negation" and "U" in C(c).colors and not is_land(c)
+             and C(c).type != "Planeswalker" and c not in HELD_RESPONSES]
+    return min(cands, key=lambda c: (C(c).mv, c)) if cands else None
+
+
+def _reserve_cost(state: GameState, name: str) -> int:
+    """Mana que `_main_phase_reserved` segura para a resposta `name`. Force of Negation com carta pra exilar nao precisa de mana."""
+    if name == "Force of Negation" and FORCE_OF_NEGATION_PITCH and _force_pitch_card(state) is not None:
+        return 0
+    return RESPONSE_COUNTERS[name][0]
+
+
+def _pact_safe(state: GameState) -> bool:
+    return total_mana(state) >= PACT_MIN_MANA_SOURCES and color_sources(state, "U") >= 2
+
+
+def _pay_pact_of_negation(state: GameState, log: List[Dict]):
+    """Pact of Negation: "At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game." """
+    if not state.pact_due:
+        return
+    state.pact_due -= 1
+    if remaining_mana(state) >= 5 and color_sources(state, "U") >= 2:
+        state.mana_spent_this_turn += 5
+        state.pact_paid_total += 1
+        log.append({"trigger": "pact_paid", "turn": state.turn})
+    else:
+        state.pact_losses_total += 1
+        if state.died_turn is None:
+            state.died_turn = state.turn
+        log.append({"trigger": "pact_lost_the_game", "turn": state.turn})
+
+
 def _try_counter(state: GameState, kind: str, log: List[Dict], opp_index: Optional[int] = None,
                  our_turn: bool = False) -> bool:
     """Contramagica a magia do oponente com a mais barata disponivel."""
     mana = _response_mana(state, our_turn)
-    for name in ("Swan Song", "Mana Drain", "Counterspell", "Dovin's Veto"):
+    for name in COUNTER_ORDER:
         if name not in state.hand:
             continue
         cost, colors = RESPONSE_COUNTERS[name]
         cost = _adjust_cost(state, name, cost, colors)
+        pitch = None
         if cost > mana or not all(color_sources(state, c) >= k for c, k in colors.items()):
+            if name == "Force of Negation" and FORCE_OF_NEGATION_PITCH and not our_turn:
+                pitch = _force_pitch_card(state)
+                if pitch is None:
+                    continue
+                cost = 0
+            else:
+                continue
+        if name == "Pact of Negation" and not _pact_safe(state):
             continue
+        if pitch is not None:
+            state.hand.remove(pitch)          # exilada (nao vai pro cemiterio)
+            state.force_pitched_total += 1
         _cast_response(state, name, cost, our_turn, log)
         _crime(state)
         state.our_counters_cast_total += 1
@@ -5128,9 +5233,32 @@ def _try_counter(state: GameState, kind: str, log: List[Dict], opp_index: Option
             state.opp_boards[opp_index].append(_new_opp_creature(2, 2, flying=True, haste=False, token=True))
         if name == "Mana Drain":
             state.mana_drain_pending += ASSUMED_OPP_SPELL_MV[kind]
+        if name == "Arcane Denial":
+            state.denial_draws_pending += 1
+            state.opp_cards_gifted_total += 2
+        if name == "An Offer You Can't Refuse":
+            state.opp_treasures_gifted_total += 2
+        if name == "Pact of Negation":
+            state.pact_due += 1
         log.append({"trigger": "we_countered", "with": name, "kind": kind, "turn": state.turn})
         return True
     return False
+
+
+def _try_heroic_intervention(state: GameState, log: List[Dict], our_turn: bool = False) -> bool:
+    """Heroic Intervention ({1}{G}): "Permanents you control gain hexproof and indestructible until end of turn."
+    Protege contra remocao com alvo e "destroy all"; NAO impede dano de combate em planeswalker (nao e' prevencao)."""
+    name, cost0, colors = HEROIC_INTERVENTION
+    if name not in state.hand:
+        return False
+    cost = _adjust_cost(state, name, cost0, colors)
+    if cost > _response_mana(state, our_turn) or not all(color_sources(state, c) >= k for c, k in colors.items()):
+        return False
+    _cast_response(state, name, cost, our_turn, log)
+    state.protective_instants_total += 1
+    state.heroic_saves_total += 1
+    state.heroic_protected = set(state.loyalty) | set(state.battlefield)
+    return True
 
 
 def _try_protective_instant(state: GameState, log: List[Dict], our_turn: bool = False) -> Optional[str]:
@@ -6104,6 +6232,7 @@ def try_smart_opponent_turn(state: GameState, log: List[Dict], opp_index: int = 
     if not state.opp_alive[opp_index]:
         return  # eliminado (veneno) -- nao tem mais turno
     state.mutational_protected = set()  # "until end of turn"
+    state.heroic_protected = set()
     if attack_model_on(state):
         _opp_turn_start(state, opp_index)
     if state.teferi_sunset_emblem:

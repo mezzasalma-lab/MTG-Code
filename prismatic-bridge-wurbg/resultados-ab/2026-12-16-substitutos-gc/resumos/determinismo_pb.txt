@@ -1,0 +1,25 @@
+### lista atual (Mana Drain)
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Fellwar Stone
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Pact of Negation
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: An Offer You Can't Refuse
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Force of Negation
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Heroic Intervention
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Counterflux
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Disallow
+prismatic-bridge-wurbg padrao       N=1500 campos/partida=60 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+prismatic-bridge-wurbg resiliencia  N=1500 campos/partida=199 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+FIM

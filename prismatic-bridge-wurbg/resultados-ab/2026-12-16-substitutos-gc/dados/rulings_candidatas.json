@@ -1,0 +1,159 @@
+{
+ "An Offer You Can't Refuse": [
+  {
+   "data": "2022-04-29",
+   "fonte": "wotc",
+   "texto": "If the target is no longer legal as An Offer You Can't Refuse resolves, no Treasure tokens are created."
+  },
+  {
+   "data": "2022-04-29",
+   "fonte": "wotc",
+   "texto": "If the target is still legal as it resolves but the spell can't be countered for some reason, its controller will still create two Treasure tokens."
+  }
+ ],
+ "Arcane Denial": [
+  {
+   "data": "2007-09-16",
+   "fonte": "wotc",
+   "texto": "The controller of the countered spell doesn't choose how many cards to draw until the relevant ability resolves. The player may draw 0, 1, or 2 cards. They choose the number before drawing any cards."
+  }
+ ],
+ "Counterflux": [
+  {
+   "data": "2024-01-12",
+   "fonte": "wotc",
+   "texto": "Because a spell with overload doesn't target when its overload cost is paid, it may affect permanents with hexproof or with protection from the appropriate color."
+  },
+  {
+   "data": "2024-01-12",
+   "fonte": "wotc",
+   "texto": "To determine the total cost of a spell, start with the mana cost or alternative cost you're paying (such as an overload cost), add any cost increases, then apply any cost reductions. The mana value of the spell remains unchanged, no matter what the total cost to cast it was."
+  },
+  {
+   "data": "2024-01-12",
+   "fonte": "wotc",
+   "texto": "If you are instructed to cast a spell with overload \"without paying its mana cost,\" you can't choose to pay its overload cost instead."
+  },
+  {
+   "data": "2024-01-12",
+   "fonte": "wotc",
+   "texto": "If you don't pay the overload cost of a spell with overload, that spell will have a single target. If you pay the overload cost, the spell won't have any targets."
+  }
+ ],
+ "Disallow": [
+  {
+   "data": "2018-01-19",
+   "fonte": "wotc",
+   "texto": "There are many important moments in the story, but the most crucial—called \"story spotlights\"—are shown on cards. These cards have the Planeswalker symbol in their text box; this symbol has no effect on gameplay. You can read more about these events in the official Magic fiction at http://www.mtgstory.com."
+  },
+  {
+   "data": "2017-02-09",
+   "fonte": "wotc",
+   "texto": "Activated abilities are written in the form \"Cost: Effect.\" Some keyword abilities, such as equip and crew, are activated abilities and will have colons in their reminder texts."
+  },
+  {
+   "data": "2017-02-09",
+   "fonte": "wotc",
+   "texto": "If you counter a delayed triggered ability that triggers at the beginning of the \"next\" occurrence of a specified step or phase, that ability won't trigger again the following time that phase or step occurs."
+  },
+  {
+   "data": "2017-02-09",
+   "fonte": "wotc",
+   "texto": "Abilities that create replacement effects, such as a permanent entering the battlefield tapped or with counters on it, can't be targeted. Abilities that apply \"as [this creature] enters the battlefield\" are also replacement effects and can't be targeted."
+  },
+  {
+   "data": "2017-02-09",
+   "fonte": "wotc",
+   "texto": "Triggered abilities use the word \"when,\" \"whenever,\" or \"at.\" They're often written as \"[Trigger condition], [effect].\" Some keyword abilities, such as prowess and fabricate, are triggered abilities and will have \"when,\" \"whenever,\" or \"at\" in their reminder text."
+  },
+  {
+   "data": "2017-02-09",
+   "fonte": "wotc",
+   "texto": "An activated mana ability is one that could add mana as it resolves, doesn't have a target, and isn't a loyalty ability. A triggered mana ability is one that could add mana and triggers on an activated mana ability."
+  }
+ ],
+ "Fellwar Stone": [
+  {
+   "data": "2009-10-01",
+   "fonte": "wotc",
+   "texto": "When determining what colors of mana your opponents' lands could produce, take into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there is more than one, consider them in any possible order."
+  },
+  {
+   "data": "2009-10-01",
+   "fonte": "wotc",
+   "texto": "Fellwar Stone checks the effects of all mana-producing abilities of lands your opponents control, but it doesn't check their costs. For example, Vivid Crag has the ability \"{T}, Remove a charge counter from Vivid Crag: Add one mana of any color.\" If an opponent controls Vivid Crag and you control Fellwar Stone, you can tap Fellwar Stone for any color of mana. It doesn't matter whether Vivid Crag has a charge counter on it, and it doesn't matter whether it's untapped."
+  },
+  {
+   "data": "2009-10-01",
+   "fonte": "wotc",
+   "texto": "The colors of mana are white, blue, black, red, and green. Fellwar Stone can't be tapped for colorless mana, even if a land an opponent controls could produce colorless mana."
+  },
+  {
+   "data": "2009-10-01",
+   "fonte": "wotc",
+   "texto": "Fellwar Stone doesn't care about any restrictions or riders your opponents' lands (such as Ancient Ziggurat or Hall of the Bandit Lord) put on the mana they produce. It just cares about colors of mana."
+  },
+  {
+   "data": "2004-10-04",
+   "fonte": "wotc",
+   "texto": "It only produces one mana even if the land can produce more than one."
+  },
+  {
+   "data": "2004-10-04",
+   "fonte": "wotc",
+   "texto": "The ability can be activated if the opponent has no lands that produce mana, but the effect will not be able to generate any mana."
+  },
+  {
+   "data": "2004-10-04",
+   "fonte": "wotc",
+   "texto": "This works even if the opponent's lands are tapped. It only checks what kinds of mana can be produced, not if the abilities that produce them are usable right now."
+  }
+ ],
+ "Force of Negation": [],
+ "Heroic Intervention": [
+  {
+   "data": "2023-07-28",
+   "fonte": "wotc",
+   "texto": "A battle with indestructible still loses defense counters as it's dealt damage. If it's a Siege, it will still be exiled when the last defense counter is removed from it, and its controller may still cast it transformed without paying its mana cost."
+  },
+  {
+   "data": "2020-06-23",
+   "fonte": "wotc",
+   "texto": "The set of permanents affected by Heroic Intervention is determined as the spell resolves. Permanents you begin to control later in the turn won't gain hexproof and indestructible."
+  },
+  {
+   "data": "2020-06-23",
+   "fonte": "wotc",
+   "texto": "A planeswalker with indestructible still loses loyalty counters as it's dealt damage and will still be put into its owner's graveyard if its loyalty reaches 0."
+  }
+ ],
+ "Negate": [
+  {
+   "data": "2026-01-27",
+   "fonte": "wotc",
+   "texto": "A \"creature spell\" is any spell with the creature type, even if it has other types such as artifact or enchantment."
+  },
+  {
+   "data": "2024-11-08",
+   "fonte": "wotc",
+   "texto": "A \"creature spell\" is any spell with the creature type, even if it has other types such as artifact or enchantment."
+  }
+ ],
+ "Pact of Negation": [
+  {
+   "data": "2021-03-19",
+   "fonte": "wotc",
+   "texto": "If Pact of Negation is countered or otherwise doesn't resolve (perhaps because its target became illegal), the delayed triggered ability that threatens you with a game loss won't trigger at the beginning of your next upkeep."
+  },
+  {
+   "data": "2021-03-19",
+   "fonte": "wotc",
+   "texto": "If Pact of Negation resolves with a legal target but fails to counter that spell (most likely because that spell can't be countered), the delayed triggered ability will still trigger at the beginning of your next upkeep and you will have to pay. Or else."
+  },
+  {
+   "data": "2013-06-07",
+   "fonte": "wotc",
+   "texto": "Although originally printed with a characteristic-defining ability that defined its color, this card now has a color indicator. This color indicator can't be affected by text-changing effects (such as the one created by Crystal Spray), although color-changing effects can still overwrite it."
+  }
+ ]
+}

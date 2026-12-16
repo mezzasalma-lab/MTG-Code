@@ -1,0 +1,284 @@
+{
+ "data": "2026-12-16",
+ "nomes_resolvidos": {
+  "Alchemist's Refuge": "Alchemist's Refuge",
+  "All Will Be One": "All Will Be One",
+  "Aminatou, the Fateshifter": "Aminatou, the Fateshifter",
+  "An Offer You Can't Refuse": "An Offer You Can't Refuse",
+  "Anguished Unmaking": "Anguished Unmaking",
+  "Arcane Denial": "Arcane Denial",
+  "Arcane Signet": "Arcane Signet",
+  "Arena Rector": "Arena Rector",
+  "Ashiok, Dream Render": "Ashiok, Dream Render",
+  "Atraxa, Praetors' Voice": "Atraxa, Praetors' Voice",
+  "Badlands": "Badlands",
+  "Basalt Monolith": "Basalt Monolith",
+  "Bayou": "Bayou",
+  "Blasphemous Act": "Blasphemous Act",
+  "Blood Crypt": "Blood Crypt",
+  "Bloom Tender": "Bloom Tender",
+  "Breeding Pool": "Breeding Pool",
+  "Brushland": "Brushland",
+  "Carth the Lion": "Carth the Lion",
+  "Chromatic Lantern": "Chromatic Lantern",
+  "City of Brass": "City of Brass",
+  "Command Tower": "Command Tower",
+  "Counterflux": "Counterflux",
+  "Counterspell": "Counterspell",
+  "Damn": "Damn",
+  "Deepglow Skate": "Deepglow Skate",
+  "Delighted Halfling": "Delighted Halfling",
+  "Disallow": "Disallow",
+  "Doubling Season": "Doubling Season",
+  "Dovin's Veto": "Dovin's Veto",
+  "Elspeth, Sun's Champion": "Elspeth, Sun's Champion",
+  "Emergence Zone": "Emergence Zone",
+  "Esika, God of the Tree // The Prismatic Bridge": "Esika, God of the Tree // The Prismatic Bridge",
+  "Evolution Sage": "Evolution Sage",
+  "Exotic Orchard": "Exotic Orchard",
+  "Fabled Passage": "Fabled Passage",
+  "Farewell": "Farewell",
+  "Farseek": "Farseek",
+  "Fellwar Stone": "Fellwar Stone",
+  "Flux Channeler": "Flux Channeler",
+  "Force of Negation": "Force of Negation",
+  "Ghostly Prison": "Ghostly Prison",
+  "Godless Shrine": "Godless Shrine",
+  "Hallowed Fountain": "Hallowed Fountain",
+  "Heroic Intervention": "Heroic Intervention",
+  "Ichormoon Gauntlet": "Ichormoon Gauntlet",
+  "Inexorable Tide": "Inexorable Tide",
+  "Innkeeper's Talent": "Innkeeper's Talent",
+  "Interplanar Beacon": "Interplanar Beacon",
+  "Kaya, Intangible Slayer": "Kaya, Intangible Slayer",
+  "Liliana, Dreadhorde General": "Liliana, Dreadhorde General",
+  "Mana Confluence": "Mana Confluence",
+  "Mana Drain": "Mana Drain",
+  "Mutational Advantage": "Mutational Advantage",
+  "Narset, Parter of Veils": "Narset, Parter of Veils",
+  "Nature's Lore": "Nature's Lore",
+  "Negate": "Negate",
+  "Nesting Grounds": "Nesting Grounds",
+  "Nicol Bolas, Dragon-God": "Nicol Bolas, Dragon-God",
+  "Oath of Nissa": "Oath of Nissa",
+  "Oath of Teferi": "Oath of Teferi",
+  "Oko, the Ringleader": "Oko, the Ringleader",
+  "Overgrown Tomb": "Overgrown Tomb",
+  "Pact of Negation": "Pact of Negation",
+  "Paradox Haze": "Paradox Haze",
+  "Path to Exile": "Path to Exile",
+  "Plateau": "Plateau",
+  "Plaza of Heroes": "Plaza of Heroes",
+  "Rhystic Study": "Rhystic Study",
+  "Rings of Brighthearth": "Rings of Brighthearth",
+  "Ripples of Potential": "Ripples of Potential",
+  "Sacred Foundry": "Sacred Foundry",
+  "Savannah": "Savannah",
+  "Scrubland": "Scrubland",
+  "Snow-Covered Forest": "Snow-Covered Forest",
+  "Snow-Covered Island": "Snow-Covered Island",
+  "Snow-Covered Mountain": "Snow-Covered Mountain",
+  "Snow-Covered Plains": "Snow-Covered Plains",
+  "Snow-Covered Swamp": "Snow-Covered Swamp",
+  "Sol Ring": "Sol Ring",
+  "Sphere of Safety": "Sphere of Safety",
+  "Sphinx of the Second Sun": "Sphinx of the Second Sun",
+  "Steam Vents": "Steam Vents",
+  "Sterling Grove": "Sterling Grove",
+  "Stomping Ground": "Stomping Ground",
+  "Supreme Verdict": "Supreme Verdict",
+  "Swan Song": "Swan Song",
+  "Swords to Plowshares": "Swords to Plowshares",
+  "Taiga": "Taiga",
+  "Tamiyo, Compleated Sage": "Tamiyo, Compleated Sage",
+  "Tamiyo, Field Researcher": "Tamiyo, Field Researcher",
+  "Teferi, Hero of Dominaria": "Teferi, Hero of Dominaria",
+  "Teferi, Temporal Archmage": "Teferi, Temporal Archmage",
+  "Teferi, Time Raveler": "Teferi, Time Raveler",
+  "Teferi, Who Slows the Sunset": "Teferi, Who Slows the Sunset",
+  "Temple Garden": "Temple Garden",
+  "The Chain Veil": "The Chain Veil",
+  "The Eternal Wanderer": "The Eternal Wanderer",
+  "The Peregrine Dynamo": "The Peregrine Dynamo",
+  "The World Tree": "The World Tree",
+  "Three Visits": "Three Visits",
+  "Toxic Deluge": "Toxic Deluge",
+  "Tropical Island": "Tropical Island",
+  "Tundra": "Tundra",
+  "Ugin, the Spirit Dragon": "Ugin, the Spirit Dragon",
+  "Underground Sea": "Underground Sea",
+  "Urza Assembles the Titans": "Urza Assembles the Titans",
+  "Veil of Summer": "Veil of Summer",
+  "Void Rend": "Void Rend",
+  "Volcanic Island": "Volcanic Island",
+  "Vorinclex, Monstrous Raider": "Vorinclex, Monstrous Raider",
+  "Vraska, Betrayal's Sting": "Vraska, Betrayal's Sting",
+  "Watery Grave": "Watery Grave"
+ },
+ "nao_reconhecidos": [],
+ "base": {
+  "Vorinclex, Monstrous Raider + Vraska, Betrayal's Sting": {
+   "id": "1529-1887",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Target opponent loses the game"
+   ]
+  },
+  "Teferi, Temporal Archmage + The Chain Veil": {
+   "id": "787-1124",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Infinite card draw",
+    "Infinite colored mana",
+    "Infinite colorless mana",
+    "Infinite planeswalker activations"
+   ]
+  },
+  "Innkeeper's Talent + Vraska, Betrayal's Sting": {
+   "id": "1529-5902",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Target opponent loses the game"
+   ]
+  },
+  "Teferi, Who Slows the Sunset + The Chain Veil": {
+   "id": "1124-2696",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Infinite activations of most planeswalkers",
+    "Infinite lifegain",
+    "Infinite lifegain triggers",
+    "Infinite mana permanents you control can produce"
+   ]
+  },
+  "Aminatou, the Fateshifter + Nicol Bolas, Dragon-God + Oath of Teferi": {
+   "id": "193-1180-2369",
+   "bracketTag": "R",
+   "n_cartas": 3,
+   "produz": [
+    "Exile all of your opponents' permanents and hands",
+    "Infinite card draw",
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite mana lands you control can produce",
+    "Mass Land Denial"
+   ]
+  },
+  "Carth the Lion + Teferi, Temporal Archmage + The Chain Veil": {
+   "id": "787-1124-4450",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite card draw",
+    "Infinite colored mana",
+    "Infinite colorless mana",
+    "Infinite mana permanents you control can produce",
+    "Infinite planeswalker activations"
+   ]
+  },
+  "Aminatou, the Fateshifter + Nicol Bolas, Dragon-God + The Chain Veil": {
+   "id": "193-1124-1180",
+   "bracketTag": "R",
+   "n_cartas": 3,
+   "produz": [
+    "Exile all permanents opponents control",
+    "Infinite planeswalker activations",
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Mass Land Denial"
+   ]
+  },
+  "Teferi, Who Slows the Sunset + The Peregrine Dynamo": {
+   "id": "2341-2696",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Infinite untap of permanents you control",
+    "Infinite lifegain",
+    "Infinite lifegain triggers",
+    "Infinite mana permanents you control can produce"
+   ]
+  },
+  "Aminatou, the Fateshifter + Doubling Season + Ichormoon Gauntlet + Ugin, the Spirit Dragon": {
+   "id": "193-1543-2984-4772",
+   "bracketTag": "R",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite turns",
+    "Lock"
+   ]
+  },
+  "Aminatou, the Fateshifter + Ichormoon Gauntlet + Ugin, the Spirit Dragon + Vorinclex, Monstrous Raider": {
+   "id": "193-1543-1887-2984",
+   "bracketTag": "R",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite turns",
+    "Lock"
+   ]
+  },
+  "Aminatou, the Fateshifter + Doubling Season + Ichormoon Gauntlet + Liliana, Dreadhorde General": {
+   "id": "193-1543-1940-4772",
+   "bracketTag": "R",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite turns",
+    "Lock"
+   ]
+  },
+  "Aminatou, the Fateshifter + Ichormoon Gauntlet + Liliana, Dreadhorde General + Vorinclex, Monstrous Raider": {
+   "id": "193-1543-1887-1940",
+   "bracketTag": "R",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite turns",
+    "Lock"
+   ]
+  }
+ },
+ "controle_positivo_ok": true,
+ "controle_corte_ok": true,
+ "controle_generico_ok": true,
+ "trocas": {
+  "An Offer You Can't Refuse": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Arcane Denial": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Counterflux": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Disallow": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Fellwar Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Force of Negation": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Heroic Intervention": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Negate": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Pact of Negation": {
+   "novos": {},
+   "sumiram": []
+  }
+ }
+}

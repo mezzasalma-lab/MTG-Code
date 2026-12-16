@@ -1,0 +1,376 @@
+{
+ "busca": [
+  {
+   "url": "https://archidekt.com/api/decks/v3/?commanderName=Esika%2C%20God%20of%20the%20Tree%20//%20The%20Prismatic%20Bridge&orderBy=-viewCount&pageSize=50&page=1",
+   "n": 60,
+   "count": 1000
+  },
+  {
+   "url": "https://archidekt.com/api/decks/v3/?commanderName=Esika%2C%20God%20of%20the%20Tree%20//%20The%20Prismatic%20Bridge&orderBy=-viewCount&pageSize=50&page=2",
+   "n": 60,
+   "count": 1000
+  }
+ ],
+ "escolhidos": [
+  {
+   "id": 75009,
+   "name": "Jaceteous League",
+   "updatedAt": "2026-11-28T00:12:25.428444Z",
+   "createdAt": "2019-05-06T22:21:32.091821Z",
+   "viewCount": 14765,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 18289857,
+   "name": "SUP Esika, God of the Tree",
+   "updatedAt": "2025-12-31T17:53:46.076686Z",
+   "createdAt": "2025-12-19T21:16:13.832632Z",
+   "viewCount": 13258,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 1666302,
+   "name": "Esika Superfriends",
+   "updatedAt": "2026-12-15T12:34:14.655033Z",
+   "createdAt": "2021-07-27T21:24:21.486539Z",
+   "viewCount": 12801,
+   "edhBracket": 3,
+   "size": 101
+  },
+  {
+   "id": 4012,
+   "name": "Esika, God of the Tree",
+   "updatedAt": "2026-11-02T18:31:57.259988Z",
+   "createdAt": "2019-02-05T03:19:26.688813Z",
+   "viewCount": 11504,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 567377,
+   "name": "Bridge of the Gods",
+   "updatedAt": "2026-06-19T03:19:51.421322Z",
+   "createdAt": "2020-05-20T23:12:24.371699Z",
+   "viewCount": 10151,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 4042661,
+   "name": "\ud83c\udfb6I'm Bringing Sexy Deck (Yeah) \ud83d\udc83\ud83d\udc40",
+   "updatedAt": "2025-08-07T04:47:14.731420Z",
+   "createdAt": "2023-02-21T18:30:13.765245Z",
+   "viewCount": 10018,
+   "edhBracket": null,
+   "size": 101
+  },
+  {
+   "id": 100184,
+   "name": "MARVEL",
+   "updatedAt": "2026-10-30T17:34:20.542180Z",
+   "createdAt": "2019-06-05T21:29:19.110549Z",
+   "viewCount": 9635,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 14159810,
+   "name": "Esika",
+   "updatedAt": "2026-12-15T19:12:15.354405Z",
+   "createdAt": "2025-06-29T18:29:56.078405Z",
+   "viewCount": 9501,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 3914719,
+   "name": "Prismatic bridge",
+   "updatedAt": "2026-08-02T23:52:44.644281Z",
+   "createdAt": "2023-01-30T19:33:16.247211Z",
+   "viewCount": 7882,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 7405435,
+   "name": "No Hand Necessary",
+   "updatedAt": "2026-05-12T15:24:24.865335Z",
+   "createdAt": "2024-04-18T15:10:55.993471Z",
+   "viewCount": 6135,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 59200,
+   "name": "Hall of the Ur-Dragon",
+   "updatedAt": "2026-10-24T10:14:20.315963Z",
+   "createdAt": "2019-04-08T23:28:47.829097Z",
+   "viewCount": 6052,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 1185999,
+   "name": "Oops All Theros Gods",
+   "updatedAt": "2026-12-07T23:19:56.291390Z",
+   "createdAt": "2021-02-24T05:04:50.917466Z",
+   "viewCount": 5588,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 8903490,
+   "name": "SuperBastards\u2122 : A Salt Study",
+   "updatedAt": "2026-04-30T23:54:03.801155Z",
+   "createdAt": "2024-08-21T21:06:09.528919Z",
+   "viewCount": 5354,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 6399115,
+   "name": "Planeswalker Parade ($550)",
+   "updatedAt": "2026-12-01T07:25:02.271829Z",
+   "createdAt": "2024-01-13T07:48:27.028025Z",
+   "viewCount": 4863,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 285951,
+   "name": "Angel Sisters of Innistrad",
+   "updatedAt": "2026-12-10T23:55:19.864257Z",
+   "createdAt": "2019-11-17T15:53:24.559967Z",
+   "viewCount": 4800,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 4634825,
+   "name": "Prismatic Bridge God Tribal",
+   "updatedAt": "2026-09-18T15:53:57.068902Z",
+   "createdAt": "2023-05-31T06:07:04.065660Z",
+   "viewCount": 4658,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 4798999,
+   "name": "5-Colour Midrange, Tall and Wide",
+   "updatedAt": "2026-02-02T07:51:17.043731Z",
+   "createdAt": "2023-06-27T12:45:01.681564Z",
+   "viewCount": 4649,
+   "edhBracket": null,
+   "size": 109
+  },
+  {
+   "id": 14591631,
+   "name": "commander possibilties for new decks",
+   "updatedAt": "2026-11-27T07:19:44.698508Z",
+   "createdAt": "2025-07-17T18:07:34.219866Z",
+   "viewCount": 4425,
+   "edhBracket": null,
+   "size": 116
+  },
+  {
+   "id": 15797314,
+   "name": "5c oops all spells",
+   "updatedAt": "2025-09-12T01:05:50.793470Z",
+   "createdAt": "2025-09-05T11:28:59.251830Z",
+   "viewCount": 4208,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 1472937,
+   "name": "Esika - Legendary Bald Kindred",
+   "updatedAt": "2026-03-10T21:33:09.059985Z",
+   "createdAt": "2021-05-28T12:42:40.418210Z",
+   "viewCount": 4106,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 2135697,
+   "name": "Starnheim Awaits",
+   "updatedAt": "2026-12-15T19:42:00.088235Z",
+   "createdAt": "2021-12-08T05:25:53.627682Z",
+   "viewCount": 4038,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 5311037,
+   "name": "Monument To Everything",
+   "updatedAt": "2026-12-12T07:19:55.148203Z",
+   "createdAt": "2023-09-04T21:57:01.469821Z",
+   "viewCount": 3811,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 1030538,
+   "name": "Prismatic Bridge",
+   "updatedAt": "2026-12-01T19:31:36.283333Z",
+   "createdAt": "2020-12-29T02:29:28.743483Z",
+   "viewCount": 3770,
+   "edhBracket": 3,
+   "size": 107
+  },
+  {
+   "id": 2057313,
+   "name": "\ud83c\udf36\ufe0fThe Bridge (Modular)\ud83c\udf36\ufe0f",
+   "updatedAt": "2026-12-07T16:08:34.855341Z",
+   "createdAt": "2021-11-15T14:50:18.430539Z",
+   "viewCount": 3495,
+   "edhBracket": 3,
+   "size": 134
+  },
+  {
+   "id": 8357156,
+   "name": "Calvinball",
+   "updatedAt": "2026-06-12T19:30:30.858929Z",
+   "createdAt": "2024-07-11T03:07:28.446663Z",
+   "viewCount": 3487,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 1241592,
+   "name": "Esika, God of the Tree: Giants together strong!",
+   "updatedAt": "2026-06-30T19:49:13.517334Z",
+   "createdAt": "2021-03-14T09:54:47.240085Z",
+   "viewCount": 3257,
+   "edhBracket": null,
+   "size": 113
+  },
+  {
+   "id": 4385399,
+   "name": "Esika God of the tree Superfriends",
+   "updatedAt": "2026-10-17T23:16:07.607876Z",
+   "createdAt": "2023-04-19T20:54:10.087973Z",
+   "viewCount": 3178,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 3260862,
+   "name": "Superfriend's Legendary Friends",
+   "updatedAt": "2026-12-02T02:54:01.650284Z",
+   "createdAt": "2022-09-14T02:26:58.169041Z",
+   "viewCount": 3156,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 5967907,
+   "name": "Capybara Swarm",
+   "updatedAt": "2026-12-02T22:42:28.260899Z",
+   "createdAt": "2023-11-25T02:26:57.517633Z",
+   "viewCount": 3051,
+   "edhBracket": null,
+   "size": 120
+  },
+  {
+   "id": 4811328,
+   "name": "Bridge to Unfinity (Attractions)",
+   "updatedAt": "2026-11-22T01:08:44.263569Z",
+   "createdAt": "2023-06-29T03:25:00.108327Z",
+   "viewCount": 3038,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 1053059,
+   "name": "Esika's Pantheons",
+   "updatedAt": "2026-09-22T22:43:53.814603Z",
+   "createdAt": "2021-01-07T22:48:26.513978Z",
+   "viewCount": 3024,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 3918608,
+   "name": "Esika, Experienced God",
+   "updatedAt": "2026-11-26T21:03:45.397786Z",
+   "createdAt": "2023-01-31T10:11:38.274639Z",
+   "viewCount": 2985,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 1181081,
+   "name": "Playing for UpKeeps",
+   "updatedAt": "2025-09-23T22:09:03.497873Z",
+   "createdAt": "2021-02-22T16:02:00.533192Z",
+   "viewCount": 2978,
+   "edhBracket": null,
+   "size": 112
+  },
+  {
+   "id": 13608220,
+   "name": "Sample Sideboard",
+   "updatedAt": "2025-07-02T16:11:45.188777Z",
+   "createdAt": "2025-06-05T18:16:22.800146Z",
+   "viewCount": 2971,
+   "edhBracket": null,
+   "size": 120
+  },
+  {
+   "id": 9863552,
+   "name": "Esika is like a box of chocolate, you never know what you're gonna get",
+   "updatedAt": "2026-12-15T11:18:05.002172Z",
+   "createdAt": "2024-10-30T11:30:29.688227Z",
+   "viewCount": 2933,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 4406022,
+   "name": "5 Color Gods",
+   "updatedAt": "2026-06-06T07:58:57.696169Z",
+   "createdAt": "2023-04-23T01:53:33.243963Z",
+   "viewCount": 2872,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 5224562,
+   "name": "Keeping Up with the Phyrexians",
+   "updatedAt": "2026-11-08T02:26:49.888734Z",
+   "createdAt": "2023-08-24T11:09:51.717399Z",
+   "viewCount": 2870,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 5413221,
+   "name": "Bridge to the Gods of Theros",
+   "updatedAt": "2026-10-07T15:50:45.522742Z",
+   "createdAt": "2023-09-17T23:31:32.963722Z",
+   "viewCount": 2809,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 5037952,
+   "name": "Legen...wait for it...DARY",
+   "updatedAt": "2025-10-12T21:23:40.494675Z",
+   "createdAt": "2023-07-30T12:22:42.709747Z",
+   "viewCount": 2682,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 8876367,
+   "name": "Goddess Esika",
+   "updatedAt": "2026-09-12T16:38:54.290486Z",
+   "createdAt": "2024-08-19T18:48:01.523657Z",
+   "viewCount": 2653,
+   "edhBracket": null,
+   "size": 100
+  }
+ ]
+}
