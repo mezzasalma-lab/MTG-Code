@@ -2,3 +2,6 @@
 23:51:52 smoke fim
 23:53:09 ab fim
 23:53:44 regressao fim
+23:55:11 bitident fim
+23:55:19 determinismo fim
+23:55:19 tudo fim

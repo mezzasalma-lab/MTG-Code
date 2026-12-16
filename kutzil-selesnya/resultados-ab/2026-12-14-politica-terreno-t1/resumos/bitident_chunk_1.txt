@@ -1,0 +1,7 @@
+DIVERGE (chave desligada) 5005959 padrao
+DIVERGE (chave desligada) 5006503 padrao
+DIVERGE (chave desligada) 5009901 padrao
+DIVERGE (chave desligada) 5005959 resiliencia
+DIVERGE (chave desligada) 5006503 resiliencia
+DIVERGE (chave desligada) 5009901 resiliencia
+N = 5000 x 2 modos (sementes 5005000..5009999): chave DESLIGADA identica ao snapshot em 9994 partidas; diagnostico sem efeito em 9994; chave LIGADA: 8522 sem troca de decisao e identicas (ignorando ['tapped_land_first_plays_total', 'tapped_land_skipped_for_play_total']), 1472 com troca (podem diferir); divergencias: 6
