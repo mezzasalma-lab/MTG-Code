@@ -18,6 +18,9 @@ def carrega(modo, v):
 
 vazio = False
 for modo in ("padrao", "resiliencia", "playtester"):
+    if not os.path.exists(os.path.join(DADOS, f"ab_N{N}_s{S0}_{modo}__baxter.json.xz")):
+        print(f"== {modo}: sem bruto de N={N} (modo nao rodado nesse N)")
+        continue
     ref = carrega(modo, "baxter")
     n = len(ref["m_sanctum_entered_tapped"])
     entrou = {i for i in range(n) if ref["m_sanctum_entered_tapped"][i] + ref["m_sanctum_entered_untapped"][i] > 0}

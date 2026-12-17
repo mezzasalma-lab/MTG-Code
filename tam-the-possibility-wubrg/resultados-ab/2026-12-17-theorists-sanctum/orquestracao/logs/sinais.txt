@@ -3,3 +3,5 @@ bitid 19:54:17
 reinicio-do-conteiner 21:14:01 (reg 19:54 derrubada; relancado por rodar_resto_pos_reinicio.sh)
 reg 22:04:21
 reinicio2-do-conteiner 22:52:14 (processos mortos entre 22:06 e 22:51; reg 22:04:21 ficou; det e ab10000 relancados do zero por rodar_resto_pos_reinicio2.sh)
+det 22:55:23
+reinicio3-do-conteiner 23:33 (pausa por limite de uso; det fechou 22:55:23; 6 de 26 brutos N=10000 prontos; ab10000 retomado por rodar_resto_pos_reinicio3.sh)
