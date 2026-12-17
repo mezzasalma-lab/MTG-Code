@@ -1,0 +1,28 @@
+Lista vigente: Wizards of the Coast, Commander Brackets Beta Update, 2026-12-14 (2026-12-14), 59 Game Changers; Permanent Fast Mana = 12.
+Mox Opal: Game Changer (Permanent Fast Mana) [controle positivo].
+
+Hei Bai (lista.md, 100 cartas): 4 Game Changers = ['Aura Shards', 'Displacer Kitten', 'Seedborn Muse', "Teferi's Protection"]; Permanent Fast Mana na lista: 0.
+Bracket 3 (Clash) = ate 3 Game Changers e nenhum Permanent Fast Mana: a lista tem 4; precisa sair exatamente 1 (ou o usuario declara Bracket 4, ate 6).
+
+Aura Shards                        [corte] -> GAME CHANGER (Disruption); depois do corte: 3 Game Changers
+Displacer Kitten                   [corte] -> GAME CHANGER (Combo Pieces); depois do corte: 3 Game Changers
+Seedborn Muse                      [corte] -> GAME CHANGER (Resource Advantage); depois do corte: 3 Game Changers
+Teferi's Protection                [corte] -> GAME CHANGER (Disruption); depois do corte: 3 Game Changers
+
+Honden of Infinite Rage            [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Honden of Cleansing Fire           [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Honden of Night's Reach            [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Go-Shintai of Boundless Vigor      [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Sanctum of Tranquil Light          [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Cloudshift                         [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Flicker of Fate                    [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Soulherder                         [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Eidolon of Blossoms                [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Setessan Champion                  [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Jukai Naturalist                   [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Chromatic Lantern                  [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Fellwar Stone                      [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+Rampant Growth                     [candidata] -> nao e' Game Changer nem Permanent Fast Mana
+
+candidatas que sao Game Changer: nenhuma (de 14)
+Blanks (Control Blank Artifact, Control Blank Enchantment, Control Blank Creature 4, Control Blank Creature 5, Control Blank Instant): cartas sinteticas do simulador, nao existem (controles).

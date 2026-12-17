@@ -794,6 +794,28 @@ no `play_land`/`play_turn`/mulligan):**
    **nenhum desses foi executado nem corrigido**, e a marca é estrutura, não prova que o defeito dispara (só dispara onde um
    pagamento pode mexer na mão ou pôr a carta em campo). Números e arquivo:
    `toph-naya/resultados-ab/2026-12-16-substitutos-gc/LEIAME.md`.
+   **Classe nova, achada no Hei Bai (2026-12-17; rodada de 2026-12-16), ao medir o corte de um Game Changer (pedido do usuário: *"Qual GC eu tiro do Hei Bai e pelo que eu troco?"*; nenhuma carta foi trocada):**
+   (t) **ficha tratada como carta numa zona que não é o campo.** `put_into_graveyard` empilhava "Shrine Token"/"Spirit Token"/"Monk Token" no
+   cemitério, e quem consulta "encantamento no cemitério" (reanimação, Replenish) as tratava como carta e dava `KeyError: 'Shrine Token'` (semente
+   7.004.573, resiliência, variante Teferi's Protection → Jukai Naturalist). Uma ficha que sai do campo deixa de existir (CR 111.7, lida no
+   `rules-cache`; a CR 111.8 diz que a ficha que saiu do campo não pode voltar a ele). Chave `TOKEN_CEASES_TO_EXIST`; **efeito na lista atual nulo** (padrão: 0
+   fichas ao cemitério; resiliência: em 604 de 2.000 partidas alguma ficha iria ao cemitério e todos os indicadores ficaram dentro do ruído), e só um A/B
+   de uma carta que muda o que vai ao cemitério o exercita. Mesma rodada, outras seis chaves, nenhuma numa carta: `TOKEN_BLINK_FIX` (o
+   alvo de blink nunca é ficha), `MUSE_UNTAP_WINDOWS` (Seedborn Muse era corpo vanilla: a habilidade estática "Untap all permanents you control during
+   each other player's untap step" não existia), `PROTECTION_POLICY` (Heroic Intervention, Teferi's e contramágicas eram cartas mortas no modo de
+   resiliência), `CONSTELLATION_ALL_ENTRIES` (classe "gatilho compartilhado ligado só em alguns pontos de entrada": Skybind só disparava na conjuração),
+   `ENCH_REDUCTION_GENERIC_ONLY` (classe (f): a redução de `{1}` abatia também o custo colorido) e `SHRINE_TOKEN_NOT_LEGENDARY` (classe (d): a
+   Shrine Token contava como encantamento lendário no "for each legendary enchantment you control" do Hei Bai; 893 de 4.190 ativações, ~14
+   Spirits a mais por partida). Todas padrão ligada, bit-identidade 0 divergências em 40.000, regressão 0 exceções, determinismo 0 sementes divergentes
+   em 9 configurações, 41 testes dirigidos. **O A/B de um corte/troca é uma ferramenta de achar defeito de motor**: obriga o simulador a executar a carta de um
+   jeito que a lista atual raramente exercita (a variante com a Jukai no slot da Teferi's quebrou o motor). **Escopo declarado (Regra #7): só o Hei Bai foi
+   lido e corrigido; os outros 19 simuladores NÃO foram examinados para (t), constelação em todo ponto de entrada, redução só no genérico nem ficha lendária.**
+   Dois resultados do mesmo lote que NÃO são defeito mas limitam a conclusão: (1) o "valor do corte" positivo da Aura Shards (+9/+7 de 19 indicadores)
+   é artefato de uma convenção (com a Aura em campo os alvos de blink viram "qualquer criatura" e o simulador gasta mana e ativações cujo único retorno
+   modelado é um contador-proxy; Regra #5: o valor real, destruir artefato/encantamento de oponente, é estado de oponente); (2) o valor da Teferi's
+   Protection **muda de sinal com a política de mana de proteção, que é escolha minha** (+8 `reserve`, 0 `off`, −14 `leftover`, −16 `free`, resiliência,
+   N=10.000): por isso o simulador não decide esse corte. Números, validação e arquivo:
+   `hei-bai-wurbg/resultados-ab/2026-12-16-substitutos-gc/LEIAME.md`.
 3. **Determinismo entre processos.** Os `driver.py` das pastas de resultados
    fixam `PYTHONHASHSEED=0` (senão nada reproduz byte a byte), e por isso **não
    enxergam** dependência de ordem de hash. A única checagem que enxerga é

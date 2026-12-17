@@ -1,0 +1,368 @@
+94 linhas de carta (100 cartas contando as copias de basicos) na lista.md do Hei Bai; sem entrada no cache: nenhuma
+
+Shrines na lista (type_line): 17
+   Crescent Island Temple  [Legendary Enchantment — Shrine]
+   Honden of Life's Web  [Legendary Enchantment — Shrine]
+   Honden of Seeing Winds  [Legendary Enchantment — Shrine]
+   Kyoshi Island Plaza  [Legendary Enchantment — Shrine]
+   Northern Air Temple  [Legendary Enchantment — Shrine]
+   Sanctum of All  [Legendary Enchantment — Shrine]
+   Sanctum of Calm Waters  [Legendary Enchantment — Shrine]
+   Sanctum of Fruitful Harvest  [Legendary Enchantment — Shrine]
+   Sanctum of Shattered Heights  [Legendary Enchantment — Shrine]
+   Sanctum of Stone Fangs  [Legendary Enchantment — Shrine]
+   Southern Air Temple  [Legendary Enchantment — Shrine]
+   The Spirit Oasis  [Legendary Enchantment — Shrine]
+   Go-Shintai of Ancient Wars  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Hidden Cruelty  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Life's Origin  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Lost Wisdom  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Shared Purpose  [Legendary Enchantment Creature — Shrine]
+
+Shrines entre as candidatas (type_line): 5
+   Honden of Infinite Rage  [Legendary Enchantment — Shrine]
+   Honden of Cleansing Fire  [Legendary Enchantment — Shrine]
+   Honden of Night's Reach  [Legendary Enchantment — Shrine]
+   Go-Shintai of Boundless Vigor  [Legendary Enchantment Creature — Shrine]
+   Sanctum of Tranquil Light  [Legendary Enchantment — Shrine]
+
+Shrines que sao encantamentos lendarios na lista (contam pra habilidade ativada do Hei Bai): 17
+   Crescent Island Temple
+   Honden of Life's Web
+   Honden of Seeing Winds
+   Kyoshi Island Plaza
+   Northern Air Temple
+   Sanctum of All
+   Sanctum of Calm Waters
+   Sanctum of Fruitful Harvest
+   Sanctum of Shattered Heights
+   Sanctum of Stone Fangs
+   Southern Air Temple
+   The Spirit Oasis
+   Go-Shintai of Ancient Wars
+   Go-Shintai of Hidden Cruelty
+   Go-Shintai of Life's Origin
+   Go-Shintai of Lost Wisdom
+   Go-Shintai of Shared Purpose
+
+Shrines entre as candidatas que sao encantamentos lendarios (contam tambem): 5
+   Honden of Infinite Rage
+   Honden of Cleansing Fire
+   Honden of Night's Reach
+   Go-Shintai of Boundless Vigor
+   Sanctum of Tranquil Light
+
+TODO encantamento lendario na lista (type_line): 21
+   Crescent Island Temple  [Legendary Enchantment — Shrine]
+   Honden of Life's Web  [Legendary Enchantment — Shrine]
+   Honden of Seeing Winds  [Legendary Enchantment — Shrine]
+   Kyoshi Island Plaza  [Legendary Enchantment — Shrine]
+   Northern Air Temple  [Legendary Enchantment — Shrine]
+   Sanctum of All  [Legendary Enchantment — Shrine]
+   Sanctum of Calm Waters  [Legendary Enchantment — Shrine]
+   Sanctum of Fruitful Harvest  [Legendary Enchantment — Shrine]
+   Sanctum of Shattered Heights  [Legendary Enchantment — Shrine]
+   Sanctum of Stone Fangs  [Legendary Enchantment — Shrine]
+   Southern Air Temple  [Legendary Enchantment — Shrine]
+   The Spirit Oasis  [Legendary Enchantment — Shrine]
+   Go-Shintai of Ancient Wars  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Hidden Cruelty  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Life's Origin  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Lost Wisdom  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Shared Purpose  [Legendary Enchantment Creature — Shrine]
+   Purphoros, God of the Forge  [Legendary Enchantment Creature — God]
+   Sythis, Harvest's Hand  [Legendary Enchantment Creature — Nymph]
+   Thassa, Deep-Dwelling  [Legendary Enchantment Creature — God]
+   Annie Joins Up  [Legendary Enchantment]
+
+Encantamentos na lista (alvos de Aura Shards, gatilho da constelacao e da Enchantress; inclui criaturas encantamento): 36
+   Crescent Island Temple  [Legendary Enchantment — Shrine]
+   Honden of Life's Web  [Legendary Enchantment — Shrine]
+   Honden of Seeing Winds  [Legendary Enchantment — Shrine]
+   Kyoshi Island Plaza  [Legendary Enchantment — Shrine]
+   Northern Air Temple  [Legendary Enchantment — Shrine]
+   Sanctum of All  [Legendary Enchantment — Shrine]
+   Sanctum of Calm Waters  [Legendary Enchantment — Shrine]
+   Sanctum of Fruitful Harvest  [Legendary Enchantment — Shrine]
+   Sanctum of Shattered Heights  [Legendary Enchantment — Shrine]
+   Sanctum of Stone Fangs  [Legendary Enchantment — Shrine]
+   Southern Air Temple  [Legendary Enchantment — Shrine]
+   The Spirit Oasis  [Legendary Enchantment — Shrine]
+   Dryad of the Ilysian Grove  [Enchantment Creature — Nymph Dryad]
+   Enduring Vitality  [Enchantment Creature — Elk Glimmer]
+   Go-Shintai of Ancient Wars  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Hidden Cruelty  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Life's Origin  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Lost Wisdom  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Shared Purpose  [Legendary Enchantment Creature — Shrine]
+   Purphoros, God of the Forge  [Legendary Enchantment Creature — God]
+   Sanctum Weaver  [Enchantment Creature — Dryad]
+   Sythis, Harvest's Hand  [Legendary Enchantment Creature — Nymph]
+   Thassa, Deep-Dwelling  [Legendary Enchantment Creature — God]
+   Weaver of Harmony  [Enchantment Creature — Snake Druid]
+   Annie Joins Up  [Legendary Enchantment]
+   Destiny Spinner  [Enchantment Creature — Human]
+   Enchantress's Presence  [Enchantment]
+   Greater Auramancy  [Enchantment]
+   Hallowed Haunting  [Enchantment]
+   In Search of Greatness  [Enchantment]
+   Skybind  [Enchantment]
+   Sphere of Safety  [Enchantment]
+   Sterling Grove  [Enchantment]
+   Teleportation Circle  [Enchantment]
+   Aura Shards  [Enchantment]
+   Touch the Spirit Realm  [Enchantment]
+
+Criaturas na lista (Aura Shards e Purphoros disparam quando entram; alvo de blink): 22
+   Hei Bai, Forest Guardian  [Legendary Creature — Bear Spirit]
+   Argothian Enchantress  [Creature — Human Druid]
+   Birds of Paradise  [Creature — Bird]
+   Bloom Tender  [Creature — Elf Druid]
+   Deadeye Navigator  [Creature — Spirit]
+   Displacer Kitten  [Creature — Cat Beast]
+   Dryad of the Ilysian Grove  [Enchantment Creature — Nymph Dryad]
+   Elesh Norn, Mother of Machines  [Legendary Creature — Phyrexian Praetor]
+   Enduring Vitality  [Enchantment Creature — Elk Glimmer]
+   Go-Shintai of Ancient Wars  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Hidden Cruelty  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Life's Origin  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Lost Wisdom  [Legendary Enchantment Creature — Shrine]
+   Go-Shintai of Shared Purpose  [Legendary Enchantment Creature — Shrine]
+   Herald of the Pantheon  [Creature — Centaur Shaman]
+   Purphoros, God of the Forge  [Legendary Enchantment Creature — God]
+   Sanctum Weaver  [Enchantment Creature — Dryad]
+   Seedborn Muse  [Creature — Spirit]
+   Sythis, Harvest's Hand  [Legendary Enchantment Creature — Nymph]
+   Thassa, Deep-Dwelling  [Legendary Enchantment Creature — God]
+   Weaver of Harmony  [Enchantment Creature — Snake Druid]
+   Destiny Spinner  [Enchantment Creature — Human]
+
+Magias nao-criatura (nao-terreno) na lista (cada uma conjurada dispara o Displacer Kitten): 43
+   Crescent Island Temple  [Legendary Enchantment — Shrine]
+   Honden of Life's Web  [Legendary Enchantment — Shrine]
+   Honden of Seeing Winds  [Legendary Enchantment — Shrine]
+   Kyoshi Island Plaza  [Legendary Enchantment — Shrine]
+   Northern Air Temple  [Legendary Enchantment — Shrine]
+   Sanctum of All  [Legendary Enchantment — Shrine]
+   Sanctum of Calm Waters  [Legendary Enchantment — Shrine]
+   Sanctum of Fruitful Harvest  [Legendary Enchantment — Shrine]
+   Sanctum of Shattered Heights  [Legendary Enchantment — Shrine]
+   Sanctum of Stone Fangs  [Legendary Enchantment — Shrine]
+   Southern Air Temple  [Legendary Enchantment — Shrine]
+   The Spirit Oasis  [Legendary Enchantment — Shrine]
+   Annie Joins Up  [Legendary Enchantment]
+   Enchantress's Presence  [Enchantment]
+   Greater Auramancy  [Enchantment]
+   Hallowed Haunting  [Enchantment]
+   In Search of Greatness  [Enchantment]
+   Skybind  [Enchantment]
+   Sphere of Safety  [Enchantment]
+   Sterling Grove  [Enchantment]
+   Teleportation Circle  [Enchantment]
+   An Offer You Can't Refuse  [Instant]
+   Arcane Denial  [Instant]
+   Aura Shards  [Enchantment]
+   Dovin's Veto  [Instant]
+   Ephemerate  [Instant]
+   Heroic Intervention  [Instant]
+   Path to Exile  [Instant]
+   Swan Song  [Instant]
+   Swords to Plowshares  [Instant]
+   Teferi's Protection  [Instant]
+   Touch the Spirit Realm  [Enchantment]
+   Waterbender's Restoration  [Instant — Lesson]
+   Aang's Journey  [Sorcery — Lesson]
+   Cultivate  [Sorcery]
+   Farseek  [Sorcery]
+   Idyllic Tutor  [Sorcery]
+   Nature's Lore  [Sorcery]
+   Replenish  [Sorcery]
+   Three Visits  [Sorcery]
+   Arcane Signet  [Artifact]
+   Sol Ring  [Artifact]
+   The Mind Stone  [Legendary Artifact — Infinity Stone]
+
+Changeling/Kindred na lista: 0
+
+Cartas da lista que criam ficha (oraculo): 8
+   Hei Bai, Forest Guardian: create a 1/1 colorless Spirit creature token with "This token can't block or be blocked by non-Spirit creatures.
+   Crescent Island Temple: create a 1/1 red Monk creature token with prowess.
+   Crescent Island Temple: create a 1/1 red Monk creature token with prowess.
+   Honden of Life's Web: create a 1/1 colorless Spirit creature token for each Shrine you control.
+   Go-Shintai of Life's Origin: create a 1/1 colorless Shrine enchantment creature token.
+   Go-Shintai of Shared Purpose: create a 1/1 colorless Spirit creature token for each Shrine you control.
+   Hallowed Haunting: create a white Spirit Cleric creature token with "This token's power and toughness are each equal to the number of Spirits you control.
+   An Offer You Can't Refuse: creates two Treasure tokens.
+   Swan Song: creates a 2/2 blue Bird creature token with flying.
+
+Tipos de ficha que a lista cria (extraidos do texto: 'create ... <tipo> ... token'):
+   create a 1/1 colorless Spirit creature token with "This token can't block or be blocked by  <- ['Hei Bai, Forest Guardian']
+   create a 1/1 red Monk creature token with prowess.  <- ['Crescent Island Temple', 'Crescent Island Temple']
+   create a 1/1 colorless Spirit creature token for each Shrine you control.  <- ["Honden of Life's Web", 'Go-Shintai of Shared Purpose']
+   create a 1/1 colorless Shrine enchantment creature token.  <- ["Go-Shintai of Life's Origin"]
+   create a white Spirit Cleric creature token with "This token's power and toughness are eac  <- ['Hallowed Haunting']
+   creates two Treasure tokens.  <- ["An Offer You Can't Refuse"]
+   creates a 2/2 blue Bird creature token with flying.  <- ['Swan Song']
+
+Cartas da lista que criam ficha de Shrine/encantamento (alimentariam Hondens/Boundless/Tranquil): 1
+   Go-Shintai of Life's Origin
+
+Cartas da lista que criam ficha de criatura (Aura Shards/Purphoros/constelacao-de-criatura disparam): 7
+   Hei Bai, Forest Guardian
+   Crescent Island Temple
+   Honden of Life's Web
+   Go-Shintai of Life's Origin
+   Go-Shintai of Shared Purpose
+   Hallowed Haunting
+   Swan Song
+
+Permanentes NAO-terreno com habilidade que paga {T} (o Muse desvira no turno de CADA oponente: janelas extras so' para o que se usa a velocidade de instantaneo): 11
+   Hei Bai, Forest Guardian  [Legendary Creature — Bear Spirit]
+   Birds of Paradise  [Creature — Bird]
+   Bloom Tender  [Creature — Elf Druid]
+   Enduring Vitality  [Enchantment Creature — Elk Glimmer]
+   Go-Shintai of Life's Origin  [Legendary Enchantment Creature — Shrine]
+   Sanctum Weaver  [Enchantment Creature — Dryad]
+   Weaver of Harmony  [Enchantment Creature — Snake Druid]
+   An Offer You Can't Refuse  [Instant]
+   Arcane Signet  [Artifact]
+   Sol Ring  [Artifact]
+   The Mind Stone  [Legendary Artifact — Infinity Stone]
+
+... dessas, sem 'activate only as a sorcery' no oraculo (instant speed): 11
+   Hei Bai, Forest Guardian
+   Birds of Paradise
+   Bloom Tender
+   Enduring Vitality
+   Go-Shintai of Life's Origin
+   Sanctum Weaver
+   Weaver of Harmony
+   An Offer You Can't Refuse
+   Arcane Signet
+   Sol Ring
+   The Mind Stone
+
+Terrenos com habilidade que paga {T} alem do mana (utilidade): 26
+   Abandoned Air Temple
+   Arid Mesa
+   Badlands
+   Bayou
+   Bloodstained Mire
+   City of Brass
+   Flooded Strand
+   Forest
+   Indatha Triome
+   Island
+   Ketria Triome
+   Marsh Flats
+   Misty Rainforest
+   Mountain
+   Plains
+   Plateau
+   Savannah
+   Scalding Tarn
+   Scrubland
+   Taiga
+   Tropical Island
+   Tundra
+   Underground Sea
+   Verdant Catacombs
+   Windswept Heath
+   Swamp
+
+Permanentes da lista com 'doesn't untap' / 'don't untap' (o Muse desvirar e' irrelevante pra elas): 0
+
+Cartas que desvirar (untap) permanentes alem do Muse: 1
+   Teferi's Protection  [Until your next turn, your life total can't change and you gain protection from everything]
+
+Permanentes nao-terreno com gatilho de entrada (alvos do Kitten/Cloudshift/Flicker/Soulherder): 13
+   Hei Bai, Forest Guardian  [Legendary Creature — Bear Spirit]
+   Crescent Island Temple  [Legendary Enchantment — Shrine]
+   Kyoshi Island Plaza  [Legendary Enchantment — Shrine]
+   Northern Air Temple  [Legendary Enchantment — Shrine]
+   Southern Air Temple  [Legendary Enchantment — Shrine]
+   The Spirit Oasis  [Legendary Enchantment — Shrine]
+   Deadeye Navigator  [Creature — Spirit]
+   Go-Shintai of Life's Origin  [Legendary Enchantment Creature — Shrine]
+   Purphoros, God of the Forge  [Legendary Enchantment Creature — God]
+   Annie Joins Up  [Legendary Enchantment]
+   Skybind  [Enchantment]
+   Aura Shards  [Enchantment]
+   Touch the Spirit Realm  [Enchantment]
+
+Cartas da lista que ja' fazem blink/flicker: 6
+   Deadeye Navigator  [Soulbond (You may pair this creature with another unpaired creature when either enters. They remain ]
+   Displacer Kitten  [Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you cont]
+   Thassa, Deep-Dwelling  [Indestructible As long as your devotion to blue is less than five, Thassa isn't a creature. At the b]
+   Teleportation Circle  [At the beginning of your end step, exile up to one target artifact or creature you control, then ret]
+   Ephemerate  [Exile target creature you control, then return it to the battlefield under its owner's control. Rebo]
+   The Mind Stone  [Indestructible {T}: Add {W}. {5}{W}, {T}: Harness The Mind Stone. (Once harnessed, its ∞ ability is ]
+
+Cartas da lista com 'noncreature spell' (gatilho de conjuracao, alem do Kitten): 4
+   Crescent Island Temple
+   Displacer Kitten
+   An Offer You Can't Refuse
+   Dovin's Veto
+
+Cartas da lista com gatilho de conjurar encantamento ('you cast an enchantment spell'): 6
+   Argothian Enchantress
+   Herald of the Pantheon
+   Sythis, Harvest's Hand
+   Destiny Spinner
+   Enchantress's Presence
+   Hallowed Haunting
+
+Cartas da lista com protecao/phase out/indestrutivel/hexproof/contramagica (o que o Teferi's Protection duplica): 13
+   Argothian Enchantress  [Shroud (This creature can't be the target of spells or abilities.) Whenever you cast an en]
+   Purphoros, God of the Forge  [Indestructible As long as your devotion to red is less than five, Purphoros isn't a creatu]
+   Thassa, Deep-Dwelling  [Indestructible As long as your devotion to blue is less than five, Thassa isn't a creature]
+   Destiny Spinner  [Creature and enchantment spells you control can't be countered. {3}{G}: Target land you co]
+   Greater Auramancy  [Other enchantments you control have shroud. (A permanent with shroud can't be the target o]
+   Sterling Grove  [Other enchantments you control have shroud. (They can't be the targets of spells or abilit]
+   An Offer You Can't Refuse  [Counter target noncreature spell. Its controller creates two Treasure tokens. (They're art]
+   Arcane Denial  [Counter target spell. Its controller may draw up to two cards at the beginning of the next]
+   Dovin's Veto  [This spell can't be countered. Counter target noncreature spell.]
+   Heroic Intervention  [Permanents you control gain hexproof and indestructible until end of turn.]
+   Swan Song  [Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue B]
+   Teferi's Protection  [Until your next turn, your life total can't change and you gain protection from everything]
+   The Mind Stone  [Indestructible {T}: Add {W}. {5}{W}, {T}: Harness The Mind Stone. (Once harnessed, its ∞ a]
+
+Removals/wipes na lista: 9
+   Abandoned Air Temple  [This land enters tapped unless you control a basic land. {T}: Add {W}. {3}{W}, {]
+   Southern Air Temple  [When Southern Air Temple enters, put X +1/+1 counters on each creature you contr]
+   Go-Shintai of Hidden Cruelty  [Deathtouch At the beginning of your end step, you may pay {1}. When you do, dest]
+   Skybind  [Constellation — Whenever this enchantment or another enchantment you control ent]
+   Aura Shards  [Whenever a creature you control enters, you may destroy target artifact or encha]
+   Ephemerate  [Exile target creature you control, then return it to the battlefield under its o]
+   Path to Exile  [Exile target creature. Its controller may search their library for a basic land ]
+   Swords to Plowshares  [Exile target creature. Its controller gains life equal to its power.]
+   Touch the Spirit Realm  [When this enchantment enters, exile up to one target artifact or creature until ]
+
+Cartas da lista com 'whenever a creature you control enters' (outros motores de ETB de criatura; Aura Shards e' um deles): 2
+   Purphoros, God of the Forge  [Indestructible As long as your devotion to red is less than five, Purphoros isn't a creatu]
+   Aura Shards  [Whenever a creature you control enters, you may destroy target artifact or enchantment.]
+
+Candidatas: tipo, MV, Game Changer (flag do cache, que segue a Wizards de 2026-12-14), oraculo
+  Honden of Infinite Rage          Legendary Enchantment — Shrine                   MV3 GC=False | At the beginning of your upkeep, Honden of Infinite Rage deals damage to any target equal to the number of Shrines you control.
+  Honden of Cleansing Fire         Legendary Enchantment — Shrine                   MV4 GC=False | At the beginning of your upkeep, you gain 2 life for each Shrine you control.
+  Honden of Night's Reach          Legendary Enchantment — Shrine                   MV4 GC=False | At the beginning of your upkeep, target opponent discards a card for each Shrine you control.
+  Go-Shintai of Boundless Vigor    Legendary Enchantment Creature — Shrine          MV2 GC=False | Trample / At the beginning of your end step, you may pay {1}. When you do, put a +1/+1 counter on target Shrine for each Shrine you control.
+  Sanctum of Tranquil Light        Legendary Enchantment — Shrine                   MV1 GC=False | {5}{W}: Tap target creature. This ability costs {1} less to activate for each Shrine you control.
+  Cloudshift                       Instant                                          MV1 GC=False | Exile target creature you control, then return that card to the battlefield under your control.
+  Flicker of Fate                  Instant                                          MV2 GC=False | Exile target creature or enchantment, then return it to the battlefield under its owner's control.
+  Soulherder                       Creature — Spirit                                MV3 GC=False | Whenever a creature is exiled from the battlefield, put a +1/+1 counter on this creature. / At the beginning of your end step, you may exile a
+  Eidolon of Blossoms              Enchantment Creature — Spirit                    MV4 GC=False | Constellation — Whenever this creature or another enchantment you control enters, draw a card.
+  Setessan Champion                Creature — Human Warrior                         MV3 GC=False | Constellation — Whenever an enchantment you control enters, put a +1/+1 counter on this creature and draw a card.
+  Jukai Naturalist                 Enchantment Creature — Human Monk                MV2 GC=False | Lifelink / Enchantment spells you cast cost {1} less to cast.
+  Chromatic Lantern                Artifact                                         MV3 GC=False | Lands you control have "{T}: Add one mana of any color." / {T}: Add one mana of any color.
+  Fellwar Stone                    Artifact                                         MV2 GC=False | {T}: Add one mana of any color that a land an opponent controls could produce.
+  Rampant Growth                   Sorcery                                          MV2 GC=False | Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.
+
+Cortaveis:
+  Aura Shards                      Enchantment                                      MV3 GC=True cat=Disruption
+  Displacer Kitten                 Creature — Cat Beast                             MV4 GC=True cat=Combo Pieces
+  Seedborn Muse                    Creature — Spirit                                MV5 GC=True cat=Resource Advantage
+  Teferi's Protection              Instant                                          MV3 GC=True cat=Disruption
+
+Game Changers na lista do Hei Bai (flag do cache, lista vigente da Wizards): 4 -> ['Displacer Kitten', 'Seedborn Muse', 'Aura Shards', "Teferi's Protection"]
+Candidatas que sao Game Changer: nenhuma

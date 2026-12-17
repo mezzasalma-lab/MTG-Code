@@ -1,0 +1,372 @@
+== confere_variantes_diferem 20:05:39
+== N=2000 sementes+6000000 modo=padrao chaves=depois: partidas que diferem da base (de 2000)
+   aura_shards__honden_of_infinite_rage                              642
+   aura_shards__honden_of_cleansing_fire                             643
+   aura_shards__honden_of_night_s_reach                              643
+   aura_shards__go_shintai_of_boundless_vigor                        673
+   aura_shards__sanctum_of_tranquil_light                            685
+   aura_shards__cloudshift                                           524
+   aura_shards__flicker_of_fate                                      524
+   aura_shards__soulherder                                           499
+   aura_shards__eidolon_of_blossoms                                  504
+   aura_shards__setessan_champion                                    499
+   aura_shards__jukai_naturalist                                     525
+   aura_shards__chromatic_lantern                                    537
+   aura_shards__fellwar_stone                                        548
+   aura_shards__rampant_growth                                       547
+   aura_shards__control_blank_artifact                               524
+   aura_shards__control_blank_enchantment                            488
+   aura_shards__control_blank_creature_4                             507
+   aura_shards__control_blank_creature_5                             516
+   aura_shards__control_blank_instant                                499
+   displacer_kitten__honden_of_infinite_rage                         612
+   displacer_kitten__honden_of_cleansing_fire                        542
+   displacer_kitten__honden_of_night_s_reach                         542
+   displacer_kitten__go_shintai_of_boundless_vigor                   632
+   displacer_kitten__sanctum_of_tranquil_light                       639
+   displacer_kitten__cloudshift                                      474
+   displacer_kitten__flicker_of_fate                                 501
+   displacer_kitten__soulherder                                      451
+   displacer_kitten__eidolon_of_blossoms                             411
+   displacer_kitten__setessan_champion                               468
+   displacer_kitten__jukai_naturalist                                511
+   displacer_kitten__chromatic_lantern                               514
+   displacer_kitten__fellwar_stone                                   522
+   displacer_kitten__rampant_growth                                  521
+   displacer_kitten__control_blank_artifact                          514
+   displacer_kitten__control_blank_enchantment                       489
+   displacer_kitten__control_blank_creature_4                        250
+   displacer_kitten__control_blank_creature_5                        382
+   displacer_kitten__control_blank_instant                           392
+   seedborn_muse__honden_of_infinite_rage                            691
+   seedborn_muse__honden_of_cleansing_fire                           602
+   seedborn_muse__honden_of_night_s_reach                            602
+   seedborn_muse__go_shintai_of_boundless_vigor                      730
+   seedborn_muse__sanctum_of_tranquil_light                          739
+   seedborn_muse__cloudshift                                         504
+   seedborn_muse__flicker_of_fate                                    564
+   seedborn_muse__soulherder                                         543
+   seedborn_muse__eidolon_of_blossoms                                459
+   seedborn_muse__setessan_champion                                  545
+   seedborn_muse__jukai_naturalist                                   590
+   seedborn_muse__chromatic_lantern                                  595
+   seedborn_muse__fellwar_stone                                      605
+   seedborn_muse__rampant_growth                                     604
+   seedborn_muse__control_blank_artifact                             589
+   seedborn_muse__control_blank_enchantment                          564
+   seedborn_muse__control_blank_creature_4                           428
+   seedborn_muse__control_blank_creature_5                           327
+   seedborn_muse__control_blank_instant                              353
+   teferi_s_protection__honden_of_infinite_rage                      636
+   teferi_s_protection__honden_of_cleansing_fire                     573
+   teferi_s_protection__honden_of_night_s_reach                      573
+   teferi_s_protection__go_shintai_of_boundless_vigor                665
+   teferi_s_protection__sanctum_of_tranquil_light                    679
+   teferi_s_protection__cloudshift                                   323
+   teferi_s_protection__flicker_of_fate                              438
+   teferi_s_protection__soulherder                                   445
+   teferi_s_protection__eidolon_of_blossoms                          420
+   teferi_s_protection__setessan_champion                            446
+   teferi_s_protection__jukai_naturalist                             515
+   teferi_s_protection__chromatic_lantern                            521
+   teferi_s_protection__fellwar_stone                                533
+   teferi_s_protection__rampant_growth                               518
+   teferi_s_protection__control_blank_artifact                       499
+   teferi_s_protection__control_blank_enchantment                    492
+   teferi_s_protection__control_blank_creature_4                     379
+   teferi_s_protection__control_blank_creature_5                     327
+   teferi_s_protection__control_blank_instant                          0
+   par aura_shards: honden_of_infinite_rage x honden_of_cleansing_fire: 585 partidas diferem
+   par aura_shards: honden_of_infinite_rage x honden_of_night_s_reach: 585 partidas diferem
+   par aura_shards: honden_of_cleansing_fire x honden_of_night_s_reach: 391 partidas diferem
+   par aura_shards: eidolon_of_blossoms x setessan_champion: 487 partidas diferem
+   par aura_shards: cloudshift x flicker_of_fate: 407 partidas diferem
+   par aura_shards: chromatic_lantern x fellwar_stone: 387 partidas diferem
+   par aura_shards: chromatic_lantern x control_blank_artifact: 531 partidas diferem
+   par aura_shards: rampant_growth x control_blank_instant: 523 partidas diferem
+   par aura_shards: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 648 partidas diferem
+   par aura_shards: soulherder x control_blank_creature_4: 403 partidas diferem
+   par displacer_kitten: honden_of_infinite_rage x honden_of_cleansing_fire: 569 partidas diferem
+   par displacer_kitten: honden_of_infinite_rage x honden_of_night_s_reach: 569 partidas diferem
+   par displacer_kitten: honden_of_cleansing_fire x honden_of_night_s_reach: 359 partidas diferem
+   par displacer_kitten: eidolon_of_blossoms x setessan_champion: 476 partidas diferem
+   par displacer_kitten: cloudshift x flicker_of_fate: 407 partidas diferem
+   par displacer_kitten: chromatic_lantern x fellwar_stone: 341 partidas diferem
+   par displacer_kitten: chromatic_lantern x control_blank_artifact: 511 partidas diferem
+   par displacer_kitten: rampant_growth x control_blank_instant: 491 partidas diferem
+   par displacer_kitten: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 619 partidas diferem
+   par displacer_kitten: soulherder x control_blank_creature_4: 415 partidas diferem
+   par seedborn_muse: honden_of_infinite_rage x honden_of_cleansing_fire: 619 partidas diferem
+   par seedborn_muse: honden_of_infinite_rage x honden_of_night_s_reach: 619 partidas diferem
+   par seedborn_muse: honden_of_cleansing_fire x honden_of_night_s_reach: 371 partidas diferem
+   par seedborn_muse: eidolon_of_blossoms x setessan_champion: 532 partidas diferem
+   par seedborn_muse: cloudshift x flicker_of_fate: 478 partidas diferem
+   par seedborn_muse: chromatic_lantern x fellwar_stone: 418 partidas diferem
+   par seedborn_muse: chromatic_lantern x control_blank_artifact: 588 partidas diferem
+   par seedborn_muse: rampant_growth x control_blank_instant: 578 partidas diferem
+   par seedborn_muse: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 705 partidas diferem
+   par seedborn_muse: soulherder x control_blank_creature_4: 470 partidas diferem
+   par teferi_s_protection: honden_of_infinite_rage x honden_of_cleansing_fire: 589 partidas diferem
+   par teferi_s_protection: honden_of_infinite_rage x honden_of_night_s_reach: 589 partidas diferem
+   par teferi_s_protection: honden_of_cleansing_fire x honden_of_night_s_reach: 368 partidas diferem
+   par teferi_s_protection: eidolon_of_blossoms x setessan_champion: 484 partidas diferem
+   par teferi_s_protection: cloudshift x flicker_of_fate: 419 partidas diferem
+   par teferi_s_protection: chromatic_lantern x fellwar_stone: 373 partidas diferem
+   par teferi_s_protection: chromatic_lantern x control_blank_artifact: 525 partidas diferem
+   par teferi_s_protection: rampant_growth x control_blank_instant: 518 partidas diferem
+   par teferi_s_protection: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 652 partidas diferem
+   par teferi_s_protection: soulherder x control_blank_creature_4: 425 partidas diferem
+   conjunto `antigo` x `depois` (partidas que diferem): base=648, aura_shards=645, displacer_kitten=639, seedborn_muse=474, teferi_s_protection=648
+   conjunto `muse_inicio` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+   conjunto `sem_muse` x `depois` (partidas que diferem): base=327, aura_shards=348, displacer_kitten=315, seedborn_muse=0, teferi_s_protection=327
+   conjunto `prot_off` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+   conjunto `prot_leftover` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+   conjunto `prot_free` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+   conjunto `sem_token_fix` x `depois` (partidas que diferem): base=168, aura_shards=158, displacer_kitten=158, seedborn_muse=162, teferi_s_protection=168
+   conjunto `sem_constelacao` x `depois` (partidas que diferem): base=149, aura_shards=150, displacer_kitten=139, seedborn_muse=145, teferi_s_protection=149
+   conjunto `sem_reducao_generico` x `depois` (partidas que diferem): base=202, aura_shards=208, displacer_kitten=197, seedborn_muse=202, teferi_s_protection=202
+   conjunto `sem_shrine_token_fix` x `depois` (partidas que diferem): base=310, aura_shards=325, displacer_kitten=306, seedborn_muse=293, teferi_s_protection=310
+   conjunto `sem_token_cemiterio` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+== N=2000 sementes+6000000 modo=resiliencia chaves=depois: partidas que diferem da base (de 2000)
+   aura_shards__honden_of_infinite_rage                              497
+   aura_shards__honden_of_cleansing_fire                             500
+   aura_shards__honden_of_night_s_reach                              500
+   aura_shards__go_shintai_of_boundless_vigor                        531
+   aura_shards__sanctum_of_tranquil_light                            539
+   aura_shards__cloudshift                                           350
+   aura_shards__flicker_of_fate                                      353
+   aura_shards__soulherder                                           340
+   aura_shards__eidolon_of_blossoms                                  333
+   aura_shards__setessan_champion                                    340
+   aura_shards__jukai_naturalist                                     356
+   aura_shards__chromatic_lantern                                    355
+   aura_shards__fellwar_stone                                        368
+   aura_shards__rampant_growth                                       368
+   aura_shards__control_blank_artifact                               354
+   aura_shards__control_blank_enchantment                            292
+   aura_shards__control_blank_creature_4                             342
+   aura_shards__control_blank_creature_5                             341
+   aura_shards__control_blank_instant                                340
+   displacer_kitten__honden_of_infinite_rage                         485
+   displacer_kitten__honden_of_cleansing_fire                        410
+   displacer_kitten__honden_of_night_s_reach                         410
+   displacer_kitten__go_shintai_of_boundless_vigor                   512
+   displacer_kitten__sanctum_of_tranquil_light                       514
+   displacer_kitten__cloudshift                                      299
+   displacer_kitten__flicker_of_fate                                 328
+   displacer_kitten__soulherder                                      291
+   displacer_kitten__eidolon_of_blossoms                             255
+   displacer_kitten__setessan_champion                               306
+   displacer_kitten__jukai_naturalist                                364
+   displacer_kitten__chromatic_lantern                               355
+   displacer_kitten__fellwar_stone                                   371
+   displacer_kitten__rampant_growth                                  370
+   displacer_kitten__control_blank_artifact                          367
+   displacer_kitten__control_blank_enchantment                       336
+   displacer_kitten__control_blank_creature_4                        128
+   displacer_kitten__control_blank_creature_5                        217
+   displacer_kitten__control_blank_instant                           239
+   seedborn_muse__honden_of_infinite_rage                            534
+   seedborn_muse__honden_of_cleansing_fire                           448
+   seedborn_muse__honden_of_night_s_reach                            448
+   seedborn_muse__go_shintai_of_boundless_vigor                      578
+   seedborn_muse__sanctum_of_tranquil_light                          583
+   seedborn_muse__cloudshift                                         272
+   seedborn_muse__flicker_of_fate                                    348
+   seedborn_muse__soulherder                                         362
+   seedborn_muse__eidolon_of_blossoms                                278
+   seedborn_muse__setessan_champion                                  363
+   seedborn_muse__jukai_naturalist                                   417
+   seedborn_muse__chromatic_lantern                                  410
+   seedborn_muse__fellwar_stone                                      424
+   seedborn_muse__rampant_growth                                     422
+   seedborn_muse__control_blank_artifact                             419
+   seedborn_muse__control_blank_enchantment                          376
+   seedborn_muse__control_blank_creature_4                           245
+   seedborn_muse__control_blank_creature_5                           147
+   seedborn_muse__control_blank_instant                              170
+   teferi_s_protection__honden_of_infinite_rage                      514
+   teferi_s_protection__honden_of_cleansing_fire                     488
+   teferi_s_protection__honden_of_night_s_reach                      488
+   teferi_s_protection__go_shintai_of_boundless_vigor                542
+   teferi_s_protection__sanctum_of_tranquil_light                    549
+   teferi_s_protection__cloudshift                                   302
+   teferi_s_protection__flicker_of_fate                              325
+   teferi_s_protection__soulherder                                   332
+   teferi_s_protection__eidolon_of_blossoms                          316
+   teferi_s_protection__setessan_champion                            332
+   teferi_s_protection__jukai_naturalist                             368
+   teferi_s_protection__chromatic_lantern                            367
+   teferi_s_protection__fellwar_stone                                378
+   teferi_s_protection__rampant_growth                               378
+   teferi_s_protection__control_blank_artifact                       360
+   teferi_s_protection__control_blank_enchantment                    345
+   teferi_s_protection__control_blank_creature_4                     303
+   teferi_s_protection__control_blank_creature_5                     285
+   teferi_s_protection__control_blank_instant                        237
+   par aura_shards: honden_of_infinite_rage x honden_of_cleansing_fire: 447 partidas diferem
+   par aura_shards: honden_of_infinite_rage x honden_of_night_s_reach: 447 partidas diferem
+   par aura_shards: honden_of_cleansing_fire x honden_of_night_s_reach: 307 partidas diferem
+   par aura_shards: eidolon_of_blossoms x setessan_champion: 329 partidas diferem
+   par aura_shards: cloudshift x flicker_of_fate: 221 partidas diferem
+   par aura_shards: chromatic_lantern x fellwar_stone: 250 partidas diferem
+   par aura_shards: chromatic_lantern x control_blank_artifact: 364 partidas diferem
+   par aura_shards: rampant_growth x control_blank_instant: 363 partidas diferem
+   par aura_shards: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 518 partidas diferem
+   par aura_shards: soulherder x control_blank_creature_4: 293 partidas diferem
+   par displacer_kitten: honden_of_infinite_rage x honden_of_cleansing_fire: 424 partidas diferem
+   par displacer_kitten: honden_of_infinite_rage x honden_of_night_s_reach: 424 partidas diferem
+   par displacer_kitten: honden_of_cleansing_fire x honden_of_night_s_reach: 264 partidas diferem
+   par displacer_kitten: eidolon_of_blossoms x setessan_champion: 332 partidas diferem
+   par displacer_kitten: cloudshift x flicker_of_fate: 247 partidas diferem
+   par displacer_kitten: chromatic_lantern x fellwar_stone: 257 partidas diferem
+   par displacer_kitten: chromatic_lantern x control_blank_artifact: 367 partidas diferem
+   par displacer_kitten: rampant_growth x control_blank_instant: 365 partidas diferem
+   par displacer_kitten: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 497 partidas diferem
+   par displacer_kitten: soulherder x control_blank_creature_4: 305 partidas diferem
+   par seedborn_muse: honden_of_infinite_rage x honden_of_cleansing_fire: 467 partidas diferem
+   par seedborn_muse: honden_of_infinite_rage x honden_of_night_s_reach: 467 partidas diferem
+   par seedborn_muse: honden_of_cleansing_fire x honden_of_night_s_reach: 288 partidas diferem
+   par seedborn_muse: eidolon_of_blossoms x setessan_champion: 371 partidas diferem
+   par seedborn_muse: cloudshift x flicker_of_fate: 291 partidas diferem
+   par seedborn_muse: chromatic_lantern x fellwar_stone: 307 partidas diferem
+   par seedborn_muse: chromatic_lantern x control_blank_artifact: 421 partidas diferem
+   par seedborn_muse: rampant_growth x control_blank_instant: 421 partidas diferem
+   par seedborn_muse: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 570 partidas diferem
+   par seedborn_muse: soulherder x control_blank_creature_4: 333 partidas diferem
+   par teferi_s_protection: honden_of_infinite_rage x honden_of_cleansing_fire: 451 partidas diferem
+   par teferi_s_protection: honden_of_infinite_rage x honden_of_night_s_reach: 451 partidas diferem
+   par teferi_s_protection: honden_of_cleansing_fire x honden_of_night_s_reach: 286 partidas diferem
+   par teferi_s_protection: eidolon_of_blossoms x setessan_champion: 334 partidas diferem
+   par teferi_s_protection: cloudshift x flicker_of_fate: 254 partidas diferem
+   par teferi_s_protection: chromatic_lantern x fellwar_stone: 264 partidas diferem
+   par teferi_s_protection: chromatic_lantern x control_blank_artifact: 375 partidas diferem
+   par teferi_s_protection: rampant_growth x control_blank_instant: 377 partidas diferem
+   par teferi_s_protection: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 532 partidas diferem
+   par teferi_s_protection: soulherder x control_blank_creature_4: 308 partidas diferem
+   conjunto `antigo` x `depois` (partidas que diferem): base=1549, aura_shards=1548, displacer_kitten=1542, seedborn_muse=1518, teferi_s_protection=1491
+   conjunto `muse_inicio` x `depois` (partidas que diferem): base=87, aura_shards=88, displacer_kitten=85, seedborn_muse=0, teferi_s_protection=89
+   conjunto `sem_muse` x `depois` (partidas que diferem): base=147, aura_shards=151, displacer_kitten=143, seedborn_muse=0, teferi_s_protection=149
+   conjunto `prot_off` x `depois` (partidas que diferem): base=1141, aura_shards=1141, displacer_kitten=1135, seedborn_muse=1141, teferi_s_protection=1025
+   conjunto `prot_leftover` x `depois` (partidas que diferem): base=905, aura_shards=904, displacer_kitten=904, seedborn_muse=906, teferi_s_protection=764
+   conjunto `prot_free` x `depois` (partidas que diferem): base=1098, aura_shards=1097, displacer_kitten=1093, seedborn_muse=1104, teferi_s_protection=943
+   conjunto `sem_token_fix` x `depois` (partidas que diferem): base=28, aura_shards=23, displacer_kitten=27, seedborn_muse=27, teferi_s_protection=30
+   conjunto `sem_constelacao` x `depois` (partidas que diferem): base=20, aura_shards=21, displacer_kitten=18, seedborn_muse=21, teferi_s_protection=22
+   conjunto `sem_reducao_generico` x `depois` (partidas que diferem): base=80, aura_shards=83, displacer_kitten=78, seedborn_muse=81, teferi_s_protection=84
+   conjunto `sem_shrine_token_fix` x `depois` (partidas que diferem): base=153, aura_shards=156, displacer_kitten=154, seedborn_muse=144, teferi_s_protection=153
+   conjunto `sem_token_cemiterio` x `depois` (partidas que diferem): base=604, aura_shards=602, displacer_kitten=602, seedborn_muse=596, teferi_s_protection=652
+== N=10000 sementes+7000000 modo=padrao chaves=depois: partidas que diferem da base (de 10000)
+   aura_shards__honden_of_infinite_rage                             3307
+   aura_shards__go_shintai_of_boundless_vigor                       3462
+   aura_shards__sanctum_of_tranquil_light                           3530
+   aura_shards__cloudshift                                          2747
+   aura_shards__eidolon_of_blossoms                                 2695
+   aura_shards__setessan_champion                                   2645
+   aura_shards__jukai_naturalist                                    2751
+   aura_shards__fellwar_stone                                       2838
+   aura_shards__rampant_growth                                      2833
+   aura_shards__control_blank_enchantment                           2535
+   displacer_kitten__honden_of_infinite_rage                        3255
+   displacer_kitten__go_shintai_of_boundless_vigor                  3387
+   displacer_kitten__sanctum_of_tranquil_light                      3435
+   displacer_kitten__cloudshift                                     2561
+   displacer_kitten__eidolon_of_blossoms                            2146
+   displacer_kitten__setessan_champion                              2462
+   displacer_kitten__jukai_naturalist                               2698
+   displacer_kitten__fellwar_stone                                  2775
+   displacer_kitten__rampant_growth                                 2770
+   displacer_kitten__control_blank_creature_4                       1332
+   seedborn_muse__honden_of_infinite_rage                           3292
+   seedborn_muse__go_shintai_of_boundless_vigor                     3436
+   seedborn_muse__sanctum_of_tranquil_light                         3483
+   seedborn_muse__cloudshift                                        2404
+   seedborn_muse__eidolon_of_blossoms                               2156
+   seedborn_muse__setessan_champion                                 2526
+   seedborn_muse__jukai_naturalist                                  2733
+   seedborn_muse__fellwar_stone                                     2827
+   seedborn_muse__rampant_growth                                    2825
+   seedborn_muse__control_blank_creature_5                          1451
+   teferi_s_protection__honden_of_infinite_rage                     3196
+   teferi_s_protection__go_shintai_of_boundless_vigor               3357
+   teferi_s_protection__sanctum_of_tranquil_light                   3416
+   teferi_s_protection__cloudshift                                  1630
+   teferi_s_protection__eidolon_of_blossoms                         2121
+   teferi_s_protection__setessan_champion                           2315
+   teferi_s_protection__jukai_naturalist                            2656
+   teferi_s_protection__fellwar_stone                               2738
+   teferi_s_protection__rampant_growth                              2674
+   teferi_s_protection__control_blank_instant                          0
+   par aura_shards: eidolon_of_blossoms x setessan_champion: 2571 partidas diferem
+   par aura_shards: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 3361 partidas diferem
+   par displacer_kitten: eidolon_of_blossoms x setessan_champion: 2483 partidas diferem
+   par displacer_kitten: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 3249 partidas diferem
+   par seedborn_muse: eidolon_of_blossoms x setessan_champion: 2453 partidas diferem
+   par seedborn_muse: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 3311 partidas diferem
+   par teferi_s_protection: eidolon_of_blossoms x setessan_champion: 2447 partidas diferem
+   par teferi_s_protection: rampant_growth x control_blank_instant: 2674 partidas diferem
+   par teferi_s_protection: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 3277 partidas diferem
+   conjunto `prot_off` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+   conjunto `prot_leftover` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+   conjunto `prot_free` x `depois` (partidas que diferem): base=0, aura_shards=0, displacer_kitten=0, seedborn_muse=0, teferi_s_protection=0
+== N=10000 sementes+7000000 modo=resiliencia chaves=depois: partidas que diferem da base (de 10000)
+   aura_shards__honden_of_infinite_rage                             2682
+   aura_shards__go_shintai_of_boundless_vigor                       2862
+   aura_shards__sanctum_of_tranquil_light                           2914
+   aura_shards__cloudshift                                          1943
+   aura_shards__eidolon_of_blossoms                                 1856
+   aura_shards__setessan_champion                                   1866
+   aura_shards__jukai_naturalist                                    1980
+   aura_shards__fellwar_stone                                       2047
+   aura_shards__rampant_growth                                      2042
+   aura_shards__control_blank_enchantment                           1627
+   displacer_kitten__honden_of_infinite_rage                        2666
+   displacer_kitten__go_shintai_of_boundless_vigor                  2791
+   displacer_kitten__sanctum_of_tranquil_light                      2844
+   displacer_kitten__cloudshift                                     1604
+   displacer_kitten__eidolon_of_blossoms                            1391
+   displacer_kitten__setessan_champion                              1663
+   displacer_kitten__jukai_naturalist                               1974
+   displacer_kitten__fellwar_stone                                  2021
+   displacer_kitten__rampant_growth                                 2018
+   displacer_kitten__control_blank_creature_4                        785
+   seedborn_muse__honden_of_infinite_rage                           2668
+   seedborn_muse__go_shintai_of_boundless_vigor                     2810
+   seedborn_muse__sanctum_of_tranquil_light                         2868
+   seedborn_muse__cloudshift                                        1361
+   seedborn_muse__eidolon_of_blossoms                               1354
+   seedborn_muse__setessan_champion                                 1730
+   seedborn_muse__jukai_naturalist                                  1943
+   seedborn_muse__fellwar_stone                                     1991
+   seedborn_muse__rampant_growth                                    1995
+   seedborn_muse__control_blank_creature_5                           732
+   teferi_s_protection__honden_of_infinite_rage                     2733
+   teferi_s_protection__go_shintai_of_boundless_vigor               2831
+   teferi_s_protection__sanctum_of_tranquil_light                   2870
+   teferi_s_protection__cloudshift                                  1584
+   teferi_s_protection__eidolon_of_blossoms                         1749
+   teferi_s_protection__setessan_champion                           1819
+   teferi_s_protection__jukai_naturalist                            2008
+   teferi_s_protection__fellwar_stone                               2040
+   teferi_s_protection__rampant_growth                              2032
+   teferi_s_protection__control_blank_instant                       1275
+   par aura_shards: eidolon_of_blossoms x setessan_champion: 1833 partidas diferem
+   par aura_shards: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 2828 partidas diferem
+   par displacer_kitten: eidolon_of_blossoms x setessan_champion: 1793 partidas diferem
+   par displacer_kitten: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 2741 partidas diferem
+   par seedborn_muse: eidolon_of_blossoms x setessan_champion: 1738 partidas diferem
+   par seedborn_muse: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 2751 partidas diferem
+   par teferi_s_protection: eidolon_of_blossoms x setessan_champion: 1811 partidas diferem
+   par teferi_s_protection: rampant_growth x control_blank_instant: 2002 partidas diferem
+   par teferi_s_protection: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 2752 partidas diferem
+   conjunto `prot_off` x `depois` (partidas que diferem): base=5965, aura_shards=5973, displacer_kitten=5945, seedborn_muse=5963, teferi_s_protection=5275
+   conjunto `prot_leftover` x `depois` (partidas que diferem): base=4668, aura_shards=4666, displacer_kitten=4665, seedborn_muse=4672, teferi_s_protection=3915
+   conjunto `prot_free` x `depois` (partidas que diferem): base=5637, aura_shards=5643, displacer_kitten=5621, seedborn_muse=5667, teferi_s_protection=4806
+rc=0 confere
+== smoke 20:07:45
+rc=0 smoke
+== instr 20:07:47
+rc=0 instr
+== regressao 20:07:55
+rc=0 regressao
+== det 20:11:19
+rc=0 det

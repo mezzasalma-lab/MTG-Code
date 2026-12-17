@@ -1,0 +1,24 @@
+cartas na lista (com copias de basicos): 100
+nao-terrenos (faces frontais): 65
+curva de MV (nao-terrenos): {1: 8, 2: 22, 3: 12, 4: 15, 5: 7, 6: 1}
+encantamentos (inclui criatura-encantamento): 36
+  com custo generico >= 1 (o desconto de {1} da Jukai Naturalist/Herald of the Pantheon abate): 31
+  com custo generico 0 (o desconto nao abate nada): ['In Search of Greatness', 'Northern Air Temple', 'Sanctum of All', 'Sterling Grove', "Sythis, Harvest's Hand"]
+encantamentos lendarios (+1 Spirit por ativacao do Hei Bai): 21
+Shrines: 17
+criaturas (inclui criatura-encantamento/artefato): 22
+nao-criaturas nao-terreno (gatilham o Displacer Kitten ao conjurar): 43
+aceleracao de mana (regex 'Add {' / busca de terreno; triagem, nao leitura carta a carta): 10 ["Aang's Journey", "An Offer You Can't Refuse", 'Arcane Signet', 'Birds of Paradise', 'Cultivate', 'Enduring Vitality', 'Kyoshi Island Plaza', 'Sanctum Weaver', 'Sol Ring', 'The Mind Stone']
+Game Changers (flag do cache = lista vigente da Wizards 2026-12-14): ['Aura Shards', 'Displacer Kitten', 'Seedborn Muse', "Teferi's Protection"]
+Permanent Fast Mana entre eles: []
+encantamentos que NAO sao criatura (sobrevivem a um wipe de criaturas): 23 de 36
+  Shrines que nao sao criatura: 12 de 17 | Shrines-criatura: ['Go-Shintai of Ancient Wars', 'Go-Shintai of Hidden Cruelty', "Go-Shintai of Life's Origin", 'Go-Shintai of Lost Wisdom', 'Go-Shintai of Shared Purpose']
+  lendarios que nao sao criatura: 13 de 21
+protecao/contramagica na lista: ['Heroic Intervention', 'Ephemerate', 'Swan Song', 'Arcane Denial', "Dovin's Veto", "An Offer You Can't Refuse", "Teferi's Protection"]
+responde ARTEFATO/ENCANTAMENTO/permanente nao-terreno (destroy|exile ... target ...): ['Aura Shards', 'Displacer Kitten', "Go-Shintai of Life's Origin", 'Skybind', 'Teleportation Circle', 'The Mind Stone', 'Touch the Spirit Realm']
+responde criatura (destroy|exile target creature / damage): ['Ephemerate', 'Go-Shintai of Hidden Cruelty', 'Path to Exile', 'Swords to Plowshares', 'Teleportation Circle', 'Thassa, Deep-Dwelling', 'Touch the Spirit Realm', "Waterbender's Restoration"]
+wipe (each creature / all creatures / destroy all / exile all): ['Southern Air Temple']
+contramagica (counter target ... spell): ["An Offer You Can't Refuse", 'Arcane Denial', "Dovin's Veto", 'Swan Song']
+protecao (hexproof|indestructible|phase out|phases out|protection from): ['Heroic Intervention', 'Purphoros, God of the Forge', "Teferi's Protection", 'Thassa, Deep-Dwelling', 'The Mind Stone']
+triagem MLD (destroy/exile/sacrifice ... lands; lands don't untap): []
+triagem turno extra ('extra turn' / 'additional turn'): []

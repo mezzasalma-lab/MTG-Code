@@ -1,0 +1,530 @@
+{
+ "data": "2026-12-16",
+ "nomes_resolvidos": {
+  "Aang's Journey": "Aang's Journey",
+  "Abandoned Air Temple": "Abandoned Air Temple",
+  "An Offer You Can't Refuse": "An Offer You Can't Refuse",
+  "Annie Joins Up": "Annie Joins Up",
+  "Arcane Denial": "Arcane Denial",
+  "Arcane Signet": "Arcane Signet",
+  "Argothian Enchantress": "Argothian Enchantress",
+  "Arid Mesa": "Arid Mesa",
+  "Aura Shards": "Aura Shards",
+  "Badlands": "Badlands",
+  "Basalt Monolith": "Basalt Monolith",
+  "Bayou": "Bayou",
+  "Birds of Paradise": "Birds of Paradise",
+  "Bloodstained Mire": "Bloodstained Mire",
+  "Bloom Tender": "Bloom Tender",
+  "Chromatic Lantern": "Chromatic Lantern",
+  "City of Brass": "City of Brass",
+  "Cloudshift": "Cloudshift",
+  "Command Tower": "Command Tower",
+  "Crescent Island Temple": "Crescent Island Temple",
+  "Cultivate": "Cultivate",
+  "Deadeye Navigator": "Deadeye Navigator",
+  "Destiny Spinner": "Destiny Spinner",
+  "Displacer Kitten": "Displacer Kitten",
+  "Dovin's Veto": "Dovin's Veto",
+  "Dryad of the Ilysian Grove": "Dryad of the Ilysian Grove",
+  "Eidolon of Blossoms": "Eidolon of Blossoms",
+  "Elesh Norn, Mother of Machines": "Elesh Norn, Mother of Machines",
+  "Enchantress's Presence": "Enchantress's Presence",
+  "Enduring Vitality": "Enduring Vitality",
+  "Ephemerate": "Ephemerate",
+  "Farseek": "Farseek",
+  "Fellwar Stone": "Fellwar Stone",
+  "Flicker of Fate": "Flicker of Fate",
+  "Flooded Strand": "Flooded Strand",
+  "Forest": "Forest",
+  "Ghostly Prison": "Ghostly Prison",
+  "Go-Shintai of Ancient Wars": "Go-Shintai of Ancient Wars",
+  "Go-Shintai of Boundless Vigor": "Go-Shintai of Boundless Vigor",
+  "Go-Shintai of Hidden Cruelty": "Go-Shintai of Hidden Cruelty",
+  "Go-Shintai of Life's Origin": "Go-Shintai of Life's Origin",
+  "Go-Shintai of Lost Wisdom": "Go-Shintai of Lost Wisdom",
+  "Go-Shintai of Shared Purpose": "Go-Shintai of Shared Purpose",
+  "Greater Auramancy": "Greater Auramancy",
+  "Hall of Heliod's Generosity": "Hall of Heliod's Generosity",
+  "Hallowed Haunting": "Hallowed Haunting",
+  "Hei Bai, Forest Guardian": "Hei Bai, Forest Guardian",
+  "Herald of the Pantheon": "Herald of the Pantheon",
+  "Heroic Intervention": "Heroic Intervention",
+  "Honden of Cleansing Fire": "Honden of Cleansing Fire",
+  "Honden of Infinite Rage": "Honden of Infinite Rage",
+  "Honden of Life's Web": "Honden of Life's Web",
+  "Honden of Night's Reach": "Honden of Night's Reach",
+  "Honden of Seeing Winds": "Honden of Seeing Winds",
+  "Idyllic Tutor": "Idyllic Tutor",
+  "In Search of Greatness": "In Search of Greatness",
+  "Indatha Triome": "Indatha Triome",
+  "Island": "Island",
+  "Jukai Naturalist": "Jukai Naturalist",
+  "Ketria Triome": "Ketria Triome",
+  "Kyoshi Island Plaza": "Kyoshi Island Plaza",
+  "Marsh Flats": "Marsh Flats",
+  "Misty Rainforest": "Misty Rainforest",
+  "Mountain": "Mountain",
+  "Nature's Lore": "Nature's Lore",
+  "Northern Air Temple": "Northern Air Temple",
+  "Path to Exile": "Path to Exile",
+  "Plains": "Plains",
+  "Plateau": "Plateau",
+  "Propaganda": "Propaganda",
+  "Purphoros, God of the Forge": "Purphoros, God of the Forge",
+  "Rampant Growth": "Rampant Growth",
+  "Replenish": "Replenish",
+  "Rings of Brighthearth": "Rings of Brighthearth",
+  "Sanctum Weaver": "Sanctum Weaver",
+  "Sanctum of All": "Sanctum of All",
+  "Sanctum of Calm Waters": "Sanctum of Calm Waters",
+  "Sanctum of Fruitful Harvest": "Sanctum of Fruitful Harvest",
+  "Sanctum of Shattered Heights": "Sanctum of Shattered Heights",
+  "Sanctum of Stone Fangs": "Sanctum of Stone Fangs",
+  "Sanctum of Tranquil Light": "Sanctum of Tranquil Light",
+  "Savannah": "Savannah",
+  "Scalding Tarn": "Scalding Tarn",
+  "Scrubland": "Scrubland",
+  "Seedborn Muse": "Seedborn Muse",
+  "Setessan Champion": "Setessan Champion",
+  "Skybind": "Skybind",
+  "Sol Ring": "Sol Ring",
+  "Soulherder": "Soulherder",
+  "Southern Air Temple": "Southern Air Temple",
+  "Sphere of Safety": "Sphere of Safety",
+  "Sterling Grove": "Sterling Grove",
+  "Swamp": "Swamp",
+  "Swan Song": "Swan Song",
+  "Swords to Plowshares": "Swords to Plowshares",
+  "Sythis, Harvest's Hand": "Sythis, Harvest's Hand",
+  "Taiga": "Taiga",
+  "Teferi's Protection": "Teferi's Protection",
+  "Teleportation Circle": "Teleportation Circle",
+  "Thassa, Deep-Dwelling": "Thassa, Deep-Dwelling",
+  "The Mind Stone": "The Mind Stone",
+  "The Spirit Oasis": "The Spirit Oasis",
+  "Three Visits": "Three Visits",
+  "Touch the Spirit Realm": "Touch the Spirit Realm",
+  "Tropical Island": "Tropical Island",
+  "Tundra": "Tundra",
+  "Underground Sea": "Underground Sea",
+  "Verdant Catacombs": "Verdant Catacombs",
+  "Waterbender's Restoration": "Waterbender's Restoration",
+  "Weaver of Harmony": "Weaver of Harmony",
+  "Windswept Heath": "Windswept Heath",
+  "Yavimaya, Cradle of Growth": "Yavimaya, Cradle of Growth"
+ },
+ "nao_reconhecidos": [],
+ "base": {},
+ "base_quase_n": 94,
+ "controle_positivo_ok": true,
+ "controle_corte_ok": true,
+ "controle_generico_ok": true,
+ "trocas": {
+  "Aura Shards -> Honden of Infinite Rage": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Honden of Cleansing Fire": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Honden of Night's Reach": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Go-Shintai of Boundless Vigor": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Sanctum of Tranquil Light": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Cloudshift": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Flicker of Fate": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Soulherder": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Eidolon of Blossoms": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Setessan Champion": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Jukai Naturalist": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Chromatic Lantern": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Fellwar Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Aura Shards -> Rampant Growth": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Honden of Infinite Rage": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Honden of Cleansing Fire": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Honden of Night's Reach": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Go-Shintai of Boundless Vigor": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Sanctum of Tranquil Light": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Cloudshift": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Flicker of Fate": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Soulherder": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Eidolon of Blossoms": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Setessan Champion": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Jukai Naturalist": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Chromatic Lantern": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Fellwar Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Displacer Kitten -> Rampant Growth": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Honden of Infinite Rage": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Honden of Cleansing Fire": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Honden of Night's Reach": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Go-Shintai of Boundless Vigor": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Sanctum of Tranquil Light": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Cloudshift": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Flicker of Fate": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Soulherder": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Eidolon of Blossoms": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Setessan Champion": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Jukai Naturalist": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Chromatic Lantern": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Fellwar Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Seedborn Muse -> Rampant Growth": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Honden of Infinite Rage": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Honden of Cleansing Fire": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Honden of Night's Reach": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Go-Shintai of Boundless Vigor": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Sanctum of Tranquil Light": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Cloudshift": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Flicker of Fate": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Soulherder": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Eidolon of Blossoms": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Setessan Champion": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Jukai Naturalist": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Chromatic Lantern": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Fellwar Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Teferi's Protection -> Rampant Growth": {
+   "novos": {},
+   "sumiram": []
+  }
+ },
+ "so_corte": {
+  "Aura Shards": {
+   "sumiram": [],
+   "sumiram_quase": 0,
+   "novos": []
+  },
+  "Displacer Kitten": {
+   "sumiram": [],
+   "sumiram_quase": 5,
+   "novos": []
+  },
+  "Seedborn Muse": {
+   "sumiram": [],
+   "sumiram_quase": 0,
+   "novos": []
+  },
+  "Teferi's Protection": {
+   "sumiram": [],
+   "sumiram_quase": 7,
+   "novos": []
+  }
+ },
+ "quase_por_game_changer": {
+  "Aura Shards": {},
+  "Displacer Kitten": {
+   "Blazing Firesinger // Seething Song + Displacer Kitten": {
+    "id": "1170-7494",
+    "bracketTag": "R",
+    "falta": [
+     "Blazing Firesinger // Seething Song"
+    ],
+    "produz": [
+     "Infinite creature ETB",
+     "Infinite creature LTB",
+     "Infinite magecraft triggers",
+     "Infinite red mana",
+     "Infinite storm count"
+    ]
+   },
+   "Chancellor of the Spires + Displacer Kitten": {
+    "id": "1170-6513",
+    "bracketTag": "P",
+    "falta": [
+     "Chancellor of the Spires"
+    ],
+    "produz": [
+     "Near-infinite magecraft triggers",
+     "Near-infinite creature ETB",
+     "Near-infinite creature LTB",
+     "Near-infinite storm count",
+     "Near-infinite casts of instant and sorcery cards in opponents' graveyards"
+    ]
+   },
+   "Displacer Kitten + Goblin Glasswright // Craft with Pride": {
+    "id": "1170-7520",
+    "bracketTag": "P",
+    "falta": [
+     "Goblin Glasswright // Craft with Pride"
+    ],
+    "produz": [
+     "Infinite artifact ETB",
+     "Infinite artifact LTB",
+     "Infinite creature ETB",
+     "Infinite creature LTB",
+     "Infinite magecraft triggers",
+     "Infinite storm count"
+    ]
+   },
+   "Displacer Kitten + Neera, Wild Mage": {
+    "id": "1170-4987",
+    "bracketTag": "P",
+    "falta": [
+     "Neera, Wild Mage"
+    ],
+    "produz": [
+     "Cast any spell of your choice from your library",
+     "Infinite cast triggers for all spells in your library",
+     "Infinite magecraft triggers",
+     "Infinite storm count"
+    ]
+   },
+   "Displacer Kitten + Sol Ring + Teferi, Time Raveler": {
+    "id": "1170-4761-5034",
+    "bracketTag": "P",
+    "falta": [
+     "Teferi, Time Raveler"
+    ],
+    "produz": [
+     "Infinite card draw",
+     "Infinite draw triggers",
+     "Near-infinite colorless mana",
+     "Near-infinite storm count"
+    ]
+   }
+  },
+  "Seedborn Muse": {},
+  "Teferi's Protection": {
+   "Ad Nauseam + Teferi's Protection": {
+    "id": "335-5141",
+    "bracketTag": "R",
+    "falta": [
+     "Ad Nauseam"
+    ],
+    "produz": [
+     "Infinite card draw"
+    ]
+   },
+   "Apocalypse + Teferi's Protection": {
+    "id": "4274-5141",
+    "bracketTag": "R",
+    "falta": [
+     "Apocalypse"
+    ],
+    "produz": [
+     "Discard your hand",
+     "Exile all permanents opponents control",
+     "Mass Land Denial"
+    ]
+   },
+   "Balancing Act + Teferi's Protection": {
+    "id": "70-5141",
+    "bracketTag": "R",
+    "falta": [
+     "Balancing Act"
+    ],
+    "produz": [
+     "Each opponent sacrifices all permanents they control",
+     "Mass Land Denial"
+    ]
+   },
+   "Obliterate + Teferi's Protection": {
+    "id": "2548-5141",
+    "bracketTag": "R",
+    "falta": [
+     "Obliterate"
+    ],
+    "produz": [
+     "Mass Land Denial",
+     "Destroy all lands, creatures, and artifacts your opponents control"
+    ]
+   },
+   "Spellbinder + Teferi's Protection": {
+    "id": "1328-5141",
+    "bracketTag": "S",
+    "falta": [
+     "Spellbinder"
+    ],
+    "produz": [
+     "Permanents you control phase out during your opponents' turns",
+     "You have protection from everything during your opponents' turns",
+     "Your life total can't change during your opponents' turns",
+     "Lock"
+    ]
+   },
+   "Teferi's Protection + Worldfire": {
+    "id": "3765-5141",
+    "bracketTag": "R",
+    "falta": [
+     "Worldfire"
+    ],
+    "produz": [
+     "Each opponent's life total becomes 1",
+     "Exile all cards in hands and graveyards",
+     "Exile all permanents opponents control",
+     "Mass Land Denial"
+    ]
+   },
+   "Teferi's Protection + Zethi, Arcane Blademaster": {
+    "id": "249-5141",
+    "bracketTag": "S",
+    "falta": [
+     "Zethi, Arcane Blademaster"
+    ],
+    "produz": [
+     "Permanents you control phase out during your opponents' turns",
+     "Your life total can't change during your opponents' turns",
+     "Lock"
+    ]
+   }
+  }
+ }
+}

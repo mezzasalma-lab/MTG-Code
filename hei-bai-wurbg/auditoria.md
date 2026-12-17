@@ -215,3 +215,16 @@ mais forte do que qualquer número reportado antes desta revisão.
 
 Detalhes e fatos por script: `hei-bai-wurbg/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
 **Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).
+
+<!-- bracket-2026-12-16-qual-gc-cortar -->
+
+---
+
+## Adendo de 2026-12-16: qual Game Changer cortar para voltar ao Bracket 3 (medição; nenhuma carta foi trocada)
+
+> **Pedido do usuário:** *"Qual GC eu tiro do Hei Bai e pelo que eu troco?"*. **O Bracket declarado (3) NÃO foi alterado e nenhuma carta da lista foi trocada**; esta seção só registra fatos e medições. A decisão é do usuário.
+
+- **Fatos (script `orquestracao/estrutura_hei_bai.py` e `resumos/candidatas_vs_game_changers.txt`, lista vigente da Wizards de 2026-12-14):** o deck tem **4 Game Changers** (Aura Shards, Displacer Kitten, Seedborn Muse, Teferi's Protection) e **0** de Permanent Fast Mana. O Bracket 3 (Clash) admite até 3 e nenhuma Permanent Fast Mana: **sair exatamente 1 dos 4** basta para o critério duro, ou o usuário declara o Bracket 4 (High-Power, até 6). Nenhuma das 14 candidatas medidas é Game Changer nem Permanent Fast Mana.
+- **Commander Spellbook (lista atual, 112 nomes resolvidos, 0 não reconhecidos, controles positivo, de corte e genérico passaram; `resumos/spellbook_hei_bai.txt`):** **0 combos completos** na lista atual e depois de cada um dos 56 cortes/trocas medidos (4 cortes × 14 candidatas): nenhum combo aparece nem some. Combos "quase" (falta 1 carta fora da lista): Displacer Kitten 5, Teferi's Protection 7 (4 deles com peça de Mass Land Denial que o deck não tem: Apocalypse, Balancing Act, Obliterate, Worldfire), Aura Shards 0, Seedborn Muse 0. Intenção do usuário sobre combo, turno extra e Mass Land Denial: **não perguntada**. Triagem por regex no oráculo das não-terrenos (`resumos/estrutura_deck_hei_bai.txt`, rodada de hoje): **0 acertos** para Mass Land Denial e para turno extra (regex é triagem, não prova).
+- **Medição de qual corte custa menos e pelo que trocar:** `resultados-ab/2026-12-16-substitutos-gc/LEIAME.md` (A/B pareado N=10.000 nos dois modos, 19 indicadores limitados, controle "corpo genérico no mesmo slot"). Resumo: **a Displacer Kitten (−15/−14 indicadores) e a Seedborn Muse (−11/−3) fazem falta; a Teferi's Protection só custa se o simulador a segura com mana que sobra (−14 na resiliência) e ajuda a cortar se ele reserva mana para ela (+8); a Aura Shards parece barata de cortar (+9/+7) por uma convenção do simulador, e o valor real dela (destruir artefato e encantamento de oponente) é estado de oponente que o simulador não modela**. Leitura de escopo e do que o simulador não vê no LEIAME da pasta.
+- **Não verificado (Regra #7):** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista, cor das candidatas (o simulador do Hei Bai usa mana agregado, sem pips), P/T e combate, e os 19 outros simuladores.

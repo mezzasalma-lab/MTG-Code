@@ -136,6 +136,13 @@ Estado anterior da skill (2026-09-26): `SKILL.md` + 3 referências. Agora:
 - `varredura-2026-10-05/scripts/audit_cast_remove_depois_do_pay.py` (script novo, com controle positivo) e saída em `varredura-2026-10-05/resumos/audit_cast_remove_depois_do_pay_2026-12-16.txt`.
 - **Como foi feito (Regra #9):** `--para-skill` (os 4 espelhos já estavam iguais na skill viva) e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: não toquei). `SHA256SUMS` regenerado. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.**
 
+## O que mudou na atualização de 2026-12-17 (classe (t) de motor, achada no Hei Bai ao medir qual Game Changer cortar)
+
+- **Pedido do usuário:** *"Qual GC eu tiro do Hei Bai e pelo que eu troco?"*. Nenhuma carta foi trocada e nenhum Bracket mudou.
+- `CLAUDE.md` (espelho `references/CLAUDE-repositorio.md`): **Regra #10, classe (t)** nova: ficha tratada como carta numa zona que não é o campo (CR 111.7/111.8; chave `TOKEN_CEASES_TO_EXIST`; `KeyError: 'Shrine Token'`), mais as outras 6 chaves de motor da rodada (blink de ficha, janelas do Seedborn Muse, política de proteção no modo de resiliência, constelação em todo ponto de entrada, redução de `{1}` só no genérico, Shrine Token não lendária); **escopo declarado: só o Hei Bai corrigido, os outros 19 simuladores não foram examinados**.
+- `references/user-standing-rules.md`: bullet novo na seção 21 (as 7 chaves, o limite do simulador no corte da Teferi's Protection, o artefato de convenção do corte da Aura Shards, a recomendação com confiança moderada).
+- **Como foi feito (Regra #9):** `--para-skill` e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: não toquei). `SHA256SUMS` regenerado e `mtg-commander.zip` refeito. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.**
+
 ## Como restaurar / reinstalar
 
 1. **Claude Code (pasta de skills):** copie `skills-backup/mtg-commander/` inteira para `~/.claude/skills/mtg-commander/`.

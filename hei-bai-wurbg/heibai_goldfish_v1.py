@@ -161,29 +161,26 @@ Simplificacoes documentadas (nao inventadas — omissoes explicitas)
   convencao desta biblioteca e nunca simular decisao simetrica/assimetrica
   sem oponente real, entao e tratada como interacao pura.
 - Seedborn Muse: "Untap all permanents you control during EACH OTHER
-  PLAYER'S untap step" — genuinamente fora de escopo aqui, nao so uma
-  aproximacao: este simulador so avanca os SEUS proprios turnos
-  (`play_turn` num loop de `turns`), nunca modela um untap step de
-  oponente, entao o gatilho real da carta nunca teria uma janela pra
-  disparar neste modelo especifico, mesmo implementado literalmente.
-  Corpo 2/4 vanilla no goldfish. Achado real 2026-08-27 (usuario pediu
-  foco nas cartas ainda nao conferidas ponto a ponto): a tag
-  'untap_all' existia na CARD_DB mas nunca era checada em lugar nenhum —
-  agora documentada aqui como fora de escopo de verdade, nao mais um
-  buraco silencioso.
+  PLAYER'S untap step". ATUALIZADO em 2026-12-16 (a nota antiga dizia
+  "genuinamente fora de escopo" porque o simulador so' avancava os SEUS
+  turnos; isso era uma convencao do motor, nao um limite da carta, Regra #5):
+  agora modelado atras de `MUSE_UNTAP_WINDOWS` (3 janelas por rodada, uma por
+  oponente; ver o bloco de chaves de 2026-12-16 mais abaixo). Com a chave
+  desligada o Muse volta a ser corpo vanilla, bit a bit como antes.
 - Greater Auramancy / Sterling Grove (metade do shroud): "other
   enchantments you control have shroud" — protecao pura contra
   targeting de oponente; como este simulador nao modela NENHUMA acao do
   oponente contra nosso board (sem remocao/contramagia real vindo do
   outro lado), shroud nao tem efeito numerico possivel de capturar aqui,
-  fora de escopo pela mesma razao do Seedborn Muse.
+  fora de escopo no modo goldfish; no modo de resiliencia (acoes de oponente
+  modeladas) a lacuna continua: o shroud NAO e' modelado.
 - Sphere of Safety (auditoria de checklist 2026-08-28, habilidades
   estaticas): oraculo real e' puramente defensivo — "Creatures can't
   attack you or planeswalkers you control unless their controller pays
   {X}..." — sem NENHUM efeito no proprio board/mana/draw. Como este
   simulador nao modela ataques de oponente contra nos, e' fora de
-  escopo pela mesma razao do Seedborn Muse/shroud, tag "defense" e' so
-  documentacional, corretamente sem dispatch.
+  escopo (o simulador nao modela ataques de oponente contra nos), tag
+  "defense" e' so documentacional, corretamente sem dispatch.
 - Enduring Vitality / Enduring Tenacity-style (auditoria de checklist
   2026-08-28): "When ~ dies, if it was a creature, return it to the
   battlefield... It's an enchantment" — clausula de resiliencia pos-
@@ -239,6 +236,7 @@ LEGENDARY_CREATURES = {
     # control") nunca se aplicava ao ping de dano da Purphoros nem ao
     # blink de end step da Thassa.
     "Purphoros, God of the Forge", "Thassa, Deep-Dwelling",
+    "Go-Shintai of Boundless Vigor",   # candidata de 2026-12-16 (so' entra via `swap`): "Legendary Enchantment Creature — Shrine"
 }
 
 # --- Terrenos (35) ----------------------------------------------------------
@@ -379,9 +377,9 @@ add("Waterbender's Restoration", 2, "instant", {"blink_x"})
 add("Aang's Journey", 2, "sorcery", {"land_tutor_kicker_shrine"})
 add("Cultivate", 3, "sorcery", {"land_tutor2"})
 add("Farewell", 6, "sorcery", {"interaction"})
-# Aura Shards: NAO esta na lista.md — cadastrada so pra permitir o teste
-# comparativo `heibai_aurashards_test.py`. {1}{G}{W}, Enchantment.
-# Game Changer real (confirmado contra is:gamechanger). Oraculo real:
+# Aura Shards: ESTA na lista.md desde 2026-08-24 (entrou no lugar do Farewell, pedido do usuario);
+# o teste comparativo `heibai_aurashards_test.py` foi o motivo do cadastro original. {1}{G}{W}, Enchantment.
+# Game Changer (lista oficial da Wizards de 2026-12-14; `game-changers/LISTA-VIGENTE.md`). Oraculo real:
 # "Whenever a creature you control enters, you may destroy target
 # artifact or enchantment." SEM 'another' (dispara ate na propria
 # criatura entrando, diferente do Purphoros) — efeito real implementado
@@ -397,6 +395,34 @@ add("Three Visits", 2, "sorcery", {"land_tutor1"})
 add("Arcane Signet", 2, "artifact", {"rock1"})
 add("Sol Ring", 1, "artifact", {"rock2"})
 add("The Mind Stone", 2, "artifact", {"rock1", "blink_endstep_harnessed"})
+
+# --- Candidatas a substituta de Game Changer (rodada de 2026-12-16, pedido "Qual GC eu tiro do Hei Bai e pelo que eu troco?") ---------------------------------------------------------
+# NENHUMA esta' na `lista.md`: so' entram em jogo via `swap=(sai, entra)` (A/B pareado, `library_with_swap`). Oraculo e rulings lidos ao vivo ANTES de implementar (Regra #3):
+# `resultados-ab/2026-12-16-substitutos-gc/resumos/rulings_substitutas.md`. Cada carta tem TODAS as clausulas do oraculo modeladas ou documentadas (Regra #1); P/T e combate do JOGADOR nao
+# sao modelados neste arquivo para NENHUMA carta (docstring do topo), o que e' dito em cada carta abaixo.
+add("Honden of Infinite Rage", 3, "enchantment", {"shrine"})        # upkeep: dano a "any target" = numero de Shrines (proxy de dano, igual ao Go-Shintai of Ancient Wars)
+add("Honden of Cleansing Fire", 4, "enchantment", {"shrine"})       # upkeep: ganha 2 de vida por Shrine
+add("Honden of Night's Reach", 4, "enchantment", {"shrine"})        # upkeep: o oponente descarta 1 carta por Shrine (estado de oponente: so' contador)
+add("Go-Shintai of Boundless Vigor", 2, "enchantment_creature", {"shrine", "legendary_creature"})   # Trample; fim de turno: paga {1} -> 1 contador +1/+1 na Shrine por Shrine
+add("Sanctum of Tranquil Light", 1, "enchantment", {"shrine"})      # {5}{W}: tap target creature; custa {1} a menos por Shrine (so' o generico)
+add("Cloudshift", 1, "instant", {"blink_creature_instant"})         # exila criatura sua e devolve (so' criatura; ficha nao volta)
+add("Flicker of Fate", 2, "instant", {"blink_any_instant"})         # exila criatura OU encantamento seu e devolve (alcanca as Shrines)
+add("Soulherder", 3, "creature", {"blink_endstep_soulherder"})      # fim de turno: exila OUTRA criatura sua e devolve; contador +1/+1 por criatura exilada
+add("Eidolon of Blossoms", 4, "enchantment_creature", {"constellation_draw"})   # constellation: compra 1 quando ela OU outro encantamento seu entra
+add("Setessan Champion", 3, "creature", {"constellation_draw"})     # constellation: +1/+1 e compra 1 quando um encantamento seu entra
+add("Jukai Naturalist", 2, "enchantment_creature", {"enchant_cost_reduce1"})   # Lifelink; magia de encantamento custa {1} a menos
+add("Chromatic Lantern", 3, "artifact", {"rock1"})                  # {T}: 1 mana de qualquer cor; terrenos ganham "{T}: any color" (cor nao modelada: modelo agregado)
+add("Fellwar Stone", 2, "artifact", {"rock1"})                      # {T}: 1 mana de qualquer cor que um terreno de oponente produza (cor nao modelada)
+add("Rampant Growth", 2, "sorcery", {"land_tutor1"})                # busca 1 basico, entra virado
+add("Control Blank Artifact", 2, "artifact", set())                 # controle: artefato de MV2 sem habilidade (esperado ruim)
+add("Control Blank Enchantment", 3, "enchantment", set())           # controle: encantamento de MV3 sem habilidade (esperado ruim; ainda dispara Enchantress/Kitten/Skybind)
+# Controles "corpo generico no mesmo slot" dos 4 Game Changers cortaveis (decomposicao do valor do TEXTO: carta - corpo de mesmo tipo e custo). So' alcancaveis por `swap`.
+add("Control Blank Creature 4", 4, "creature", set())               # controle do Displacer Kitten (MV4): criatura sem habilidade; ainda dispara Purphoros/Aura Shards ao entrar
+add("Control Blank Creature 5", 5, "creature", set())               # controle do Seedborn Muse (MV5): idem
+add("Control Blank Instant", 3, "instant", {"interaction"})         # controle da Teferi's Protection (MV3): instantanea sem texto, segurada na mao como ela (tag `interaction`: nunca conjurada pelo loop guloso)
+CANDIDATAS = ("Honden of Infinite Rage", "Honden of Cleansing Fire", "Honden of Night's Reach", "Go-Shintai of Boundless Vigor", "Sanctum of Tranquil Light", "Cloudshift",
+              "Flicker of Fate", "Soulherder", "Eidolon of Blossoms", "Setessan Champion", "Jukai Naturalist", "Chromatic Lantern", "Fellwar Stone", "Rampant Growth",
+              "Control Blank Artifact", "Control Blank Enchantment", "Control Blank Creature 4", "Control Blank Creature 5", "Control Blank Instant")
 
 # --- Token sintetico -------------------------------------------------------------
 add("Shrine Token", 0, "enchantment_creature", {"shrine", "token"})
@@ -447,6 +473,12 @@ CARD_COLORS = {
     "Touch the Spirit Realm": frozenset({"W"}),
     "Monk Token": frozenset({"R"}), "Spirit Token": frozenset(), "Shrine Token": frozenset(),
     "Arcane Signet": frozenset(), "Sol Ring": frozenset(),
+    # candidatas de 2026-12-16 (so' contam se entrarem via `swap`; Scryfall `colors`, conferido no cache)
+    "Honden of Infinite Rage": frozenset({"R"}), "Honden of Cleansing Fire": frozenset({"W"}), "Honden of Night's Reach": frozenset({"B"}),
+    "Go-Shintai of Boundless Vigor": frozenset({"G"}), "Sanctum of Tranquil Light": frozenset({"W"}), "Soulherder": frozenset({"W", "U"}),
+    "Eidolon of Blossoms": frozenset({"G"}), "Setessan Champion": frozenset({"G"}), "Jukai Naturalist": frozenset({"G", "W"}),
+    "Chromatic Lantern": frozenset(), "Fellwar Stone": frozenset(), "Control Blank Artifact": frozenset(), "Control Blank Enchantment": frozenset(),
+    "Control Blank Creature 4": frozenset(), "Control Blank Creature 5": frozenset(), "Control Blank Instant": frozenset(),
 }
 
 
@@ -516,6 +548,12 @@ class GameState:
     interaction_spells_cast_total: int = 0
     aura_shards_destroys_total: int = 0
     proxy_life_gained_total: int = 0
+    # --- Candidatas de 2026-12-16: contadores NOVOS, zero sem as candidatas (so' leitura; nao entram na decisao de nada)
+    shrine_counters_total: int = 0      # Go-Shintai of Boundless Vigor: contadores +1/+1 postos (P/T nao e' modelado)
+    opp_discard_total: int = 0          # Honden of Night's Reach: cartas que os oponentes descartariam (estado de oponente: so' contador)
+    tranquil_taps_total: int = 0        # Sanctum of Tranquil Light: ativacoes ("tap target creature", proxy)
+    constellation_draws_total: int = 0  # Eidolon of Blossoms / Setessan Champion: compras por constellation
+    tokens_ceased_total: int = 0        # TOKEN_CEASES_TO_EXIST: fichas que iriam ao cemiterio e deixam de existir (CR 111.7); so' contador (leitura)
     library_emptied: bool = False
     ramp_pieces_cast: int = 0
     # Go-Shintai of Life's Origin / Hall of Heliod's Generosity - ativadas
@@ -558,6 +596,15 @@ class GameState:
     smart_graveyard_snipe_log: list = field(default_factory=list)
     enduring_vitality_enchantment_only: bool = False
     wiped_this_round: bool = False  # achado real do usuario 2026-09-20 (2a rodada): board wipe e' simetrico -- vale pra toda a rodada, nao so' o turno do oponente que fez o wipe. Reset em simulate_one_with_interaction() no inicio de cada rodada. Mesmo padrao do Megatron/Ur-Dragon.
+    # --- Rodada de 2026-12-16 (Seedborn Muse / respostas de protecao / troca de carta): campos NOVOS, neutros com as chaves desligadas
+    muse_windows_total: int = 0                 # janelas de untap do Seedborn Muse que de fato rodaram (uma por oponente por rodada)
+    muse_window_mana_spent_total: int = 0       # mana gasto DENTRO das janelas (nao entra em `mana_spent_this_turn`: o turno proprio nao e' alterado)
+    hold_reserve: int = 0                       # mana segurado no MEU turno para uma resposta de protecao (politica `reserve`); sempre 0 fora do meu turno
+    phased_out_this_round: bool = False         # Teferi's Protection ja' resolveu nesta rodada: os meus permanentes estao fora de fase ate' o meu proximo turno
+    protection_cards_cast_total: int = 0        # cartas de protecao/contramagica realmente usadas como resposta
+    protection_events_nullified_total: int = 0  # eventos do oponente (wipe/remocao/contramagica do comandante) anulados por uma resposta
+    phase_nullified_events_total: int = 0       # eventos anulados porque a Teferi's Protection da mesma rodada ja' estava em efeito
+    protection_log: list = field(default_factory=list)
 
 
 def draw_cards(state: GameState, n: int):
@@ -593,6 +640,36 @@ def create_tokens(state: GameState, token_name: str, n: int):
             shrine_enters(state, token_name, is_token=True)
         if is_creature_card(token_name):
             creature_enters_hook(state, token_name, is_token=True)
+        if is_enchantment_card(token_name):
+            enchantment_entered_extra(state, token_name)   # constellation (Eidolon/Setessan) e, com a chave, Skybind: o Shrine Token tambem e' encantamento entrando
+
+
+# Rodada de 2026-12-16: gatilho "whenever an enchantment you control enters" (constellation, Skybind) ligado em TODOS os pontos de entrada (carta, ficha, reentrada por blink).
+# Antes o Skybind so' disparava em `enter_battlefield` (carta): a Shrine Token (Go-Shintai of Life's Origin, Hei Bai nao) e o encantamento que reentra por blink nunca o disparavam (Regra #10 do CLAUDE.md,
+# classe "gatilho compartilhado ligado so' em alguns dos pontos"). Ruling das candidatas (Eidolon of Blossoms 2014-04-26, Setessan Champion 2020-01-24): "A constellation ability triggers whenever an enchantment
+# enters the battlefield under your control for any reason. Enchantments with other card types, such as enchantment creatures, will also cause constellation abilities to trigger."
+# CONSTELLATION_ALL_ENTRIES: chave so' do Skybind (carta da lista); as candidatas constellation sempre usam todos os pontos. False = comportamento antigo do Skybind, bit a bit.
+CONSTELLATION_ALL_ENTRIES = True
+ENCH_REDUCTION_GENERIC_ONLY = True   # a reducao "{1} less" (Herald of the Pantheon, Jukai Naturalist) so' abate GENERICO (CR 601.2f); False = o antigo `max(0, mv - 1)`, que reduzia tambem o custo colorido
+SHRINE_TOKEN_NOT_LEGENDARY = True   # a Shrine Token (1/1 incolor, Go-Shintai of Life's Origin) NAO e' lendaria: nao conta para "for each legendary enchantment you control" do Hei Bai; False = o antigo (contava)
+TOKEN_CEASES_TO_EXIST = True   # CR 111.7/111.8: uma ficha que vai a outra zona que nao o campo deixa de existir e NAO e' carta no cemiterio. Antes `put_into_graveyard` empilhava 'Shrine Token'/'Spirit Token'/'Monk Token' no cemiterio e os consumidores de 'encantamento no cemiterio' (Go-Shintai of Life's Origin, Hall of Heliod's Generosity, Replenish, o exilio de cemiterio do oponente) tratavam a Shrine Token como carta: ela voltava ao campo, ia ao topo da biblioteca e era COMPRADA/descartada como carta (KeyError em `effective_cost` na semente 7.004.573 do lote de finais); False = comportamento antigo, bit a bit
+
+
+def constellation_draw(state: GameState):
+    """Eidolon of Blossoms / Setessan Champion: compra 1 por gatilho; Elesh Norn, Mother of Machines dobra (o gatilho e' causado por um permanente entrando). Nenhuma das duas e' lendaria (Annie nao dobra).
+    O contador +1/+1 do Setessan Champion nao e' modelado (P/T de criatura nao e' rastreado neste arquivo)."""
+    for src in ("Eidolon of Blossoms", "Setessan Champion"):
+        if src in state.battlefield:
+            for _ in range(resolve_times(state, src, True, False, False)):
+                draw_cards(state, 1)
+                state.constellation_draws_total += 1
+
+
+def enchantment_entered_extra(state: GameState, name: str):
+    """Pontos de entrada que NAO passam por `enter_battlefield` (ficha, blink): constellation sempre; Skybind so' com `CONSTELLATION_ALL_ENTRIES`."""
+    if CONSTELLATION_ALL_ENTRIES:
+        on_any_enchantment_enters(state, name)
+    constellation_draw(state)
 
 
 # ---------------------------------------------------------------------------
@@ -799,6 +876,10 @@ def best_shrine_to_reblink(state: GameState) -> Optional[str]:
     simulador repiscar alvos ilegais (Shrines puras nao sao criaturas)."""
     candidates = [n for n in state.battlefield if is_shrine(n) and SHRINE_SELF_ETB.get(n) is not None]
     if not candidates:
+        # candidatas constellation (2026-12-16): com Eidolon of Blossoms/Setessan Champion em campo, QUALQUER Shrine nao-ficha que reentra compra 1 carta
+        if "Eidolon of Blossoms" in state.battlefield or "Setessan Champion" in state.battlefield:
+            others = [n for n in state.battlefield if is_shrine(n) and n not in TOKEN_NAMES]
+            return others[0] if others else None
         return None
     priority = ["The Spirit Oasis", "Kyoshi Island Plaza", "Northern Air Temple", "Crescent Island Temple"]
     for p in priority:
@@ -816,11 +897,14 @@ def best_creature_to_reblink(state: GameState, exclude: str = None) -> Optional[
     Purphoros ou Aura Shards estiverem em campo, QUALQUER criatura
     entrando os dispara de novo — vale repiscar qualquer uma disponivel
     nesse caso, mesmo sem ETB proprio."""
-    creatures = [n for n in state.battlefield if is_creature_card(n) and n != exclude]
+    creatures = [n for n in state.battlefield if is_creature_card(n) and n != exclude
+                 and not (TOKEN_BLINK_FIX and n in TOKEN_NAMES)]   # TOKEN_BLINK_FIX: ficha exilada deixa de existir (ruling do Displacer Kitten/Ephemerate, 2022-06-10/2019-06-14)
     if not creatures:
         return None
     if "Go-Shintai of Life's Origin" in creatures:
         return "Go-Shintai of Life's Origin"
+    if "Eidolon of Blossoms" in creatures:
+        return "Eidolon of Blossoms"   # candidata de 2026-12-16: a propria Eidolon e' encantamento criatura; ao reentrar dispara a constellation dela (1 compra)
     if "Purphoros, God of the Forge" in state.battlefield or "Aura Shards" in state.battlefield:
         return creatures[0]
     return None
@@ -848,7 +932,8 @@ def best_nonenchantment_permanent_to_reblink(state: GameState) -> Optional[str]:
     'token') — o filtro nunca excluia nada de verdade, e ainda incluia
     Shrines (incluindo Go-Shintai, que sao encantamento) como alvo, o
     que e' ilegal pelo oraculo real."""
-    pure_creatures = [n for n in state.battlefield if CARD_DB[n].ctype == "creature"]
+    pure_creatures = [n for n in state.battlefield if CARD_DB[n].ctype == "creature"
+                      and not (TOKEN_BLINK_FIX and n in TOKEN_NAMES)]
     if pure_creatures and ("Purphoros, God of the Forge" in state.battlefield
                             or "Aura Shards" in state.battlefield):
         return pure_creatures[0]
@@ -862,6 +947,8 @@ def _reenter_from_blink(state: GameState, name: str):
         shrine_enters(state, name, is_token=False)
     elif is_creature_card(name):
         creature_enters_hook(state, name, is_token=False)
+    if is_enchantment_card(name):
+        enchantment_entered_extra(state, name)   # constellation (e, com a chave, Skybind): encantamento que reentra e' encantamento entrando
 
 
 def blink_permanent(state: GameState, name: str, source: str = ""):
@@ -887,6 +974,11 @@ def rocks_mana(state: GameState) -> int:
     if "Arcane Signet" in state.battlefield:
         total += 1
     if "The Mind Stone" in state.battlefield:
+        total += 1
+    # candidatas de 2026-12-16: cada uma e' {T}: Add one mana (cor nao modelada: modelo agregado; ver comentario da carta)
+    if "Chromatic Lantern" in state.battlefield:
+        total += 1
+    if "Fellwar Stone" in state.battlefield:
         total += 1
     return total
 
@@ -953,16 +1045,35 @@ def total_mana(state: GameState) -> int:
 
 
 def remaining_mana(state: GameState) -> int:
-    return max(0, total_mana(state) - state.mana_spent_this_turn)
+    return max(0, total_mana(state) - state.mana_spent_this_turn - state.hold_reserve)
 
 
 COMMANDER_TAX_ENABLED = True   # CR 903.8: o comandante recastado paga {2} a mais por cast anterior (antes: "sem taxa neste deck"; so' aparece no modo de resiliencia, onde ele morre)
 
 
+# Mana GENERICO real (Scryfall `mana_cost`, cache `scryfall-cache/oracle-cache.json`; conferido por script em `testes/testes_dirigidos.py`) das magias de encantamento: "costs {1} less" so' abate generico (CR 601.2f;
+# `references/goldfish-sim-card-rules.md`, "Reducao de custo so' abate mana GENERICO"). Rodada de 2026-12-16: o Herald of the Pantheon abatia 1 tambem de In Search of Greatness {G}{G}, Northern Air Temple {B},
+# Sanctum of All {W}{U}{B}{R}{G}, Sterling Grove {G}{W} e Sythis {G}{W} (generico 0). Os 2 "Control Blank" sao sinteticos (custo todo generico).
+GENERIC_COST_ENCHANTMENTS = {
+    'Annie Joins Up': 1, 'Aura Shards': 1, 'Control Blank Enchantment': 3, 'Crescent Island Temple': 3, 'Destiny Spinner': 1, 'Dryad of the Ilysian Grove': 2, 'Eidolon of Blossoms': 2,
+    "Enchantress's Presence": 2, 'Enduring Vitality': 1, 'Go-Shintai of Ancient Wars': 2, 'Go-Shintai of Boundless Vigor': 1, 'Go-Shintai of Hidden Cruelty': 3, "Go-Shintai of Life's Origin": 3,
+    'Go-Shintai of Lost Wisdom': 1, 'Go-Shintai of Shared Purpose': 3, 'Greater Auramancy': 1, 'Hallowed Haunting': 2, 'Honden of Cleansing Fire': 3, 'Honden of Infinite Rage': 2,
+    "Honden of Life's Web": 4, "Honden of Night's Reach": 3, 'Honden of Seeing Winds': 4, 'In Search of Greatness': 0, 'Jukai Naturalist': 0, 'Kyoshi Island Plaza': 3, 'Northern Air Temple': 0,
+    'Purphoros, God of the Forge': 3, 'Sanctum Weaver': 1, 'Sanctum of All': 0, 'Sanctum of Calm Waters': 3, 'Sanctum of Fruitful Harvest': 2, 'Sanctum of Shattered Heights': 2,
+    'Sanctum of Stone Fangs': 1, 'Sanctum of Tranquil Light': 0, 'Skybind': 3, 'Southern Air Temple': 3, 'Sphere of Safety': 4, 'Sterling Grove': 0, "Sythis, Harvest's Hand": 0,
+    'Teleportation Circle': 3, 'Thassa, Deep-Dwelling': 3, 'The Spirit Oasis': 2, 'Touch the Spirit Realm': 2, 'Weaver of Harmony': 1,
+}
+
+
 def effective_cost(state: GameState, name: str) -> int:
     mv = CARD_DB[name].mv
-    if is_enchantment_card(name) and "Herald of the Pantheon" in state.battlefield:
-        mv = max(0, mv - 1)
+    if is_enchantment_card(name):
+        reducers = int("Herald of the Pantheon" in state.battlefield) + int("Jukai Naturalist" in state.battlefield)   # os dois: "Enchantment spells you cast cost {1} less"
+        if reducers:
+            if ENCH_REDUCTION_GENERIC_ONLY:
+                mv -= min(reducers, GENERIC_COST_ENCHANTMENTS[name])
+            else:
+                mv = max(0, mv - reducers)
     if COMMANDER_TAX_ENABLED and name == COMMANDER:
         mv += 2 * state.commander_cast_count
     return mv
@@ -1024,6 +1135,20 @@ def resolve_instant_sorcery(state: GameState, name: str):
         # tapped, other to hand." So basicas de verdade.
         search_land(state, basics_only=True, force_tapped=True, to_battlefield=True)
         search_land(state, basics_only=True, to_battlefield=False)
+    elif name == "Rampant Growth":
+        # candidata de 2026-12-16: "Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle." So' basico de verdade; nao conta no land drop (ruling 2004-10-04).
+        search_land(state, basics_only=True, force_tapped=True)
+    elif "blink_creature_instant" in tags:
+        # Cloudshift: "Exile target creature you control, then return that card to the battlefield under your control." Alvo so' criatura; ficha exilada nao volta (ruling 2018-03-16: `best_creature_to_reblink`
+        # ja' exclui ficha com `TOKEN_BLINK_FIX`). Sem alvo de valor a carta nem e' conjurada (`main_phase`).
+        target = best_creature_to_reblink(state)
+        if target:
+            blink_permanent(state, target, source=name)
+    elif "blink_any_instant" in tags:
+        # Flicker of Fate: "Exile target creature or enchantment, then return it to the battlefield under its owner's control." Alcanca as Shrines (todas sao encantamento) e as criaturas; ficha nao volta (ruling 2020-01-24).
+        target = best_nonland_permanent_to_reblink(state)
+        if target:
+            blink_permanent(state, target, source=name)
     elif "land_tutor_kicker_shrine" in tags:
         # Aang's Journey: "Search for a basic land card... put into
         # HAND" (nao campo — sem status tapped relevante aqui). So
@@ -1141,6 +1266,7 @@ def enter_battlefield(state: GameState, name: str, from_hand: bool = True):
                 enter_battlefield(state, found_shrine, from_hand=False)
     if is_enchantment_card(name):
         on_any_enchantment_enters(state, name)
+        constellation_draw(state)
     if name == "Touch the Spirit Realm":
         # Achado real 2026-09-13 (auditoria oraculo-por-oraculo): "When
         # this enchantment enters, exile up to ONE target artifact or
@@ -1410,7 +1536,14 @@ OTHER_LEGENDARY_ENCHANTMENTS = {"Sythis, Harvest's Hand", "Purphoros, God of the
 
 
 def legendary_enchantment_count(state: GameState) -> int:
-    return shrine_count(state) + sum(1 for n in OTHER_LEGENDARY_ENCHANTMENTS if n in state.battlefield)
+    """Hei Bai: "For each legendary enchantment you control". Toda Shrine IMPRESSA e' encantamento LENDARIO (type_line "Legendary Enchantment — Shrine"), mas a Shrine Token que o Go-Shintai of
+    Life's Origin cria e' "a 1/1 colorless Shrine enchantment creature token": Shrine e encantamento, NAO lendaria (ela conta para "for each Shrine you control", nao para esta contagem).
+    Achado de 2026-12-16 (Regra #10, classe (d): tipo conferido so' nas CARTAS, esquecendo as FICHAS que a lista cria): com a chave desligada a ficha contava (893 de 4.190 ativacoes em 2.000 partidas)."""
+    if SHRINE_TOKEN_NOT_LEGENDARY:
+        shrines = sum(1 for n in state.battlefield if is_shrine(n) and n not in TOKEN_NAMES)
+    else:
+        shrines = shrine_count(state)
+    return shrines + sum(1 for n in OTHER_LEGENDARY_ENCHANTMENTS if n in state.battlefield)
 
 
 def do_hei_bai_activated(state: GameState):
@@ -1535,6 +1668,12 @@ def do_endstep_blinks(state: GameState):
             target = best_creature_to_reblink(state, exclude="Thassa, Deep-Dwelling")
             if target:
                 blink_permanent(state, target, source="Thassa, Deep-Dwelling")
+    if "Soulherder" in state.battlefield:
+        # candidata de 2026-12-16: "At the beginning of your end step, you may exile another target creature you control, then return that card to the battlefield under its owner's control."
+        # Gatilho de fase (nao causado por ETB, criatura nao lendaria): nem Elesh Norn nem Annie dobram. O contador +1/+1 por criatura exilada nao e' modelado (P/T).
+        target = best_creature_to_reblink(state, exclude="Soulherder")
+        if target:
+            blink_permanent(state, target, source="Soulherder")
     if "Teleportation Circle" in state.battlefield:
         target = best_creature_to_reblink(state)
         if target:
@@ -1567,6 +1706,16 @@ def do_shrine_upkeep_triggers(state: GameState):
         times = resolve_times(state, "Honden of Seeing Winds", False, True, False)
         for _ in range(times):
             draw_cards(state, sc)
+    # candidatas de 2026-12-16 (so' em campo via `swap`): os tres Honden de upkeep. Cada um e' gatilho de Shrine nao lendaria-criatura: Sanctum of All dobra, Annie nao.
+    if "Honden of Infinite Rage" in state.battlefield:
+        for _ in range(resolve_times(state, "Honden of Infinite Rage", False, True, False)):
+            proxy_damage(state, sc)    # "deals damage to any target equal to the number of Shrines you control": mesma convencao do Go-Shintai of Ancient Wars (alvo = jogador/oponente, dano proxy)
+    if "Honden of Cleansing Fire" in state.battlefield:
+        for _ in range(resolve_times(state, "Honden of Cleansing Fire", False, True, False)):
+            gain_life(state, 2 * sc)   # "you gain 2 life for each Shrine you control"
+    if "Honden of Night's Reach" in state.battlefield:
+        for _ in range(resolve_times(state, "Honden of Night's Reach", False, True, False)):
+            state.opp_discard_total += sc   # "target opponent discards a card for each Shrine you control": estado (mao) de oponente nao e' modelado; so' conta
     if "Sanctum of All" in state.battlefield:
         pool = [n for n in state.library if is_shrine(n)]
         pool_gy = [n for n in state.graveyard if is_shrine(n)]
@@ -1630,6 +1779,25 @@ def do_go_shintai_endstep(state: GameState):
                 state.interaction_spells_cast_total += 1
             elif name == "Go-Shintai of Shared Purpose":
                 create_tokens(state, "Spirit Token", sc)
+    # candidatas de 2026-12-16
+    if "Go-Shintai of Boundless Vigor" in state.battlefield:
+        # "At the beginning of your end step, you may pay {1}. When you do, put a +1/+1 counter on target Shrine for each Shrine you control." Cada disparo (Annie e Sanctum of All dobram) paga o SEU {1}.
+        # Os contadores nao tem efeito modelavel: P/T e combate do jogador nao sao rastreados neste arquivo (declarado no topo; vale para TODAS as criaturas). Conta so' o uso.
+        for _ in range(resolve_times(state, "Go-Shintai of Boundless Vigor", False, True, True)):
+            if remaining_mana(state) < 1:
+                break
+            spend_mana(state, 1)
+            state.shrine_counters_total += shrine_count(state)
+    if "Sanctum of Tranquil Light" in state.battlefield:
+        # "{5}{W}: Tap target creature. This ability costs {1} less to activate for each Shrine you control." Reducao so' do generico (ruling 2020-06-23): custo minimo {W}. Habilidade ATIVADA (nao dobra).
+        # Sem criatura de oponente modelada, usa so' o mana que sobrou do meu turno e conta como uso de interacao (proxy).
+        for _ in range(10):
+            cost = max(1, 6 - shrine_count(state))
+            if remaining_mana(state) < cost:
+                break
+            spend_mana(state, cost)
+            state.tranquil_taps_total += 1
+            state.interaction_spells_cast_total += 1
 
 
 def do_sanctum_shattered_heights(state: GameState):
@@ -1681,6 +1849,17 @@ def do_in_search_of_greatness(state: GameState):
         cast_card(state, pick, pay_cost=False)
 
 
+def _blink_instant_has_target(state: GameState, name: str) -> bool:
+    """Candidatas Cloudshift/Flicker of Fate (2026-12-16): so' sao conjuradas com alvo legal de valor (criatura / criatura-ou-encantamento que o motor de blink escolheria). As cartas ja' da lista
+    (Ephemerate, Waterbender's Restoration) continuam como sempre (conjuradas sem checar alvo): nao toquei no comportamento delas."""
+    tags = CARD_DB[name].tags
+    if "blink_creature_instant" in tags:
+        return best_creature_to_reblink(state) is not None
+    if "blink_any_instant" in tags:
+        return best_nonland_permanent_to_reblink(state) is not None
+    return True
+
+
 def main_phase(state: GameState):
     if not state.commander_in_play and can_cast(state, COMMANDER):
         cast_card(state, COMMANDER)
@@ -1707,7 +1886,8 @@ def main_phase(state: GameState):
         # Exile, contramagia, etc) que so tem valor COM alvo real.
         castables = [n for n in state.hand if n not in LAND_NAMES and can_cast(state, n)
                      and ("interaction" not in CARD_DB[n].tags
-                          or n in ("Annie Joins Up", "Touch the Spirit Realm"))]
+                          or n in ("Annie Joins Up", "Touch the Spirit Realm"))
+                     and _blink_instant_has_target(state, n)]
         if not castables:
             break
         def prio(n):
@@ -1827,6 +2007,10 @@ INTERACTION_ENGINE_PRIORITY = [
     "Sanctum of Stone Fangs",
     "Go-Shintai of Life's Origin",
     "Displacer Kitten",
+    # candidatas de 2026-12-16 (so' contam se estiverem em campo via `swap`): os motores de compra/blink delas entram no FIM da fila de remocao do oponente (prioridade menor que os 10 motores da lista)
+    "Eidolon of Blossoms",
+    "Setessan Champion",
+    "Soulherder",
 ]
 # Curada a partir do `auditoria.md` real deste deck (secao 2, "motor que
 # se realimenta"): Sanctum of All primeiro -- dobra gatilho de QUALQUER
@@ -1840,7 +2024,16 @@ INTERACTION_ENGINE_PRIORITY = [
 def put_into_graveyard(state: GameState, name: str):
     """Ponto central pra 'vai pro cemiterio' -- rede de seguranca, sem
     caso especial conhecido (nenhuma carta tipo Blightsteel Colossus
-    achada nesta rodada, auditoria nao exaustiva das 99 cartas)."""
+    achada nesta rodada, auditoria nao exaustiva das 99 cartas).
+
+    TOKEN_CEASES_TO_EXIST (CR 111.7: "A token that's in a zone other than
+    the battlefield ceases to exist"; CR 111.8: nao pode voltar): ficha nao
+    entra no cemiterio como carta. Os gatilhos "dies" de outras cartas ja'
+    disparam em `remove_permanent` antes desta chamada (a nota da 111.7 manda
+    os gatilhos aplicaveis dispararem antes de a ficha deixar de existir)."""
+    if TOKEN_CEASES_TO_EXIST and name in TOKEN_NAMES:
+        state.tokens_ceased_total += 1
+        return
     state.graveyard.append(name)
 
 
@@ -1955,6 +2148,19 @@ def try_smart_opponent_wipe(state: GameState) -> Optional[list]:
     wipe_type = state.interaction_rng.choices(available, weights=[WIPE_TYPE_WEIGHTS[t] for t in available])[0]
     targets = candidates[wipe_type]
     hit_creature = any(is_creature_now(state, n) for n in targets)
+    if PROTECTION_POLICY != "off":
+        # Rodada de 2026-12-16: resposta de protecao (ver o bloco de chaves `PROTECTION_POLICY`). Nao sorteia nada: o fluxo de numeros aleatorios e' o mesmo com e sem resposta.
+        if state.phased_out_this_round:
+            state.phase_nullified_events_total += 1
+            if hit_creature:
+                state.wiped_this_round = True    # o wipe resolve: as criaturas dos oponentes morrem; as minhas estao fora de fase
+            return None
+        resp = try_protection_response(state, "wipe")
+        if resp is not None:
+            state.protection_events_nullified_total += 1
+            if resp != "counter" and hit_creature:
+                state.wiped_this_round = True    # contramagica: o wipe nem resolve (as criaturas dos oponentes ficam); Heroic/Teferi's: resolve e so' as minhas sobrevivem
+            return None
     for n in targets:
         remove_permanent(state, n)
     if wipe_type == "creature":
@@ -1980,6 +2186,13 @@ def try_smart_opponent_removal(state: GameState) -> Optional[str]:
     if state.interaction_rng.random() >= interaction_chance(state):
         return None
     target = present[0]
+    if PROTECTION_POLICY != "off":
+        if state.phased_out_this_round:
+            state.phase_nullified_events_total += 1
+            return None
+        if try_protection_response(state, "removal") is not None:
+            state.protection_events_nullified_total += 1
+            return None
     remove_permanent(state, target)
     state.smart_removals_total += 1
     state.smart_removal_log.append((state.turn, target))
@@ -2022,6 +2235,9 @@ def try_smart_opponent_attack(state: GameState) -> Optional[str]:
     if state.interaction_rng.random() >= chance:
         return None
     name, power = state.interaction_rng.choice(OPPONENT_ATTACKER_PROFILES)
+    if PROTECTION_POLICY != "off" and state.phased_out_this_round:
+        state.phase_nullified_events_total += 1   # protecao contra tudo: o dano ao jogador e' prevenido
+        return None
     state.life -= power
     state.smart_attacks_taken_total += 1
     state.smart_attack_log.append((state.turn, name))
@@ -2049,6 +2265,9 @@ def try_smart_opponent_counter(state: GameState) -> bool:
     if state.interaction_rng is None or state.turn <= INTERACTION_SETUP_TURNS:
         return False
     if state.interaction_rng.random() >= interaction_chance(state) * 0.5:
+        return False
+    if PROTECTION_POLICY != "off" and try_protection_response(state, "commander_counter", kinds=("counter",)) is not None:
+        state.protection_events_nullified_total += 1   # a contramagica do oponente e' contramagicada: o comandante resolve
         return False
     state.smart_counters_total += 1
     state.smart_counter_log.append(state.turn)
@@ -2144,7 +2363,7 @@ def try_smart_opponent_turn(state: GameState):
     try_smart_opponent_discard(state)
 
 
-def simulate_one_with_interaction(seed: int, turns: int = 8):
+def simulate_one_with_interaction(seed: int, turns: int = 8, swap=None):
     """Mesmo goldfish de `simulate_one`, mas com `NUM_OPPONENTS` turnos
     de oponente de verdade simulados (`try_smart_opponent_turn`) a cada
     rodada entre os meus turnos. Counterspell (7a categoria) chamada de
@@ -2156,14 +2375,21 @@ def simulate_one_with_interaction(seed: int, turns: int = 8):
     Megatron/Ur-Dragon: um wipe so' suprime ataque ate' a rodada em que
     aconteceu, nunca vaza pra rodada seguinte."""
     rng = random.Random(seed)
-    hand, lib, mulls = mulligan(rng)
+    hand, lib, mulls = mulligan(rng, library=library_with_swap(swap))
     state = GameState(hand=hand, library=lib, mulligans=mulls,
                        interaction_rng=random.Random(seed + 999_999))
     for t in range(turns):
         play_turn(state, is_first_turn=(t == 0), on_play=True)
         state.wiped_this_round = False
+        state.phased_out_this_round = False
         for _ in range(NUM_OPPONENTS):
+            stash = muse_untap(state)                       # Seedborn Muse: o pool do meu turno volta inteiro durante o turno de cada oponente
+            if MUSE_WINDOW_TIMING == "start":
+                muse_window_abilities(state, stash)
             try_smart_opponent_turn(state)
+            if MUSE_WINDOW_TIMING != "start":
+                muse_window_abilities(state, stash)
+            muse_restore(state, stash)
     return state
 
 
@@ -2242,6 +2468,124 @@ def build_library():
 BASE_LIBRARY = build_library()
 
 
+def library_with_swap(swap) -> list:
+    """`swap` = (sai, entra) ou lista de pares: troca NA MESMA POSICAO da lista (Regra de teste pareado de `references/goldfish-sim-card-rules.md`). So' o A/B usa; `lista.md` nunca muda."""
+    if swap is None:
+        return BASE_LIBRARY
+    pairs = [swap] if isinstance(swap[0], str) else list(swap)
+    lib = BASE_LIBRARY[:]
+    for out_card, in_card in pairs:
+        assert out_card in lib and in_card in CARD_DB and in_card not in lib, (out_card, in_card)
+        lib[lib.index(out_card)] = in_card
+    return lib
+
+
+# ---------------------------------------------------------------------------
+# Rodada de 2026-12-16 (pedido do usuario: "Qual GC eu tiro do Hei Bai e pelo que eu troco?"). Seis chaves novas, todas MOTOR do simulador e nao da carta (Regras #5 e #10 do CLAUDE.md):
+# o simulador nao via o Seedborn Muse (corpo vanilla) nem a Teferi's Protection (carta morta no modo de resiliencia), o motor de blink exilava FICHAS como se elas voltassem, a constellation
+# (Skybind e as candidatas) so' disparava em `enter_battlefield` (nao em Shrine Token nem em reentrada por blink) e a reducao "{1} less" abatia tambem o custo colorido.
+# Com as seis chaves desligadas (False/"off": TOKEN_BLINK_FIX, MUSE_UNTAP_WINDOWS, PROTECTION_POLICY, CONSTELLATION_ALL_ENTRIES, ENCH_REDUCTION_GENERIC_ONLY, SHRINE_TOKEN_NOT_LEGENDARY) o arquivo se comporta bit a bit como o snapshot `resultados-ab/2026-12-16-substitutos-gc/codigo/heibai_goldfish_v1_antes.py`.
+#
+# TOKEN_BLINK_FIX: o alvo de blink (Deadeye Navigator, Ephemerate, Thassa, Teleportation Circle, The Mind Stone, Displacer Kitten, Skybind) nunca e' ficha: a ficha exilada deixa de existir e nao volta
+#   (ruling do Displacer Kitten 2022-06-10; ruling da Ephemerate 2019-06-14; CR 111.7). Antes o motor repiscava "Spirit Token"/"Monk Token"/"Shrine Token" para disparar Purphoros/Aura Shards.
+# MUSE_UNTAP_WINDOWS: "Untap all permanents you control during each other player's untap step" (Seedborn Muse). Com o Muse em campo, em CADA um dos NUM_OPPONENTS turnos de oponente da rodada (nos dois modos)
+#   o pool de mana do meu turno e' zerado (tudo desvira, inclusive o terreno que entrou virado) e as habilidades ATIVADAS sem restricao de velocidade de feitico rodam de novo, na ordem do `main_phase`:
+#   Deadeye Navigator ({1}{U}, repetivel), Hei Bai ({W}{U}{B}{R}{G},{T}), Go-Shintai of Life's Origin ({W}{U}{B}{R}{G},{T}), Hall of Heliod's Generosity. NAO rodam nas janelas: conjuracao de carta
+#   (feitico) nem gatilhos "no seu turno" (upkeep, fase principal, fim de turno) nem a Sanctum of Shattered Heights (descartaria carta da mao: nao amplio uma politica que ja' queima terreno).
+#   Doenca de invocacao continua valendo (a criatura que entrou no meu turno so' pode usar `{T}` depois que o MEU proximo turno comeca: CR 302.6). MUSE_WINDOW_TIMING: "end" (padrao, no fim do turno do
+#   oponente, DEPOIS das acoes dele: ficha criada depois do wipe sobrevive) ou "start" (logo apos o untap dele). O estado do MEU turno (mana gasto etc.) e' salvo e restaurado: o turno proprio nao muda.
+# PROTECTION_POLICY (so' no modo de resiliencia, onde ha' acoes de oponente): as 6 cartas de protecao/contramagica da lista (An Offer You Can't Refuse, Swan Song, Arcane Denial, Dovin's Veto, Heroic
+#   Intervention, Teferi's Protection) deixam de ser cartas mortas na mao e respondem a um wipe, a uma remocao de motor ou a uma contramagica contra o comandante. Politica de MANA (decisao MINHA, declarada;
+#   as tres sao limites, nao a realidade): "leftover" = so' o mana que sobrou do meu turno (piso); "reserve" = segura o custo da peca mais barata na mao a partir do T3, depois que o comandante esta em
+#   campo, e esse mana sai do que o meu turno poderia gastar (o custo do tempo e' modelado); "free" = sem custo de mana (teto). "off" = comportamento antigo. Efeito de cada peca (oraculo e rulings lidos
+#   ao vivo em `resultados-ab/2026-12-16-substitutos-gc/resumos/rulings_protecao.md`): contramagica anula a magia do oponente (o wipe nao acontece e as criaturas dele tambem ficam); Heroic Intervention:
+#   permanentes indestrutiveis e com hexproof ate' o fim do turno (o wipe resolve e mata so' as criaturas dos oponentes); Teferi's Protection: todos os meus permanentes saem de fase ate' o meu proximo
+#   turno e eu ganho protecao contra tudo (o wipe, a remocao e o ataque da rodada inteira ficam sem efeito; descarte e hate de cemiterio NAO; a carta e' exilada). TODO wipe/remocao do modelo e' tratado como
+#   "destroy" (Heroic Intervention funciona contra todos: premissa que favorece a Heroic, ja' que Farewell/exilio nao seriam impedidos).
+# CONSTELLATION_ALL_ENTRIES: todo encantamento que ENTRA dispara a constellation (Skybind da lista; Eidolon of Blossoms e Setessan Champion candidatas): carta conjurada, Shrine Token criada e encantamento que
+#   reentra por blink (ruling: o gatilho dispara com qualquer encantamento entrando, inclusive encantamento-criatura e a propria Eidolon). A chave controla Skybind (a lista atual); as candidatas sempre disparam.
+# ENCH_REDUCTION_GENERIC_ONLY: Herald of the Pantheon e Jukai Naturalist ("Enchantment spells you cast cost {1} less") abatem so' o GENERICO do custo (CR 601.2f), pela tabela `GENERIC_COST_ENCHANTMENTS`
+#   (gerada do `mana_cost` do cache de oraculo e conferida contra ele por teste dirigido). Cinco encantamentos da lista tem generico 0 e nao recebem desconto nenhum (In Search of Greatness, Northern Air Temple,
+#   Sanctum of All, Sterling Grove, Sythis).
+# SHRINE_TOKEN_NOT_LEGENDARY: a habilidade ativada do Hei Bai ("For each legendary enchantment you control, create a 1/1 Spirit") so' conta as Shrines IMPRESSAS (todas "Legendary Enchantment — Shrine") e os
+#   outros encantamentos lendarios da lista (Sythis, Purphoros, Thassa, Annie Joins Up), nao a Shrine Token do Go-Shintai of Life's Origin (oraculo: "create a 1/1 colorless Shrine enchantment creature token";
+#   nao e' lendaria; ela segue contando como Shrine para os Hondens/Sanctums/Go-Shintai e como encantamento para a constelacao). Medido na triagem v1 (SUPERADA, chave ausente): 893 de 4.190 ativacoes
+#   (21%) tinham uma Shrine Token em campo e criavam 28.031 Spirits a mais em 2.000 partidas (cerca de 14 por partida).
+TOKEN_BLINK_FIX = True
+MUSE_UNTAP_WINDOWS = True
+MUSE_WINDOW_TIMING = "end"
+PROTECTION_POLICY = "reserve"   # "off" | "leftover" | "reserve" | "free"
+
+PROTECTION_PIECES = (   # (carta, custo de mana, tipo), da mais barata para a mais cara
+    ("An Offer You Can't Refuse", 1, "counter"),
+    ("Swan Song", 1, "counter"),
+    ("Arcane Denial", 2, "counter"),
+    ("Dovin's Veto", 2, "counter"),
+    ("Heroic Intervention", 2, "indestructible"),
+    ("Teferi's Protection", 3, "phase"),
+)
+
+
+def protection_reserve(state: GameState) -> int:
+    """Politica `reserve`: mana a segurar no MEU turno para a peca de protecao mais barata da mao (so' com oponentes simulados, a partir do T3 e com o comandante ja' em campo)."""
+    if PROTECTION_POLICY != "reserve" or state.interaction_rng is None or not state.commander_in_play or state.turn <= INTERACTION_SETUP_TURNS:
+        return 0
+    costs = [c for n, c, k in PROTECTION_PIECES if n in state.hand]
+    return min(costs) if costs else 0
+
+
+def try_protection_response(state: GameState, event: str, kinds=("counter", "indestructible", "phase")) -> Optional[str]:
+    """Responde a um evento do oponente (`wipe`, `removal`, `commander_counter`) com a peca de protecao mais barata que o mana da politica paga. Devolve o tipo usado ou None."""
+    if PROTECTION_POLICY == "off":
+        return None
+    for name, cost, kind in PROTECTION_PIECES:
+        if kind not in kinds or name not in state.hand:
+            continue
+        if PROTECTION_POLICY != "free" and total_mana(state) - state.mana_spent_this_turn - state.hold_reserve < cost:
+            continue
+        state.hand.remove(name)
+        if PROTECTION_POLICY != "free":
+            spend_mana(state, cost)
+        if kind != "phase":
+            state.graveyard.append(name)      # a Teferi's Protection se exila a si mesma
+        else:
+            state.phased_out_this_round = True
+        state.protection_cards_cast_total += 1
+        state.interaction_spells_cast_total += 1
+        state.protection_log.append((state.turn, event, name))
+        return kind
+    return None
+
+
+def muse_untap(state: GameState):
+    """Seedborn Muse: devolve o `stash` do estado de mana do meu turno e zera o pool (tudo desvira) ou None se nao ha' janela."""
+    if not MUSE_UNTAP_WINDOWS or "Seedborn Muse" not in state.battlefield or state.phased_out_this_round:
+        return None
+    stash = (state.mana_spent_this_turn, state.bonus_mana_pool, state.tapped_lands_this_turn, state.hold_reserve)
+    state.mana_spent_this_turn = 0
+    state.bonus_mana_pool = 0
+    state.tapped_lands_this_turn = 0
+    state.hold_reserve = 0
+    state.muse_windows_total += 1
+    return stash
+
+
+def muse_window_abilities(state: GameState, stash):
+    if stash is None or state.phased_out_this_round:
+        return
+    gasto0 = state.mana_spent_this_turn
+    do_deadeye_navigator(state)
+    do_hei_bai_activated(state)
+    do_life_origin_reanimate(state)
+    do_hall_of_heliods_generosity(state)
+    state.muse_window_mana_spent_total += state.mana_spent_this_turn - gasto0
+
+
+def muse_restore(state: GameState, stash):
+    if stash is not None:
+        state.mana_spent_this_turn, state.bonus_mana_pool, state.tapped_lands_this_turn, state.hold_reserve = stash
+
+
 # Correcao de 2026-10-05 (varredura das classes de erro das rodadas do Vihaan/Megatron nos outros decks): o London Mulligan deste arquivo SORTEAVA as cartas do fundo
 # (`rng.shuffle(hand)`), devolvendo com a mesma chance uma carta-chave e um terreno sobrando. Com a chave em False o arquivo se comporta bit-a-bit como antes.
 # Correcao de 2026-10-05 (varredura de determinismo entre processos): iterar um `set`/`frozenset` de str segue a ordem do hash, que muda com PYTHONHASHSEED; a mesma semente dava
@@ -2269,14 +2613,14 @@ def choose_bottom(hand: list, n: int) -> list:
     return bottom
 
 
-def mulligan(rng: random.Random, max_mulls: int = 3):
+def mulligan(rng: random.Random, max_mulls: int = 3, library=None):
     # Achado real 2026-09-18 (mesma convencao dos goldfishes manuais do
     # usuario no Archidekt): 1o mulligan e' GRATIS -- so' a partir do 2o
     # entra a punicao real do London Mulligan.
     mulls = 0
     hand, lib = [], []
     while mulls < max_mulls:
-        lib = BASE_LIBRARY[:]
+        lib = (BASE_LIBRARY if library is None else library)[:]
         rng.shuffle(lib)
         hand = lib[:7]
         lib = lib[7:]
@@ -2314,16 +2658,23 @@ def play_turn(state: GameState, is_first_turn: bool, on_play: bool):
         state.library_emptied = True
 
     play_land(state)
+    state.hold_reserve = protection_reserve(state)
     main_phase(state)
     end_step(state)
+    state.hold_reserve = 0
 
 
-def simulate_one(seed: int, turns: int = 8):
+def simulate_one(seed: int, turns: int = 8, swap=None):
     rng = random.Random(seed)
-    hand, lib, mulls = mulligan(rng)
+    hand, lib, mulls = mulligan(rng, library=library_with_swap(swap))
     state = GameState(hand=hand, library=lib, mulligans=mulls)
     for t in range(turns):
         play_turn(state, is_first_turn=(t == 0), on_play=True)
+        if MUSE_UNTAP_WINDOWS:
+            for _ in range(NUM_OPPONENTS):   # a mesa tem 3 oponentes: 3 untap steps de oponente por rodada, mesmo sem acao deles neste modo
+                stash = muse_untap(state)
+                muse_window_abilities(state, stash)
+                muse_restore(state, stash)
     return state
 
 
