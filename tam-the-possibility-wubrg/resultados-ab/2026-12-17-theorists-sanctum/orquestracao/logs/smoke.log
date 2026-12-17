@@ -1,0 +1,13 @@
+DEPOIS (arquivo vivo): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas=[] | Sanctum na biblioteca=False
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+   200 partidas modo playtester: excecoes=0
+ANTES (snapshot): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas=[] | Sanctum na biblioteca=False
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+   200 partidas modo playtester: excecoes=0
+VARIANTE Sanctum no lugar do Baxter: cartas=99 | distintas=99 | Sanctum=1 | Baxter=0 | desconhecidas=[]
+   200 partidas da variante, modo padrao: excecoes=0 | partidas com a Sanctum em campo=40 (tem de ser > 0)
+   200 partidas da variante, modo resiliencia: excecoes=0 | partidas com a Sanctum em campo=41 (tem de ser > 0)
+   200 partidas da variante, modo playtester: excecoes=0 | partidas com a Sanctum em campo=51 (tem de ser > 0)
+chaves da Sanctum no arquivo vivo: SANCTUM_BEHOLD=True, SANCTUM_EMPOWER=True, SANCTUM_EMPOWER_MAIN1=True

@@ -14,6 +14,11 @@ DECK = os.path.join(ROOT, "tam-the-possibility-wubrg")
 M = A.carrega(os.path.join(DECK, "tam_goldfish_v1.py"), "tamaudit", DECK)
 OC = json.load(open(os.path.join(ROOT, "scryfall-cache", "oracle-cache.json")))
 FALHAS = []
+# 2026-12-17: `LANDS` agora tambem tem candidatas FORA da lista (Theorist's Sanctum, de `tam_candidatas.json`); a varredura vale para os terrenos da BIBLIOTECA ATUAL (lista + trocas de `TAM_SWAPS`, JSON: [["sai","entra"],...]),
+# senao a fetch "diverge" por causa de um terreno que nao esta no baralho.
+if os.environ.get("TAM_SWAPS"):
+    M.SWAPS = tuple(tuple(x) for x in json.loads(os.environ["TAM_SWAPS"]))
+LIB_ATUAL = set(M.current_library())
 
 
 def estado(hand=(), turn=1, life=40):
@@ -33,7 +38,7 @@ def oraculo(n):
 
 
 print("== (1) ENTRADA: terreno x oraculo (T1, 40 de vida, 3 oponentes, campo vazio)")
-lands = sorted(M.LANDS)
+lands = sorted(n for n in M.LANDS if n in LIB_ATUAL)
 for n in lands:
     st = estado([n])
     M.TAPPED_LAND_FIRST_ENABLED = False
@@ -85,13 +90,13 @@ print("\n== (4) LANDFALL: cartas da lista com gatilho de entrada/jogada de terre
 rx = re.compile(r"(?<!this )(?<!that )land enters|landfall|whenever you play a land|whenever a land|whenever one or more lands|play a land from", re.I)   # 'this land enters tapped' e' o PROPRIO terreno (secao 1), nao gatilho
 achou = []
 for n in sorted(M.CARD_DB):
-    if n.endswith("Token") or n in ("Jace Token",):
+    if n.endswith("Token") or n in ("Jace Token",) or n not in LIB_ATUAL:
         continue
     orc = oraculo(n)
     if rx.search(orc):
         achou.append(n)
         print(f"  {n}: {orc[:140]!r}")
 print(f"  total de cartas com gatilho de terreno: {len(achou)} (o simulador declara N/A em `land_enters`; `audit_landfall_ordem.py` fica sem candidato)" if not achou else f"  total: {len(achou)} -> CONFERIR se o simulador trata (land_enters)")
-extra = [n for n in sorted(M.CARD_DB) if re.search(r"additional land", oraculo(n), re.I)]
+extra = [n for n in sorted(M.CARD_DB) if n in LIB_ATUAL and re.search(r"additional land", oraculo(n), re.I)]
 print(f"  cartas que mudam as jogadas de terreno por turno ('additional land'): {extra} -> tratadas por `extra_land_drops` -> `land_drops_available` (teste dirigido: tam-the-possibility-wubrg/testes/t_manual1.py, 'Manual #1 T7')")
 print("\nFALHAS:", FALHAS or "nenhuma")

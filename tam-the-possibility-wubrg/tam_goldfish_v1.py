@@ -94,6 +94,9 @@ EXTRA_TURNS_STACK = True              # cada `-12: Take an extra turn after this
 VIVID_LAST = True                     # pagar com terrenos/rochas ANTES de virar um Bloom Tender / Faeburrow Elder: o mana deles e' 1 por COR entre meus permanentes, e a magia que paga pode trazer cor nova (goldfish manual #5, T4: Pyromancer com 2 terrenos, depois o Bloom Tender rende 3, nao 2). False = como ate' 2026-10-22
 SIBLING_FIRST = True                  # pagar o generico com a unidade que sobra de uma fonte que ja' toca (2a unidade do filtro Fire-Lit Thicket / Sol Ring / Bloom Tender) antes de tocar outra fonte. False = ordem de antes (menos flexivel primeiro, sem olhar fontes ja' tocadas)
 COMBO_CAST_PAYOFF_FROM_HAND = True    # combo Orrery + Tezzeret + Chain Veil montado = mana infinito: o pagamento (All Will Be One / Sanctum Lurker) que esta na MAO e' conjurado e fecha a partida. False = so' fecha com o pagamento ja' em campo (como ate' 2026-10-22)
+SANCTUM_BEHOLD = True                 # Theorist's Sanctum ("As this land enters, you may behold a Jace. If you don't, this land enters tapped"; CR 701.4a: revelar uma carta de Jace da mao OU escolher um Jace que eu controlo em campo): entra DESVIRADO se eu controlo um Jace (a ficha de Jace de "empower Jace" e' um planeswalker Jace) ou tenho uma carta de Jace na mao; senao entra virado. False = sempre entra virado (sensibilidade: so' a clausula do behold desligada)
+SANCTUM_EMPOWER = True                # Theorist's Sanctum "{2}{U}, {T}: Empower Jace 2." (CR 701.71a): mana ociosa vira 2 contadores de lealdade na ficha de Jace (cria a ficha se eu nao tenho; ruling de 2026-08-21: nao cria 2a). Politica MINHA: so' com mana sobrando depois de tudo que as outras acoes usariam. False = a habilidade nunca e' usada (sensibilidade: o Sanctum so' como Island)
+SANCTUM_EMPOWER_MAIN1 = True          # a habilidade pode ser usada na fase principal 1 (mana sobrando) alem da 2; False = so' na 2 (como Orrery / Baxter / Staff)
 OPP_PLAYTESTER = False                # perfil do oponente do playtester do Archidekt, calibrado nas taxas dos 5 goldfish manuais do usuario (resultados-ab/2026-10-22-calibracao-playtester/): criatura de oponente de vez em quando em vez de arquetipo, magias raras, atencao baixa. False = o oponente de sempre
 OPP_PLAYTESTER_DEV_PROB = 0.118       # P(o oponente poe 1 criatura em campo) por turno dele, a partir do 3o turno dele (11 criaturas em 31 turnos do usuario x 3 oponentes)
 OPP_PLAYTESTER_CAP = 4
@@ -108,6 +111,11 @@ PERFIL_PLAYTESTER = {"OPP_PLAYTESTER": True, "OPP_CARD_MIX": True}      # chaves
 # CARD DATABASE (do recorte do cache; tags e comportamento por NOME)
 # =========================================================
 _DATA = json.load(open(os.path.join(AQUI, "tam_cartas.json"), encoding="utf-8"))
+# Cartas CANDIDATAS (fora da lista) que uma variante de A/B pode pôr no lugar de outra (`SWAPS`): recorte do cache em `tam_candidatas.json`; so' entram nomes que NAO estao em `tam_cartas.json`.
+_CAND_PATH = os.path.join(AQUI, "tam_candidatas.json")
+if os.path.exists(_CAND_PATH):
+    for _k, _v in json.load(open(_CAND_PATH, encoding="utf-8")).items():
+        _DATA.setdefault(_k, _v)
 
 
 @dataclass
@@ -235,6 +243,7 @@ LANDS = {
     "Stomping Ground": dict(kind="shock", prod="RG"),
     "Temple Garden": dict(kind="shock", prod="GW"),
     "The World Tree": dict(kind="worldtree", prod="G"),
+    "Theorist's Sanctum": dict(kind="sanctum", prod="U"),                                      # FRA: Land — Island; behold a Jace ou entra virado; {2}{U},{T}: empower Jace 2 (candidata, fora da lista)
     "Twilight Mire": dict(kind="filter", prod="C", filt="BG"),
     "Undergrowth Stadium": dict(kind="slow", prod="BG"),
     "Verdant Catacombs": dict(kind="fetch", prod="", ftypes=("Swamp", "Forest")),
@@ -1518,6 +1527,13 @@ def enter_permanent_token_jace(state: GameState, j: Permanent):
 COLOR_WEIGHT = {"W": 1.0, "U": 1.3, "B": 1.0, "R": 0.9, "G": 1.2}
 
 
+def behold_jace(state: GameState) -> bool:
+    """CR 701.4a, "behold a Jace": escolher um Jace que eu controlo em campo (a ficha de Jace de empower Jace e' um planeswalker Jace; fase fora nao conta) OU revelar uma carta de Jace da mao. So' le o estado."""
+    if any((not p.phased) and ("Jace" in p.card.subtypes) for p in state.battlefield):
+        return True
+    return any("Jace" in CARD_DB[h].subtypes for h in state.hand)
+
+
 def land_enters_tapped(state: GameState, name: str, forced_tapped: bool = False) -> bool:
     """Arquetipo de entrada de CADA terreno (oraculo): triomes e The World Tree sempre virados; choques: pago 2 de vida se a vida permitir (vida e' rastreada; abaixo de 10 entra virado);
     slowlands (Promenade, Springs, Spire Garden, Stadium): desvirados com 2+ OPONENTES vivos (conta os de agora, ruling 2018/2020); Starting Town: desvirado so' no meu 1o, 2o ou 3o turno;
@@ -1527,6 +1543,8 @@ def land_enters_tapped(state: GameState, name: str, forced_tapped: bool = False)
     k = LANDS[name]["kind"]
     if k in ("triome", "worldtree"):
         return True
+    if k == "sanctum":
+        return not (SANCTUM_BEHOLD and behold_jace(state))
     if k == "shock":
         return state.life < 10
     if k == "slow":
@@ -1549,6 +1567,9 @@ def put_land_onto_battlefield(state: GameState, name: str, tapped: Optional[bool
     p = mk_perm(state, name)
     p.tapped = bool(t)
     state.battlefield.append(p)
+    if name == "Theorist's Sanctum":
+        state.m["sanctum_entered_tapped" if t else "sanctum_entered_untapped"] += 1
+        mark(state, "first_sanctum")
     log(state, f"  terreno: {name}{' (virado)' if t else ''} [{source}]")
     land_enters(state, p, source)
     return p
@@ -4537,6 +4558,31 @@ def act_baxter_draw(state: GameState) -> bool:
     return False
 
 
+def act_sanctum_empower(state: GameState) -> bool:
+    """Theorist's Sanctum: '{2}{U}, {T}: Empower Jace 2.' (CR 701.71a: se eu nao controlo uma ficha de Jace, crio uma com 0 de lealdade; ponho 2 contadores de lealdade numa ficha de Jace que controlo; ruling de 2026-08-21:
+    com uma ficha de Jace nao posso criar outra). O proprio Sanctum se vira pelo `{T}`: os `{2}{U}` vem das OUTRAS fontes. POLITICA MINHA: so' com mana sobrando (esta acao e' a ultima da lista `ACTIONS`)."""
+    if not SANCTUM_EMPOWER or state.phase not in ("main1", "main2"):
+        return False
+    if state.phase == "main1" and not SANCTUM_EMPOWER_MAIN1:
+        return False
+    pips = (frozenset("U"),)
+    for sc in perms_named(state, "Theorist's Sanctum"):
+        if sc.tapped:
+            continue
+        srcs = [s for s in mana_sources(state, CTX_ABILITY) if s.perm is not sc]
+        if _plan(state, 2, pips, CTX_ABILITY, srcs=srcs) is None:
+            continue
+        sc.tapped = True
+        if not pay_mana(state, 2, pips, CTX_ABILITY):
+            sc.tapped = False
+            continue
+        state.m["sanctum_empowers"] += 1
+        mark(state, "first_sanctum_empower")
+        empower_jace(state, 2, "sanctum")
+        return True
+    return False
+
+
 def act_cycle_triome(state: GameState) -> bool:
     """Cycling {3} dos triomes: carta de terreno sobrando na mao com mana ociosa."""
     if state.phase != "main2" or n_lands(state) < 6 or len(state.library) < 20:
@@ -4638,7 +4684,7 @@ def act_staff_necromancer(state: GameState) -> bool:
 
 
 ACTIONS = [act_cast_impulse, act_onakke_recursion, act_tam_proliferate, act_chain_veil, act_staff_necromancer, act_ripples, act_staff, act_orrery_draw, act_baxter_draw,
-           act_cycle_triome, act_boseiju_channel]
+           act_cycle_triome, act_boseiju_channel, act_sanctum_empower]
 
 
 def use_spare_mana(state: GameState):
