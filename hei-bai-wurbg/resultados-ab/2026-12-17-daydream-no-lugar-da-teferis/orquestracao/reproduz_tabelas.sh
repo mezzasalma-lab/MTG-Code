@@ -27,6 +27,9 @@ while read -r N S C; do
     for e in md json; do confere "motor_hb_N${N}_s${S}_depois_vs_motor_1216.$e"; done
   fi
 done <<< "$lotes"
+# Tabelas derivadas dos mesmos brutos (acrescentadas na versao final de 2026-12-17): sensibilidades (le `../resumos/ab_hb_*.json`, ja' conferidos acima) e uso do Daydream (le `../dados/`)
+python3 -I tabela_sensibilidades_daydream.py > "$T/tabela_sensibilidades_daydream_N10000.md" && confere tabela_sensibilidades_daydream_N10000.md || { echo "ERRO tabela_sensibilidades_daydream"; falha=$((falha+1)); }
+PYTHONHASHSEED=0 python3 -I uso_daydream.py > "$T/uso_daydream.txt" && confere uso_daydream.txt || { echo "ERRO uso_daydream"; falha=$((falha+1)); }
 rm -rf "$T"
 [ "$MODO" = "--gera" ] && exit 0
 echo "$ok conferencias ok, $falha falhas"

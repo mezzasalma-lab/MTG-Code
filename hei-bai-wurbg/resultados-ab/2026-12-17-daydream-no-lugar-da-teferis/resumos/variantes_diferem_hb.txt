@@ -1,0 +1,82 @@
+== N=10000 sementes+7100000 modo=padrao chaves=depois: partidas que diferem da base (de 10000)
+   aura_shards__control_blank_enchantment                           3180
+   displacer_kitten__control_blank_creature_4                       1986
+   seedborn_muse__control_blank_creature_5                          2198
+   teferi_s_protection__honden_of_infinite_rage                     4928
+   teferi_s_protection__go_shintai_of_boundless_vigor               5193
+   teferi_s_protection__sanctum_of_tranquil_light                   5264
+   teferi_s_protection__cloudshift                                  3770
+   teferi_s_protection__flicker_of_fate                             3708
+   teferi_s_protection__eidolon_of_blossoms                         2779
+   teferi_s_protection__setessan_champion                           2587
+   teferi_s_protection__jukai_naturalist                            3309
+   teferi_s_protection__fellwar_stone                               3320
+   teferi_s_protection__rampant_growth                              3186
+   teferi_s_protection__daydream                                    4182
+   teferi_s_protection__control_blank_instant                          0
+   teferi_s_protection__control_blank_sorcery                        415
+   par teferi_s_protection: daydream x control_blank_sorcery: 4139 partidas diferem
+   par teferi_s_protection: daydream x cloudshift: 4139 partidas diferem
+   par teferi_s_protection: cloudshift x flicker_of_fate: 3216 partidas diferem
+   par teferi_s_protection: daydream x control_blank_instant: 4182 partidas diferem
+   par teferi_s_protection: control_blank_sorcery x control_blank_instant: 415 partidas diferem
+   par teferi_s_protection: jukai_naturalist x fellwar_stone: 3476 partidas diferem
+   par teferi_s_protection: fellwar_stone x rampant_growth: 3191 partidas diferem
+   par teferi_s_protection: rampant_growth x control_blank_instant: 3186 partidas diferem
+   par teferi_s_protection: eidolon_of_blossoms x setessan_champion: 3127 partidas diferem
+   par teferi_s_protection: honden_of_infinite_rage x go_shintai_of_boundless_vigor: 5005 partidas diferem
+   par teferi_s_protection: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 5114 partidas diferem
+   conjunto `motor_1216` x `depois` (partidas que diferem): base=6735, daydream=7405, control_blank_sorcery=6739, control_blank_instant=6735
+   conjunto `sem_cmd_etb` x `depois` (partidas que diferem): base=6730, daydream=7398, control_blank_sorcery=6734, control_blank_instant=6730
+   conjunto `sem_new_object_sick` x `depois` (partidas que diferem): base=2987, daydream=3456, control_blank_sorcery=2993, control_blank_instant=2987
+   conjunto `sem_pass2` x `depois` (partidas que diferem): base=2949, daydream=3611, control_blank_sorcery=2947, control_blank_instant=2949
+   conjunto `sem_target_at_cast` x `depois` (partidas que diferem): base=125, daydream=238, control_blank_sorcery=124, control_blank_instant=125
+   conjunto `sem_x_no_tokens` x `depois` (partidas que diferem): base=644, daydream=706, control_blank_sorcery=648, control_blank_instant=644
+   conjunto `sem_rebound_kitten` x `depois` (partidas que diferem): base=762, daydream=788, control_blank_sorcery=762, control_blank_instant=762
+   conjunto `blink_always` x `depois` (partidas que diferem): base=3942, daydream=4764, control_blank_sorcery=3946, control_blank_instant=3942
+   conjunto `blink_off` x `depois` (partidas que diferem): base=6529, daydream=7206, control_blank_sorcery=6532, control_blank_instant=6529
+   conjunto `prot_off` x `depois` (partidas que diferem): base=0, daydream=0, control_blank_sorcery=0, control_blank_instant=0
+   conjunto `prot_leftover` x `depois` (partidas que diferem): base=0, daydream=0, control_blank_sorcery=0, control_blank_instant=0
+   conjunto `prot_free` x `depois` (partidas que diferem): base=0, daydream=0, control_blank_sorcery=0, control_blank_instant=0
+== N=10000 sementes+7100000 modo=resiliencia chaves=depois: partidas que diferem da base (de 10000)
+   aura_shards__control_blank_enchantment                           1828
+   displacer_kitten__control_blank_creature_4                       1042
+   seedborn_muse__control_blank_creature_5                           949
+   teferi_s_protection__honden_of_infinite_rage                     3866
+   teferi_s_protection__go_shintai_of_boundless_vigor               4017
+   teferi_s_protection__sanctum_of_tranquil_light                   4028
+   teferi_s_protection__cloudshift                                  2460
+   teferi_s_protection__flicker_of_fate                             2455
+   teferi_s_protection__eidolon_of_blossoms                         2088
+   teferi_s_protection__setessan_champion                           2033
+   teferi_s_protection__jukai_naturalist                            2347
+   teferi_s_protection__fellwar_stone                               2335
+   teferi_s_protection__rampant_growth                              2306
+   teferi_s_protection__daydream                                    2606
+   teferi_s_protection__control_blank_instant                       1387
+   teferi_s_protection__control_blank_sorcery                       1491
+   par teferi_s_protection: daydream x control_blank_sorcery: 2481 partidas diferem
+   par teferi_s_protection: daydream x cloudshift: 2481 partidas diferem
+   par teferi_s_protection: cloudshift x flicker_of_fate: 1963 partidas diferem
+   par teferi_s_protection: daydream x control_blank_instant: 2545 partidas diferem
+   par teferi_s_protection: control_blank_sorcery x control_blank_instant: 357 partidas diferem
+   par teferi_s_protection: jukai_naturalist x fellwar_stone: 2276 partidas diferem
+   par teferi_s_protection: fellwar_stone x rampant_growth: 2172 partidas diferem
+   par teferi_s_protection: rampant_growth x control_blank_instant: 2221 partidas diferem
+   par teferi_s_protection: eidolon_of_blossoms x setessan_champion: 2082 partidas diferem
+   par teferi_s_protection: honden_of_infinite_rage x go_shintai_of_boundless_vigor: 3818 partidas diferem
+   par teferi_s_protection: go_shintai_of_boundless_vigor x sanctum_of_tranquil_light: 3884 partidas diferem
+   conjunto `motor_1216` x `depois` (partidas que diferem): base=5234, daydream=6110, control_blank_sorcery=5325, control_blank_instant=5321
+   conjunto `sem_cmd_etb` x `depois` (partidas que diferem): base=5089, daydream=5978, control_blank_sorcery=5173, control_blank_instant=5171
+   conjunto `sem_new_object_sick` x `depois` (partidas que diferem): base=1716, daydream=2043, control_blank_sorcery=1765, control_blank_instant=1761
+   conjunto `sem_pass2` x `depois` (partidas que diferem): base=1250, daydream=1880, control_blank_sorcery=1280, control_blank_instant=1283
+   conjunto `sem_target_at_cast` x `depois` (partidas que diferem): base=54, daydream=132, control_blank_sorcery=56, control_blank_instant=57
+   conjunto `sem_x_no_tokens` x `depois` (partidas que diferem): base=183, daydream=220, control_blank_sorcery=190, control_blank_instant=188
+   conjunto `sem_rebound_kitten` x `depois` (partidas que diferem): base=455, daydream=454, control_blank_sorcery=450, control_blank_instant=447
+   conjunto `blink_always` x `depois` (partidas que diferem): base=1801, daydream=2554, control_blank_sorcery=1844, control_blank_instant=1852
+   conjunto `blink_off` x `depois` (partidas que diferem): base=4916, daydream=5806, control_blank_sorcery=4992, control_blank_instant=4991
+   conjunto `prot_off` x `depois` (partidas que diferem): base=6188, daydream=5589, control_blank_sorcery=5529, control_blank_instant=5511
+   conjunto `prot_leftover` x `depois` (partidas que diferem): base=4951, daydream=4333, control_blank_sorcery=4224, control_blank_instant=4225
+   conjunto `prot_free` x `depois` (partidas que diferem): base=5960, daydream=5277, control_blank_sorcery=5166, control_blank_instant=5144
+== N=10000 modo=padrao: motor `motor_1216` x `depois`, partidas que diferem (de 10000): base=6735, daydream=7405, control_blank_sorcery=6739, control_blank_instant=6735, cloudshift=7372, jukai_naturalist=6842, fellwar_stone=6811
+== N=10000 modo=resiliencia: motor `motor_1216` x `depois`, partidas que diferem (de 10000): base=5234, daydream=6110, control_blank_sorcery=5325, control_blank_instant=5321, cloudshift=6070, jukai_naturalist=5371, fellwar_stone=5387

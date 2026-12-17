@@ -3,7 +3,7 @@
 **Pedido do usuário (2026-12-16):** *"E O QUE VC ACHA DE TROCAR TEFERI'S PROTECTION POR DAYDREAM?"* (continuação da rodada de `../2026-12-16-substitutos-gc/`, em que a Teferi's Protection ficou como o corte recomendado entre os 4 Game Changers do deck). Confirmação posterior: *"sim, continua a avaliação do Daydream"*.
 **Fatos de partida (`game-changers/LISTA-VIGENTE.md`, 2026-12-14; cache):** a Teferi's Protection (`{2}{W}`, Instant) é **Game Changer** (Disruption); o Daydream (`{W}`, Sorcery, MV 1, Flashback `{2}{W}`; SOS #9, uncommon, 2026-04-24, conforme `dados/scryfall/`) **não é**. O deck tem 4 Game Changers (Aura Shards, Displacer Kitten, Seedborn Muse, Teferi's Protection) e 0 de Permanent Fast Mana; o Bracket declarado é o 3 (Clash: até 3 Game Changers, nenhum Permanent Fast Mana). **Nenhuma carta foi trocada e o Bracket declarado não foi alterado**: a decisão é do usuário; esta pasta só mede e arquiva.
 
-> **ESTADO DESTA VERSÃO (2026-12-17, 20:40 UTC): MEDIÇÃO COMPLETA, VALIDAÇÃO FINAL EM ANDAMENTO.** O A/B (N = 10.000 × 13 conjuntos de chaves × 2 modos), o Spellbook, o mercado e os 43 testes dirigidos estão prontos; a verificação final (bit-identidade 20.000 do arquivo final, regressão, determinismo, `cmp` das tabelas) roda em segundo plano e será registrada numa versão seguinte deste arquivo. Até lá, os números abaixo valem como medição, não como rodada fechada.
+> **Estado (2026-12-17, versão FECHADA):** medição e validação concluídas. O contêiner reiniciou às 21:13 UTC e derrubou a primeira verificação final (`rodar_verificacao_final.sh`, que esperava o sinal `reg` da rodada do Tam); ela foi **refeita do zero** por `orquestracao/rodar_verificacao_final_pos_reinicio.sh` (sem a espera) e todos os resultados da tabela "Validação" são dessa segunda execução, sobre o arquivo vivo (`sha256` `5163e66af096b082…`, não editado).
 >
 > **Escopo desta rodada (Regra #7): só o Hei Bai.** O simulador do Hei Bai foi lido e alterado; os outros 19 simuladores NÃO foram examinados para a classe de defeito (u) achada aqui.
 
@@ -112,11 +112,12 @@ Tabelas completas: `resumos/tabela_resumo_hei_bai_N10000.md` (configuração `de
 |---|---|---|
 | smoke (cartas, desconhecidas, duplicadas, exceções) | 99 cartas, 0 desconhecidas, 0 duplicadas, 0 exceções (200 partidas × 2 modos, vivo e snapshot) | `resumos/smoke.txt` |
 | testes dirigidos (com controle de corte) | 43 testes, 0 falhas | `resumos/testes_dirigidos.txt` |
-| bit-identidade (chaves novas desligadas == snapshot, 20.000 partidas × 2 modos) | **EM ANDAMENTO em 2026-12-17 (20:40 UTC); resultado NÃO disponível nesta versão.** Antes da otimização de velocidade `SHRINE_NAMES`: 0 divergências em 40.000 (`resumos/bitident_2000.txt` cobre N = 2.000); o arquivo final está na fila (`orquestracao/rodar_verificacao_final.sh`) | `resumos/bitident_20000.txt` |
-| regressão (20.000 partidas × 2 modos × configurações; exceções) | **EM ANDAMENTO / NÃO rodada no arquivo final nesta versão** | `resumos/regressao_hei_bai.txt` |
-| variantes diferem entre si (não vácuas) | **EM ANDAMENTO / NÃO rodada nesta versão** | `resumos/variantes_diferem_hb.txt` |
-| determinismo (3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos) | **EM ANDAMENTO / NÃO rodado nesta versão** | `resumos/determinismo_hei_bai.txt` |
-| tabelas refeitas só dos brutos e comparadas com `cmp` | **NÃO conferida nesta versão** (as tabelas foram geradas por `reproduz_tabelas.sh --gera` só dos brutos; a comparação com `cmp` fica para a versão final) | `orquestracao/reproduz_tabelas.sh` |
+| bit-identidade (chaves novas desligadas == snapshot `a44b5d9`, 20.000 partidas × 2 modos, sementes 5.000.000+i, impressão digital do resultado inteiro) | **0 divergências nos dois modos → BIT-IDENTICO** (padrão 0/20.000; resiliência 0/20.000), no arquivo final | `resumos/bitident_20000.txt` (`bitident_2000.txt`: rodada anterior, N = 2.000) |
+| regressão (exceções; invariantes "carta acima do baralho" e "campos negativos"), **62 linhas** | **0 exceções, 0 "carta acima do baralho", 0 campos negativos em 62 de 62 linhas**: lista atual com as 14 chaves ligadas e com as 7 novas desligadas (20.000 × 2 modos), 13 conjuntos de chaves na lista atual (2.000 × 2 modos) e as 16 trocas/candidatas (1.000 × 2 modos) | `resumos/regressao_hei_bai.txt` |
+| variantes diferem entre si (não vácuas) | **sim, com zeros estruturais declarados:** no padrão (sem oponente) `prot_off`/`prot_leftover`/`prot_free` e o corte da Teferi's → instantâneo sem texto diferem da base em **0 partidas** (a proteção é carta morta sem oponente, esperado); na resiliência as quatro políticas diferem em 4.951 a 6.188 de 10.000 partidas. Todas as demais variantes diferem da base em 125 a 7.405 de 10.000 (padrão) e 54 a 6.110 (resiliência) | `resumos/variantes_diferem_hb.txt` |
+| determinismo (3 `PYTHONHASHSEED` × 1.500 sementes × 2 modos, 84 campos por partida, 10 configurações) | **0 sementes divergentes em 20 de 20 linhas** (lista atual + 9 trocas/chaves), sem `ERRO`/`Traceback` | `resumos/determinismo_hei_bai.txt` |
+| tabelas refeitas só dos brutos e comparadas com `cmp` | **43 conferências, 0 falhas** (as 13 tabelas `ab_hb_*` em `.md` e `.json`, as 13 `tabela_resumo_*`, a comparação entre motores `depois` × `motor_1216`, `tabela_sensibilidades_daydream_N10000.md` e `uso_daydream.txt`) | `resumos/reproducao_tabelas_2026-12-17.txt` |
+| **NÃO conferido por `cmp`** | `enumera_alvos_daydream.txt`, `enumera_pt_contadores.txt`, `mercado_daydream.txt`, `spellbook_daydream.txt`, `rulings_daydream.md`, `smoke.txt`, os testes e a regressão/determinismo (saídas das execuções originais, não refeitas pelo `reproduz_tabelas.sh`) | — |
 
 ## Mapa de arquivos (arquivo → o que é → commit do código → status → onde é usado)
 
@@ -128,7 +129,9 @@ Tabelas completas: `resumos/tabela_resumo_hei_bai_N10000.md` (configuração `de
 | `dados/scryfall/` | oráculo e rulings ao vivo (Daydream, Hei Bai) | — | usado | `resumos/rulings_daydream.md` |
 | `codigo/heibai_goldfish_v1_antes.py` | snapshot do simulador antes (`a44b5d9`) | `a44b5d9` | usado | bit-identidade |
 | `testes/t_daydream.py` | 43 testes dirigidos | `cecfbbc` | usado | `resumos/testes_dirigidos.txt` |
-| `orquestracao/` | lançadores (`rodar_*.sh`), `ab_hei_bai.py`, `abgen.py`, `driver.py`, resumos, `reproduz_tabelas.sh`, `rodar_verificacao_final.sh`, `det_hei_bai.sh`, `regressao_hei_bai.py` | — | usado | reprodução |
+| `orquestracao/` | lançadores (`rodar_*.sh`), `ab_hei_bai.py`, `abgen.py`, `driver.py`, resumos, `reproduz_tabelas.sh`, `det_hei_bai.sh`, `regressao_hei_bai.py`, `confere_variantes_diferem_hb.py`, `logs/` | — | usado | reprodução |
+| `orquestracao/rodar_verificacao_final.sh` | 1ª verificação final (esperava o sinal `reg` da rodada do Tam) | — | **SUPERADO**: derrubado pelo reinício do contêiner de 21:13 UTC; guardado e marcado, não apagado | nenhuma saída publicada |
+| `orquestracao/rodar_verificacao_final_pos_reinicio.sh` | a mesma verificação, sem a espera; refeita do zero | — | **usado** | a tabela "Validação" |
 | `resumos/` | saída de cada script de resumo, regressões, bit-identidade, respostas de API | — | usado | — |
 
 ## Reprodução
@@ -136,7 +139,7 @@ Tabelas completas: `resumos/tabela_resumo_hei_bai_N10000.md` (configuração `de
 - Tabelas só dos brutos: `bash orquestracao/reproduz_tabelas.sh` (compara com `cmp` as tabelas de `resumos/`).
 - Descomprimir os brutos: `bash descomprimir.sh`; conferir: `sha256sum -c SHA256SUMS` (da pasta).
 - Refazer um lote: `python3 orquestracao/ab_hei_bai.py` (argumentos em `orquestracao/rodar_lote_principal.sh`).
-- Verificação final: `bash orquestracao/rodar_verificacao_final.sh` (smoke → bit-identidade 20.000 → regressão 20.000 → variantes diferem → determinismo; **não editar o simulador enquanto roda**).
+- Verificação final: `bash orquestracao/rodar_verificacao_final_pos_reinicio.sh` (smoke → bit-identidade 20.000 → regressão → variantes diferem → determinismo; ~30 min com 4 núcleos livres; **não editar o simulador enquanto roda**; o `rodar_verificacao_final.sh` original está superado e espera um sinal de outra pasta).
 
 ## Lição de método (classe (u), Regra #10)
 
