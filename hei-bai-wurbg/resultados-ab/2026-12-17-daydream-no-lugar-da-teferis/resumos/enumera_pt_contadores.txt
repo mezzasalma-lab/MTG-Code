@@ -1,0 +1,42 @@
+Enumeracao de cartas que leem/produzem poder, resistencia ou contadores +1/+1 (cache `scryfall-cache/oracle-cache.json`; lista atual: 94 nomes unicos)
+
+== LISTA ATUAL
+- Abandoned Air Temple [Land]
+    {3}{W}, {T}: Put a +1/+1 counter on each creature you control.
+- City of Brass [Land]
+    Whenever this land becomes tapped, it deals 1 damage to you.
+- Crescent Island Temple [Legendary Enchantment — Shrine]
+    When Crescent Island Temple enters, for each Shrine you control, create a 1/1 red Monk creature token with prowess. (Whenever you cast a noncreature spell, it gets +1/+1 until end of turn.)
+- Sanctum of Shattered Heights [Legendary Enchantment — Shrine]
+    {1}, Discard a land card or Shrine card: Sanctum of Shattered Heights deals X damage to target creature or planeswalker, where X is the number of Shrines you control.
+- Southern Air Temple [Legendary Enchantment — Shrine]
+    When Southern Air Temple enters, put X +1/+1 counters on each creature you control, where X is the number of Shrines you control.
+    Whenever another Shrine you control enters, put a +1/+1 counter on each creature you control.
+- Go-Shintai of Ancient Wars [Legendary Enchantment Creature — Shrine] (PT impresso 2/2)
+    At the beginning of your end step, you may pay {1}. When you do, Go-Shintai of Ancient Wars deals X damage to target player or planeswalker, where X is the number of Shrines you control.
+- Go-Shintai of Hidden Cruelty [Legendary Enchantment Creature — Shrine] (PT impresso 2/2)
+    At the beginning of your end step, you may pay {1}. When you do, destroy target creature with toughness X or less, where X is the number of Shrines you control.
+- Purphoros, God of the Forge [Legendary Enchantment Creature — God] (PT impresso 6/5)
+    Whenever another creature you control enters, Purphoros deals 2 damage to each opponent.
+    {2}{R}: Creatures you control get +1/+0 until end of turn.
+- Weaver of Harmony [Enchantment Creature — Snake Druid] (PT impresso 2/2)
+    Other enchantment creatures you control get +1/+1.
+- Annie Joins Up [Legendary Enchantment]
+    When Annie Joins Up enters, it deals 5 damage to target creature or planeswalker an opponent controls.
+- Hallowed Haunting [Enchantment]
+    Whenever you cast an enchantment spell, create a white Spirit Cleric creature token with "This token's power and toughness are each equal to the number of Spirits you control."
+- Swords to Plowshares [Instant]
+    Exile target creature. Its controller gains life equal to its power.
+   total com alguma ocorrencia: 12 de 94
+
+== CANDIDATAS do slot da Teferi's (fora da lista)
+- Daydream [Sorcery]
+    Exile target creature you control, then return that card to the battlefield under its owner's control with a +1/+1 counter on it.
+- Honden of Infinite Rage [Legendary Enchantment — Shrine]
+    At the beginning of your upkeep, Honden of Infinite Rage deals damage to any target equal to the number of Shrines you control.
+- Setessan Champion [Creature — Human Warrior] (PT impresso 1/3)
+    Constellation — Whenever an enchantment you control enters, put a +1/+1 counter on this creature and draw a card.
+- Go-Shintai of Boundless Vigor [Legendary Enchantment Creature — Shrine] (PT impresso 1/1)
+    At the beginning of your end step, you may pay {1}. When you do, put a +1/+1 counter on target Shrine for each Shrine you control.
+   total com alguma ocorrencia: 4 de 11
+

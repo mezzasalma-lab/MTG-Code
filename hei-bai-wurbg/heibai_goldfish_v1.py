@@ -420,9 +420,19 @@ add("Control Blank Enchantment", 3, "enchantment", set())           # controle: 
 add("Control Blank Creature 4", 4, "creature", set())               # controle do Displacer Kitten (MV4): criatura sem habilidade; ainda dispara Purphoros/Aura Shards ao entrar
 add("Control Blank Creature 5", 5, "creature", set())               # controle do Seedborn Muse (MV5): idem
 add("Control Blank Instant", 3, "instant", {"interaction"})         # controle da Teferi's Protection (MV3): instantanea sem texto, segurada na mao como ela (tag `interaction`: nunca conjurada pelo loop guloso)
+# --- Rodada de 2026-12-17 (Daydream no lugar da Teferi's Protection). Oraculo e 7 rulings lidos ao vivo (Scryfall, igual ao cache): `resultados-ab/2026-12-17-daydream-no-lugar-da-teferis/resumos/rulings_daydream.md`.
+# Daydream `{W}` Sorcery (SOS #9): "Exile target creature you control, then return that card to the battlefield under its owner's control with a +1/+1 counter on it. Flashback {2}{W}".
+# Modelado: (1) alvo = criatura nao-ficha do meu campo (ficha exilada deixa de existir; `best_creature_to_reblink`), escolhido ao conjurar (BLINK_TARGET_AT_CAST) e devolvida NA HORA (nao e' blink adiado);
+# (2) so' na fase principal (feitiço; o simulador so' conjura la'); (3) Flashback: do cemiterio por {2}{W} (3 de mana agregado), exilada depois de resolver (CR 702.34a), tambem dispara o Displacer Kitten ("whenever you cast
+# a noncreature spell") em cada conjuracao; (4) o contador +1/+1 e' contado (`daydream_counters_total`) mas P/T nao e' modelado em NENHUMA carta deste arquivo (sem combate): nenhuma carta da lista le P/T de forma que o
+# simulador rastreie (enumerado por script: `resumos/enumera_pt_contadores.txt`). Control Blank Sorcery: MV 1 sem texto, segurada na mao (tag `interaction`: nunca conjurada) = controle do Daydream.
+add("Daydream", 1, "sorcery", {"blink_creature_sorcery_flashback"})
+add("Control Blank Sorcery", 1, "sorcery", {"interaction"})         # controle do Daydream (MV1, `{W}`): feitico sem texto, segurado na mao como a carta que ele substitui
+FLASHBACK_COSTS = {"Daydream": 3}   # Flashback {2}{W}: custo de mana agregado (o simulador nao rastreia pips)
 CANDIDATAS = ("Honden of Infinite Rage", "Honden of Cleansing Fire", "Honden of Night's Reach", "Go-Shintai of Boundless Vigor", "Sanctum of Tranquil Light", "Cloudshift",
               "Flicker of Fate", "Soulherder", "Eidolon of Blossoms", "Setessan Champion", "Jukai Naturalist", "Chromatic Lantern", "Fellwar Stone", "Rampant Growth",
-              "Control Blank Artifact", "Control Blank Enchantment", "Control Blank Creature 4", "Control Blank Creature 5", "Control Blank Instant")
+              "Control Blank Artifact", "Control Blank Enchantment", "Control Blank Creature 4", "Control Blank Creature 5", "Control Blank Instant",
+              "Daydream", "Control Blank Sorcery")
 
 # --- Token sintetico -------------------------------------------------------------
 add("Shrine Token", 0, "enchantment_creature", {"shrine", "token"})
@@ -432,6 +442,9 @@ add("Spirit Token", 0, "creature", {"token"})
 
 LAND_NAMES = {n for n, c in CARD_DB.items() if c.ctype == "land"}
 TOKEN_NAMES = {"Shrine Token", "Monk Token", "Spirit Token"}
+# Otimizacao pura de velocidade (2026-12-17; nao muda nenhum resultado, bit-identidade conferida contra a versao anterior): `shrine_count` e' chamada dezenas de milhares de vezes por lote e com o blink da Hei Bai o campo
+# chega a ~260 nomes (fichas); a pertinencia em conjunto pre-calculado e' ~6x mais rapida que `is_shrine` por elemento. CARD_DB nao muda depois do import.
+SHRINE_NAMES = frozenset(n for n, c in CARD_DB.items() if "shrine" in c.tags)
 CREATURE_ISH = {"creature", "enchantment_creature"}
 # Achado real 2026-08-28 (auditoria de checklist - metricas basicas
 # obrigatorias: ramp/draw/interaction/finisher). Nao havia nenhuma metrica
@@ -479,6 +492,7 @@ CARD_COLORS = {
     "Eidolon of Blossoms": frozenset({"G"}), "Setessan Champion": frozenset({"G"}), "Jukai Naturalist": frozenset({"G", "W"}),
     "Chromatic Lantern": frozenset(), "Fellwar Stone": frozenset(), "Control Blank Artifact": frozenset(), "Control Blank Enchantment": frozenset(),
     "Control Blank Creature 4": frozenset(), "Control Blank Creature 5": frozenset(), "Control Blank Instant": frozenset(),
+    "Daydream": frozenset(), "Control Blank Sorcery": frozenset(),   # feiticos: nunca em campo (Bloom Tender nao as ve); entradas so' para o conjunto ficar completo
 }
 
 
@@ -533,6 +547,15 @@ class GameState:
     mind_stone_harnessed: bool = False
     creature_cast_turn: dict = field(default_factory=dict)
     pending_end_step_returns: list = field(default_factory=list)
+    # --- Rodada de 2026-12-17 (pedido "E O QUE VC ACHA DE TROCAR TEFERI'S PROTECTION POR DAYDREAM?"): comandante que reentra (blink) e' OUTRO objeto (CR 400.7) e tem de repetir o ETB.
+    commander_entered_turn: Optional[int] = None   # turno em que o objeto Hei Bai ATUAL entrou (cast, reanimacao ou blink); so' lido com BLINK_NEW_OBJECT_SICK
+    commander_tapped: bool = False                 # Hei Bai ja' gastou o `{T}` da habilidade ativada desde o ultimo untap (meu untap ou janela do Seedborn Muse)
+    commander_blinks_total: int = 0                # contadores so' de leitura (nao entram em decisao nenhuma)
+    commander_etb_shrines_total: int = 0           # Shrines postas em campo pelo ETB do Hei Bai (cast OU blink)
+    commander_blink_etb_shrines_total: int = 0     # ... so' as que vieram de um blink (zero no motor antigo)
+    daydream_casts_total: int = 0
+    daydream_flashbacks_total: int = 0
+    daydream_counters_total: int = 0               # contadores +1/+1 postos pelo Daydream (P/T nao e' modelado: so' contador)
 
     # metrics -------------------------------------------------------------
     cards_drawn_extra: int = 0
@@ -617,7 +640,7 @@ def draw_cards(state: GameState, n: int):
 
 
 def shrine_count(state: GameState) -> int:
-    return sum(1 for n in state.battlefield if is_shrine(n))
+    return sum(map(SHRINE_NAMES.__contains__, state.battlefield))
 
 
 def gain_life(state: GameState, n: int):
@@ -651,6 +674,32 @@ def create_tokens(state: GameState, token_name: str, n: int):
 # CONSTELLATION_ALL_ENTRIES: chave so' do Skybind (carta da lista); as candidatas constellation sempre usam todos os pontos. False = comportamento antigo do Skybind, bit a bit.
 CONSTELLATION_ALL_ENTRIES = True
 ENCH_REDUCTION_GENERIC_ONLY = True   # a reducao "{1} less" (Herald of the Pantheon, Jukai Naturalist) so' abate GENERICO (CR 601.2f); False = o antigo `max(0, mv - 1)`, que reduzia tambem o custo colorido
+# --- Rodada de 2026-12-17 (pedido "E O QUE VC ACHA DE TROCAR TEFERI'S PROTECTION POR DAYDREAM?"): o motor de blink nunca repetia o ETB do Hei Bai (classe (u) da Regra #10 do CLAUDE.md). Sete chaves, TODAS
+# padrao ligadas; com as sete desligadas (False / "off") o arquivo se comporta bit a bit como o snapshot `resultados-ab/2026-12-17-daydream-no-lugar-da-teferis/codigo/heibai_goldfish_v1_antes.py`
+# (= `resultados-ab/2026-12-16-substitutos-gc/` apos o commit a44b5d9). Regras/oraculos lidos ao vivo: `resultados-ab/2026-12-17-daydream-no-lugar-da-teferis/resumos/` (Daydream, Hei Bai, Kitten, Ephemerate...).
+#
+# COMMANDER_ETB_ON_BLINK  (REGRA DO JOGO): "When Hei Bai enters, reveal cards from the top of your library until you reveal a Shrine card. You may put that card onto the battlefield. Then shuffle."
+#   Reentrar por blink e' ENTRAR (objeto novo, CR 400.7), entao o gatilho dispara de novo (Elesh Norn e Annie Joins Up dobram como no cast). Antes o ETB so' existia dentro de `enter_battlefield`
+#   e a reentrada por `_reenter_from_blink` nao o chamava: teste dirigido `blink_permanent(state, COMMANDER)` deixava biblioteca e campo inalterados.
+# BLINK_NEW_OBJECT_SICK   (REGRA DO JOGO): a criatura que reentra e' outro objeto: CR 302.6 ("can't be activated unless the creature has been under its controller's control continuously since their
+#   most recent turn began") vale de novo. Antes `_reenter_from_blink` nao atualizava `creature_cast_turn` (dorks blinkados seguiam produzindo mana) e a Hei Bai usava so' o turno do PRIMEIRO cast
+#   (`commander_cast_turn`): uma Hei Bai recastada (morreu no modo de resiliencia) ou blinkada ativava a habilidade `{T}` no mesmo turno. Agora `commander_entered_turn` e' o turno da entrada ATUAL.
+# BLINK_PREFERS_COMMANDER (POLITICA MINHA, declarada; tres valores medidos): "off" = os pickers de blink so' escolhem a Hei Bai quando Purphoros/Aura Shards a tornam alvo generico (antigo); "safe" = a Hei Bai
+#   vem primeiro (o ETB dela poe uma Shrine em campo) menos quando exila-la custaria a ativacao `{W}{U}{B}{R}{G}, {T}` do turno (ver `commander_can_activate_now`); "always" = sempre que ha' Shrine na biblioteca (teto).
+# BLINK_PASS2             (POLITICA MINHA): com "safe", depois de `do_hei_bai_activated` o `main_phase` repete a passagem dos blinks (Deadeye Navigator, magias de blink na mao e Daydream com flashback) para que o
+#   piloto ative primeiro e so' depois exile; o mesmo na janela do Seedborn Muse. Sem isso "safe" deixa magias de blink na mao sem alvo.
+# BLINK_TARGET_AT_CAST    (REGRA DO JOGO): o alvo de uma magia de blink e' escolhido ao conjura-la (CR 601.2c); o gatilho do Displacer Kitten ("whenever you cast a noncreature spell") resolve ANTES da magia e, se
+#   exilasse o mesmo permanente, o alvo da magia viraria objeto novo e a magia falharia (ilegal). Com a chave a magia escolhe primeiro e o Kitten mira outra coisa. Antes o alvo era escolhido na resolucao, depois do Kitten.
+# BLINK_X_NO_TOKENS       (REGRA DO JOGO): Waterbender's Restoration com Purphoros/Aura Shards em campo exilava TODAS as criaturas, fichas incluidas, e as devolvia no end step; a ficha exilada deixa de existir (CR 111.7;
+#   `TOKEN_BLINK_FIX` nao cobria esse ramo).
+# REBOUND_TRIGGERS_KITTEN (REGRA DO JOGO): "you may cast this card from exile without paying its mana cost" (rebound da Ephemerate, CR 702.88) e' CONJURAR: dispara o Displacer Kitten ("whenever you cast a noncreature spell").
+COMMANDER_ETB_ON_BLINK = True
+BLINK_NEW_OBJECT_SICK = True
+BLINK_PREFERS_COMMANDER = "safe"   # "off" | "safe" | "always"
+BLINK_PASS2 = True
+BLINK_TARGET_AT_CAST = True
+BLINK_X_NO_TOKENS = True
+REBOUND_TRIGGERS_KITTEN = True
 SHRINE_TOKEN_NOT_LEGENDARY = True   # a Shrine Token (1/1 incolor, Go-Shintai of Life's Origin) NAO e' lendaria: nao conta para "for each legendary enchantment you control" do Hei Bai; False = o antigo (contava)
 TOKEN_CEASES_TO_EXIST = True   # CR 111.7/111.8: uma ficha que vai a outra zona que nao o campo deixa de existir e NAO e' carta no cemiterio. Antes `put_into_graveyard` empilhava 'Shrine Token'/'Spirit Token'/'Monk Token' no cemiterio e os consumidores de 'encantamento no cemiterio' (Go-Shintai of Life's Origin, Hall of Heliod's Generosity, Replenish, o exilio de cemiterio do oponente) tratavam a Shrine Token como carta: ela voltava ao campo, ia ao topo da biblioteca e era COMPRADA/descartada como carta (KeyError em `effective_cost` na semente 7.004.573 do lote de finais); False = comportamento antigo, bit a bit
 
@@ -888,7 +937,37 @@ def best_shrine_to_reblink(state: GameState) -> Optional[str]:
     return candidates[0]
 
 
-def best_creature_to_reblink(state: GameState, exclude: str = None) -> Optional[str]:
+def commander_can_activate_now(state: GameState) -> bool:
+    """Hei Bai pode usar AGORA a habilidade `{W}{U}{B}{R}{G}, {T}` (esta' em campo, desvirada, sob meu controle desde o comeco do turno, ha' encantamento lendario e o mana restante paga
+    os 5). Usado so' pela politica `BLINK_PREFERS_COMMANDER == "safe"`: nao exilar o comandante enquanto isso custaria a ativacao do turno."""
+    if COMMANDER not in state.battlefield or state.commander_tapped:
+        return False
+    if state.commander_entered_turn is None or state.commander_entered_turn >= state.turn:
+        return False
+    return remaining_mana(state) >= 5 and legendary_enchantment_count(state) > 0
+
+
+def commander_blink_target_ok(state: GameState, allow_forfeit: bool = False) -> bool:
+    """Politica (MINHA, declarada) de alvo de blink: o ETB da Hei Bai poe uma Shrine da biblioteca em campo (CR 400.7: reentrar e' entrar), entao e' o alvo de maior valor quando ainda ha' Shrine
+    na biblioteca. `BLINK_PREFERS_COMMANDER`: "off" = comportamento antigo (nunca escolhe a Hei Bai, salvo Purphoros/Aura Shards); "safe" = escolhe, MENOS quando isso custaria a ativacao
+    `{W}{U}{B}{R}{G}, {T}` deste turno (um piloto ativa primeiro e so' depois exila; `main_phase` repete a passagem do blink depois da ativacao); "always" = sempre (teto da politica)."""
+    if BLINK_PREFERS_COMMANDER == "off" or not COMMANDER_ETB_ON_BLINK or COMMANDER not in state.battlefield:
+        return False
+    if not any(is_shrine(n) for n in state.library):
+        return False
+    if BLINK_PREFERS_COMMANDER == "always" or allow_forfeit:
+        return True   # `allow_forfeit`: o rebound da Ephemerate (conjurar de graca no upkeep ou perder a carta): melhor perder a ativacao que perder a carta
+    return not commander_can_activate_now(state)
+
+
+def _exs(exclude) -> tuple:
+    """`exclude` aceita um nome, uma tupla de nomes ou None (BLINK_TARGET_AT_CAST: o gatilho do Displacer Kitten nao pode mirar o alvo ja' escolhido da magia)."""
+    if exclude is None:
+        return ()
+    return (exclude,) if isinstance(exclude, str) else tuple(x for x in exclude if x)
+
+
+def best_creature_to_reblink(state: GameState, exclude=None, allow_forfeit: bool = False) -> Optional[str]:
     """Alvos legais pra efeitos 'target creature you control' (Ephemerate,
     Waterbender's Restoration, Thassa Deep-Dwelling, soulbond do Deadeye
     Navigator). Das 17 Shrines, so os 5 Go-Shintai sao criaturas — e so
@@ -896,11 +975,16 @@ def best_creature_to_reblink(state: GameState, exclude: str = None) -> Optional[
     so tem habilidade PAGA de end step, sem gatilho de entrada). Se
     Purphoros ou Aura Shards estiverem em campo, QUALQUER criatura
     entrando os dispara de novo — vale repiscar qualquer uma disponivel
-    nesse caso, mesmo sem ETB proprio."""
-    creatures = [n for n in state.battlefield if is_creature_card(n) and n != exclude
+    nesse caso, mesmo sem ETB proprio.
+
+    2026-12-17: a propria Hei Bai (criatura) e' alvo legal e o ETB dela poe uma Shrine em campo; com `BLINK_PREFERS_COMMANDER` ela vem primeiro (ver `commander_blink_target_ok`)."""
+    exs = _exs(exclude)
+    creatures = [n for n in state.battlefield if is_creature_card(n) and n not in exs
                  and not (TOKEN_BLINK_FIX and n in TOKEN_NAMES)]   # TOKEN_BLINK_FIX: ficha exilada deixa de existir (ruling do Displacer Kitten/Ephemerate, 2022-06-10/2019-06-14)
     if not creatures:
         return None
+    if COMMANDER in creatures and commander_blink_target_ok(state, allow_forfeit):
+        return COMMANDER
     if "Go-Shintai of Life's Origin" in creatures:
         return "Go-Shintai of Life's Origin"
     if "Eidolon of Blossoms" in creatures:
@@ -910,12 +994,15 @@ def best_creature_to_reblink(state: GameState, exclude: str = None) -> Optional[
     return None
 
 
-def best_nonland_permanent_to_reblink(state: GameState, exclude: str = None) -> Optional[str]:
+def best_nonland_permanent_to_reblink(state: GameState, exclude=None) -> Optional[str]:
     """The Mind Stone (harnessed): 'one OTHER target nonland permanent' —
     o unico motor de blink deste deck que alcanca as 12 Shrines puramente
     encantamento (as outras 5, Go-Shintai, tambem contam como criatura)."""
+    exs = _exs(exclude)
     shrine = best_shrine_to_reblink(state)
-    if shrine and shrine != exclude:
+    if COMMANDER not in exs and shrine != "The Spirit Oasis" and commander_blink_target_ok(state):
+        return COMMANDER   # 2026-12-17: o ETB da Hei Bai poe uma Shrine em campo; so' a The Spirit Oasis (compra uma carta por Shrine) fica na frente
+    if shrine and shrine not in exs:
         return shrine
     return best_creature_to_reblink(state, exclude=exclude)
 
@@ -934,6 +1021,8 @@ def best_nonenchantment_permanent_to_reblink(state: GameState) -> Optional[str]:
     que e' ilegal pelo oraculo real."""
     pure_creatures = [n for n in state.battlefield if CARD_DB[n].ctype == "creature"
                       and not (TOKEN_BLINK_FIX and n in TOKEN_NAMES)]
+    if COMMANDER in pure_creatures and commander_blink_target_ok(state):
+        return COMMANDER   # 2026-12-17: Skybind exila a Hei Bai e ela volta no proximo end step (ETB repetido); so' se isso nao custar a ativacao do turno
     if pure_creatures and ("Purphoros, God of the Forge" in state.battlefield
                             or "Aura Shards" in state.battlefield):
         return pure_creatures[0]
@@ -942,6 +1031,15 @@ def best_nonenchantment_permanent_to_reblink(state: GameState) -> Optional[str]:
 
 def _reenter_from_blink(state: GameState, name: str):
     state.battlefield.append(name)
+    if BLINK_NEW_OBJECT_SICK and is_creature_card(name):
+        # CR 400.7 (objeto novo) + CR 302.6 (`{T}` so' se estiver sob o controle desde o comeco do turno): a criatura que reentra no meu turno nao produz mana de `{T}` nem ativa `{T}` ate' o proximo turno.
+        state.creature_cast_turn[name] = state.turn
+    if name == COMMANDER:
+        state.commander_entered_turn = state.turn
+        state.commander_tapped = False
+        state.commander_blinks_total += 1
+        if COMMANDER_ETB_ON_BLINK:
+            commander_etb(state, from_blink=True)   # "When Hei Bai enters": reentrada por blink e' entrada (CR 400.7)
     if is_shrine(name):
         state.shrine_reblinks_total += 1
         shrine_enters(state, name, is_token=False)
@@ -1116,7 +1214,8 @@ def search_land(state: GameState, eligible_types: set = None, basics_only: bool 
     return pick
 
 
-def resolve_instant_sorcery(state: GameState, name: str):
+def resolve_instant_sorcery(state: GameState, name: str, spell_target: Optional[str] = None):
+    """`spell_target`: alvo ja' escolhido ao conjurar (BLINK_TARGET_AT_CAST, CR 601.2c); None = escolhe aqui, na resolucao (antigo)."""
     tags = CARD_DB[name].tags
     if name == "Farseek":
         # "Search for a Plains, Island, Swamp, or Mountain card, put onto
@@ -1141,12 +1240,19 @@ def resolve_instant_sorcery(state: GameState, name: str):
     elif "blink_creature_instant" in tags:
         # Cloudshift: "Exile target creature you control, then return that card to the battlefield under your control." Alvo so' criatura; ficha exilada nao volta (ruling 2018-03-16: `best_creature_to_reblink`
         # ja' exclui ficha com `TOKEN_BLINK_FIX`). Sem alvo de valor a carta nem e' conjurada (`main_phase`).
-        target = best_creature_to_reblink(state)
+        target = spell_target if spell_target is not None else best_creature_to_reblink(state)
         if target:
             blink_permanent(state, target, source=name)
+    elif "blink_creature_sorcery_flashback" in tags:
+        # Daydream (2026-12-17): "Exile target creature you control, then return that card to the battlefield under its owner's control with a +1/+1 counter on it." Devolve NA HORA (nao e' blink
+        # adiado); o contador +1/+1 entra no `daydream_counters_total` (P/T nao e' modelado). Alvo = criatura nao-ficha (ficha exilada deixa de existir, ruling 2026-03-20). Flashback/exilio: `cast_card`.
+        target = spell_target if spell_target is not None else best_creature_to_reblink(state)
+        if target and target in state.battlefield:
+            blink_permanent(state, target, source=name)
+            state.daydream_counters_total += 1
     elif "blink_any_instant" in tags:
         # Flicker of Fate: "Exile target creature or enchantment, then return it to the battlefield under its owner's control." Alcanca as Shrines (todas sao encantamento) e as criaturas; ficha nao volta (ruling 2020-01-24).
-        target = best_nonland_permanent_to_reblink(state)
+        target = spell_target if spell_target is not None else best_nonland_permanent_to_reblink(state)
         if target:
             blink_permanent(state, target, source=name)
     elif "land_tutor_kicker_shrine" in tags:
@@ -1200,7 +1306,9 @@ def resolve_instant_sorcery(state: GameState, name: str):
         # CADA criatura reentrando dispara o gatilho delas de novo, entao
         # exilar todas de uma vez multiplica valor real (nao so 1).
         if "Purphoros, God of the Forge" in state.battlefield or "Aura Shards" in state.battlefield:
-            targets = [n for n in state.battlefield if is_creature_card(n)]
+            targets = [n for n in state.battlefield if is_creature_card(n)
+                       and not (BLINK_X_NO_TOKENS and n in TOKEN_NAMES)   # a ficha exilada deixa de existir (CR 111.7)
+                       and not (n == COMMANDER and BLINK_PREFERS_COMMANDER == "safe" and COMMANDER_ETB_ON_BLINK and commander_can_activate_now(state))]   # "safe": nao exilar a Hei Bai se isso custa a ativacao do turno
         else:
             single = best_creature_to_reblink(state)
             targets = [single] if single else []
@@ -1215,10 +1323,41 @@ def resolve_instant_sorcery(state: GameState, name: str):
         # docstring do arquivo afirmar o contrario). "Exile target
         # creature you control, then return it." + Rebound (conjura de
         # graca no upkeep seguinte).
-        target = best_creature_to_reblink(state)
+        target = spell_target if spell_target is not None else best_creature_to_reblink(state)
         if target:
             blink_permanent(state, target, source="Ephemerate")
         state.ephemerate_rebound_pending = True
+
+
+def commander_etb(state: GameState, from_blink: bool = False):
+    """Hei Bai, Forest Guardian: "When Hei Bai enters, reveal cards from the top of your library until you reveal a Shrine card. You may put that card onto the battlefield. Then shuffle."
+    As cartas reveladas que NAO eram Shrine voltam pra biblioteca (nao vao pro cemiterio; mesma convencao ja usada nesta biblioteca pra "search... then shuffle": sem RNG real, so'
+    devolvidas deterministicamente).
+
+    Achado real 2026-08-27 (usuario: "reconfira carta por carta e interacao por interacao"): esse gatilho e' da PROPRIA Hei Bai (causado por ela mesma entrando) — nunca passava por
+    resolve_times(). Elesh Norn ("se um permanente entrando causa um gatilho... dispara mais uma vez") e Annie Joins Up (Hei Bai e' criatura lendaria) podem dobrar isso se ja estiverem em
+    campo quando a Hei Bai resolve — cada dobra revela e busca MAIS uma Shrine do topo da biblioteca.
+
+    Extraido de `enter_battlefield` em 2026-12-17 (classe (u) da Regra #10 do CLAUDE.md: "gatilho compartilhado ligado so' em ALGUNS dos pontos de entrada"): o corpo e' o mesmo, mas agora
+    a reentrada por blink (`_reenter_from_blink`) tambem o chama com `COMMANDER_ETB_ON_BLINK`. Antes dessa extracao o ETB so' existia em `enter_battlefield`, entao Ephemerate, Displacer Kitten,
+    Deadeye Navigator, Thassa, Teleportation Circle, The Mind Stone, Waterbender's Restoration e Skybind NUNCA repetiam o ETB do Hei Bai (verificado por teste dirigido: biblioteca e campo
+    inalterados depois de `blink_permanent(state, COMMANDER)`)."""
+    times = resolve_times(state, COMMANDER, True, False, True)
+    for _ in range(times):
+        revealed = []
+        found_shrine = None
+        while state.library:
+            top = state.library.pop(0)
+            if is_shrine(top):
+                found_shrine = top
+                break
+            revealed.append(top)
+        state.library.extend(revealed)
+        if found_shrine:
+            state.commander_etb_shrines_total += 1
+            if from_blink:
+                state.commander_blink_etb_shrines_total += 1
+            enter_battlefield(state, found_shrine, from_hand=False)
 
 
 def enter_battlefield(state: GameState, name: str, from_hand: bool = True):
@@ -1235,35 +1374,11 @@ def enter_battlefield(state: GameState, name: str, from_hand: bool = True):
         state.creature_cast_turn[name] = state.turn
     if name == COMMANDER:
         state.commander_in_play = True
+        state.commander_entered_turn = state.turn   # objeto novo a cada entrada (so' lido com BLINK_NEW_OBJECT_SICK)
+        state.commander_tapped = False
         if state.commander_cast_turn is None:
             state.commander_cast_turn = state.turn
-        # ETB: revela ate achar Shrine, pode colocar em campo, "then
-        # shuffle" — as cartas reveladas que NAO eram Shrine voltam pra
-        # biblioteca (nao vao pro cemiterio; mesma convencao ja usada
-        # nesta biblioteca pra "search... then shuffle": sem RNG real, so
-        # devolvidas deterministicamente).
-        #
-        # Achado real 2026-08-27 (usuario: "reconfira carta por carta e
-        # interacao por interacao"): esse gatilho e' da PROPRIA Hei Bai
-        # (causado por ela mesma entrando) — nunca passava por
-        # resolve_times(). Elesh Norn ("se um permanente entrando causa
-        # um gatilho... dispara mais uma vez") e Annie Joins Up (Hei Bai
-        # e' criatura lendaria) podem dobrar isso se ja estiverem em
-        # campo quando a Hei Bai resolve — cada dobra revela e busca MAIS
-        # uma Shrine do topo da biblioteca.
-        times = resolve_times(state, COMMANDER, True, False, True)
-        for _ in range(times):
-            revealed = []
-            found_shrine = None
-            while state.library:
-                top = state.library.pop(0)
-                if is_shrine(top):
-                    found_shrine = top
-                    break
-                revealed.append(top)
-            state.library.extend(revealed)
-            if found_shrine:
-                enter_battlefield(state, found_shrine, from_hand=False)
+        commander_etb(state, from_blink=False)
     if is_enchantment_card(name):
         on_any_enchantment_enters(state, name)
         constellation_draw(state)
@@ -1301,9 +1416,35 @@ def enter_battlefield(state: GameState, name: str, from_hand: bool = True):
         creature_enters_hook(state, name, is_token=False)
 
 
-def cast_card(state: GameState, name: str, pay_cost: bool = True):
+BLINK_SPELL_TAGS = frozenset({"blink_creature_instant", "blink_creature_sorcery_flashback", "blink_rebound", "blink_any_instant"})
+
+
+def _pick_blink_spell_target(state: GameState, tags) -> Optional[str]:
+    """BLINK_TARGET_AT_CAST: o alvo da magia de blink e' escolhido ao conjura-la (CR 601.2c), pelo mesmo picker que a resolucao usava."""
+    if tags & {"blink_creature_instant", "blink_creature_sorcery_flashback", "blink_rebound"}:
+        return best_creature_to_reblink(state)
+    if "blink_any_instant" in tags:
+        return best_nonland_permanent_to_reblink(state)
+    return None
+
+
+def kitten_cast_trigger(state: GameState, avoid: Optional[str] = None):
+    """Displacer Kitten (achado real 2026-08-27 — 100% nao implementada antes): "Whenever you cast a noncreature spell, exile up to one target NONLAND permanent you control, then return it."
+    Dispara em QUASE TUDO neste deck (Shrines sao encantamentos = noncreature spell). Alvo tao amplo quanto The Mind Stone (qualquer permanente nao-terreno, inclui Shrines puramente
+    encantamento). `avoid`: alvo da propria magia (BLINK_TARGET_AT_CAST): o gatilho resolve antes dela e nao pode mirar o mesmo permanente."""
+    if "Displacer Kitten" not in state.battlefield:
+        return
+    target = best_nonland_permanent_to_reblink(state, exclude=("Displacer Kitten", avoid) if avoid else "Displacer Kitten")
+    if target:
+        blink_permanent(state, target, source="Displacer Kitten")
+
+
+def cast_card(state: GameState, name: str, pay_cost: bool = True, from_graveyard: bool = False):
+    """`from_graveyard`: conjuracao por Flashback (Daydream, `FLASHBACK_COSTS`): a carta vai a pilha ANTES de pagar (CR 601.2a), paga o custo de flashback e, ao sair da pilha, e' EXILADA e nao vai ao cemiterio (CR 702.34a)."""
     card = CARD_DB[name]
-    cost = effective_cost(state, name)
+    cost = FLASHBACK_COSTS[name] if from_graveyard else effective_cost(state, name)
+    if from_graveyard:
+        state.graveyard.remove(name)
     if card.tags & RAMP_TAGS:
         state.ramp_pieces_cast += 1
     if pay_cost:
@@ -1337,14 +1478,20 @@ def cast_card(state: GameState, name: str, pay_cost: bool = True):
     # QUASE TUDO neste deck (Shrines sao encantamentos = noncreature
     # spell). Alvo tao amplo quanto The Mind Stone (qualquer permanente
     # nao-terreno, inclui Shrines puramente encantamento).
-    if card.ctype not in CREATURE_ISH and "Displacer Kitten" in state.battlefield:
-        target = best_nonland_permanent_to_reblink(state, exclude="Displacer Kitten")
-        if target:
-            blink_permanent(state, target, source="Displacer Kitten")
+    spell_target = None
+    if BLINK_TARGET_AT_CAST and card.ctype in ("instant", "sorcery") and card.tags & BLINK_SPELL_TAGS:
+        spell_target = _pick_blink_spell_target(state, card.tags)
+    if card.ctype not in CREATURE_ISH:
+        kitten_cast_trigger(state, avoid=spell_target)
 
     if card.ctype in ("instant", "sorcery"):
-        resolve_instant_sorcery(state, name)
-        state.graveyard.append(name)
+        if name == "Daydream":
+            state.daydream_casts_total += 1
+            if from_graveyard:
+                state.daydream_flashbacks_total += 1
+        resolve_instant_sorcery(state, name, spell_target=spell_target)
+        if not from_graveyard:
+            state.graveyard.append(name)   # flashback: exilada (CR 702.34a), nunca volta ao cemiterio
         return
 
     enter_battlefield(state, name, from_hand=False)
@@ -1558,12 +1705,19 @@ def do_hei_bai_activated(state: GameState):
     if (not state.commander_in_play or state.commander_cast_turn is None
             or state.commander_cast_turn >= state.turn):
         return
+    if BLINK_NEW_OBJECT_SICK:
+        # CR 302.6 + CR 400.7: vale o turno de entrada do objeto ATUAL (cast, reanimacao ou blink), nao so' o do primeiro cast; e' preciso estar em campo (Skybind/Waterbender's a exilam ate' o end step)
+        if COMMANDER not in state.battlefield or state.commander_tapped:
+            return
+        if state.commander_entered_turn is None or state.commander_entered_turn >= state.turn:
+            return
     if remaining_mana(state) < 5:
         return
     n = legendary_enchantment_count(state)
     if n <= 0:
         return
     spend_mana(state, 5)
+    state.commander_tapped = True
     create_tokens(state, "Spirit Token", n)
 
 
@@ -1690,9 +1844,19 @@ def do_ephemerate(state: GameState):
     upkeep_step() (achado real 2026-08-27: estava em end_step(), turno
     errado dentro do proprio ciclo). Alvo restrito a criatura."""
     if state.ephemerate_rebound_pending:
-        target = best_creature_to_reblink(state)
-        if target:
-            blink_permanent(state, target, source="Ephemerate (rebound)")
+        if REBOUND_TRIGGERS_KITTEN:
+            # CR 702.88a: o rebound e' CONJURAR a carta do exilio: dispara o Displacer Kitten (resolve antes) e o alvo da Ephemerate e' escolhido ao conjurar (BLINK_TARGET_AT_CAST).
+            # Rebound e' de graca e se perde se nao for conjurado neste upkeep: com a Hei Bai como unico alvo util vale perder a ativacao do turno (`allow_forfeit`).
+            target = best_creature_to_reblink(state)
+            if target is None:
+                target = best_creature_to_reblink(state, allow_forfeit=True)
+            kitten_cast_trigger(state, avoid=target if BLINK_TARGET_AT_CAST else None)
+            if target and target in state.battlefield:
+                blink_permanent(state, target, source="Ephemerate (rebound)")
+        else:
+            target = best_creature_to_reblink(state)
+            if target:
+                blink_permanent(state, target, source="Ephemerate (rebound)")
         state.ephemerate_rebound_pending = False
 
 
@@ -1853,20 +2017,28 @@ def _blink_instant_has_target(state: GameState, name: str) -> bool:
     """Candidatas Cloudshift/Flicker of Fate (2026-12-16): so' sao conjuradas com alvo legal de valor (criatura / criatura-ou-encantamento que o motor de blink escolheria). As cartas ja' da lista
     (Ephemerate, Waterbender's Restoration) continuam como sempre (conjuradas sem checar alvo): nao toquei no comportamento delas."""
     tags = CARD_DB[name].tags
-    if "blink_creature_instant" in tags:
-        return best_creature_to_reblink(state) is not None
-    if "blink_any_instant" in tags:
+    if not (tags & {"blink_creature_instant", "blink_creature_sorcery_flashback", "blink_any_instant"}):
+        return True
+    # o picker "safe" olha o mana que SOBRA depois de pagar a magia: avalia com o custo ja' somado (so' leitura; restaurado)
+    cost = FLASHBACK_COSTS[name] if (name in FLASHBACK_COSTS and name in state.graveyard) else effective_cost(state, name)
+    state.mana_spent_this_turn += cost
+    try:
+        if "blink_creature_instant" in tags or "blink_creature_sorcery_flashback" in tags:
+            return best_creature_to_reblink(state) is not None
         return best_nonland_permanent_to_reblink(state) is not None
-    return True
+    finally:
+        state.mana_spent_this_turn -= cost
 
 
-def main_phase(state: GameState):
-    if not state.commander_in_play and can_cast(state, COMMANDER):
-        cast_card(state, COMMANDER)
+def _ephemerate_waits(state: GameState, name: str) -> bool:
+    """Politica "safe" (BLINK_PASS2): a Ephemerate e' instantanea, entao um piloto a segura ate' DEPOIS da ativacao da Hei Bai quando ela ainda pode ativar neste turno (senao o blink so' acharia alvo se
+    gastasse a ativacao). Sem isso a carta seria conjurada sem alvo de valor e o rebound do upkeep seguinte repetiria o problema."""
+    return (BLINK_PASS2 and BLINK_PREFERS_COMMANDER == "safe" and COMMANDER_ETB_ON_BLINK
+            and "blink_rebound" in CARD_DB[name].tags and commander_can_activate_now(state))
 
-    do_sanctum_shattered_heights(state)
-    do_deadeye_navigator(state)
 
+def _cast_loop(state: GameState, only_blink: bool = False):
+    """Laco guloso de conjuracao da fase principal (era o corpo de `main_phase`). `only_blink` = segunda passagem (BLINK_PASS2): so' magias de blink (incluindo o Flashback do Daydream)."""
     while True:
         # Achado real 2026-08-27 (mesma classe de bug ja corrigida no
         # Ur-Dragon): cartas 'interaction' (remocao/contramagia/protecao
@@ -1887,9 +2059,19 @@ def main_phase(state: GameState):
         castables = [n for n in state.hand if n not in LAND_NAMES and can_cast(state, n)
                      and ("interaction" not in CARD_DB[n].tags
                           or n in ("Annie Joins Up", "Touch the Spirit Realm"))
+                     and (not only_blink or CARD_DB[n].tags & BLINK_SPELL_TAGS)
+                     and not _ephemerate_waits(state, n)
                      and _blink_instant_has_target(state, n)]
-        if not castables:
+        flashbacks = []
+        if any(n in FLASHBACK_COSTS for n in state.graveyard):
+            # Flashback (Daydream {2}{W}): so' depois de esgotadas as magias da mao (custa 3 para repetir o blink; um piloto desenvolve primeiro) e so' com alvo de valor
+            flashbacks = [n for n in state.graveyard if n in FLASHBACK_COSTS and remaining_mana(state) >= FLASHBACK_COSTS[n]
+                          and _blink_instant_has_target(state, n)]
+        if not castables and not flashbacks:
             break
+        if not castables:
+            cast_card(state, flashbacks[0], from_graveyard=True)
+            continue
         def prio(n):
             tags = CARD_DB[n].tags
             if tags & {"rock1", "rock2", "land_tutor1", "land_tutor2", "dork_flat1"}:
@@ -1907,9 +2089,23 @@ def main_phase(state: GameState):
         castables.sort(key=prio)
         cast_card(state, castables[0])
 
+
+def main_phase(state: GameState):
+    if not state.commander_in_play and can_cast(state, COMMANDER):
+        cast_card(state, COMMANDER)
+
+    do_sanctum_shattered_heights(state)
+    do_deadeye_navigator(state)
+
+    _cast_loop(state)
+
     do_sterling_grove_tutor(state)
     do_shrine_mainphase_triggers(state)
     do_hei_bai_activated(state)
+    if BLINK_PASS2 and BLINK_PREFERS_COMMANDER == "safe" and COMMANDER_ETB_ON_BLINK:
+        # segunda passagem do blink (politica "safe"): a ativacao da Hei Bai ja' foi tentada, entao exila-la nao custa mais a ativacao do turno
+        do_deadeye_navigator(state)
+        _cast_loop(state, only_blink=True)
     do_life_origin_reanimate(state)
     do_hall_of_heliods_generosity(state)
 
@@ -2562,6 +2758,7 @@ def muse_untap(state: GameState):
     if not MUSE_UNTAP_WINDOWS or "Seedborn Muse" not in state.battlefield or state.phased_out_this_round:
         return None
     stash = (state.mana_spent_this_turn, state.bonus_mana_pool, state.tapped_lands_this_turn, state.hold_reserve)
+    state.commander_tapped = False   # "Untap all permanents you control during each other player's untap step"
     state.mana_spent_this_turn = 0
     state.bonus_mana_pool = 0
     state.tapped_lands_this_turn = 0
@@ -2576,6 +2773,8 @@ def muse_window_abilities(state: GameState, stash):
     gasto0 = state.mana_spent_this_turn
     do_deadeye_navigator(state)
     do_hei_bai_activated(state)
+    if BLINK_PASS2 and BLINK_PREFERS_COMMANDER == "safe" and COMMANDER_ETB_ON_BLINK:
+        do_deadeye_navigator(state)   # depois da ativacao da Hei Bai (BLINK_PASS2), igual ao `main_phase`
     do_life_origin_reanimate(state)
     do_hall_of_heliods_generosity(state)
     state.muse_window_mana_spent_total += state.mana_spent_this_turn - gasto0
@@ -2647,6 +2846,7 @@ def play_turn(state: GameState, is_first_turn: bool, on_play: bool):
     state.mana_spent_this_turn = 0
     state.bonus_mana_pool = 0
     state.tapped_lands_this_turn = 0
+    state.commander_tapped = False   # meu untap step
 
     upkeep_step(state)
     # Achado real 2026-09-18: "skip the draw step" no 1o turno de quem

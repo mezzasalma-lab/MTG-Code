@@ -411058,5 +411058,119 @@
       }
     ],
     "game_changer": false
+  },
+  "Dualcaster Mage": {
+    "cmc": 3.0,
+    "collector_number": "165",
+    "color_identity": [
+      "R"
+    ],
+    "colors": [
+      "R"
+    ],
+    "keywords": [
+      "Flash"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "loyalty": null,
+    "mana_cost": "{1}{R}{R}",
+    "name": "Dualcaster Mage",
+    "oracle_text": "Flash\nWhen this creature enters, copy target instant or sorcery spell. You may choose new targets for the copy.",
+    "power": "2",
+    "prices": {
+      "usd": "3.76",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "3.40",
+      "eur_foil": null,
+      "tix": "0.93"
+    },
+    "released_at": "2021-04-23",
+    "scryfall_uri": "https://scryfall.com/card/c21/165/dualcaster-mage?utm_source=api",
+    "set": "c21",
+    "toughness": "2",
+    "type_line": "Creature — Human Wizard",
+    "game_changer": false
+  },
+  "Naru Meha, Master Wizard": {
+    "cmc": 4.0,
+    "collector_number": "124",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "keywords": [
+      "Flash"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+    },
+    "loyalty": null,
+    "mana_cost": "{2}{U}{U}",
+    "name": "Naru Meha, Master Wizard",
+    "oracle_text": "Flash\nWhen Naru Meha enters, copy target instant or sorcery spell you control. You may choose new targets for the copy.\nOther Wizards you control get +1/+1.",
+    "power": "3",
+    "prices": {
+      "usd": "1.08",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "0.65",
+      "eur_foil": null,
+      "tix": "0.20"
+    },
+    "released_at": "2021-04-23",
+    "scryfall_uri": "https://scryfall.com/card/c21/124/naru-meha-master-wizard?utm_source=api",
+    "set": "c21",
+    "toughness": "3",
+    "type_line": "Legendary Creature — Human Wizard",
+    "game_changer": false
   }
 }
