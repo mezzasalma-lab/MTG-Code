@@ -143,6 +143,13 @@ Estado anterior da skill (2026-09-26): `SKILL.md` + 3 referências. Agora:
 - `references/user-standing-rules.md`: bullet novo na seção 21 (as 7 chaves, o limite do simulador no corte da Teferi's Protection, o artefato de convenção do corte da Aura Shards, a recomendação com confiança moderada).
 - **Como foi feito (Regra #9):** `--para-skill` e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: não toquei). `SHA256SUMS` regenerado e `mtg-commander.zip` refeito. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.**
 
+## O que mudou na atualização de 2026-12-17, 2ª (classe (u) de motor, achada no Hei Bai ao medir o Daydream no lugar da Teferi's Protection; Tam com a Theorist's Sanctum)
+
+- **Pedidos do usuário:** *"E O QUE VC ACHA DE TROCAR TEFERI'S PROTECTION POR DAYDREAM?"* / *"sim, continua a avaliação do Daydream"* e *"E a adição de Theorist's Sanctum ao deck da Tam?"*. Nenhuma carta foi trocada e nenhum Bracket mudou.
+- `CLAUDE.md` (espelho `references/CLAUDE-repositorio.md`): **Regra #10, classe (u)** nova: gatilho de entrada ligado só em alguns pontos de entrada (o ETB do Hei Bai, que busca Shrine, não disparava na reentrada por blink; CR 603.6a e 400.7; chave `COMMANDER_ETB_ON_BLINK`, mais 5 chaves de regra e 2 políticas minhas). **Escopo declarado: só o Hei Bai foi lido para (u); os outros 19 simuladores não.**
+- `references/user-standing-rules.md`: bullet novo na seção 21 (Daydream: ganho robusto no simulador, valor vem do blink do comandante; o valor da Teferi's muda de sinal com a política de mana de proteção, que é minha; Tam/Sanctum: não é upgrade; **veredito da Sanctum provisório (N=2.000), a validação final do Tam ainda rodava**).
+- **Como foi feito (Regra #9):** `--para-skill` e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: só o formato YAML da `description`, não toquei). `SHA256SUMS` regenerado e `mtg-commander.zip` refeito. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.** Se o veredito da Sanctum mudar com o N=10.000, este espelho é atualizado de novo.
+
 ## Como restaurar / reinstalar
 
 1. **Claude Code (pasta de skills):** copie `skills-backup/mtg-commander/` inteira para `~/.claude/skills/mtg-commander/`.
