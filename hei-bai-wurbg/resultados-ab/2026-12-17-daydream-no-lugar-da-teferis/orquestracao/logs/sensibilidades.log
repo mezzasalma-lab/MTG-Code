@@ -17,3 +17,11 @@
      79s  padrao      prot_free base
     177s  padrao      prot_free teferi_s_protection__daydream
     302s  padrao      prot_free teferi_s_protection__control_blank_sorcery
+    431s  padrao      prot_free teferi_s_protection__control_blank_instant
+    466s  resiliencia prot_free base
+    499s  resiliencia prot_free teferi_s_protection__daydream
+    532s  resiliencia prot_free teferi_s_protection__control_blank_sorcery
+    562s  resiliencia prot_free teferi_s_protection__control_blank_instant
+     80s  padrao      blink_always base
+    159s  padrao      blink_always teferi_s_protection__daydream
+    233s  padrao      blink_always teferi_s_protection__control_blank_sorcery
