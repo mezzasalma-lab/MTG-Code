@@ -1,0 +1,28 @@
+Mercado (dados arquivados em 2026-12-16): EDHREC do comandante Hei Bai e 40 listas do Archidekt
+
+EDHREC geral: 8391 decks potenciais; 242 cartas com contagem
+  Daydream                  897 / 4337 =  20.7%  synergy +0.201
+  Teferi's Protection      1227 / 8391 =  14.6%  synergy +0.010
+  Cloudshift               4265 / 8391 =  50.8%  synergy +0.489
+  Flicker of Fate          3177 / 8391 =  37.9%  synergy +0.364
+  Ephemerate               4934 / 8391 =  58.8%  synergy +0.549
+  Fellwar Stone            2370 / 8391 =  28.2%  synergy -0.037
+  Jukai Naturalist         3996 / 8391 =  47.6%  synergy +0.409
+
+EDHREC bracket-3: 3121 decks potenciais; 234 cartas com contagem
+  Daydream                  317 / 1485 =  21.3%  synergy +0.208
+  Teferi's Protection       371 / 3121 =  11.9%  synergy -0.017
+  Cloudshift               1773 / 3121 =  56.8%  synergy +0.549
+  Flicker of Fate          1324 / 3121 =  42.4%  synergy +0.409
+  Ephemerate               2015 / 3121 =  64.6%  synergy +0.606
+  Fellwar Stone             871 / 3121 =  27.9%  synergy -0.040
+  Jukai Naturalist         1690 / 3121 =  54.1%  synergy +0.475
+
+Archidekt: 40 listas publicas; cartas por lista = campo `cartas` (n = nome)
+  Daydream               em  4 de 40 listas
+  Teferi's Protection    em  5 de 40 listas
+  Cloudshift             em 15 de 40 listas
+  Flicker of Fate        em 14 de 40 listas
+  Ephemerate             em 18 de 40 listas
+  Fellwar Stone          em 10 de 40 listas
+  Jukai Naturalist       em 14 de 40 listas

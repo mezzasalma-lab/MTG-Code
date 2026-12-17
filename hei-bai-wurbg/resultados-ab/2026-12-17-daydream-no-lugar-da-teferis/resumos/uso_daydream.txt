@@ -1,0 +1,60 @@
+## padrao | Teferi's -> Daydream | N=10000
+  daydream_casts_total                   media   0.6926 | partidas com >=1:  4139 ( 41.4%)
+  daydream_flashbacks_total              media   0.3280 | partidas com >=1:  3280 ( 32.8%)
+  daydream_counters_total                media   0.6917 | partidas com >=1:  4137 ( 41.4%)
+  commander_blinks_total                 media   3.2532 | partidas com >=1:  7328 ( 73.3%)
+  commander_etb_shrines_total            media   4.1730 | partidas com >=1:  9933 ( 99.3%)
+  commander_blink_etb_shrines_total      media   3.1779 | partidas com >=1:  7217 ( 72.2%)
+  protection_cast_total                  (coluna ausente)
+  interaction_spells_cast                (coluna ausente)
+  len_protection_log                     media   0.0000
+  phase_nullified_events_total           media   0.0000
+  phased_out_this_round                  media   0.0000
+  protection_cards_cast_total            media   0.0000
+  protection_events_nullified_total      media   0.0000
+
+## padrao | lista atual (com Teferi's) | N=10000
+  daydream_casts_total                   media   0.0000 | partidas com >=1:     0 (  0.0%)
+  daydream_flashbacks_total              media   0.0000 | partidas com >=1:     0 (  0.0%)
+  daydream_counters_total                media   0.0000 | partidas com >=1:     0 (  0.0%)
+  commander_blinks_total                 media   2.9448 | partidas com >=1:  6630 ( 66.3%)
+  commander_etb_shrines_total            media   3.8787 | partidas com >=1:  9933 ( 99.3%)
+  commander_blink_etb_shrines_total      media   2.8836 | partidas com >=1:  6472 ( 64.7%)
+  protection_cast_total                  (coluna ausente)
+  interaction_spells_cast                (coluna ausente)
+  len_protection_log                     media   0.0000
+  phase_nullified_events_total           media   0.0000
+  phased_out_this_round                  media   0.0000
+  protection_cards_cast_total            media   0.0000
+  protection_events_nullified_total      media   0.0000
+
+## resiliencia | Teferi's -> Daydream | N=10000
+  daydream_casts_total                   media   0.3928 | partidas com >=1:  2481 ( 24.8%)
+  daydream_flashbacks_total              media   0.1647 | partidas com >=1:  1647 ( 16.5%)
+  daydream_counters_total                media   0.3926 | partidas com >=1:  2481 ( 24.8%)
+  commander_blinks_total                 media   2.2568 | partidas com >=1:  5950 ( 59.5%)
+  commander_etb_shrines_total            media   3.6032 | partidas com >=1:  9847 ( 98.5%)
+  commander_blink_etb_shrines_total      media   2.2698 | partidas com >=1:  5924 ( 59.2%)
+  protection_cast_total                  (coluna ausente)
+  interaction_spells_cast                (coluna ausente)
+  len_protection_log                     media   0.4952
+  phase_nullified_events_total           media   0.0000
+  phased_out_this_round                  media   0.0000
+  protection_cards_cast_total            media   0.4952
+  protection_events_nullified_total      media   0.4952
+
+## resiliencia | lista atual (com Teferi's) | N=10000
+  daydream_casts_total                   media   0.0000 | partidas com >=1:     0 (  0.0%)
+  daydream_flashbacks_total              media   0.0000 | partidas com >=1:     0 (  0.0%)
+  daydream_counters_total                media   0.0000 | partidas com >=1:     0 (  0.0%)
+  commander_blinks_total                 media   1.9409 | partidas com >=1:  5051 ( 50.5%)
+  commander_etb_shrines_total            media   3.2552 | partidas com >=1:  9844 ( 98.4%)
+  commander_blink_etb_shrines_total      media   1.9489 | partidas com >=1:  5015 ( 50.1%)
+  protection_cast_total                  (coluna ausente)
+  interaction_spells_cast                (coluna ausente)
+  len_protection_log                     media   0.5715
+  phase_nullified_events_total           media   0.0559
+  phased_out_this_round                  media   0.0300
+  protection_cards_cast_total            media   0.5715
+  protection_events_nullified_total      media   0.5715
+
