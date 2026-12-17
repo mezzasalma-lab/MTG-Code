@@ -2,6 +2,8 @@
 # Refaz as tabelas SO' a partir dos brutos arquivados (.json.xz) e compara byte a byte (cmp) com os resumos salvos:
 #   - `ab_sanctum.py sum <N> <seed0> <modo>`  -> resumos/ab_N<N>_<modo>.txt   (N=2000 nos 3 modos; N=10000 nos modos em que a base existe)
 #   - `resumo_compacto.py <N> <seed0>`        -> resumos/resumo_compacto_N<N>.txt
+#   - `uso_sanctum.py <N> <seed0>`            -> resumos/uso_sanctum_N<N>.txt  (entrada virada x desvirada, empowers)
+#   - `tabela_leiame.py <N>`                  -> resumos/tabela_leiame_N<N>.md  (as tabelas do LEIAME, so' funcao do resumo compacto)
 #   - `variantes_diferem_jogo.py 2000 1000000`-> resumos/variantes_diferem_jogo_N2000.txt
 # Alem disso: `xz -t` de todo bruto, conferencia do sinal `.pronto_` de cada um e `sha256sum -c SHA256SUMS`.
 # Uso (de qualquer pasta):  bash verificar_reproducao.sh
@@ -12,7 +14,7 @@ ARQ="$(cd .. && pwd)"
 ok=0; ruim=0
 tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 T="$tmp/t"; mkdir -p "$T/orquestracao" "$T/resumos"
-cp ab_sanctum.py abgen.py config.json resumo_compacto.py variantes_diferem_jogo.py "$T/orquestracao/"
+cp ab_sanctum.py abgen.py config.json resumo_compacto.py tabela_leiame.py uso_sanctum.py variantes_diferem_jogo.py "$T/orquestracao/"
 ln -s "$ARQ/dados" "$T/dados"
 ln -s "$ARQ/codigo" "$T/codigo"
 
@@ -34,6 +36,8 @@ for spec in "2000 1000000" "10000 3000000"; do
     done
     if [ -f "$ARQ/resumos/resumo_compacto_N${N}.txt" ]; then
         ( cd "$T/orquestracao" && python3 -I resumo_compacto.py "$N" "$S" > /dev/null ) && conf "resumo_compacto_N${N}.txt"
+        ( cd "$T/orquestracao" && python3 -I tabela_leiame.py "$N" > /dev/null ) && conf "tabela_leiame_N${N}.md"
+        ( cd "$T/orquestracao" && python3 -I uso_sanctum.py "$N" "$S" > /dev/null ) && conf "uso_sanctum_N${N}.txt"
     fi
 done
 ( cd "$T/orquestracao" && python3 -I variantes_diferem_jogo.py 2000 1000000 > "$T/resumos/variantes_diferem_jogo_N2000.txt" 2>&1 ) && conf variantes_diferem_jogo_N2000.txt

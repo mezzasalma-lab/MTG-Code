@@ -411172,5 +411172,173 @@
     "toughness": "3",
     "type_line": "Legendary Creature — Human Wizard",
     "game_changer": false
+  },
+  "Balancing Act": {
+    "cmc": 4.0,
+    "collector_number": "10",
+    "color_identity": [
+      "W"
+    ],
+    "colors": [
+      "W"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "legal",
+      "predh": "legal",
+      "tlr": "not_legal"
+    },
+    "loyalty": null,
+    "mana_cost": "{2}{W}{W}",
+    "name": "Balancing Act",
+    "oracle_text": "Each player chooses a number of permanents they control equal to the number of permanents controlled by the player who controls the fewest, then sacrifices the rest. Each player discards cards the same way.",
+    "power": null,
+    "prices": {
+      "usd": "1.94",
+      "usd_foil": "20.17",
+      "usd_etched": null,
+      "eur": "1.50",
+      "eur_foil": "15.35",
+      "tix": "0.30"
+    },
+    "released_at": "2001-10-01",
+    "scryfall_uri": "https://scryfall.com/card/ody/10/balancing-act?utm_source=api",
+    "set": "ody",
+    "toughness": null,
+    "type_line": "Sorcery",
+    "game_changer": false
+  },
+  "Zethi, Arcane Blademaster": {
+    "cmc": 3.0,
+    "collector_number": "17",
+    "color_identity": [
+      "U",
+      "W"
+    ],
+    "colors": [
+      "U",
+      "W"
+    ],
+    "keywords": [
+      "Multikicker"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "not_legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "loyalty": null,
+    "mana_cost": "{1}{W}{U}",
+    "name": "Zethi, Arcane Blademaster",
+    "oracle_text": "Multikicker {W/U}\nWhen Zethi, Arcane Blademaster enters, exile up to X target instant cards from your graveyard, where X is the number of times Zethi was kicked. Put a kick counter on each of them.\nWhenever Zethi attacks, copy each exiled card you own with a kick counter on it. You may cast the copies.",
+    "power": "3",
+    "prices": {
+      "usd": "3.36",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "1.51",
+      "eur_foil": null,
+      "tix": "0.64"
+    },
+    "released_at": "2023-02-10",
+    "scryfall_uri": "https://scryfall.com/card/slx/17/zethi-arcane-blademaster?utm_source=api",
+    "set": "slx",
+    "toughness": "3",
+    "type_line": "Legendary Creature — Human Soldier",
+    "game_changer": false
+  },
+  "Spellbinder": {
+    "cmc": 3.0,
+    "collector_number": "143",
+    "color_identity": [],
+    "colors": [],
+    "keywords": [
+      "Equip",
+      "Imprint"
+    ],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "not_legal",
+      "timeless": "not_legal",
+      "gladiator": "not_legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "not_legal",
+      "competitivebrawl": "not_legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "legal",
+      "tlr": "legal"
+    },
+    "loyalty": null,
+    "mana_cost": "{3}",
+    "name": "Spellbinder",
+    "oracle_text": "Imprint — When this Equipment enters, you may exile an instant card from your hand.\nWhenever equipped creature deals combat damage to a player, you may copy the exiled card. If you do, you may cast the copy without paying its mana cost.\nEquip {4}",
+    "power": null,
+    "prices": {
+      "usd": "5.48",
+      "usd_foil": "31.24",
+      "usd_etched": null,
+      "eur": "0.63",
+      "eur_foil": "7.64",
+      "tix": "0.02"
+    },
+    "released_at": "2004-02-06",
+    "scryfall_uri": "https://scryfall.com/card/dst/143/spellbinder?utm_source=api",
+    "set": "dst",
+    "toughness": null,
+    "type_line": "Artifact — Equipment",
+    "game_changer": false
   }
 }
