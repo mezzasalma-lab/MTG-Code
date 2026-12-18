@@ -1,0 +1,47 @@
+Lista vigente: Wizards of the Coast, Commander Brackets Beta Update, 2026-12-14 (2026-12-14), 59 Game Changers; Permanent Fast Mana = 12.
+Ancient Tomb: Game Changer (Permanent Fast Mana).
+
+Volcanic Island                    [duais originais] -> nao e' Game Changer nem Permanent Fast Mana
+Badlands                           [duais originais] -> nao e' Game Changer nem Permanent Fast Mana
+Plateau                            [duais originais] -> nao e' Game Changer nem Permanent Fast Mana
+Scrubland                          [duais originais] -> nao e' Game Changer nem Permanent Fast Mana
+Tundra                             [duais originais] -> nao e' Game Changer nem Permanent Fast Mana
+Underground Sea                    [duais originais] -> nao e' Game Changer nem Permanent Fast Mana
+Savai Triome                       [triomes (entram viradas, ciclo {3})] -> nao e' Game Changer nem Permanent Fast Mana
+Indatha Triome                     [triomes (entram viradas, ciclo {3})] -> nao e' Game Changer nem Permanent Fast Mana
+Raugrin Triome                     [triomes (entram viradas, ciclo {3})] -> nao e' Game Changer nem Permanent Fast Mana
+Spara's Headquarters               [triomes (entram viradas, ciclo {3})] -> nao e' Game Changer nem Permanent Fast Mana
+Xander's Lounge                    [triomes (entram viradas, ciclo {3})] -> nao e' Game Changer nem Permanent Fast Mana
+Frontier Bivouac                   [tri-lands (entram viradas)] -> nao e' Game Changer nem Permanent Fast Mana
+Opulent Palace                     [tri-lands (entram viradas)] -> nao e' Game Changer nem Permanent Fast Mana
+Mystic Monastery                   [tri-lands (entram viradas)] -> nao e' Game Changer nem Permanent Fast Mana
+Jungle Shrine                      [tri-lands (entram viradas)] -> nao e' Game Changer nem Permanent Fast Mana
+Spire Garden                       [dual multiplayer] -> nao e' Game Changer nem Permanent Fast Mana
+Verdant Catacombs                  [fetches] -> nao e' Game Changer nem Permanent Fast Mana
+Scalding Tarn                      [fetches] -> nao e' Game Changer nem Permanent Fast Mana
+Polluted Delta                     [fetches] -> nao e' Game Changer nem Permanent Fast Mana
+Flooded Strand                     [fetches] -> nao e' Game Changer nem Permanent Fast Mana
+Evolving Wilds                     [fetches] -> nao e' Game Changer nem Permanent Fast Mana
+Maelstrom of the Spirit Dragon     [terrenos de Dragao] -> nao e' Game Changer nem Permanent Fast Mana
+Unclaimed Territory                [terrenos de Dragao] -> nao e' Game Changer nem Permanent Fast Mana
+Temple of the Dragon Queen         [terrenos de Dragao] -> nao e' Game Changer nem Permanent Fast Mana
+Crucible of the Spirit Dragon      [terrenos de Dragao] -> nao e' Game Changer nem Permanent Fast Mana
+Reflecting Pool                    [fixers e utilidade] -> nao e' Game Changer nem Permanent Fast Mana
+The World Tree                     [fixers e utilidade] -> nao e' Game Changer nem Permanent Fast Mana
+City of Brass                      [fixers e utilidade] -> nao e' Game Changer nem Permanent Fast Mana
+Forbidden Orchard                  [fixers e utilidade] -> nao e' Game Changer nem Permanent Fast Mana
+Boseiju, Who Endures               [fixers e utilidade] -> nao e' Game Changer nem Permanent Fast Mana
+Reliquary Tower                    [fixers e utilidade] -> nao e' Game Changer nem Permanent Fast Mana
+Island                             [fixers e utilidade] -> nao e' Game Changer nem Permanent Fast Mana
+Chromatic Lantern                  [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Fellwar Stone                      [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Mox Jasper                         [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Dragonstorm Globe                  [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Carnelian Orb of Dragonkind        [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Jade Orb of Dragonkind             [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Lapis Orb of Dragonkind            [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Commander's Sphere                 [rochas] -> nao e' Game Changer nem Permanent Fast Mana
+Wastes                             [controle (esperado ruim)] -> nao e' Game Changer nem Permanent Fast Mana
+
+candidatas que sao Game Changer: nenhuma (de 41)
+Mox Jasper: pela lista oficial NAO e' Game Changer nem Permanent Fast Mana (so' Mox Amber, Mox Diamond, Mox Opal e Chrome Mox constam); e' um 'mox' pelo nome: PERGUNTA de leitura para o usuario.

@@ -1,0 +1,2 @@
+prismatic-bridge-wurbg padrao ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+prismatic-bridge-wurbg     resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []

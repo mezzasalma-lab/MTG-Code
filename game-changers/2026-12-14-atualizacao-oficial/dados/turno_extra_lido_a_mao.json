@@ -1,0 +1,6 @@
+{
+  "_nota": "Candidatas a 'turno extra' (regex /(extra|additional) turns?/ no oraculo do cache) lidas A MAO em 2026-12-14. 'proprio' = EU levo o turno extra (conta para a heuristica 'no maximo 1 carta de turno extra por deck' dos Brackets 1-3). 'oponente' = o turno extra e' do oponente (nao conta). Candidata nao listada aqui conta como 'proprio' ate' ser lida (falha segura).",
+  "Plea for Power": {"decisao": "proprio", "clausula": "Will of the council — Starting with you, each player votes for time or knowledge. If time gets more votes, take an extra turn after this one. If knowledge gets more votes or the vote is tied, draw three cards."},
+  "Ichormoon Gauntlet": {"decisao": "proprio", "clausula": "Planeswalkers you control have \"[0]: Proliferate\" and \"[−12]: Take an extra turn after this one.\""},
+  "Emrakul, the Promised End": {"decisao": "oponente", "clausula": "When you cast this spell, you gain control of target opponent during that player's next turn. After that turn, that player takes an extra turn."}
+}

@@ -1,0 +1,371 @@
+{
+ "busca": [
+  {
+   "url": "https://archidekt.com/api/decks/v3/?commanderName=The%20Ur-Dragon&orderBy=-viewCount&pageSize=50&page=1",
+   "n": 60,
+   "count": 1000
+  }
+ ],
+ "escolhidos": [
+  {
+   "id": 11574675,
+   "name": "Greedy The Ur-Dragon Tribal B3",
+   "updatedAt": "2025-06-19T10:03:01.021830Z",
+   "createdAt": "2025-02-24T07:27:09.807613Z",
+   "viewCount": 21921,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 15791820,
+   "name": "DOUBLE HEADED TWIN HEADED DOUBLE ROARING DRAGON TYRANT DOUBLE DUTCH DUO FIRE BREATH RAHHHHHHHH\ud83d\ude39\ud83e\udd76\u2744\ufe0f\ud83e\uddca\ud83e\udd1e\ud83e\udee3\ud83d\ude48",
+   "updatedAt": "2026-09-21T03:21:51.633150Z",
+   "createdAt": "2025-09-05T03:11:35.411408Z",
+   "viewCount": 15962,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 445519,
+   "name": "The Ur-Dragon Changeling Kindred",
+   "updatedAt": "2026-06-01T17:38:03.874056Z",
+   "createdAt": "2020-03-11T01:35:14.422832Z",
+   "viewCount": 14774,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 11697444,
+   "name": "Based Deck Department's Budget Ur-Dragon B3",
+   "updatedAt": "2026-06-27T10:21:12.274917Z",
+   "createdAt": "2025-03-03T01:49:54.607623Z",
+   "viewCount": 14284,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 4498666,
+   "name": "Ur Dragon Tribal",
+   "updatedAt": "2026-12-15T23:14:13.035587Z",
+   "createdAt": "2023-05-07T18:08:08.875958Z",
+   "viewCount": 13764,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 7427605,
+   "name": "The Ur-Dragon: Dragon's Descent",
+   "updatedAt": "2026-01-24T04:50:49.694299Z",
+   "createdAt": "2024-04-20T15:25:00.402890Z",
+   "viewCount": 13040,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 14675519,
+   "name": "Landless Ur-Dragon?",
+   "updatedAt": "2025-09-02T03:51:05.976375Z",
+   "createdAt": "2025-07-21T04:55:08.486243Z",
+   "viewCount": 12460,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 4561210,
+   "name": "Voll Drache",
+   "updatedAt": "2026-12-09T21:50:52.380970Z",
+   "createdAt": "2023-05-18T00:49:08.218276Z",
+   "viewCount": 12330,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 5750710,
+   "name": "The Beat Down",
+   "updatedAt": "2026-05-20T13:32:21.204840Z",
+   "createdAt": "2023-10-30T02:18:26.249293Z",
+   "viewCount": 12329,
+   "edhBracket": 5,
+   "size": 100
+  },
+  {
+   "id": 5180251,
+   "name": "The Ur-Dragon // WUBRG // 5C //  Rainbow // The Ur Dragon",
+   "updatedAt": "2026-06-25T21:02:54.997281Z",
+   "createdAt": "2023-08-18T15:37:31.311799Z",
+   "viewCount": 12124,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 5043492,
+   "name": "The Ur-Dragon",
+   "updatedAt": "2026-12-13T03:11:22.353944Z",
+   "createdAt": "2023-07-31T03:24:27.175912Z",
+   "viewCount": 11854,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 1571229,
+   "name": "The Ur-Dragon's Big Thicc Dragon Friends",
+   "updatedAt": "2026-10-02T07:41:39.089028Z",
+   "createdAt": "2021-06-28T20:01:35.960618Z",
+   "viewCount": 11136,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 14477303,
+   "name": "Ur-Dragon 2025",
+   "updatedAt": "2025-07-25T03:35:33.756001Z",
+   "createdAt": "2025-07-13T01:56:19.706818Z",
+   "viewCount": 9867,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 2955833,
+   "name": "Big Dragon Bois",
+   "updatedAt": "2026-05-18T22:59:48.884777Z",
+   "createdAt": "2022-07-11T05:05:44.244778Z",
+   "viewCount": 8824,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 4093352,
+   "name": "The Ur-Gate Dragon (Read Description)",
+   "updatedAt": "2026-03-14T23:59:53.564330Z",
+   "createdAt": "2023-03-02T01:54:07.929866Z",
+   "viewCount": 8522,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 10778381,
+   "name": "The UR Dragon",
+   "updatedAt": "2026-11-20T07:00:01.576425Z",
+   "createdAt": "2025-01-07T04:15:30.149608Z",
+   "viewCount": 7877,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 464254,
+   "name": "Minecraft",
+   "updatedAt": "2025-10-21T23:15:12.605037Z",
+   "createdAt": "2020-03-23T13:06:14.568012Z",
+   "viewCount": 7606,
+   "edhBracket": 1,
+   "size": 100
+  },
+  {
+   "id": 140971,
+   "name": "Dragons",
+   "updatedAt": "2026-10-10T00:39:45.262188Z",
+   "createdAt": "2019-07-16T19:43:22.669588Z",
+   "viewCount": 7111,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 2343888,
+   "name": "Dragon's Hoard",
+   "updatedAt": "2026-10-03T22:28:50.667133Z",
+   "createdAt": "2022-02-04T18:42:45.969701Z",
+   "viewCount": 6999,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 2249362,
+   "name": "Dragon these nuts across your face -  The Ur Dragon",
+   "updatedAt": "2026-04-03T00:35:32.604823Z",
+   "createdAt": "2022-01-10T15:23:18.094703Z",
+   "viewCount": 6803,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 12115114,
+   "name": "Mother of Dragons",
+   "updatedAt": "2026-12-04T07:12:18.884654Z",
+   "createdAt": "2025-03-26T00:39:11.200612Z",
+   "viewCount": 6354,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 4135489,
+   "name": "Scion",
+   "updatedAt": "2026-12-14T19:22:54.349564Z",
+   "createdAt": "2023-03-09T07:58:30.293393Z",
+   "viewCount": 6283,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 6496509,
+   "name": "Ur Dragon Shapeshifter Changeling Tribal",
+   "updatedAt": "2026-12-02T21:43:49.673923Z",
+   "createdAt": "2024-01-22T17:18:19.909613Z",
+   "viewCount": 6251,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 59200,
+   "name": "Hall of the Ur-Dragon",
+   "updatedAt": "2026-10-24T10:14:20.315963Z",
+   "createdAt": "2019-04-08T23:28:47.829097Z",
+   "viewCount": 6051,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 1237757,
+   "name": "The Ur-Dragon",
+   "updatedAt": "2026-07-31T02:20:13.788088Z",
+   "createdAt": "2021-03-13T02:30:17.590008Z",
+   "viewCount": 5779,
+   "edhBracket": 4,
+   "size": 115
+  },
+  {
+   "id": 12473010,
+   "name": "Ur-Dragon and the pals try out Bracket 4",
+   "updatedAt": "2026-10-05T01:30:54.226017Z",
+   "createdAt": "2025-04-12T17:00:27.539067Z",
+   "viewCount": 5279,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 11862333,
+   "name": "Ur-Dragon Bracket 3",
+   "updatedAt": "2026-10-18T14:21:36.824861Z",
+   "createdAt": "2025-03-12T17:55:50.905399Z",
+   "viewCount": 5250,
+   "edhBracket": 3,
+   "size": 111
+  },
+  {
+   "id": 356616,
+   "name": "#5 - The Ur Dragon - \u20ac2260",
+   "updatedAt": "2026-12-14T21:30:01.955397Z",
+   "createdAt": "2020-01-14T20:38:01.252254Z",
+   "viewCount": 5179,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 12017439,
+   "name": "V7 Ur Dragon",
+   "updatedAt": "2026-11-17T06:40:58.343605Z",
+   "createdAt": "2025-03-21T06:19:10.482463Z",
+   "viewCount": 5097,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 5471155,
+   "name": "The Ur-Dragon (Dragon Tribal)",
+   "updatedAt": "2026-08-12T09:54:30.914304Z",
+   "createdAt": "2023-09-25T08:37:10.880955Z",
+   "viewCount": 5062,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 21691049,
+   "name": "404 Wings Not Found (Ur Dragon) vAlpha",
+   "updatedAt": "2026-07-14T03:30:30.582208Z",
+   "createdAt": "2026-04-14T03:23:04.359014Z",
+   "viewCount": 4683,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 4045518,
+   "name": "2-Urrrr Drrrrrraaagon casual pod",
+   "updatedAt": "2026-08-16T02:03:34.202414Z",
+   "createdAt": "2023-02-22T02:51:47.645158Z",
+   "viewCount": 4615,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 5126834,
+   "name": "Manaless Dredge",
+   "updatedAt": "2026-10-11T19:14:00.779898Z",
+   "createdAt": "2023-08-11T13:41:01.554809Z",
+   "viewCount": 4549,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 15230625,
+   "name": "CZ 692 | Brian Kibler's Ur-Dragon",
+   "updatedAt": "2025-08-16T00:01:48.732824Z",
+   "createdAt": "2025-08-12T18:30:52.466564Z",
+   "viewCount": 4457,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 15372321,
+   "name": "Ur-Dragon",
+   "updatedAt": "2026-12-16T01:15:15.035436Z",
+   "createdAt": "2025-08-18T15:59:03.975113Z",
+   "viewCount": 4422,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 6806565,
+   "name": "Draconic Dominance",
+   "updatedAt": "2025-06-17T17:07:18.487876Z",
+   "createdAt": "2024-02-22T03:08:50.717279Z",
+   "viewCount": 4408,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 3437042,
+   "name": "Dragon All-Father",
+   "updatedAt": "2026-12-15T01:03:12.752520Z",
+   "createdAt": "2022-10-20T23:38:18.079070Z",
+   "viewCount": 4391,
+   "edhBracket": 5,
+   "size": 100
+  },
+  {
+   "id": 5836455,
+   "name": "Dragon's Dream",
+   "updatedAt": "2026-11-21T22:06:39.489946Z",
+   "createdAt": "2023-11-09T18:11:36.211466Z",
+   "viewCount": 4366,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 9748468,
+   "name": "Dragon caller/ Dragon storm",
+   "updatedAt": "2026-10-05T19:11:02.116493Z",
+   "createdAt": "2024-10-22T05:47:59.159755Z",
+   "viewCount": 4364,
+   "edhBracket": 3,
+   "size": 109
+  },
+  {
+   "id": 5867031,
+   "name": "How to train your Dragon... to kill everyone",
+   "updatedAt": "2026-11-23T15:35:29.611283Z",
+   "createdAt": "2023-11-13T11:07:41.900732Z",
+   "viewCount": 4215,
+   "edhBracket": 4,
+   "size": 100
+  }
+ ]
+}

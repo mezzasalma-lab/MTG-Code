@@ -1,0 +1,5 @@
+cartas por cor: 59 (únicas 59); White 7, Blue 11, Black 14, Red 3, Green 7, Multicolor 3, Colorless 14
+cartas por categoria: 59 (únicas 59); Disruption 17, Tutors 15, Resource Advantage 11, Permanent Fast Mana 12, Combo Pieces 4
+OK: o conjunto por cor == o conjunto por categoria (cada carta em exatamente 1 categoria)
+lista anterior derivada = nova (59) − 10 adições + 4 remoções = 53 cartas
+terceiros (NÃO oficial) falavam em 53 cartas antes de hoje: bate

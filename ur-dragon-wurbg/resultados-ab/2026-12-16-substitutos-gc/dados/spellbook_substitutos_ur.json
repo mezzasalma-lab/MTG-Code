@@ -1,0 +1,356 @@
+{
+ "data": "2026-12-16",
+ "nomes_resolvidos": {
+  "An Offer You Can't Refuse": "An Offer You Can't Refuse",
+  "Ancient Copper Dragon": "Ancient Copper Dragon",
+  "Ancient Gold Dragon": "Ancient Gold Dragon",
+  "Ancient Tomb": "Ancient Tomb",
+  "Anguished Unmaking": "Anguished Unmaking",
+  "Arcane Denial": "Arcane Denial",
+  "Arcane Signet": "Arcane Signet",
+  "Arid Mesa": "Arid Mesa",
+  "Assassin's Trophy": "Assassin's Trophy",
+  "Atarka, World Render": "Atarka, World Render",
+  "Austere Command": "Austere Command",
+  "Badlands": "Badlands",
+  "Balefire Dragon": "Balefire Dragon",
+  "Basalt Monolith": "Basalt Monolith",
+  "Bayou": "Bayou",
+  "Beast Within": "Beast Within",
+  "Birds of Paradise": "Birds of Paradise",
+  "Bladewing the Risen": "Bladewing the Risen",
+  "Blood Crypt": "Blood Crypt",
+  "Bloodstained Mire": "Bloodstained Mire",
+  "Boseiju, Who Endures": "Boseiju, Who Endures",
+  "Breeding Pool": "Breeding Pool",
+  "Carnelian Orb of Dragonkind": "Carnelian Orb of Dragonkind",
+  "Cavern of Souls": "Cavern of Souls",
+  "Chromatic Lantern": "Chromatic Lantern",
+  "City of Brass": "City of Brass",
+  "Command Tower": "Command Tower",
+  "Commander's Sphere": "Commander's Sphere",
+  "Crucible of the Spirit Dragon": "Crucible of the Spirit Dragon",
+  "Crux of Fate": "Crux of Fate",
+  "Cultivate": "Cultivate",
+  "Dragon Broodmother": "Dragon Broodmother",
+  "Dragon Tempest": "Dragon Tempest",
+  "Dragon's Hoard": "Dragon's Hoard",
+  "Dragonlord Dromoka": "Dragonlord Dromoka",
+  "Dragonlord's Servant": "Dragonlord's Servant",
+  "Dragonspeaker Shaman": "Dragonspeaker Shaman",
+  "Dragonstorm Globe": "Dragonstorm Globe",
+  "Elemental Bond": "Elemental Bond",
+  "Evolving Wilds": "Evolving Wilds",
+  "Exotic Orchard": "Exotic Orchard",
+  "Farseek": "Farseek",
+  "Fellwar Stone": "Fellwar Stone",
+  "Firdoch Core": "Firdoch Core",
+  "Flooded Strand": "Flooded Strand",
+  "Forbidden Orchard": "Forbidden Orchard",
+  "Forest": "Forest",
+  "Frontier Bivouac": "Frontier Bivouac",
+  "Garruk's Uprising": "Garruk's Uprising",
+  "Godless Shrine": "Godless Shrine",
+  "Goldspan Dragon": "Goldspan Dragon",
+  "Hallowed Fountain": "Hallowed Fountain",
+  "Haunting Voyage": "Haunting Voyage",
+  "Haven of the Spirit Dragon": "Haven of the Spirit Dragon",
+  "Hellkite Charger": "Hellkite Charger",
+  "Hellkite Courser": "Hellkite Courser",
+  "Herald's Horn": "Herald's Horn",
+  "Heroic Intervention": "Heroic Intervention",
+  "Indatha Triome": "Indatha Triome",
+  "Island": "Island",
+  "Jade Orb of Dragonkind": "Jade Orb of Dragonkind",
+  "Jetmir's Garden": "Jetmir's Garden",
+  "Jungle Shrine": "Jungle Shrine",
+  "Ketria Triome": "Ketria Triome",
+  "Klauth, Unrivaled Ancient": "Klauth, Unrivaled Ancient",
+  "Kodama's Reach": "Kodama's Reach",
+  "Lapis Orb of Dragonkind": "Lapis Orb of Dragonkind",
+  "Lathliss, Dragon Queen": "Lathliss, Dragon Queen",
+  "Maelstrom of the Spirit Dragon": "Maelstrom of the Spirit Dragon",
+  "Magda, Brazen Outlaw": "Magda, Brazen Outlaw",
+  "Mana Confluence": "Mana Confluence",
+  "Marsh Flats": "Marsh Flats",
+  "Miirym, Sentinel Wyrm": "Miirym, Sentinel Wyrm",
+  "Mind Stone": "Mind Stone",
+  "Misty Rainforest": "Misty Rainforest",
+  "Morophon, the Boundless": "Morophon, the Boundless",
+  "Mountain": "Mountain",
+  "Mox Jasper": "Mox Jasper",
+  "Mystic Monastery": "Mystic Monastery",
+  "Nature's Lore": "Nature's Lore",
+  "Old Gnawbone": "Old Gnawbone",
+  "Opulent Palace": "Opulent Palace",
+  "Orb of Dragonkind": "Orb of Dragonkind",
+  "Overgrown Tomb": "Overgrown Tomb",
+  "Path of Ancestry": "Path of Ancestry",
+  "Plains": "Plains",
+  "Plateau": "Plateau",
+  "Polluted Delta": "Polluted Delta",
+  "Raugrin Triome": "Raugrin Triome",
+  "Reflecting Pool": "Reflecting Pool",
+  "Reliquary Tower": "Reliquary Tower",
+  "Return of the Wildspeaker": "Return of the Wildspeaker",
+  "Rhythm of the Wild": "Rhythm of the Wild",
+  "Rings of Brighthearth": "Rings of Brighthearth",
+  "Roaming Throne": "Roaming Throne",
+  "Sacred Foundry": "Sacred Foundry",
+  "Sarkhan Unbroken": "Sarkhan Unbroken",
+  "Sarkhan's Triumph": "Sarkhan's Triumph",
+  "Sarkhan, Soul Aflame": "Sarkhan, Soul Aflame",
+  "Savage Ventmaw": "Savage Ventmaw",
+  "Savai Triome": "Savai Triome",
+  "Savannah": "Savannah",
+  "Scalding Tarn": "Scalding Tarn",
+  "Scourge of Valkas": "Scourge of Valkas",
+  "Scrubland": "Scrubland",
+  "Secluded Courtyard": "Secluded Courtyard",
+  "Skyshroud Claim": "Skyshroud Claim",
+  "Smothering Tithe": "Smothering Tithe",
+  "Sol Ring": "Sol Ring",
+  "Spara's Headquarters": "Spara's Headquarters",
+  "Spire Garden": "Spire Garden",
+  "Steam Vents": "Steam Vents",
+  "Stomping Ground": "Stomping Ground",
+  "Sundown Pass": "Sundown Pass",
+  "Swamp": "Swamp",
+  "Swan Song": "Swan Song",
+  "Swords to Plowshares": "Swords to Plowshares",
+  "Sylvan Library": "Sylvan Library",
+  "Taiga": "Taiga",
+  "Teferi's Protection": "Teferi's Protection",
+  "Temple Garden": "Temple Garden",
+  "Temple of the Dragon Queen": "Temple of the Dragon Queen",
+  "Temur Ascendancy": "Temur Ascendancy",
+  "Terror of the Peaks": "Terror of the Peaks",
+  "The Great Henge": "The Great Henge",
+  "The Ur-Dragon": "The Ur-Dragon",
+  "The World Tree": "The World Tree",
+  "Three Visits": "Three Visits",
+  "Tropical Island": "Tropical Island",
+  "Tundra": "Tundra",
+  "Twinflame Tyrant": "Twinflame Tyrant",
+  "Unclaimed Territory": "Unclaimed Territory",
+  "Underground Sea": "Underground Sea",
+  "Up the Beanstalk": "Up the Beanstalk",
+  "Urza's Incubator": "Urza's Incubator",
+  "Utvara Hellkite": "Utvara Hellkite",
+  "Verdant Catacombs": "Verdant Catacombs",
+  "Volcanic Island": "Volcanic Island",
+  "Wastes": "Wastes",
+  "Windswept Heath": "Windswept Heath",
+  "Wooded Foothills": "Wooded Foothills",
+  "Xander's Lounge": "Xander's Lounge",
+  "Zagoth Triome": "Zagoth Triome",
+  "Ziatora's Proving Ground": "Ziatora's Proving Ground"
+ },
+ "nao_reconhecidos": [],
+ "base": {
+  "Ancient Gold Dragon + Dragon Tempest": {
+   "id": "2855-5982",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Near-infinite damage"
+   ]
+  },
+  "Hellkite Charger + Old Gnawbone": {
+   "id": "1800-3398",
+   "bracketTag": "O",
+   "n_cartas": 2,
+   "produz": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers",
+    "Infinite artifact tokens",
+    "Infinite colored mana",
+    "Infinite combat damage",
+    "Infinite combat phases",
+    "Infinite Treasure tokens"
+   ]
+  },
+  "Bladewing the Risen + Miirym, Sentinel Wyrm + Terror of the Peaks": {
+   "id": "380-1110-3362",
+   "bracketTag": "O",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite death triggers",
+    "Infinite damage",
+    "Infinite creature tokens"
+   ]
+  }
+ },
+ "controle_positivo_ok": true,
+ "controle_corte_ok": true,
+ "controle_generico_ok": true,
+ "trocas": {
+  "Badlands": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Boseiju, Who Endures": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Carnelian Orb of Dragonkind": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Chromatic Lantern": {
+   "novos": {},
+   "sumiram": []
+  },
+  "City of Brass": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Commander's Sphere": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Crucible of the Spirit Dragon": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Dragonstorm Globe": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Evolving Wilds": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Fellwar Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Flooded Strand": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Forbidden Orchard": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Frontier Bivouac": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Indatha Triome": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Island": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Jade Orb of Dragonkind": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Jungle Shrine": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Lapis Orb of Dragonkind": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Maelstrom of the Spirit Dragon": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Mox Jasper": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Mystic Monastery": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Opulent Palace": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Plateau": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Polluted Delta": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Raugrin Triome": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Reflecting Pool": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Reliquary Tower": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Savai Triome": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Scalding Tarn": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Scrubland": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Spara's Headquarters": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Spire Garden": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Temple of the Dragon Queen": {
+   "novos": {},
+   "sumiram": []
+  },
+  "The World Tree": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Tundra": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Unclaimed Territory": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Underground Sea": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Verdant Catacombs": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Volcanic Island": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Wastes": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Xander's Lounge": {
+   "novos": {},
+   "sumiram": []
+  }
+ }
+}

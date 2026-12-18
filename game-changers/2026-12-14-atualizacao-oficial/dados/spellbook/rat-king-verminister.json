@@ -1,0 +1,153 @@
+{
+ "deck": "rat-king-verminister",
+ "data": "2026-12-14",
+ "total_cartas_parseadas": 100,
+ "nomes_nao_reconhecidos": [],
+ "opcoes_de_comandante": [
+  {
+   "comandante": "Rat King, Verminister",
+   "incluidos": {
+    "Ayara, First of Locthwain + Plague of Vermin": {
+     "id": "884-5035",
+     "bracketTag": "O",
+     "produz": [
+      "Near-infinite creature tokens for all players",
+      "Near-infinite creature ETB",
+      "Near-infinite lifegain",
+      "Near-infinite lifegain triggers",
+      "Near-infinite lifeloss"
+     ],
+     "usa": [
+      "Ayara, First of Locthwain",
+      "Plague of Vermin"
+     ],
+     "prerequisitos": ""
+    },
+    "Marrow-Gnawer + Thornbite Staff": {
+     "id": "2178-3126",
+     "bracketTag": "R",
+     "produz": [
+      "Infinite creature tokens",
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite creature sacrifice triggers",
+      "Infinite death triggers"
+     ],
+     "usa": [
+      "Marrow-Gnawer",
+      "Thornbite Staff"
+     ],
+     "prerequisitos": "You control at least one additional Rat."
+    }
+   },
+   "quase": {
+    "Mirkwood Bats + Plague of Vermin": {
+     "id": "2612-5035",
+     "bracketTag": "O",
+     "produz": [
+      "Each opponent loses the game",
+      "Near-infinite creature tokens",
+      "Near-infinite creature ETB"
+     ]
+    },
+    "Avatar of Woe + Thornbite Staff": {
+     "id": "2178-4698",
+     "bracketTag": "S",
+     "produz": [
+      "Destroy any number of creatures",
+      "Destroy each creature that enters the battlefield under an opponent's control",
+      "Lock"
+     ]
+    },
+    "Thornbite Staff + Visara the Dreadful": {
+     "id": "2178-4117",
+     "bracketTag": "S",
+     "produz": [
+      "Destroy each creature that enters the battlefield under an opponent's control",
+      "Destroy any number of creatures",
+      "Lock"
+     ]
+    },
+    "Endbringer + Thornbite Staff": {
+     "id": "2178-4100",
+     "bracketTag": "S",
+     "produz": [
+      "Destroy each creature that enters the battlefield under an opponent's control",
+      "Destroy any number of creatures opponents control",
+      "Lock"
+     ]
+    },
+    "Pitiless Plunderer + Spawnsire of Ulamog": {
+     "id": "2143-4871",
+     "bracketTag": "E",
+     "produz": [
+      "Infinite death triggers",
+      "Infinite creature ETB",
+      "Infinite creature LTB"
+     ]
+    },
+    "Hell's Caretaker + Thornbite Staff": {
+     "id": "2178-3358",
+     "bracketTag": "E",
+     "produz": [
+      "Infinite death triggers",
+      "Infinite creature ETB",
+      "Infinite creature LTB"
+     ]
+    },
+    "Rat Colony + Secret Salvage + Surgical Extraction + Syr Konrad, the Grim": {
+     "id": "1819-5509-5510-5511",
+     "bracketTag": "E",
+     "produz": [
+      "Near-infinite damage"
+     ]
+    },
+    "Rat Colony + Secret Salvage + Syr Konrad, the Grim + Tormod's Crypt": {
+     "id": "1819-4211-5509-5510",
+     "bracketTag": "E",
+     "produz": [
+      "Near-infinite damage"
+     ]
+    },
+    "Rat Colony + Secret Salvage + Syr Konrad, the Grim + Tormod's Cryptkeeper": {
+     "id": "1819-4797-5509-5510",
+     "bracketTag": "E",
+     "produz": [
+      "Near-infinite damage"
+     ]
+    }
+   },
+   "estimate_bracket": {
+    "bracketTag": "R",
+    "game_changers": [],
+    "banidas": [],
+    "mass_land_denial": [],
+    "extra_turn": [],
+    "combos": [
+     {
+      "combo": "Marrow-Gnawer + Thornbite Staff",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": true,
+      "arguablyTwoCard": true,
+      "speed": 5,
+      "lock": false,
+      "tag": "R"
+     },
+     {
+      "combo": "Ayara, First of Locthwain + Plague of Vermin",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": false,
+      "arguablyTwoCard": true,
+      "speed": 3,
+      "lock": false,
+      "tag": "O"
+     }
+    ]
+   }
+  }
+ ],
+ "controle_positivo_basalt_rings_apareceu": true,
+ "controle_de_corte_sumiu": true
+}

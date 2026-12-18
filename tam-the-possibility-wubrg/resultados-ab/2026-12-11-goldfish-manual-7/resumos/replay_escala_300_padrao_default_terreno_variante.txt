@@ -1,0 +1,9 @@
+EXPLORATORIO | replay do goldfish manual #7 | modo padrao | perfil default | politica do terreno: variante | N=300
+turno | planeswalkers: mediana [Q1-Q3] | usuario (log) | P(sim >= usuario)
+  T 1 |  0.0 [0-0] | 0 | 100.0%
+  T 2 |  0.0 [0-0] | 0 | 100.0%
+  T 3 |  0.0 [0-0] | 0 | 100.0%
+  T 4 |  2.0 [2-2] | 1 | 100.0%
+  T 5 |  3.0 [3-3] | 3 | 100.0%
+  T 6 |  5.0 [5-6] | 5 |  84.3%
+Tam conjurada: mediana T3.0 (300/300 partidas); o usuario: T3

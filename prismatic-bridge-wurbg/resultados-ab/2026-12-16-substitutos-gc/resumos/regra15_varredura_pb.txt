@@ -1,0 +1,3 @@
+deck prismatic-bridge-wurbg: 124 nomes varridos; no cache com oraculo: 123; ausentes: 1; sem oraculo: 0
+  AUSENTE    Control Dead Card [candidata do A/B]
+(sem --grava: nada foi gravado)

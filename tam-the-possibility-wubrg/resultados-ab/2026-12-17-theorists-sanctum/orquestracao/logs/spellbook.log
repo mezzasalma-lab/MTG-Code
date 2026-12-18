@@ -1,0 +1,14 @@
+nomes verificados: 104 | NAO reconhecidos: [] | Sanctum reconhecida como: Theorist's Sanctum
+base: 1 combos incluidos, 92 quase
+  COMBO base: Chromatic Orrery + Tezzeret the Seeker + The Chain Veil | ['Infinite card draw', 'Infinite colored mana', 'Infinite colorless mana', 'Infinite planeswalker activations'] | bracket E
+Baxter Building              -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Great Hall of the Citadel    -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Starting Town                -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Exotic Orchard               -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Plaza of Heroes              -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Flooded Grove                -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Leyline Immersion            -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Command Tower                -> Sanctum | combos 1 | somem [] | aparecem [] | quase novos c/ a Sanctum 0
+Sanctum como carta 100: combos 1 novos [] | quase novos c/ a Sanctum: []
+controle positivo (Thassa+Consultation aparece): True | controle de corte (sem a Consultation some): True
+controle de corte Chain Veil: combos com o Veil na base 1 -> com o Veil cortado 0 (tem de ser 0)

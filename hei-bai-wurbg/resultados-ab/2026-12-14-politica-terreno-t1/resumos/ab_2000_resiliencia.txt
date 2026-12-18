@@ -1,0 +1,59 @@
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo resiliencia
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1951 (97.5%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T3                  0.4950       0.4995      +0.0045 ±0.0029  
+   commander_cast_turn__ate_T4                  0.8665       0.8680      +0.0015 ±0.0022  
+   commander_cast_turn__ate_T5                  0.9275       0.9285      +0.0010 ±0.0014  
+   commander_cast_turn__nunca                   0.0180       0.0185      +0.0005 ±0.0010  
+   ramp_pieces_cast                             1.1835       1.1815      -0.0020 ±0.0050  
+   len_battlefield                             21.1440      21.1180      -0.0260 ±0.0852  
+   len_hand                                     3.0050       2.9995      -0.0055 ±0.0081  
+  *tapped_land_first_plays_total                0.2335       0.2525      +0.0190 ±0.0061  
+  *tapped_land_skipped_for_play_total           0.1085       0.0725      -0.0360 ±0.0106  
+   fetches_cracked_total                        1.4660       1.4655      -0.0005 ±0.0017  
+   life                                        36.5745      36.5845      +0.0100 ±0.0105  
+   proxy_life_gained_total                      8.5900       8.6395      +0.0495 ±0.0539  
+   len_library                                 72.3590      72.4125      +0.0535 ±0.0595  
+   mana_spent_this_turn                         8.7815       8.7335      -0.0480 ±0.0547  
+   proxy_drain_total                            6.9550       7.0070      +0.0520 ±0.0593  
+   cards_drawn_extra                            6.4215       6.3860      -0.0355 ±0.0445  
+   proxy_damage_total                          32.5950      32.5680      -0.0270 ±0.0369  
+   len_graveyard                               12.5700      12.5355      -0.0345 ±0.0485  
+   len_smart_attack_log                         1.2495       1.2455      -0.0040 ±0.0057  
+   smart_attacks_taken_total                    1.2495       1.2455      -0.0040 ±0.0057  
+   len_creature_cast_turn                       4.6380       4.6300      -0.0080 ±0.0116  
+   len_smart_graveyard_snipe_log                0.3700       0.3715      +0.0015 ±0.0022  
+   smart_graveyard_snipes_total                 0.3700       0.3715      +0.0015 ±0.0022  
+   aura_shards_destroys_total                  11.2745      11.2435      -0.0310 ±0.0459  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1881 (94.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0710       0.0640      -0.0070 ±0.0037  
+  *commander_cast_turn__ate_T3                  0.4950       0.5005      +0.0055 ±0.0040  
+   commander_cast_turn__ate_T4                  0.8665       0.8675      +0.0010 ±0.0024  
+   commander_cast_turn__ate_T5                  0.9275       0.9280      +0.0005 ±0.0017  
+   commander_cast_turn__nunca                   0.0180       0.0185      +0.0005 ±0.0010  
+   ramp_pieces_cast                             1.1835       1.1820      -0.0015 ±0.0067  
+   len_battlefield                             21.1440      21.0875      -0.0565 ±0.1286  
+   len_hand                                     3.0050       2.9975      -0.0075 ±0.0153  
+  *tapped_land_first_plays_total                0.2335       0.2670      +0.0335 ±0.0082  
+  *tapped_land_skipped_for_play_total           0.1085       0.0330      -0.0755 ±0.0141  
+   fetches_cracked_total                        1.4660       1.4640      -0.0020 ±0.0042  
+   replenish_returns_total                      0.2445       0.2545      +0.0100 ±0.0109  
+   commander_cast_count                         1.5220       1.5175      -0.0045 ±0.0055  
+   len_smart_removal_log                        0.7330       0.7395      +0.0065 ±0.0079  
+   smart_removals_total                         0.7330       0.7395      +0.0065 ±0.0079  
+   wiped_this_round                             0.2345       0.2370      +0.0025 ±0.0040  
+   tokens_created_total                        12.6380      12.0600      -0.5780 ±1.0068  
+   aura_shards_destroys_total                  11.2745      10.0925      -1.1820 ±2.1659  
+   bonus_mana_pool                              1.8385       1.7925      -0.0460 ±0.0846  
+   interaction_spells_cast_total               13.1345      11.9560      -1.1785 ±2.1729  
+   doubles_annie_total                          5.4555       4.8120      -0.6435 ±1.2379  
+   proxy_damage_total                          32.5950      28.8105      -3.7845 ±7.3486  
+   enduring_vitality_enchantment_only           0.1185       0.1175      -0.0010 ±0.0020  
+   fetch_no_target_total                        0.0010       0.0005      -0.0005 ±0.0010  
+   doubles_elesh_norn_total                     9.2595       7.8215      -1.4380 ±2.8185  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 2000 (100.0%)
+   campo                                          base     variante dif. pareada (IC95%)

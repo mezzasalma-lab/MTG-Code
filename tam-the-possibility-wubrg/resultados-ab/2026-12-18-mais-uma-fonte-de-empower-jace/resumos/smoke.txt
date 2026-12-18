@@ -1,0 +1,37 @@
+DEPOIS (arquivo vivo): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas=[] | candidatas na biblioteca=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+   200 partidas modo playtester: excecoes=0
+ANTES (snapshot): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas=[] | candidatas na biblioteca=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+   200 partidas modo playtester: excecoes=0
+VARIANTE Way of the Mentor no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | mentor_triggers: soma=179 partidas>0=17
+   200 partidas, modo resiliencia: excecoes=0 | mentor_triggers: soma=141 partidas>0=11
+   200 partidas, modo playtester: excecoes=0 | mentor_triggers: soma=195 partidas>0=14
+VARIANTE Protege's Awakening no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | protege_resolved: soma=76 partidas>0=76
+   200 partidas, modo resiliencia: excecoes=0 | protege_resolved: soma=41 partidas>0=41
+   200 partidas, modo playtester: excecoes=0 | protege_resolved: soma=65 partidas>0=65
+VARIANTE Jace's Machinations no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | machinations_resolved: soma=76 partidas>0=76
+   200 partidas, modo resiliencia: excecoes=0 | machinations_resolved: soma=41 partidas>0=41
+   200 partidas, modo playtester: excecoes=0 | machinations_resolved: soma=66 partidas>0=66
+VARIANTE Jace, Reality Sculptor no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | jace_rs_plus1_islands: soma=263 partidas>0=44 | jace_rs_minus3: soma=0 partidas>0=0 | jace_rs_zero_activations: soma=14 partidas>0=14
+   200 partidas, modo resiliencia: excecoes=0 | jace_rs_plus1_islands: soma=101 partidas>0=22 | jace_rs_minus3: soma=71 partidas>0=34 | jace_rs_zero_activations: soma=6 partidas>0=6
+   200 partidas, modo playtester: excecoes=0 | jace_rs_plus1_islands: soma=258 partidas>0=46 | jace_rs_minus3: soma=15 partidas>0=6 | jace_rs_zero_activations: soma=16 partidas>0=16
+VARIANTE Way of the Mentor no lugar de Teferi's Talent {'FOOD_SACRIFICE_LIFE': True}: cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | mentor_triggers: soma=180 partidas>0=18 | food_sacrifices: soma=5 partidas>0=5
+   200 partidas, modo resiliencia: excecoes=0 | mentor_triggers: soma=144 partidas>0=14 | food_sacrifices: soma=4 partidas>0=4
+   200 partidas, modo playtester: excecoes=0 | mentor_triggers: soma=198 partidas>0=15 | food_sacrifices: soma=6 partidas>0=6
+VARIANTE Jace's Machinations no lugar de Teferi's Talent {'MACH_OPP_TURN': True}: cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | machinations_resolved: soma=61 partidas>0=61 | machinations_cast_in_opp_turn: soma=18 partidas>0=18
+   200 partidas, modo resiliencia: excecoes=0 | machinations_resolved: soma=37 partidas>0=37 | machinations_cast_in_opp_turn: soma=22 partidas>0=22
+   200 partidas, modo playtester: excecoes=0 | machinations_resolved: soma=54 partidas>0=54 | machinations_cast_in_opp_turn: soma=19 partidas>0=19
+VARIANTE Controle inerte (harness) no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | (sem contador: corpo inerte)
+   200 partidas, modo resiliencia: excecoes=0 | (sem contador: corpo inerte)
+   200 partidas, modo playtester: excecoes=0 | (sem contador: corpo inerte)
+chaves das candidatas no arquivo vivo: MENTOR_EMPOWER=True, MENTOR_LIFEGAIN=True, FOOD_SACRIFICE_LIFE=False, PROTEGE_EMPOWER=True, PROTEGE_DRAW=True, MACH_EMPOWER=True, MACH_OPP_TURN=False, JACERS_PLUS1=True, JACERS_MINUS3=True, JACERS_ZERO=True

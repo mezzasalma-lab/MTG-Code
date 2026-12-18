@@ -1,0 +1,25 @@
+COMMANDER SPELLBOOK (2026-12-14), comandante Tom Bombadil; nomes nao reconhecidos: 0; controles: {"repo": {"positivo_basalt_rings_apareceu": true, "corte_generico_basalt_mind_stone_ausente": true, "corte_clockspinning_tinha_o_combo_antes": true, "corte_clockspinning_o_combo_sumiu": true}, "template": {"positivo_basalt_rings_apareceu": true, "corte_generico_basalt_mind_stone_ausente": true, "corte_clockspinning_tinha_o_combo_antes": true, "corte_clockspinning_o_combo_sumiu": true}}
+
+== repo: 100 cartas enviadas | combos incluidos: 1 | 'quase': 83 | estimate-bracket (escala do Spellbook, pode estar na antiga): P
+   [2 cartas, tag C] Clockspinning + There and Back Again -> Infinite artifact tokens, Infinite artifact ETB, Infinite artifact LTB, Infinite artifact sacrifice triggers, Infinite death triggers, Infinite creature LTB
+   estimate-bracket: GC (flag do Spellbook): ["Teferi's Protection", 'Enlightened Tutor', "Serra's Sanctum"] | MLD: [] | turno extra: []
+   combo no estimate: Clockspinning + There and Back Again | relevant=True borderline=True definitelyTwoCard=True arguablyTwoCard=True speed=2 lock=False tag=C
+
+== template: 100 cartas enviadas | combos incluidos: 6 | 'quase': 91 | estimate-bracket (escala do Spellbook, pode estar na antiga): R
+   [2 cartas, tag C] Clockspinning + There and Back Again -> Infinite artifact tokens, Infinite artifact ETB, Infinite artifact LTB, Infinite artifact sacrifice triggers, Infinite death triggers, Infinite creature LTB
+   [2 cartas, tag R] Estrid's Invocation + Terra, Magical Adept // Esper Terra -> Infinite creature LTB, Infinite creature ETB, Infinite colored mana, Infinite creature sacrifice triggers, Infinite death triggers
+   [2 cartas, tag R] Terra, Magical Adept // Esper Terra + The Apprentice's Folly -> Infinite creature LTB, Infinite creature ETB, Infinite colored mana, Infinite creature sacrifice triggers, Infinite death triggers, Infinite creature tokens with haste
+   [2 cartas, tag R] Terra, Magical Adept // Esper Terra + Yenna, Redtooth Regent -> Infinite creature LTB, Infinite creature ETB, Infinite colored mana, Infinite creature sacrifice triggers, Infinite death triggers, Draw the game
+   [3 cartas, tag E] Barbara Wright + Three Blind Mice + Yenna, Redtooth Regent -> Infinite copies of a specific enchantment
+   [3 cartas, tag S] Clash of the Eikons + Summon: Esper Valigarmanda + Terra, Magical Adept // Esper Terra -> Cast all instants and sorceries from opponents' graveyards infinite times, Infinite creature ETB, Infinite creature tokens with haste, Infinite magecraft triggers, Infinite red mana, Infinite storm count
+   estimate-bracket: GC (flag do Spellbook): [] | MLD: [] | turno extra: []
+   combo no estimate: Clash of the Eikons + Summon: Esper Valigarmanda + Terra, Magical Adept // Esper Terra | relevant=True borderline=True definitelyTwoCard=False arguablyTwoCard=False speed=4 lock=False tag=S
+   combo no estimate: Estrid's Invocation + Terra, Magical Adept // Esper Terra | relevant=True borderline=True definitelyTwoCard=True arguablyTwoCard=True speed=4 lock=False tag=R
+   combo no estimate: Terra, Magical Adept // Esper Terra + Yenna, Redtooth Regent | relevant=True borderline=True definitelyTwoCard=True arguablyTwoCard=True speed=5 lock=False tag=R
+   combo no estimate: Clockspinning + There and Back Again | relevant=True borderline=True definitelyTwoCard=True arguablyTwoCard=True speed=2 lock=False tag=C
+   combo no estimate: Terra, Magical Adept // Esper Terra + The Apprentice's Folly | relevant=True borderline=True definitelyTwoCard=True arguablyTwoCard=True speed=4 lock=False tag=R
+   combo no estimate: Barbara Wright + Three Blind Mice + Yenna, Redtooth Regent | relevant=False borderline=True definitelyTwoCard=False arguablyTwoCard=False speed=5 lock=False tag=E
+
+COMBOS NOS DOIS: ['Clockspinning + There and Back Again']
+SO NO REPO: []
+SO NO TEMPLATE: ['Barbara Wright + Three Blind Mice + Yenna, Redtooth Regent', 'Clash of the Eikons + Summon: Esper Valigarmanda + Terra, Magical Adept // Esper Terra', "Estrid's Invocation + Terra, Magical Adept // Esper Terra", "Terra, Magical Adept // Esper Terra + The Apprentice's Folly", 'Terra, Magical Adept // Esper Terra + Yenna, Redtooth Regent']

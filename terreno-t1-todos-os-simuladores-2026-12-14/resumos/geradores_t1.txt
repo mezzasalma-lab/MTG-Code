@@ -1,0 +1,61 @@
+== azula-grixis: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== beorn-fierce: 3 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Birds of Paradise (MV 1; Creature — Bird) | {T}: Add one mana of any color.
+   Llanowar Elves (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== captain-storm-izzet: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== edgar-markov-mardu: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== hei-bai-wurbg: 2 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Birds of Paradise (MV 1; Creature — Bird) | {T}: Add one mana of any color.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== kutzil-selesnya: 6 geradores MV<=1; nomeadas na lista=['Esper Sentinel']; fora do cache=nenhum
+   Avacyn's Pilgrim (MV 1; Creature — Human Monk) | {T}: Add {W}.
+   Birds of Paradise (MV 1; Creature — Bird) | {T}: Add one mana of any color.
+   Delighted Halfling (MV 1; Creature — Halfling Citizen) | {T}: Add {C}.
+   Fyndhorn Elves (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Llanowar Elves (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== maralen-sultai: 4 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Birds of Paradise (MV 1; Creature — Bird) | {T}: Add one mana of any color.
+   Elvish Mystic (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Llanowar Elves (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== megatron-tyrant-mardu: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== ms-bumbleflower-bant: 3 geradores MV<=1; nomeadas na lista=['Esper Sentinel']; fora do cache=nenhum
+   Birds of Paradise (MV 1; Creature — Bird) | {T}: Add one mana of any color.
+   Elvish Mystic (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== nekusar-grixis: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== prismatic-bridge-wurbg: 2 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Delighted Halfling (MV 1; Creature — Halfling Citizen) | {T}: Add {C}.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== rat-king-verminister: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== tam-the-possibility-wubrg: 4 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Birds of Paradise (MV 1; Creature — Bird) | {T}: Add one mana of any color.
+   Ignoble Hierarch (MV 1; Creature — Goblin Shaman) | {T}: Add {B}, {R}, or {G}.
+   Noble Hierarch (MV 1; Creature — Human Druid) | {T}: Add {G}, {W}, or {U}.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== thranduil-sultai: 4 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Elves of Deep Shadow (MV 1; Creature — Elf Druid) | {T}: Add {B}. This creature deals 1 damage to you.
+   Elvish Mystic (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Llanowar Elves (MV 1; Creature — Elf Druid) | {T}: Add {G}.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== tom-bombadil-wubrg: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== toph-naya: 1 geradores MV<=1; nomeadas na lista=['Esper Sentinel']; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== ulalek-wurbg: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== ur-dragon-wurbg: 2 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Birds of Paradise (MV 1; Creature — Bird) | {T}: Add one mana of any color.
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== vihaan-goldwaker-mardu: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.
+== wise-mothman-sultai: 1 geradores MV<=1; nomeadas na lista=nenhuma; fora do cache=nenhum
+   Sol Ring (MV 1; Artifact) | {T}: Add {C}{C}.

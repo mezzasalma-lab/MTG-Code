@@ -1,0 +1,44 @@
+{
+ "flags_off": {
+  "T1_TAPPED_LAND_FIRST": false
+ },
+ "flags_depois": {
+  "T1_TAPPED_LAND_FIRST": true,
+  "T1_MANA_GENERATORS_IMPORTANT": true,
+  "T1_ALL_ONE_DROPS_IMPORTANT": false
+ },
+ "ignora_campos": [],
+ "ignora_se_ligada": [
+  "tapped_land_first_plays_total",
+  "tapped_land_skipped_for_play_total"
+ ],
+ "sensibilidade": {
+  "T1_sem_geradores": {
+   "T1_TAPPED_LAND_FIRST": true,
+   "T1_MANA_GENERATORS_IMPORTANT": false,
+   "T1_ALL_ONE_DROPS_IMPORTANT": false
+  },
+  "T1_todos_1drops": {
+   "T1_TAPPED_LAND_FIRST": true,
+   "T1_MANA_GENERATORS_IMPORTANT": true,
+   "T1_ALL_ONE_DROPS_IMPORTANT": true
+  }
+ },
+ "turns": 8,
+ "extra": null,
+ "destaque": [
+  "commander_cast_turn__ate_T2",
+  "commander_cast_turn__ate_T3",
+  "commander_cast_turn__ate_T4",
+  "commander_cast_turn__ate_T5",
+  "commander_cast_turn__ate_T6",
+  "commander_cast_turn__nunca",
+  "tapped_land_first_plays_total",
+  "tapped_land_skipped_for_play_total",
+  "len_battlefield",
+  "len_hand"
+ ],
+ "deck": "vihaan-goldwaker-mardu",
+ "sim": "vihaan_goldfish_v1.py",
+ "snapshot": "codigo/vihaan_goldfish_v1_ANTES_1a9db3f.py"
+}

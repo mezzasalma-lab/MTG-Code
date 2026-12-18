@@ -1,0 +1,20 @@
+Lista vigente: Wizards of the Coast, Commander Brackets Beta Update, 2026-12-14 (2026-12-14), 59 Game Changers; Permanent Fast Mana = 12.
+Mox Opal: Game Changer (Permanent Fast Mana).
+
+Chromatic Lantern                  [rochas de mana] -> nao e' Game Changer nem Permanent Fast Mana
+Fellwar Stone                      [rochas de mana] -> nao e' Game Changer nem Permanent Fast Mana
+Mind Stone                         [rochas de mana] -> nao e' Game Changer nem Permanent Fast Mana
+Commander's Sphere                 [rochas de mana] -> nao e' Game Changer nem Permanent Fast Mana
+All-Fates Scroll                   [rochas de mana] -> nao e' Game Changer nem Permanent Fast Mana
+Bender's Waterskin                 [rochas de mana] -> nao e' Game Changer nem Permanent Fast Mana
+Lotus Petal                        [rochas de mana] -> nao e' Game Changer nem Permanent Fast Mana
+Talisman of Impulse                [Talismans (1 de dano na cor)] -> nao e' Game Changer nem Permanent Fast Mana
+Talisman of Unity                  [Talismans (1 de dano na cor)] -> nao e' Game Changer nem Permanent Fast Mana
+Talisman of Conviction             [Talismans (1 de dano na cor)] -> nao e' Game Changer nem Permanent Fast Mana
+Birds of Paradise                  [criaturas de mana / concessao] -> nao e' Game Changer nem Permanent Fast Mana
+Ornithopter of Paradise            [criaturas de mana / concessao] -> nao e' Game Changer nem Permanent Fast Mana
+Joiner Adept                       [criaturas de mana / concessao] -> nao e' Game Changer nem Permanent Fast Mana
+Control Blank Artifact             [controle (artefato de {2} sem habilidade, esperado ruim)] -> nao e' Game Changer nem Permanent Fast Mana
+
+candidatas que sao Game Changer: nenhuma (de 13)
+Control Blank Artifact: carta sintetica do simulador, nao existe (controle esperado ruim).

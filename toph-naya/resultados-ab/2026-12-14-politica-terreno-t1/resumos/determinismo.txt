@@ -1,0 +1,2 @@
+toph-naya                  padrao       N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya                  resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []

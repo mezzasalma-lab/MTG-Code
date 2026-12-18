@@ -1,0 +1,4 @@
+nomes a resolver: 152 | NAO reconhecidos: []
+== U_nossa+soDela: cartas=140 combos=4 quase=131 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=None ctrl-corte=None
+== U_olivia+soNossa: cartas=140 combos=4 quase=131 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=None ctrl-corte=None
+rc=0

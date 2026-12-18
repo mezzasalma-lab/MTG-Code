@@ -1,0 +1,7 @@
+base                         N=10000 partidas que diferem (fora cast_pay_hand_mutations)=0 campos={} | cast_pay_hand_mutations antes=0 depois=0
+birds_of_paradise            N=10000 partidas que diferem (fora cast_pay_hand_mutations)=0 campos={} | cast_pay_hand_mutations antes=0 depois=0
+control_blank_artifact       N=10000 partidas que diferem (fora cast_pay_hand_mutations)=0 campos={} | cast_pay_hand_mutations antes=0 depois=0
+fellwar_stone                N=10000 partidas que diferem (fora cast_pay_hand_mutations)=0 campos={} | cast_pay_hand_mutations antes=0 depois=0
+ornithopter_of_paradise      N=10000 partidas que diferem (fora cast_pay_hand_mutations)=0 campos={} | cast_pay_hand_mutations antes=0 depois=0
+talisman_of_conviction       N=10000 partidas que diferem (fora cast_pay_hand_mutations)=0 campos={} | cast_pay_hand_mutations antes=0 depois=0
+total de partidas comparadas: 60000

@@ -1,0 +1,113 @@
+# Saída arquivada dos testes do hook de regras (.claude/hooks/)
+# Gerado em 2026-12-11T14:00:32Z (UTC) por Claude Code, sessão 6f4db589; commit do código: ver 'git log -- .claude/hooks'.
+# sha256 dos arquivos testados:
+#   50cdc96e016dde03254504f3ac799218f06d7a5c913028145d350c00ae18faae  .claude/hooks/rules_gate.py
+#   8457a81f85432daa58458c15f0400d2e1fe13e12cade758af38aa887789baa4d  .claude/hooks/test_rules_gate.py
+#   e340193ebab83c3640e75efd603928f351f2b6f15248f0a0d883552cd422d746  .claude/hooks/teste_mutacao.py
+#   1105edbba673556c82e2afeeb7918fe84f7ce9f97b1d317d97ab6c9cfd6d5596  .claude/settings.json
+
+================================================================================
+## 1. Bateria de testes (com o transcript real desta sessão: 56 sintéticos + 4 REAL)
+## comando: python3 -I .claude/hooks/test_rules_gate.py /root/.claude/projects/-home-user-MTG-Code/6f4db589-169e-5ac7-b0c5-42b29015f83f.jsonl
+================================================================================
+OK    PRE sem leitura: Bash é NEGADO
+OK    PRE sem leitura: o motivo cita o arquivo e diz Read
+OK    PRE escotilha: o Read das regras NUNCA é negado
+OK    PRE escotilha: o Read das regras de simulador NUNCA é negado
+OK    PRE escotilha: Edit em .claude/ nunca é negado (conserto do próprio hook)
+OK    PRE controle da escotilha: Read de OUTRO arquivo é negado
+OK    PRE controle: nome parecido (.bak) não passa pela escotilha
+OK    PRE leitura completa em 2 partes (1-60 + 61-100): Bash liberado
+OK    PRE leitura PARCIAL (1-60 de 100): negado
+OK    PRE leitura parcial: a mensagem mostra a cobertura real
+OK    PRE só o fim (61-100), sem o começo: negado (buraco no início)
+OK    PRE Read com is_error: não conta
+OK    PRE Read ainda sem resultado (em paralelo): não conta
+OK    PRE Read de arquivo de outro caminho com mesmo basename (sem 'references/'): não conta
+OK    PRE cat via Bash: não conta (a saída do Bash é truncada)
+OK    PRE leitura de um turno ANTERIOR não vale no seguinte (per_turn)
+OK    PRE controle: o MESMO caso em per_context libera
+OK    PRE compactação zera a leitura (per_turn)
+OK    PRE compactação zera a leitura (per_context também)
+OK    PRE ler DEPOIS da compactação libera
+OK    PRE feedback de hook, task-notification e interrupção NÃO abrem turno novo
+OK    PRE comando local (/autocompact) não abre turno novo
+OK    PRE controle: prompt real de verdade abre turno novo
+OK    PRE entrada de sidechain não abre turno
+OK    PRE Edit de .py de simulador com só as regras gerais lidas: NEGADO
+OK    PRE a mensagem do simulador cita goldfish-sim-card-rules.md
+OK    PRE controle: com as duas lidas, o mesmo Edit passa
+OK    PRE Edit de .md de log do goldfish NÃO é trabalho de simulador
+OK    PRE Edit de teste dirigido (.py em /testes/) é trabalho de simulador
+OK    PRE Bash 'python3 -I tam_goldfish_v1.py' é trabalho de simulador
+OK    PRE Bash 'git add goldfish-log.md' NÃO é trabalho de simulador
+OK    PRE subagente (agent_id) fica fora do escopo
+OK    PRE modo off desliga
+OK    PRE transcript inexistente: fail-open com exit 0
+OK    PRE transcript sem entradas reconhecíveis: fail-open (não nega às cegas)
+OK    PRE o erro fica no log de eventos
+OK    PRE as 12 primeiras negativas valem
+OK    PRE a 13ª libera (teto anti-trava) com aviso visível
+OK    STOP turno sem leitura (só texto): BLOQUEIA
+OK    STOP o motivo manda reler e reavaliar a resposta
+OK    STOP leitura completa: libera
+OK    STOP leitura parcial: bloqueia
+OK    STOP turno que mexeu em simulador sem ler as regras de simulador: bloqueia
+OK    STOP controle: com as duas lidas, libera
+OK    STOP editar só o log .md não exige as regras de simulador
+OK    STOP bloqueia 2 vezes por turno
+OK    STOP o 3º fim de turno libera (teto) com aviso visível
+OK    STOP o contador zera em turno novo
+OK    STOP sem transcript_path: fail-open com aviso visível
+OK    STOP subagente fora do escopo
+OK    PROMPT devolve additionalContext no formato do UserPromptSubmit
+OK    PROMPT o índice tem as 5 regras do arquivo de teste (extraídas na hora)
+OK    PROMPT o índice tem as 2 regras do CLAUDE.md de teste
+OK    PROMPT cita os caminhos absolutos e as contagens de linhas
+OK    PROMPT controle de corte: arquivo com 1 regra gera índice com 1 regra
+OK    PROMPT modo off não injeta nada
+OK    REAL antes de qualquer Read depois da última compactação: NEGA
+OK    REAL depois das leituras das regras permanentes (todas as linhas, em N Reads): LIBERA
+OK    REAL só o 1º Read (400 de 847 linhas): NEGA
+OK    REAL com as leituras mas Edit de simulador (regras de sim não lidas): NEGA
+
+60/60 testes passaram
+
+================================================================================
+## 2. Teste de mutação (16 quebras do hook; a bateria tem de falhar em cada uma)
+## comando: python3 -I .claude/hooks/teste_mutacao.py
+================================================================================
+CONTROLE (sem mutação): 56/56 testes passaram, 0 falhas
+mutação                                                                      falharam  veredito
+M01 cobertura sempre OK (trecho conta como leitura inteira)                        28  PEGA
+M02 compactação ignorada (leitura de antes da compactação vale)                     2  PEGA
+M03 nenhum prompt é 'real' (a janela nunca abre turno novo)                         3  PEGA
+M04 Stop nunca bloqueia                                                             7  PEGA
+M05 PreToolUse nunca nega                                                          21  PEGA
+M06 trechos adjacentes (1-400 + 401-847) não se juntam                             12  PEGA
+M07 trabalho de simulador nunca é reconhecido                                       5  PEGA
+M08 Read com erro conta como leitura                                                1  PEGA
+M09 Read ainda sem resultado conta como leitura                                     1  PEGA
+M10 sem a escotilha: o próprio Read das regras é negado (trava)                     2  PEGA
+M11 sem o teto de negativas por turno (pode travar a sessão)                        1  PEGA
+M12 subagente também é barrado no PreToolUse                                        1  PEGA
+M13 modo 'off' ignorado                                                             3  PEGA
+M14 falha interna sem aviso visível                                                 1  PEGA
+M15 teto de bloqueios do Stop removido (loop infinito)                              1  PEGA
+M16 edição de .claude/ também é negada (trava a correção do próprio hook)           1  PEGA
+
+todas as mutações foram pegas
+
+================================================================================
+## 3. Prova de que a HARNESS disparou o hook ao vivo (linhas de .claude/hooks/.state/events.log, gitignorado)
+## session 6f4db589-... = esta sessão real; os testes usam outro session_id e outra pasta de estado.
+================================================================================
+2026-12-11T13:56:06	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Bash key=2147:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9
+2026-12-11T13:56:16	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	DENY	tool=Bash key=2147:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9 faltam=['references/goldfish-sim-card-rules.md']
+2026-12-11T13:57:36	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Bash key=2346:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9
+2026-12-11T13:57:43	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Bash key=2346:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9
+2026-12-11T13:57:58	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Grep key=2346:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9
+2026-12-11T13:58:21	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Bash key=2346:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9
+2026-12-11T13:58:48	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Bash key=2346:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9
+2026-12-11T13:59:48	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Bash key=2346:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9
+2026-12-11T14:00:32	pre	6f4db589-169e-5ac7-b0c5-42b29015f83f	allow	tool=Bash key=2346:73ae7f7b-52d9-4fa7-b3ce-3c20222ca4a9

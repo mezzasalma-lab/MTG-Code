@@ -1,0 +1,9 @@
+nomes a resolver: 152 | NAO reconhecidos: []
+== h_splendor2: cartas=99 combos=1 quase=32 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_xorn2: cartas=99 combos=0 quase=28 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_bats2: cartas=99 combos=0 quase=27 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_splendor_xorn: cartas=99 combos=2 quase=32 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_quatro2: cartas=99 combos=2 quase=39 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== U_nossa+soDela: cartas=140 combos=4 quase=131 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== U_olivia+soNossa: cartas=140 combos=4 quase=131 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+rc=0

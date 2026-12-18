@@ -1,0 +1,5 @@
+300 partidas do snapshot ANTES (sementes 1..300, 8 turnos, padrao)
+(carta acima da contagem, alguma copia de feitico/ficha-copia no estado) -> partidas
+  (False, False) 61
+  (False, True) 17
+  (True, True) 222
