@@ -1,0 +1,776 @@
+{
+ "deck": "tam-the-possibility-wubrg",
+ "sim": "tam_goldfish_v1.py",
+ "turns": 12,
+ "prefixo": "ab",
+ "base": "base",
+ "compara_pares": false,
+ "modos": {
+  "padrao": {
+   "funcao": "padrao",
+   "flags": {}
+  },
+  "resiliencia": {
+   "funcao": "resiliencia",
+   "flags": {}
+  },
+  "playtester": {
+   "funcao": "resiliencia",
+   "flags": {
+    "OPP_PLAYTESTER": true,
+    "OPP_CARD_MIX": true
+   }
+  }
+ },
+ "destaque": [
+  "commander_cast_turn__ate_T2",
+  "commander_cast_turn__ate_T3",
+  "commander_cast_turn__ate_T4",
+  "commander_cast_turn__ate_T6",
+  "first_pw_by_T4",
+  "pws_T4",
+  "pws_T6",
+  "pws_T8",
+  "pw_types_T6",
+  "pw_types_T8",
+  "first_tam_activation_by_T6",
+  "first_tam_activation_by_T8",
+  "first_ultimate_by_T8",
+  "first_ultimate_by_T10",
+  "mana_T4",
+  "mana_T6",
+  "hand_T4",
+  "hand_T6",
+  "cleared_T8",
+  "cleared_T10",
+  "first_elim_T8",
+  "self_lost",
+  "died_any",
+  "first_empower_turn__ate_T2",
+  "first_empower_turn__ate_T3",
+  "first_empower_turn__ate_T4",
+  "first_empower_turn__ate_T5",
+  "first_empower_turn__ate_T6",
+  "m_empower_events",
+  "m_empower_loyalty",
+  "m_jace_tokens_created"
+ ],
+ "variantes": {
+  "base": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": []
+  },
+  "inerte_S1": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "inerte_S2": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Kiora of Salt and Sand",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "inerte_S3": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "The Eternal Wanderer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "inerte_Birds": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Birds of Paradise",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "Mentor_S1": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Mentor_S2": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Kiora of Salt and Sand",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Mentor_S3": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "The Eternal Wanderer",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Mentor_Birds": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Birds of Paradise",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Protege_S1": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Protege's Awakening"
+    ]
+   ]
+  },
+  "Protege_S2": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Kiora of Salt and Sand",
+     "Protege's Awakening"
+    ]
+   ]
+  },
+  "Protege_S3": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "The Eternal Wanderer",
+     "Protege's Awakening"
+    ]
+   ]
+  },
+  "Protege_Birds": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Birds of Paradise",
+     "Protege's Awakening"
+    ]
+   ]
+  },
+  "Machinations_S1": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace's Machinations"
+    ]
+   ]
+  },
+  "Machinations_S2": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Kiora of Salt and Sand",
+     "Jace's Machinations"
+    ]
+   ]
+  },
+  "Machinations_S3": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "The Eternal Wanderer",
+     "Jace's Machinations"
+    ]
+   ]
+  },
+  "Machinations_Birds": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Birds of Paradise",
+     "Jace's Machinations"
+    ]
+   ]
+  },
+  "JaceRS_S1": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  },
+  "JaceRS_S2": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Kiora of Salt and Sand",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  },
+  "JaceRS_S3": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "The Eternal Wanderer",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  },
+  "JaceRS_Birds": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Birds of Paradise",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  },
+  "Mentor_S1__sem_empower": {
+   "MENTOR_EMPOWER": false,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Mentor_S1__sem_vida": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": false,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Mentor_S1__zero": {
+   "MENTOR_EMPOWER": false,
+   "MENTOR_LIFEGAIN": false,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Mentor_S1__com_food": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": true,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Way of the Mentor"
+    ]
+   ]
+  },
+  "Protege_S1__sem_empower": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": false,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Protege's Awakening"
+    ]
+   ]
+  },
+  "Protege_S1__sem_compra": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": false,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Protege's Awakening"
+    ]
+   ]
+  },
+  "Protege_S1__zero": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": false,
+   "PROTEGE_DRAW": false,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Protege's Awakening"
+    ]
+   ]
+  },
+  "Machinations_S1__sem_empower": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": false,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace's Machinations"
+    ]
+   ]
+  },
+  "Machinations_S1__turno_oponente": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": true,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace's Machinations"
+    ]
+   ]
+  },
+  "Machinations_S1__turno_oponente_sem_empower": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": false,
+   "MACH_OPP_TURN": true,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace's Machinations"
+    ]
+   ]
+  },
+  "JaceRS_S1__sem_mais1": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": false,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  },
+  "JaceRS_S1__sem_menos3": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": false,
+   "JACERS_ZERO": true,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  },
+  "JaceRS_S1__sem_zero": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": true,
+   "JACERS_MINUS3": true,
+   "JACERS_ZERO": false,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  },
+  "JaceRS_S1__zero": {
+   "MENTOR_EMPOWER": true,
+   "MENTOR_LIFEGAIN": true,
+   "FOOD_SACRIFICE_LIFE": false,
+   "PROTEGE_EMPOWER": true,
+   "PROTEGE_DRAW": true,
+   "MACH_EMPOWER": true,
+   "MACH_OPP_TURN": false,
+   "JACERS_PLUS1": false,
+   "JACERS_MINUS3": false,
+   "JACERS_ZERO": false,
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Jace, Reality Sculptor"
+    ]
+   ]
+  }
+ },
+ "grupos": {
+  "controles": [
+   "inerte_S1",
+   "inerte_S2",
+   "inerte_S3",
+   "inerte_Birds",
+   "Mentor_Birds",
+   "Protege_Birds",
+   "Machinations_Birds",
+   "JaceRS_Birds"
+  ],
+  "principal": [
+   "Mentor_S1",
+   "Mentor_S2",
+   "Mentor_S3",
+   "Protege_S1",
+   "Protege_S2",
+   "Protege_S3",
+   "Machinations_S1",
+   "Machinations_S2",
+   "Machinations_S3",
+   "JaceRS_S1",
+   "JaceRS_S2",
+   "JaceRS_S3"
+  ],
+  "sensibilidade": [
+   "Mentor_S1__sem_empower",
+   "Mentor_S1__sem_vida",
+   "Mentor_S1__zero",
+   "Mentor_S1__com_food",
+   "Protege_S1__sem_empower",
+   "Protege_S1__sem_compra",
+   "Protege_S1__zero",
+   "Machinations_S1__sem_empower",
+   "Machinations_S1__turno_oponente",
+   "Machinations_S1__turno_oponente_sem_empower",
+   "JaceRS_S1__sem_mais1",
+   "JaceRS_S1__sem_menos3",
+   "JaceRS_S1__sem_zero",
+   "JaceRS_S1__zero"
+  ],
+  "todas": [
+   "base",
+   "inerte_S1",
+   "inerte_S2",
+   "inerte_S3",
+   "inerte_Birds",
+   "Mentor_Birds",
+   "Protege_Birds",
+   "Machinations_Birds",
+   "JaceRS_Birds",
+   "Mentor_S1",
+   "Mentor_S2",
+   "Mentor_S3",
+   "Protege_S1",
+   "Protege_S2",
+   "Protege_S3",
+   "Machinations_S1",
+   "Machinations_S2",
+   "Machinations_S3",
+   "JaceRS_S1",
+   "JaceRS_S2",
+   "JaceRS_S3",
+   "Mentor_S1__sem_empower",
+   "Mentor_S1__sem_vida",
+   "Mentor_S1__zero",
+   "Mentor_S1__com_food",
+   "Protege_S1__sem_empower",
+   "Protege_S1__sem_compra",
+   "Protege_S1__zero",
+   "Machinations_S1__sem_empower",
+   "Machinations_S1__turno_oponente",
+   "Machinations_S1__turno_oponente_sem_empower",
+   "JaceRS_S1__sem_mais1",
+   "JaceRS_S1__sem_menos3",
+   "JaceRS_S1__sem_zero",
+   "JaceRS_S1__zero"
+  ]
+ },
+ "slots": {
+  "S1": "Teferi's Talent",
+  "S2": "Kiora of Salt and Sand",
+  "S3": "The Eternal Wanderer"
+ },
+ "candidatas": {
+  "Mentor": "Way of the Mentor",
+  "Protege": "Protege's Awakening",
+  "Machinations": "Jace's Machinations",
+  "JaceRS": "Jace, Reality Sculptor"
+ },
+ "ignora_campos": []
+}

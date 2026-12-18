@@ -156,7 +156,8 @@ def _():
 
 @test("Tipos de planeswalker da lista: 21 distintos (X maximo da Tam)")
 def _():
-    names = [n for n, c in T.CARD_DB.items() if "planeswalker" in c.types and not c.token]
+    # so' a LISTA (BASE_LIBRARY): o CARD_DB tambem tem as candidatas de `tam_candidatas.json` (Jace, Reality Sculptor entrou em 2026-12-18), que nao estao na lista
+    names = [n for n in sorted(set(T.BASE_LIBRARY)) if "planeswalker" in T.CARD_DB[n].types and not T.CARD_DB[n].token]
     types = set()
     for n in names:
         types |= set(T.CARD_DB[n].subtypes)

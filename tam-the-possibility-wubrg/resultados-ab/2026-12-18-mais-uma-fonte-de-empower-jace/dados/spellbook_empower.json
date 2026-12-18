@@ -1,0 +1,331 @@
+{
+ "reconhece": {
+  "Ajani Unrelenting": "Ajani Unrelenting",
+  "All Will Be One": "All Will Be One",
+  "Aminatou, the Fateshifter": "Aminatou, the Fateshifter",
+  "Arcane Signet": "Arcane Signet",
+  "Avatar of Burgeoning Echoes": "Avatar of Burgeoning Echoes",
+  "Baxter Building": "Baxter Building",
+  "Birds of Paradise": "Birds of Paradise",
+  "Blasphemous Act": "Blasphemous Act",
+  "Bloom Tender": "Bloom Tender",
+  "Boseiju, Who Endures": "Boseiju, Who Endures",
+  "Bountiful Promenade": "Bountiful Promenade",
+  "Breeding Pool": "Breeding Pool",
+  "Chandra, Legacy of Fire": "Chandra, Legacy of Fire",
+  "Chromatic Orrery": "Chromatic Orrery",
+  "City of Brass": "City of Brass",
+  "Command Tower": "Command Tower",
+  "Countersculpt": "Countersculpt",
+  "Dack Fayden": "Dack Fayden",
+  "Demonic Consultation": "Demonic Consultation",
+  "Dihada, Binder of Wills": "Dihada, Binder of Wills",
+  "Displacer Kitten": "Displacer Kitten",
+  "Domri, Chaos Bringer": "Domri, Chaos Bringer",
+  "Dreamtide Whale": "Dreamtide Whale",
+  "Elspeth, Sun's Champion": "Elspeth, Sun's Champion",
+  "Entrust the Spark": "Entrust the Spark",
+  "Exotic Orchard": "Exotic Orchard",
+  "Faeburrow Elder": "Faeburrow Elder",
+  "Fellwar Stone": "Fellwar Stone",
+  "Fire-Lit Thicket": "Fire-Lit Thicket",
+  "Flooded Grove": "Flooded Grove",
+  "Flux Channeler": "Flux Channeler",
+  "Garruk Wildspeaker": "Garruk Wildspeaker",
+  "Garruk, Curse Breaker": "Garruk, Curse Breaker",
+  "Garruk, Veiled Butcher": "Garruk, Veiled Butcher",
+  "Great Hall of the Citadel": "Great Hall of the Citadel",
+  "Hallowed Fountain": "Hallowed Fountain",
+  "Ichormoon Gauntlet": "Ichormoon Gauntlet",
+  "Ignoble Hierarch": "Ignoble Hierarch",
+  "Indatha Triome": "Indatha Triome",
+  "Jace's Machinations": "Jace's Machinations",
+  "Jace, Reality Sculptor": "Jace, Reality Sculptor",
+  "Jetmir's Garden": "Jetmir's Garden",
+  "Kasmina, Enigma Sage": "Kasmina, Enigma Sage",
+  "Ketria Triome": "Ketria Triome",
+  "Kiora of Salt and Sand": "Kiora of Salt and Sand",
+  "Leyline Immersion": "Leyline Immersion",
+  "Liliana's Talent": "Liliana's Talent",
+  "Mind Stone": "Mind Stone",
+  "Minsc & Boo, Timeless Heroes": "Minsc & Boo, Timeless Heroes",
+  "Misty Rainforest": "Misty Rainforest",
+  "Mossfire Valley": "Mossfire Valley",
+  "Narset Transcendent": "Narset Transcendent",
+  "Nissa, Ascended Animist": "Nissa, Ascended Animist",
+  "Noble Hierarch": "Noble Hierarch",
+  "Oath of Nissa": "Oath of Nissa",
+  "Oath of Teferi": "Oath of Teferi",
+  "Oko, Thief of Crowns": "Oko, Thief of Crowns",
+  "Onakke Oathkeeper": "Onakke Oathkeeper",
+  "Overflowing Basin": "Overflowing Basin",
+  "Overgrown Tomb": "Overgrown Tomb",
+  "Overwrite the Multiverse": "Overwrite the Multiverse",
+  "Patrolling Peacemaker": "Patrolling Peacemaker",
+  "Plaza of Heroes": "Plaza of Heroes",
+  "Professor Dellian Fel": "Professor Dellian Fel",
+  "Promise of Loyalty": "Promise of Loyalty",
+  "Protege's Awakening": "Protege's Awakening",
+  "Rejuvenating Springs": "Rejuvenating Springs",
+  "Ripples of Potential": "Ripples of Potential",
+  "Saheeli, Sublime Artificer": "Saheeli, Sublime Artificer",
+  "Sanctum Lurker": "Sanctum Lurker",
+  "Sol Ring": "Sol Ring",
+  "Spara's Headquarters": "Spara's Headquarters",
+  "Spire Garden": "Spire Garden",
+  "Staff of Compleation": "Staff of Compleation",
+  "Starting Town": "Starting Town",
+  "Steam Vents": "Steam Vents",
+  "Stomping Ground": "Stomping Ground",
+  "Tam, the Possibility": "Tam, the Possibility",
+  "Tamiyo, Field Researcher": "Tamiyo, Field Researcher",
+  "Teferi's Talent": "Teferi's Talent",
+  "Teferi, Hero of Dominaria": "Teferi, Hero of Dominaria",
+  "Teferi, Temporal Archmage": "Teferi, Temporal Archmage",
+  "Temple Garden": "Temple Garden",
+  "Tezzeret the Seeker": "Tezzeret the Seeker",
+  "Thassa's Oracle": "Thassa's Oracle",
+  "The Chain Veil": "The Chain Veil",
+  "The Eternal Wanderer": "The Eternal Wanderer",
+  "The World Tree": "The World Tree",
+  "Twilight Mire": "Twilight Mire",
+  "Undergrowth Stadium": "Undergrowth Stadium",
+  "Verdant Catacombs": "Verdant Catacombs",
+  "Vraska, Betrayal's Sting": "Vraska, Betrayal's Sting",
+  "Vronos, Masked Inquisitor": "Vronos, Masked Inquisitor",
+  "Watery Grave": "Watery Grave",
+  "Way of the Cryomancer": "Way of the Cryomancer",
+  "Way of the Deathbringer": "Way of the Deathbringer",
+  "Way of the Healer": "Way of the Healer",
+  "Way of the Mentor": "Way of the Mentor",
+  "Way of the Mind Sculptor": "Way of the Mind Sculptor",
+  "Way of the Necromancer": "Way of the Necromancer",
+  "Way of the Paradox": "Way of the Paradox",
+  "Way of the Pyromancer": "Way of the Pyromancer",
+  "Way of the Warlord": "Way of the Warlord",
+  "Way of the Wildspeaker": "Way of the Wildspeaker",
+  "Windswept Heath": "Windswept Heath",
+  "Wooded Bastion": "Wooded Bastion",
+  "Wooded Foothills": "Wooded Foothills",
+  "Wrenn and Realmbreaker": "Wrenn and Realmbreaker",
+  "Yavimaya, Cradle of Growth": "Yavimaya, Cradle of Growth",
+  "Zagoth Triome": "Zagoth Triome"
+ },
+ "nao_reconhecidos": [],
+ "slots": [
+  "Teferi's Talent",
+  "Kiora of Salt and Sand",
+  "The Eternal Wanderer"
+ ],
+ "base": {
+  "incluidos": {
+   "Chromatic Orrery + Tezzeret the Seeker + The Chain Veil": {
+    "produz": [
+     "Infinite card draw",
+     "Infinite colored mana",
+     "Infinite colorless mana",
+     "Infinite planeswalker activations"
+    ],
+    "id": "1124-1283-2495",
+    "bracket": "E",
+    "popularidade": 942,
+    "descricao": "Tap Chromatic Orrery for {5}.\nPay {4} and tap The Chain Veil to allow you to activate Tezzeret's ability.\n+1 Tezzeret to untap Chromatic Orrery and The Chain Veil.\nRepeat."
+   }
+  },
+  "quase_n": 92
+ },
+ "trocas": {
+  "Way of the Mentor <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Protege's Awakening <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Jace's Machinations <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Jace, Reality Sculptor <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Avatar of Burgeoning Echoes <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Way of the Cryomancer <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Countersculpt <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Way of the Mentor <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Protege's Awakening <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Jace's Machinations <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Jace, Reality Sculptor <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Avatar of Burgeoning Echoes <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Way of the Cryomancer <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Countersculpt <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Way of the Mentor <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Protege's Awakening <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Jace's Machinations <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Jace, Reality Sculptor <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Avatar of Burgeoning Echoes <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Way of the Cryomancer <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Countersculpt <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  }
+ },
+ "candidata_como_carta_100": {
+  "Way of the Mentor": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Protege's Awakening": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Jace's Machinations": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Jace, Reality Sculptor": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Avatar of Burgeoning Echoes": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Way of the Cryomancer": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Countersculpt": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  }
+ },
+ "controle_positivo_thassa_consultation": true,
+ "controle_de_corte_thassa_sem_consultation_sumiu": true,
+ "controle_de_corte_chain_veil": {
+  "combos_com_veil_na_base": [
+   "Chromatic Orrery + Tezzeret the Seeker + The Chain Veil"
+  ],
+  "combos_com_veil_com_o_veil_cortado": []
+ }
+}

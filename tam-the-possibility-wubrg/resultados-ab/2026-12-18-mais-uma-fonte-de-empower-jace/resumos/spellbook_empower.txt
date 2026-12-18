@@ -1,0 +1,33 @@
+nomes verificados: 110 | NAO reconhecidos: [] | candidatas reconhecidas como: {'Way of the Mentor': 'Way of the Mentor', "Protege's Awakening": "Protege's Awakening", "Jace's Machinations": "Jace's Machinations", 'Jace, Reality Sculptor': 'Jace, Reality Sculptor', 'Avatar of Burgeoning Echoes': 'Avatar of Burgeoning Echoes', 'Way of the Cryomancer': 'Way of the Cryomancer', 'Countersculpt': 'Countersculpt'}
+base: 1 combos incluidos, 92 quase
+  COMBO base: Chromatic Orrery + Tezzeret the Seeker + The Chain Veil | ['Infinite card draw', 'Infinite colored mana', 'Infinite colorless mana', 'Infinite planeswalker activations'] | bracket E
+Way of the Mentor            no lugar de Teferi's Talent            | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Protege's Awakening          no lugar de Teferi's Talent            | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Jace's Machinations          no lugar de Teferi's Talent            | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Jace, Reality Sculptor       no lugar de Teferi's Talent            | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Avatar of Burgeoning Echoes  no lugar de Teferi's Talent            | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Way of the Cryomancer        no lugar de Teferi's Talent            | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Countersculpt                no lugar de Teferi's Talent            | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Way of the Mentor            no lugar de Kiora of Salt and Sand     | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Protege's Awakening          no lugar de Kiora of Salt and Sand     | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Jace's Machinations          no lugar de Kiora of Salt and Sand     | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Jace, Reality Sculptor       no lugar de Kiora of Salt and Sand     | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Avatar of Burgeoning Echoes  no lugar de Kiora of Salt and Sand     | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Way of the Cryomancer        no lugar de Kiora of Salt and Sand     | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Countersculpt                no lugar de Kiora of Salt and Sand     | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Way of the Mentor            no lugar de The Eternal Wanderer       | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Protege's Awakening          no lugar de The Eternal Wanderer       | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Jace's Machinations          no lugar de The Eternal Wanderer       | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Jace, Reality Sculptor       no lugar de The Eternal Wanderer       | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Avatar of Burgeoning Echoes  no lugar de The Eternal Wanderer       | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Way of the Cryomancer        no lugar de The Eternal Wanderer       | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Countersculpt                no lugar de The Eternal Wanderer       | combos 1 | somem [] | aparecem [] | quase novos c/ a candidata 0
+Way of the Mentor            como carta 100: combos 1 | novos [] | quase novos c/ ela: 0
+Protege's Awakening          como carta 100: combos 1 | novos [] | quase novos c/ ela: 0
+Jace's Machinations          como carta 100: combos 1 | novos [] | quase novos c/ ela: 0
+Jace, Reality Sculptor       como carta 100: combos 1 | novos [] | quase novos c/ ela: 0
+Avatar of Burgeoning Echoes  como carta 100: combos 1 | novos [] | quase novos c/ ela: 0
+Way of the Cryomancer        como carta 100: combos 1 | novos [] | quase novos c/ ela: 0
+Countersculpt                como carta 100: combos 1 | novos [] | quase novos c/ ela: 0
+controle positivo (Thassa+Consultation aparece): True | controle de corte (sem a Consultation some): True
+controle de corte Chain Veil: combos com o Veil na base 1 -> com o Veil cortado 0 (tem de ser 0)

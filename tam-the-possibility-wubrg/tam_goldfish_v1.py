@@ -97,6 +97,31 @@ COMBO_CAST_PAYOFF_FROM_HAND = True    # combo Orrery + Tezzeret + Chain Veil mon
 SANCTUM_BEHOLD = True                 # Theorist's Sanctum ("As this land enters, you may behold a Jace. If you don't, this land enters tapped"; CR 701.4a: revelar uma carta de Jace da mao OU escolher um Jace que eu controlo em campo): entra DESVIRADO se eu controlo um Jace (a ficha de Jace de "empower Jace" e' um planeswalker Jace) ou tenho uma carta de Jace na mao; senao entra virado. False = sempre entra virado (sensibilidade: so' a clausula do behold desligada)
 SANCTUM_EMPOWER = True                # Theorist's Sanctum "{2}{U}, {T}: Empower Jace 2." (CR 701.71a): mana ociosa vira 2 contadores de lealdade na ficha de Jace (cria a ficha se eu nao tenho; ruling de 2026-08-21: nao cria 2a). Politica MINHA: so' com mana sobrando depois de tudo que as outras acoes usariam. False = a habilidade nunca e' usada (sensibilidade: o Sanctum so' como Island)
 SANCTUM_EMPOWER_MAIN1 = True          # a habilidade pode ser usada na fase principal 1 (mana sobrando) alem da 2; False = so' na 2 (como Orrery / Baxter / Staff)
+# --- rodada "mais uma fonte de Empower Jace" (2026-12-18): cartas CANDIDATAS (fora da lista; so' tem efeito se a variante de A/B as pos no deck). Cada clausula do oraculo tem a sua chave (sensibilidade): True = implementada ---
+MENTOR_EMPOWER = True                 # Way of the Mentor "When ~ enters, empower Jace 5" (False = sensibilidade: so' a clausula de vida)
+MENTOR_LIFEGAIN = True                # Way of the Mentor "Whenever you gain life, put a loyalty counter on each planeswalker you control" (um disparo por EVENTO de ganho de vida, ruling 2026-08-21; fontes modeladas: Way of the Paradox, Professor Dellian Fel +2, Sanctum Lurker +2, lifelink da Dihada)
+FOOD_SACRIFICE_LIFE = False           # Food ("{2}, {T}, Sacrifice: You gain 3 life"; Oko +2) nunca foi usado para vida no simulador (so' como artefato/alvo). True = sacrifica o Food com mana ociosa no fim da fase 2 so' quando um gatilho de vida esta em campo (Way of the Mentor / emblema da Dellian). Padrao False: o simulador da lista atual nao muda (declarado: lacuna da base, nao corrigida)
+PROTEGE_EMPOWER = True                # Protege's Awakening "Empower Jace 6" (False = sensibilidade: so' a compra)
+PROTEGE_DRAW = True                   # Protege's Awakening "Draw a card." (False = sensibilidade: so' o empower)
+MACH_EMPOWER = True                   # Jace's Machinations "Empower Jace 8" (False = sensibilidade: so' a janela de instante)
+MACH_OPP_TURN = False                 # POLITICA MINHA: Jace's Machinations guardada para o turno de um oponente (so' ai' a 1a clausula rende: ruling 2026-08-21 "so' uma habilidade de lealdade por permanente no turno em que conjuro"); False = conjura como instantaneo na minha fase principal
+JACERS_PLUS1 = True                   # Jace, Reality Sculptor +1: "Empower Jace X, where X is the number of Islands you control" (X = terrenos com o TIPO Island, type_line; fase fora conta como nao controlado)
+JACERS_MINUS3 = True                  # Jace, Reality Sculptor -3: "Until your next turn, whenever a creature attacks you or a planeswalker you control, it gets -5/-0 until end of turn" (so' tem efeito com atacantes de oponente: modo de resiliencia)
+ETB_CREATURE_EMPOWER = True           # Mindseeker Oculus (4), Theorist's Proxy (3), Arcane Amphisbaena (2), Keeper of the Quiet Hour (2): "When this creature enters, empower Jace N" (False = o corpo sem a clausula)
+PROXY_PROTECT = True                  # Theorist's Proxy "{U}, Sacrifice this creature: The next spell you cast this turn can't be countered." (so' tem efeito no modo de resiliencia, onde ha' anulacao de oponente)
+PROXY_MIN_PRIORITY = 60               # POLITICA MINHA: o Proxy so' e' sacrificado pra proteger magia de CARD_PRIORITY >= isto (o comandante, PWs, All Will Be One...) e MV >= COUNTER_MIN_MV
+TAMRES_EMPOWER = True                 # Tam's Resistance "Empower Jace 4." (False = sensibilidade: so' o contador +1/+1)
+TAMRES_COUNTER = True                 # Tam's Resistance "Put a +1/+1 counter on up to one target creature. It gains vigilance until end of turn." (False = sensibilidade: so' o empower)
+VFM_EMPOWER = True                    # Vraska's Final Mercy, modo 2: "You lose 2 life. Empower Jace 6." (False = sensibilidade: o modo 2 so' perde 2 de vida)
+VFM_KILL_MODE = True                  # Vraska's Final Mercy, modo 1: "You lose 2 life. Destroy target creature or planeswalker." (POLITICA MINHA: so' no modo de resiliencia, contra a maior ameaca, quando o poder dela >= VFM_KILL_MIN_POWER; senao modo 2)
+VFM_KILL_MIN_POWER = 6                # POLITICA MINHA
+VFM_MIN_LIFE = 8                      # POLITICA MINHA: nao conjura a Vraska's Final Mercy com menos vida que isto (perde 2 em qualquer modo)
+REWRITE_EMPOWER = True                # Rewrite Regrets "Empower Jace 2." (False = sensibilidade: so' a reanimacao)
+REWRITE_RECURSION = True              # Rewrite Regrets "Return target creature or planeswalker card with mana value 6 or less from your graveyard to the battlefield." (so' pode ser conjurada com alvo legal: ruling 2026-08-21)
+FATEHOLD_DRAW = True                  # Fatehold Charm, modo 1: "Draw a card." (False = sensibilidade)
+FATEHOLD_EMPOWER = True               # Fatehold Charm, modo 1: "Empower Jace 2." (False = sensibilidade). Modos 2 (devolver magia/criatura) e 3 (+1/+2) nao sao escolhidos: POLITICA MINHA, ver checklist
+BLINK_ETB_CREATURES = True            # blink_value das criaturas com "empower Jace N" no ETB (valor MEU: 8*N + 14, na escala dos Ways)
+JACERS_ZERO = True                    # Jace, Reality Sculptor 0: "Exile all but the bottom card of each opponent's library. Activate only if there are twenty-five or more loyalty counters among Jaces you control." (biblioteca de oponente nao e' modelada: metrica proxy, nada de estado inventado)
 OPP_PLAYTESTER = False                # perfil do oponente do playtester do Archidekt, calibrado nas taxas dos 5 goldfish manuais do usuario (resultados-ab/2026-10-22-calibracao-playtester/): criatura de oponente de vez em quando em vez de arquetipo, magias raras, atencao baixa. False = o oponente de sempre
 OPP_PLAYTESTER_DEV_PROB = 0.118       # P(o oponente poe 1 criatura em campo) por turno dele, a partir do 3o turno dele (11 criaturas em 31 turnos do usuario x 3 oponentes)
 OPP_PLAYTESTER_CAP = 4
@@ -179,6 +204,9 @@ TAGS = {
     "Entrust the Spark": {"entrust"}, "Ripples of Potential": {"ripples"},
     "Way of the Paradox": {"way"}, "Way of the Pyromancer": {"way"}, "Way of the Mind Sculptor": {"way"}, "Way of the Warlord": {"way"}, "Way of the Necromancer": {"way"},
     "Way of the Deathbringer": {"way"}, "Way of the Healer": {"way"}, "Way of the Wildspeaker": {"way"},
+    "Way of the Mentor": {"way", "mentor"}, "Protege's Awakening": {"protege"}, "Jace's Machinations": {"machinations"},
+    "Mindseeker Oculus": {"etbempower"}, "Theorist's Proxy": {"etbempower", "proxy"}, "Arcane Amphisbaena": {"etbempower"}, "Keeper of the Quiet Hour": {"etbempower"},
+    "Tam's Resistance": {"tamres"}, "Vraska's Final Mercy": {"vfm"}, "Rewrite Regrets": {"rewrite"}, "Fatehold Charm": {"fatehold"},      # candidatas da rodada de 2026-12-18 (fora da lista)
 }
 for _n, _d in _DATA.items():
     _g, _pips, _phy = parse_cost(_d["mana_cost"] or "")
@@ -1002,6 +1030,14 @@ def gain_life(state: GameState, n: int, reason: str = ""):
         return
     state.life += n
     state.m["life_gained_" + reason] += n
+    if MENTOR_LIFEGAIN:
+        # Way of the Mentor: "Whenever you gain life, put a loyalty counter on each planeswalker you control." (1 disparo por EVENTO de ganho, por copia em campo; so' tem efeito se a candidata esta no deck)
+        for _ in range(count_named(state, "Way of the Mentor")):
+            state.m["mentor_triggers"] += 1
+            for q in list(pws(state)):
+                put_counters(state, q, "loyalty", 1, "mentor")
+                if state.game_over:
+                    return
     if "dellian" in state.emblems and alive_opps(state):
         o = lowest_opp(state)
         if o is not None:
@@ -1474,6 +1510,9 @@ def blink_value(state: GameState, p: Permanent) -> float:
              "Way of the Necromancer": 25, "Way of the Pyromancer": 25}.get(nm, 40) * (0.5 if empower_jace_is_capped(state) else 1.0)
     elif nm == "Sanctum Lurker":
         v = 20
+    elif "etbempower" in c.tags and BLINK_ETB_CREATURES:
+        mm = re.search(r"empower Jace (\d+)", c.text)
+        v = (8 * int(mm.group(1)) + 14) if mm else 0
     elif nm == "Patrolling Peacemaker":
         v = 12 if p.ctr.get("p1p1", 0) < 3 else 0
     elif nm == "Dreamtide Whale":
@@ -2044,9 +2083,17 @@ def can_cast_name(state: GameState, name: str, zone: str = "hand") -> bool:
 
 def counterspell_check(state: GameState, name: str) -> bool:
     """Modo de resiliencia: um oponente pode anular a magia (MV >= 3). Devolve True se foi anulada."""
+    shielded = False
+    if getattr(state, "proxy_shield", False):
+        # 'The next spell you cast this turn can't be countered': consome o escudo na PROXIMA magia, seja qual for (e so' vale no turno em que foi ativado)
+        shielded = getattr(state, "proxy_shield_turn", None) == state.turn_id
+        state.proxy_shield = False
     if not state.resilience or state.turn <= INTERACTION_SETUP_TURNS or CARD_DB[name].mv < COUNTER_MIN_MV:
         return False
     if state.interaction_rng.random() >= interaction_chance(state) * (OPP_PLAYTESTER_COUNTER_FACTOR if OPP_PLAYTESTER else COUNTERSPELL_CHANCE_FACTOR) * (0.0 if "narset" in state.emblems else 1.0):
+        return False
+    if shielded:
+        state.m["proxy_counters_prevented"] += 1          # a anulacao que teria acontecido (o sorteio e' o mesmo: o pareamento de sementes se mantem)
         return False
     state.m["smart_counters"] += 1
     opp_crime(state, "counterspell")                  # 'counter target spell': mira a minha magia
@@ -2144,14 +2191,27 @@ def cast_card(state: GameState, name: str, zone: str = "hand", free: bool = Fals
         if opt is None:
             return False
         g, pips, life_pips = opt
+        proxy = None
+        if (PROXY_PROTECT and state.resilience and zone in ("hand", "cz") and state.turn > INTERACTION_SETUP_TURNS and c.mv >= COUNTER_MIN_MV
+                and CARD_PRIORITY.get(name, 20) >= PROXY_MIN_PRIORITY and not getattr(state, "proxy_shield", False)):
+            for q in perms_named(state, "Theorist's Proxy"):
+                if q in state.battlefield and not q.phased and can_pay(state, g, pips + (frozenset("U"),), ctx_for(name)):
+                    proxy = q
+                    break
         state._pool_used = 0
         state._vivid_defer = bool(c.colors - set(colors_among(state)))
         try:
-            paid = pay_mana(state, g, pips, ctx_for(name))
+            paid = pay_mana(state, g, pips + ((frozenset("U"),) if proxy is not None else ()), ctx_for(name))
         finally:
             state._vivid_defer = False
         if not paid:
             return False
+        if proxy is not None:
+            # Theorist's Proxy: "{U}, Sacrifice this creature: The next spell you cast this turn can't be countered." (o {U} foi pago junto com a magia: 1 so' pagamento)
+            remove_permanent(state, proxy, "sacrificed")
+            state.proxy_shield = True
+            state.proxy_shield_turn = state.turn_id
+            state.m["proxy_activations"] += 1
         if "tamiyo" in state.emblems and zone == "hand":
             state.m["tamiyo_free_casts"] += 1
         # Domri +1: 'If that mana is spent on a creature spell, it gains riot.' O mana da Domri e' rastreado como contagem (`riot_pool`) dentro do mana flutuante
@@ -2227,10 +2287,16 @@ def resolve_spell(state: GameState, name: str, life_pips: int = 0):
 def apply_etb(state: GameState, p: Permanent, from_cast: bool):
     nm = p.card.name
     if "way" in p.card.tags:
-        m = re.search(r"empower Jace (\d+)", p.card.text)
-        empower_jace(state, int(m.group(1)), "way")
+        if nm != "Way of the Mentor" or MENTOR_EMPOWER:
+            m = re.search(r"empower Jace (\d+)", p.card.text)
+            empower_jace(state, int(m.group(1)), "way")
     elif nm == "Sanctum Lurker":
         empower_jace(state, 1, "lurker")
+    elif "etbempower" in p.card.tags:
+        if ETB_CREATURE_EMPOWER:
+            mm = re.search(r"empower Jace (\d+)", p.card.text)
+            empower_jace(state, int(mm.group(1)), "etb_creature")
+            state.m["etb_creature_empowers"] += 1
     elif nm == "Oath of Nissa":
         oath_of_nissa_etb(state)
     elif nm == "Oath of Teferi":
@@ -2322,6 +2388,7 @@ ABILITIES = {
     "Aminatou, the Fateshifter": [("+1", 1), ("-1", -1), ("-6", -6)],
     "Tezzeret the Seeker": [("+1", 1), ("-X", "X"), ("-5", -5)],
     "Jace Token": [("-1", -1), ("-3", -3)],
+    "Jace, Reality Sculptor": [("+1", 1), ("-3", -3), ("0", 0)],              # candidata (2026-12-18)
 }
 # habilidades concedidas
 GRANTED = {
@@ -2369,7 +2436,10 @@ def pw_can_activate(state: GameState, p: Permanent, window: str = "main") -> boo
         state.m["turn_cap_activations"] += 1
         return False
     if window == "opp":
-        return "teferi_ta" in state.emblems and pw_acts_used(state, p) < 1
+        if "teferi_ta" in state.emblems:
+            return pw_acts_used(state, p) < 1
+        # Jace's Machinations (conjurada no turno de um oponente): "you may activate loyalty abilities of Jace planeswalkers you control on any player's turn any time you could cast an instant" (so' os de subtipo Jace)
+        return getattr(state, "mach_window", False) and "Jace" in p.card.subtypes and pw_acts_used(state, p) < 1
     return pw_acts_used(state, p) < acts_allowed(state)
 
 
@@ -4088,6 +4158,59 @@ def _jace_minus3_s(state, host):
     return 54 if loyalty(host) >= 3 else None
 
 
+# ---------- Jace, Reality Sculptor (candidata, 2026-12-18) ----------
+def islands_controlled(state: GameState) -> int:
+    """'the number of Islands you control': terrenos com o TIPO Island (type_line; os duais/triomes com Island contam), fora de fase nao conta."""
+    return sum(1 for p in state.battlefield if not p.phased and "land" in p.card.types and "Island" in p.card.land_types)
+
+
+def jace_loyalty_total(state: GameState) -> int:
+    """'loyalty counters among Jaces you control': soma da lealdade dos planeswalkers de subtipo Jace (a ficha de empower e a propria Jace, Reality Sculptor)."""
+    return sum(loyalty(p) for p in state.battlefield if not p.phased and "planeswalker" in p.card.types and "Jace" in p.card.subtypes)
+
+
+@eff("Jace, Reality Sculptor", "+1")
+def _jacers_plus1(state, host, x):
+    """+1: Empower Jace X, where X is the number of Islands you control. (X = 0 nao poe contador nem cria ficha? A ficha e' criada (CR 701.71a) e recebe 0: o simulador respeita `n <= 0 -> nada`, igual aos outros empowers.)"""
+    if JACERS_PLUS1:
+        n = islands_controlled(state)
+        state.m["jace_rs_plus1_islands"] += n
+        empower_jace(state, n, "jace_rs")
+
+
+@sc("Jace, Reality Sculptor", "+1")
+def _jacers_plus1_s(state, host):
+    return 40 + 3 * islands_controlled(state)
+
+
+@eff("Jace, Reality Sculptor", "-3")
+def _jacers_minus3(state, host, x):
+    state.jace_rs_shield_turn = state.turn          # vale ate' o meu proximo turno: os combates dos oponentes desta rodada
+    state.m["jace_rs_minus3"] += 1
+
+
+@sc("Jace, Reality Sculptor", "-3")
+def _jacers_minus3_s(state, host):
+    """Defensivo: so' tem efeito contra atacantes de oponente (modo de resiliencia, depois do T2) e se algum poderia atacar (poder total >= 5)."""
+    if not JACERS_MINUS3 or not state.resilience or state.turn < INTERACTION_SETUP_TURNS:
+        return None
+    return 58 if opp_threat_power(state) >= 5 else None
+
+
+@eff("Jace, Reality Sculptor", "0")
+def _jacers_zero(state, host, x):
+    """0: Exile all but the bottom card of each opponent's library. A biblioteca de oponente NAO e' modelada (estado de oponente real, Regra #1 estrutural): metrica proxy, nada de estado inventado."""
+    state.m["jace_rs_zero_activations"] += 1
+    mark(state, "first_jace_rs_zero")
+
+
+@sc("Jace, Reality Sculptor", "0")
+def _jacers_zero_s(state, host):
+    if not JACERS_ZERO or state.m.get("jace_rs_zero_activations", 0) > 0 or jace_loyalty_total(state) < 25:
+        return None
+    return 95
+
+
 # ---------- habilidades CONCEDIDAS ----------
 @eff("Way of the Pyromancer", "+1")
 def _pyro_plus1(state, host, x):
@@ -4249,6 +4372,8 @@ CARD_PRIORITY = {
     "Ripples of Potential": 30, "Teferi's Talent": 36, "Liliana's Talent": 35, "Blasphemous Act": 20, "Overwrite the Multiverse": 20, "Promise of Loyalty": 20,
     "Way of the Wildspeaker": 70, "Way of the Mind Sculptor": 66, "Way of the Paradox": 72, "Way of the Necromancer": 55, "Way of the Deathbringer": 62, "Way of the Healer": 60,
     "Way of the Pyromancer": 50, "Way of the Warlord": 52,
+    "Way of the Mentor": 58, "Protege's Awakening": 54, "Jace's Machinations": 50, "Jace, Reality Sculptor": 62,       # candidatas (2026-12-18): prioridades MINHAS, na faixa dos Ways e PWs de custo parecido
+    "Mindseeker Oculus": 56, "Theorist's Proxy": 50, "Tam's Resistance": 52, "Vraska's Final Mercy": 52, "Fatehold Charm": 46, "Rewrite Regrets": 48, "Arcane Amphisbaena": 44, "Keeper of the Quiet Hour": 44,
 }
 THREAT_POWER = 3
 WIPE_MIN_OPP_POWER = 8
@@ -4299,7 +4424,22 @@ def cast_gate(state: GameState, name: str) -> bool:
         return len(pws(state)) >= 2 or any("planeswalker" in CARD_DB[h].types for h in state.hand)
     if "awbo" in t:
         return True
+    if "machinations" in t:
+        return not MACH_OPP_TURN                # MACH_OPP_TURN: a carta fica na mao e so' e' conjurada no turno de um oponente (try_machinations_opp_turn)
+    if "rewrite" in t:
+        return rewrite_target(state) is not None          # sem alvo legal no cemiterio a carta nao pode ser conjurada (ruling 2026-08-21)
+    if "vfm" in t:
+        return state.life >= VFM_MIN_LIFE
     return True
+
+
+def rewrite_target(state: GameState) -> Optional[str]:
+    """Rewrite Regrets: 'Return target creature or planeswalker card with mana value 6 or less from your graveyard to the battlefield.' Alvo (POLITICA MINHA): planeswalker primeiro (e' o motor do
+    deck), depois o de maior MV (o mana que a reanimacao poupa), depois CARD_PRIORITY; o CARD_PRIORITY sozinho (a regra do Onakke, que so' reanima PW) devolveria o Birds de MV 1 antes do PW."""
+    cands = [c for c in state.graveyard if c in CARD_DB and not CARD_DB[c].token and ("creature" in CARD_DB[c].types or "planeswalker" in CARD_DB[c].types) and CARD_DB[c].mv <= 6]
+    if not cands:
+        return None
+    return max(cands, key=lambda c: ("planeswalker" in CARD_DB[c].types, CARD_DB[c].mv, CARD_PRIORITY.get(c, 20), c))
 
 
 def entrust_plan(state: GameState):
@@ -4381,6 +4521,69 @@ def resolve_instant_sorcery(state: GameState, name: str):
                 enter_permanent(state, p, from_cast=False)
         else:
             state.m["entrust_fizzled"] += 1
+    elif "protege" in t:
+        # Protege's Awakening {3}{U} (sorcery): "Empower Jace 6. Draw a card." (as duas clausulas, na ordem do oraculo)
+        if PROTEGE_EMPOWER:
+            empower_jace(state, 6, "protege")
+        if PROTEGE_DRAW and not state.game_over:
+            draw_cards(state, 1, "protege")
+        state.m["protege_resolved"] += 1
+    elif "machinations" in t:
+        # Jace's Machinations {2}{U} (instant): "Until end of turn, you may activate loyalty abilities of Jace planeswalkers you control on any player's turn any time you could cast an instant. Empower Jace 8."
+        # Ruling 2026-08-21: no turno em que e' conjurada continua valendo UMA habilidade de lealdade por permanente; a 1a clausula so' rende se conjurada no turno de um oponente (MACH_OPP_TURN).
+        state.m["machinations_resolved"] += 1
+        if MACH_EMPOWER:
+            empower_jace(state, 8, "machinations")
+        if state.phase == "opp" and not state.game_over:
+            state.mach_window = True
+            state.m["machinations_cast_in_opp_turn"] += 1
+    elif "tamres" in t:
+        # Tam's Resistance {1}{G/U} (sorcery): "Put a +1/+1 counter on up to one target creature. It gains vigilance until end of turn. Empower Jace 4." (as clausulas na ordem do oraculo)
+        if TAMRES_COUNTER:
+            crs = creatures(state)
+            if crs:
+                tgt = max(crs, key=lambda q: (power(state, q), -q.uid))
+                put_counters(state, tgt, "p1p1", 1, "tam_resistance")
+                tgt.ctr["vigilance"] = 1
+                state.m["tamres_counters"] += 1
+        if TAMRES_EMPOWER and not state.game_over:
+            empower_jace(state, 4, "tam_resistance")
+        state.m["tamres_resolved"] += 1
+    elif "vfm" in t:
+        # Vraska's Final Mercy {B}{B} (sorcery): "Choose one - You lose 2 life. Destroy target creature or planeswalker. / You lose 2 life. Empower Jace 6."
+        lose_life(state, 2, "vfm")
+        killed = False
+        if VFM_KILL_MODE and state.resilience and not state.game_over:
+            _o, _c = biggest_threat(state)
+            if _c is not None and _c["p"] >= VFM_KILL_MIN_POWER:
+                killed = kill_threat(state, "vfm_destroy")
+        if killed:
+            state.m["vfm_mode_destroy"] += 1
+        else:
+            state.m["vfm_mode_empower"] += 1
+            if VFM_EMPOWER and not state.game_over:
+                empower_jace(state, 6, "vfm")
+        state.m["vfm_resolved"] += 1
+    elif "rewrite" in t:
+        # Rewrite Regrets {3}{B} (sorcery): "Return target creature or planeswalker card with mana value 6 or less from your graveyard to the battlefield. Empower Jace 2."
+        pick = rewrite_target(state) if REWRITE_RECURSION else None
+        if pick is not None:
+            state.graveyard.remove(pick)
+            rp = mk_perm(state, pick)
+            state.battlefield.append(rp)
+            state.m["recursion_events"] += 1
+            state.m["rewrite_returns"] += 1
+            enter_permanent(state, rp, from_cast=False)
+        if REWRITE_EMPOWER and not state.game_over:
+            empower_jace(state, 2, "rewrite")
+        state.m["rewrite_resolved"] += 1
+    elif "fatehold" in t:
+        # Fatehold Charm {W}{U} (instant), modo 1: "Draw a card. Empower Jace 2." (modos 2 e 3: nao escolhidos, politica minha)
+        if FATEHOLD_DRAW:
+            draw_cards(state, 1, "fatehold")
+        if FATEHOLD_EMPOWER and not state.game_over:
+            empower_jace(state, 2, "fatehold")
+        state.m["fatehold_resolved"] += 1
     elif "ripples" in t:
         before = {p.uid: (p.ctr.get("loyalty", 0), p.ctr.get("p1p1", 0), p.ctr.get("time", 0)) for p in vis(state)}
         proliferate(state, "ripples")
@@ -4583,6 +4786,27 @@ def act_sanctum_empower(state: GameState) -> bool:
     return False
 
 
+def act_food_life(state: GameState) -> bool:
+    """Food ('{2}, {T}, Sacrifice this artifact: You gain 3 life.'; Oko +2 cria um Food): lacuna da base (nunca foi usado para vida). POLITICA MINHA, atras da chave `FOOD_SACRIFICE_LIFE`: no 2o main, com mana ociosa
+    ({2} sobrando), so' quando um gatilho de ganho de vida esta em campo (Way of the Mentor ou o emblema da Professor Dellian Fel). Um Food animado (Elk) ou copiado nao tem a habilidade (perdeu as habilidades/virou outra coisa)."""
+    if not FOOD_SACRIFICE_LIFE or state.phase != "main2":
+        return False
+    if not (has_perm(state, "Way of the Mentor") or "dellian" in state.emblems):
+        return False
+    foods = sorted([p for p in artifacts(state) if p.card.name == "Food Token" and not p.tapped and p.copy_of is None and p.base_pt is None and not p.lost_abilities], key=lambda p: p.uid)
+    if not foods or not can_pay(state, 2, (), CTX_ABILITY):
+        return False
+    f = foods[0]
+    f.tapped = True
+    if not pay_mana(state, 2, (), CTX_ABILITY):
+        f.tapped = False
+        return False
+    remove_permanent(state, f, "sacrificed")
+    state.m["food_sacrifices"] += 1
+    gain_life(state, 3, "food")
+    return True
+
+
 def act_cycle_triome(state: GameState) -> bool:
     """Cycling {3} dos triomes: carta de terreno sobrando na mao com mana ociosa."""
     if state.phase != "main2" or n_lands(state) < 6 or len(state.library) < 20:
@@ -4684,7 +4908,7 @@ def act_staff_necromancer(state: GameState) -> bool:
 
 
 ACTIONS = [act_cast_impulse, act_onakke_recursion, act_tam_proliferate, act_chain_veil, act_staff_necromancer, act_ripples, act_staff, act_orrery_draw, act_baxter_draw,
-           act_cycle_triome, act_boseiju_channel, act_sanctum_empower]
+           act_cycle_triome, act_boseiju_channel, act_sanctum_empower, act_food_life]
 
 
 def use_spare_mana(state: GameState):
@@ -4900,6 +5124,9 @@ def opponent_turn(state: GameState, o: Opp):
         opp_turn_start(state, o)
     if "teferi_ta" in state.emblems:
         activate_planeswalkers(state, window="opp")      # emblema do Teferi, Temporal Archmage: ativacao de lealdade a qualquer hora (1 por planeswalker por turno de oponente)
+    if MACH_OPP_TURN:
+        try_machinations_opp_turn(state, o)
+        state.mach_window = False                        # "until end of turn": a janela fecha no fim do turno do oponente (atributo preguicoso: so' existe se a carta foi conjurada)
     if o.turns_taken == 1:
         nspells = 1 if rng.random() < 0.15 else 0
     else:
@@ -5677,6 +5904,25 @@ def choose_blocker(state: GameState, c: dict, target_pw: Optional[Permanent], av
 
 
 def opponent_combat(state: GameState, o: Opp):
+    """Jace, Reality Sculptor -3 ("Until your next turn, whenever a creature attacks you or a planeswalker you control, it gets -5/-0 until end of turn"): cada atacante do oponente perde 5 de poder
+    (minimo 0) so' neste combate; devolvido ao fim. Sem a ativacao do -3 neste turno meu, e' so' a chamada de sempre (nada muda)."""
+    if getattr(state, "jace_rs_shield_turn", None) != state.turn or not JACERS_MINUS3:
+        return _opponent_combat_core(state, o)
+    saved = []
+    if state.turn > INTERACTION_SETUP_TURNS and state.attention:
+        for c in o.board:
+            if c["p"] > 0 and not c["sick"] and not c["frozen_now"]:         # so' quem de fato ataca (o mesmo filtro de `attackers`)
+                saved.append((c, c["p"]))
+                state.m["jace_rs_shield_power_cut"] += min(5, c["p"])
+                c["p"] = max(0, c["p"] - 5)
+    try:
+        return _opponent_combat_core(state, o)
+    finally:
+        for c, p0 in saved:
+            c["p"] = p0
+
+
+def _opponent_combat_core(state: GameState, o: Opp):
     """Combate do oponente `o` contra mim e meus planeswalkers (so' depois do gate de atencao). Alvo: o planeswalker de maior lealdade ainda nao coberto; senao eu. The Eternal Wanderer: no maximo uma
     criatura a ataca por combate. Onakke Oathkeeper: atacar planeswalker custa {1} por criatura (orcamento = metade dos terrenos dele). Liliana's Talent: criatura que da' dano ao planeswalker encantado morre."""
     if state.turn <= INTERACTION_SETUP_TURNS or not state.attention:
@@ -5815,6 +6061,22 @@ def try_protective_ripples(state: GameState) -> bool:
     cast_card(state, "Ripples of Potential")
     state.m["ripples_protections"] += 1
     return True
+
+
+def try_machinations_opp_turn(state: GameState, o: Opp) -> bool:
+    """Jace's Machinations {2}{U} (instantanea) conjurada no turno de um oponente com o mana que sobrou do meu turno (politica MACH_OPP_TURN, minha): abre a janela em que cada planeswalker Jace
+    pode ativar UMA habilidade de lealdade a qualquer momento de instantanea. `state.phase = "opp"` so' dentro da chamada (restaurado no finally)."""
+    if "Jace's Machinations" not in state.hand or state.game_over or not can_cast_name(state, "Jace's Machinations"):
+        return False
+    old_phase = state.phase
+    state.phase = "opp"
+    try:
+        ok = cast_card(state, "Jace's Machinations")
+        if ok and not state.game_over and getattr(state, "mach_window", False):
+            activate_planeswalkers(state, window="opp")
+    finally:
+        state.phase = old_phase
+    return ok
 
 
 def try_smart_opponent_removal(state: GameState, o: Optional[Opp] = None) -> Optional[str]:

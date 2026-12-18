@@ -1,0 +1,16 @@
+Confere variantes da parte 1 (arquivo bruto de 2026-12-18) contra o simulador VIVO estendido (sha256 03702c1048dd), N=300, sementes 1_000_000+i
+base                                 padrao       300/300 partidas identicas (impressao digital e numericos)
+Mentor_S1                            padrao       300/300 partidas identicas (impressao digital e numericos)
+Protege_S2                           padrao       300/300 partidas identicas (impressao digital e numericos)
+Machinations_S3                      padrao       300/300 partidas identicas (impressao digital e numericos)
+JaceRS_S1                            padrao       300/300 partidas identicas (impressao digital e numericos)
+Mentor_S1__com_food                  padrao       300/300 partidas identicas (impressao digital e numericos)
+Machinations_S1__turno_oponente      padrao       300/300 partidas identicas (impressao digital e numericos)
+TOTAL 2100/2100 BIT-IDENTICO
+base                                 resiliencia  300/300 partidas identicas (impressao digital e numericos)
+Mentor_S1                            resiliencia  300/300 partidas identicas (impressao digital e numericos)
+Protege_S2                           resiliencia  300/300 partidas identicas (impressao digital e numericos)
+Machinations_S3                      resiliencia  300/300 partidas identicas (impressao digital e numericos)
+JaceRS_S1                            resiliencia  300/300 partidas identicas (impressao digital e numericos)
+inerte_S2                            resiliencia  300/300 partidas identicas (impressao digital e numericos)
+TOTAL 1800/1800 BIT-IDENTICO

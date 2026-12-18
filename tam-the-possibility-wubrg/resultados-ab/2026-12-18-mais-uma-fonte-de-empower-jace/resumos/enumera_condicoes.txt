@@ -1,0 +1,102 @@
+Lista lida de lista.md: 100 nomes (comandante + deck); todos no cache: True
+
+== ganha vida ('gain'+'life' no oraculo, ou lifelink): 5
+   - Way of the Paradox | Legendary Enchantment
+   - Dihada, Binder of Wills | Legendary Planeswalker — Dihada
+   - Professor Dellian Fel | Legendary Planeswalker — Dellian
+   - Oko, Thief of Crowns | Legendary Planeswalker — Oko
+   - Sanctum Lurker | Creature — Horror
+
+== gatilho 'whenever you gain life': 1
+   - Professor Dellian Fel | Legendary Planeswalker — Dellian
+
+== terreno com tipo Island: 7
+   - Breeding Pool | Land — Forest Island
+   - Hallowed Fountain | Land — Plains Island
+   - Ketria Triome | Land — Forest Island Mountain
+   - Spara's Headquarters | Land — Forest Plains Island
+   - Steam Vents | Land — Island Mountain
+   - Watery Grave | Land — Island Swamp
+   - Zagoth Triome | Land — Swamp Forest Island
+
+== terreno que PODE virar Island/da Island por texto (nao no type_line): 0
+
+== 'Jace' no type_line (planeswalker Jace): 0
+
+== 'empower Jace' no oraculo: 10
+   - Way of the Paradox | Legendary Enchantment
+   - Way of the Pyromancer | Legendary Enchantment
+   - Way of the Mind Sculptor | Legendary Enchantment
+   - Overwrite the Multiverse | Sorcery
+   - Way of the Warlord | Legendary Enchantment
+   - Way of the Necromancer | Legendary Enchantment
+   - Way of the Deathbringer | Legendary Enchantment
+   - Way of the Healer | Legendary Enchantment
+   - Way of the Wildspeaker | Legendary Enchantment
+   - Sanctum Lurker | Creature — Horror
+
+== 'Jace' no oraculo (qualquer mencao): 10
+   - Way of the Paradox | Legendary Enchantment
+   - Way of the Pyromancer | Legendary Enchantment
+   - Way of the Mind Sculptor | Legendary Enchantment
+   - Overwrite the Multiverse | Sorcery
+   - Way of the Warlord | Legendary Enchantment
+   - Way of the Necromancer | Legendary Enchantment
+   - Way of the Deathbringer | Legendary Enchantment
+   - Way of the Healer | Legendary Enchantment
+   - Way of the Wildspeaker | Legendary Enchantment
+   - Sanctum Lurker | Creature — Horror
+
+== landfall / 'whenever a land (you control) enters' (gatilho de OUTRO terreno; 'this land enters tapped' nao conta, era falso positivo da 1a versao): 0
+
+== planeswalker (type_line): 25
+   - Chandra, Legacy of Fire | Legendary Planeswalker — Chandra
+   - Domri, Chaos Bringer | Legendary Planeswalker — Domri
+   - Garruk Wildspeaker | Legendary Planeswalker — Garruk
+   - Wrenn and Realmbreaker | Legendary Planeswalker — Wrenn
+   - Dack Fayden | Legendary Planeswalker — Dack
+   - Dihada, Binder of Wills | Legendary Planeswalker — Dihada
+   - Garruk, Curse Breaker | Legendary Planeswalker — Garruk
+   - Minsc & Boo, Timeless Heroes | Legendary Planeswalker — Minsc
+   - Narset Transcendent | Legendary Planeswalker — Narset
+   - Professor Dellian Fel | Legendary Planeswalker — Dellian
+   - Tamiyo, Field Researcher | Legendary Planeswalker — Tamiyo
+   - Teferi, Hero of Dominaria | Legendary Planeswalker — Teferi
+   - Teferi, Temporal Archmage | Legendary Planeswalker — Teferi
+   - Garruk, Veiled Butcher | Legendary Planeswalker — Garruk
+   - Nissa, Ascended Animist | Legendary Planeswalker — Nissa
+   - Oko, Thief of Crowns | Legendary Planeswalker — Oko
+   - The Eternal Wanderer | Legendary Planeswalker
+   - Vraska, Betrayal's Sting | Legendary Planeswalker — Vraska
+   - Ajani Unrelenting | Legendary Planeswalker — Ajani
+   - Elspeth, Sun's Champion | Legendary Planeswalker — Elspeth
+   - Kasmina, Enigma Sage | Legendary Planeswalker — Kasmina
+   - Saheeli, Sublime Artificer | Legendary Planeswalker — Saheeli
+   - Vronos, Masked Inquisitor | Legendary Planeswalker — Vronos
+   - Aminatou, the Fateshifter | Legendary Planeswalker — Aminatou
+   - Tezzeret the Seeker | Legendary Planeswalker — Tezzeret
+
+== loyalty counter / proliferate no oraculo (mexe com lealdade): 20
+   - Tam, the Possibility | Legendary Creature — Gorgon Wizard
+   - Chandra, Legacy of Fire | Legendary Planeswalker — Chandra
+   - Way of the Paradox | Legendary Enchantment
+   - Way of the Pyromancer | Legendary Enchantment
+   - Way of the Mind Sculptor | Legendary Enchantment
+   - Nissa, Ascended Animist | Legendary Planeswalker — Nissa
+   - Overwrite the Multiverse | Sorcery
+   - Way of the Warlord | Legendary Enchantment
+   - Dreamtide Whale | Creature — Whale
+   - Flux Channeler | Creature — Human Wizard
+   - Ichormoon Gauntlet | Artifact
+   - Patrolling Peacemaker | Artifact Creature — Robot Soldier
+   - Staff of Compleation | Artifact
+   - Teferi's Talent | Enchantment — Aura
+   - Vraska, Betrayal's Sting | Legendary Planeswalker — Vraska
+   - Way of the Necromancer | Legendary Enchantment
+   - Way of the Deathbringer | Legendary Enchantment
+   - Way of the Healer | Legendary Enchantment
+   - Way of the Wildspeaker | Legendary Enchantment
+   - Ripples of Potential | Instant
+
+Islands por type_line na lista: 7 -> Breeding Pool, Hallowed Fountain, Ketria Triome, Spara's Headquarters, Steam Vents, Watery Grave, Zagoth Triome
+Nota: Yavimaya, Cradle of Growth ('Each land is a Forest in addition') nao da Island; Dryad/Prismatic Omen nao estao na lista.

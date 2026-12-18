@@ -1,4 +1,197 @@
 {
+ "Arcane Amphisbaena": {
+  "cmc": 2.0,
+  "color_identity": [
+   "G"
+  ],
+  "colors": [
+   "G"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{G}",
+  "oracle_text": "Deathtouch\nWhen this creature enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": "1",
+  "toughness": "1",
+  "type_line": "Creature — Snake"
+ },
+ "Avatar of Burgeoning Echoes": {
+  "cmc": 2.0,
+  "color_identity": [
+   "G",
+   "U"
+  ],
+  "colors": [
+   "G",
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{G}{U}",
+  "oracle_text": "Landfall — Whenever a land you control enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")\nPlaneswalkers you control have \"[−10]: Put a +1/+1 counter on target creature for each land you control.\"",
+  "power": "2",
+  "toughness": "3",
+  "type_line": "Creature — Avatar"
+ },
+ "Controle inerte (harness)": {
+  "cmc": 99.0,
+  "color_identity": [],
+  "colors": [],
+  "loyalty": null,
+  "mana_cost": "{99}",
+  "oracle_text": "",
+  "power": null,
+  "toughness": null,
+  "type_line": "Enchantment"
+ },
+ "Countersculpt": {
+  "cmc": 2.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{U}{U}",
+  "oracle_text": "As an additional cost to cast this spell, behold a Jace or pay {1}. (To behold a Jace, choose a Jace you control or reveal a Jace card from your hand.)\nCounter target spell. Empower Jace 1. (Put a loyalty counter on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": null,
+  "toughness": null,
+  "type_line": "Instant"
+ },
+ "Fatehold Charm": {
+  "cmc": 2.0,
+  "color_identity": [
+   "U",
+   "W"
+  ],
+  "colors": [
+   "U",
+   "W"
+  ],
+  "loyalty": null,
+  "mana_cost": "{W}{U}",
+  "oracle_text": "Choose one —\n• Draw a card. Empower Jace 2.\n• Return target spell or creature to its owner's hand.\n• Creatures you control get +1/+2 until end of turn.",
+  "power": null,
+  "toughness": null,
+  "type_line": "Instant"
+ },
+ "Jace's Machinations": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "oracle_text": "Until end of turn, you may activate loyalty abilities of Jace planeswalkers you control on any player's turn any time you could cast an instant.\nEmpower Jace 8. (Put eight loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": null,
+  "toughness": null,
+  "type_line": "Instant"
+ },
+ "Jace, Reality Sculptor": {
+  "cmc": 5.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "loyalty": "5",
+  "mana_cost": "{3}{U}{U}",
+  "oracle_text": "+1: Empower Jace X, where X is the number of Islands you control.\n−3: Until your next turn, whenever a creature attacks you or a planeswalker you control, it gets -5/-0 until end of turn.\n0: Exile all but the bottom card of each opponent's library. Activate only if there are twenty-five or more loyalty counters among Jaces you control.",
+  "power": null,
+  "toughness": null,
+  "type_line": "Legendary Planeswalker — Jace"
+ },
+ "Keeper of the Quiet Hour": {
+  "cmc": 3.0,
+  "color_identity": [],
+  "colors": [],
+  "loyalty": null,
+  "mana_cost": "{3}",
+  "oracle_text": "When this creature enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": "3",
+  "toughness": "2",
+  "type_line": "Artifact Creature — Chimera"
+ },
+ "Mindseeker Oculus": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "oracle_text": "When this creature enters, empower Jace 4. (Put four loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": "2",
+  "toughness": "1",
+  "type_line": "Creature — Homunculus"
+ },
+ "Protege's Awakening": {
+  "cmc": 4.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}{U}",
+  "oracle_text": "Empower Jace 6. (Put six loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")\nDraw a card.",
+  "power": null,
+  "toughness": null,
+  "type_line": "Sorcery"
+ },
+ "Rewrite Regrets": {
+  "cmc": 4.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "loyalty": null,
+  "mana_cost": "{3}{B}",
+  "oracle_text": "Return target creature or planeswalker card with mana value 6 or less from your graveyard to the battlefield.\nEmpower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": null,
+  "toughness": null,
+  "type_line": "Sorcery"
+ },
+ "Tam's Resistance": {
+  "cmc": 2.0,
+  "color_identity": [
+   "G",
+   "U"
+  ],
+  "colors": [
+   "G",
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{G/U}",
+  "oracle_text": "Put a +1/+1 counter on up to one target creature. It gains vigilance until end of turn.\nEmpower Jace 4. (Put four loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": null,
+  "toughness": null,
+  "type_line": "Sorcery"
+ },
+ "Theorist's Proxy": {
+  "cmc": 2.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{1}{U}",
+  "oracle_text": "Flash\nWhen this creature enters, empower Jace 3. (Put three loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")\n{U}, Sacrifice this creature: The next spell you cast this turn can't be countered.",
+  "power": "0",
+  "toughness": "3",
+  "type_line": "Creature — Illusion"
+ },
  "Theorist's Sanctum": {
   "cmc": 0.0,
   "color_identity": [
@@ -11,5 +204,50 @@
   "power": null,
   "toughness": null,
   "type_line": "Land — Island"
+ },
+ "Vraska's Final Mercy": {
+  "cmc": 2.0,
+  "color_identity": [
+   "B"
+  ],
+  "colors": [
+   "B"
+  ],
+  "loyalty": null,
+  "mana_cost": "{B}{B}",
+  "oracle_text": "Choose one —\n• You lose 2 life. Destroy target creature or planeswalker.\n• You lose 2 life. Empower Jace 6. (Put six loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")",
+  "power": null,
+  "toughness": null,
+  "type_line": "Sorcery"
+ },
+ "Way of the Cryomancer": {
+  "cmc": 3.0,
+  "color_identity": [
+   "U"
+  ],
+  "colors": [
+   "U"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{U}",
+  "oracle_text": "When Way of the Cryomancer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")\nPlaneswalkers you control have \"[−3]: When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.\"",
+  "power": null,
+  "toughness": null,
+  "type_line": "Legendary Enchantment"
+ },
+ "Way of the Mentor": {
+  "cmc": 3.0,
+  "color_identity": [
+   "W"
+  ],
+  "colors": [
+   "W"
+  ],
+  "loyalty": null,
+  "mana_cost": "{2}{W}",
+  "oracle_text": "When Way of the Mentor enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")\nWhenever you gain life, put a loyalty counter on each planeswalker you control.",
+  "power": null,
+  "toughness": null,
+  "type_line": "Legendary Enchantment"
  }
 }
