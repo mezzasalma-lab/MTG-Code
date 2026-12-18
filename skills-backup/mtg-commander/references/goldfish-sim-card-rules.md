@@ -705,6 +705,14 @@ mudar a conclusão. Fazer a medição do teto antes de reclamar que o simulador 
 
 ---
 
+## A/B de uma troca candidata: veredito provisório de N pequeno se corrige com N maior, e a contagem de asteriscos não ordena os slots
+
+Achado real (Tam, Theorist's Sanctum, 2026-12-17/18). Com N = 2.000 a Sanctum parecia "neutra" no slot do Baxter Building e da Exotic Orchard (0 a 4 indicadores piores); com N = 10.000 os dois têm custo pequeno mas significativo (Baxter: 9 piores e 1 melhor de 11; comandante até o T2 −0,19 ±0,11 pontos). **O IC encolhe com √N: mais efeitos pequenos ganham asterisco, então o número de indicadores "significativos" cresce com N e não separa 0,2 ponto de 1,2 ponto** (Baxter e o controle de corte, a Command Tower, ficam com saldo −8 nos dois, com −0,19 e −1,00 pontos de comandante até o T2).
+- **Regra:** ordenar os slots/cartas pela MAGNITUDE da diferença pareada nos indicadores-chave (tabela só dos 5 que decidem, `saldo_indicadores.py` + `tabela_chave_N<N>.md`), nunca pelo saldo de asteriscos; reportar o saldo só como contexto, com a ressalva de que depende de N.
+- **Veredito dado com N pequeno é provisório e se diz provisório** (o arquivo do deck e a regra permanente têm de ser revisados quando o N maior fechar); não escrever "neutra" a partir de IC largo.
+- **O slot "mais barato" precisa de controle:** a Sanctum como 37º terreno (no lugar de uma aura) parecia quase de graça, mas sem um terreno comum no mesmo slot isso mede "+1 terreno −1 aura", não a carta. Incluir o controle do mesmo slot com uma peça genérica antes de dizer que a carta é aceitável ali.
+- **Texto de carta de efeito ≈ 0 se mede por sensibilidade** (chaves desligando cada cláusula, uma de cada vez, variantes que diferem entre si) e se compara à variante completa, não só à base.
+
 <!-- Adicionar novas entradas abaixo conforme surgirem cartas com efeitos
      estruturais que exigem implementação explícita (não só tag) em qualquer
      simulador que as inclua. -->

@@ -150,6 +150,14 @@ Estado anterior da skill (2026-09-26): `SKILL.md` + 3 referências. Agora:
 - `references/user-standing-rules.md`: bullet novo na seção 21 (Daydream: ganho robusto no simulador, valor vem do blink do comandante; o valor da Teferi's muda de sinal com a política de mana de proteção, que é minha; Tam/Sanctum: não é upgrade; **veredito da Sanctum provisório (N=2.000), a validação final do Tam ainda rodava**).
 - **Como foi feito (Regra #9):** `--para-skill` e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: só o formato YAML da `description`, não toquei). `SHA256SUMS` regenerado e `mtg-commander.zip` refeito. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.** Se o veredito da Sanctum mudar com o N=10.000, este espelho é atualizado de novo.
 
+## O que mudou na atualização de 2026-12-18 (Tam/Theorist's Sanctum fechada com N = 10.000; lição de método sobre N pequeno e asteriscos)
+
+- **Pedido do usuário (2026-12-17):** *"E a adição de Theorist's Sanctum ao deck da Tam?"*; retomada em 2026-12-18 (*"Atingi meu limite de uso enquanto você trabalhava, mas ele já foi reiniciado. Por favor, continue de onde parou."*). Nenhuma carta foi trocada e nenhum Bracket mudou.
+- `references/user-standing-rules.md`: o bullet da seção 21 foi **reescrito com o veredito final** (N = 10.000 padrão e resiliência, N = 2.000 também no `playtester`): a Sanctum não melhora a lista em nenhum dos 8 slots; custo por magnitude no comandante até o T2; **o veredito provisório de N = 2.000 ("neutra no Baxter e na Exotic Orchard") foi corrigido**; sem controle de terreno comum no 37º slot; Karn's Bastion não modelada; Spellbook não informativo.
+- `references/goldfish-sim-card-rules.md`: entrada nova **"A/B de uma troca candidata: veredito provisório de N pequeno se corrige com N maior, e a contagem de asteriscos não ordena os slots"** (ordenar por magnitude nos indicadores-chave; o "slot mais barato" precisa de controle do mesmo slot com peça genérica; texto de carta ≈ 0 se mede por sensibilidade).
+- `CLAUDE.md`: **sem alteração** (a rodada não achou classe nova de motor).
+- **Como foi feito (Regra #9):** `--para-skill` e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: só o formato YAML da `description`, não toquei). `SHA256SUMS` regenerado e `mtg-commander.zip` refeito. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.**
+
 ## Como restaurar / reinstalar
 
 1. **Claude Code (pasta de skills):** copie `skills-backup/mtg-commander/` inteira para `~/.claude/skills/mtg-commander/`.

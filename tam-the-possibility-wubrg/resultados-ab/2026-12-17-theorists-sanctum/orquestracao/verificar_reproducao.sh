@@ -4,6 +4,7 @@
 #   - `resumo_compacto.py <N> <seed0>`        -> resumos/resumo_compacto_N<N>.txt
 #   - `uso_sanctum.py <N> <seed0>`            -> resumos/uso_sanctum_N<N>.txt  (entrada virada x desvirada, empowers)
 #   - `tabela_leiame.py <N>`                  -> resumos/tabela_leiame_N<N>.md  (as tabelas do LEIAME, so' funcao do resumo compacto)
+#   - `saldo_indicadores.py`                  -> resumos/saldo_indicadores.txt e resumos/tabela_chave_N10000.md (so' funcao das tabelas_leiame)
 #   - `variantes_diferem_jogo.py 2000 1000000`-> resumos/variantes_diferem_jogo_N2000.txt (e `10000 3000000` -> ..._N10000.txt, quando existe)
 # Alem disso: `xz -t` de todo bruto, conferencia do sinal `.pronto_` de cada um e `sha256sum -c SHA256SUMS`.
 # Uso (de qualquer pasta):  bash verificar_reproducao.sh
@@ -14,7 +15,7 @@ ARQ="$(cd .. && pwd)"
 ok=0; ruim=0
 tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 T="$tmp/t"; mkdir -p "$T/orquestracao" "$T/resumos"
-cp ab_sanctum.py abgen.py config.json resumo_compacto.py tabela_leiame.py uso_sanctum.py variantes_diferem_jogo.py "$T/orquestracao/"
+cp ab_sanctum.py abgen.py config.json resumo_compacto.py tabela_leiame.py uso_sanctum.py variantes_diferem_jogo.py saldo_indicadores.py sens_vs_baxter.py "$T/orquestracao/"
 ln -s "$ARQ/dados" "$T/dados"
 ln -s "$ARQ/codigo" "$T/codigo"
 
@@ -43,6 +44,11 @@ done
 ( cd "$T/orquestracao" && python3 -I variantes_diferem_jogo.py 2000 1000000 > "$T/resumos/variantes_diferem_jogo_N2000.txt" 2>&1 ) && conf variantes_diferem_jogo_N2000.txt
 if [ -f "$ARQ/resumos/variantes_diferem_jogo_N10000.txt" ]; then
     ( cd "$T/orquestracao" && python3 -I variantes_diferem_jogo.py 10000 3000000 > "$T/resumos/variantes_diferem_jogo_N10000.txt" 2>&1 ) && conf variantes_diferem_jogo_N10000.txt
+fi
+
+if [ -f "$ARQ/resumos/saldo_indicadores.txt" ]; then
+    ( cd "$T/orquestracao" && python3 -I saldo_indicadores.py > /dev/null ) && conf saldo_indicadores.txt && conf tabela_chave_N10000.md
+    ( cd "$T/orquestracao" && python3 -I sens_vs_baxter.py > /dev/null ) && conf sensibilidades_vs_baxter_N10000.txt
 fi
 
 if [ -f "$ARQ/SHA256SUMS" ]; then if (cd "$ARQ" && sha256sum -c --quiet SHA256SUMS); then echo "SHA256  | SHA256SUMS confere"; ok=$((ok+1)); else echo "SHA256  | SHA256SUMS NAO confere"; ruim=$((ruim+1)); fi; fi
