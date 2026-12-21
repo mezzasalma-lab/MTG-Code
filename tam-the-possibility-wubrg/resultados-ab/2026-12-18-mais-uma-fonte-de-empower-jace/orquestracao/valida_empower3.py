@@ -141,8 +141,15 @@ def reg():
     confs.append(("Cryo S2 chaves_ON", swap(CANDS["Cryo"], slot=S2)))
     d_ = dict(ON); d_["SWAPS"] = ((S1, CANDS["Avatar"]), (S2, CANDS["Cryo"]), (S3, CANDS["Protege"]), ("Birds of Paradise", CANDS["Machinations"]))
     confs.append(("Avatar+Cryo+Protege+Machinations", d_))
+    sel = os.environ.get("REG_SEL", "tudo")          # "lista" = so' as 2 primeiras configuracoes (lista atual, chaves ON/OFF); "cands" = as demais; "tudo" = todas
+    if sel == "lista":
+        confs = confs[:2]
+    elif sel == "cands":
+        confs = confs[2:]
+    ms = os.environ.get("REG_MODOS", "padrao,resiliencia,playtester").split(",")
+    linhas.append(f"(REG_SEL={sel}, REG_MODOS={ms}, {len(confs)} configuracoes)")
     for rot, fl in confs:
-        for modo, (fn, flm) in MODOS.items():
+        for modo, (fn, flm) in ((k, v) for k, v in MODOS.items() if k in ms):
             r = A.regressao(SIM, f"reg_{rot[:6]}_{modo}", DECK, dict(fl, **flm), fn, NREG, 5_000_000, TURNS, None)
             linhas.append(f"{rot:40s} {modo:12s} partidas ok={r['partidas_ok']} | excecoes={sum(r['excecoes'].values())} {r['excecoes'] or ''} | carta acima do baralho={r['carta_acima_do_baralho']} | campos negativos={r['campos_negativos']}")
     out("regressao_final_%d%s.txt" % (NREG, SUF), "\n".join(linhas))

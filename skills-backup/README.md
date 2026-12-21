@@ -158,6 +158,13 @@ Estado anterior da skill (2026-09-26): `SKILL.md` + 3 referências. Agora:
 - `CLAUDE.md`: **sem alteração** (a rodada não achou classe nova de motor).
 - **Como foi feito (Regra #9):** `--para-skill` e cópia dos 4 espelhos para `skills-backup/mtg-commander/references/`; `--para-backup` **não** foi rodado (a skill viva tem `SKILL.md` diferente do backup: só o formato YAML da `description`, não toquei). `SHA256SUMS` regenerado e `mtg-commander.zip` refeito. **Alterações na skill viva NÃO são gravadas na conta do usuário e o próximo sync pode sobrescrevê-las: o backup do GitHub é a cópia durável.**
 
+## O que mudou na atualização de 2026-12-21 (Tam / mais uma fonte de Empower Jace: lição de método sobre calibrar a métrica)
+
+- **Pedido do usuário:** *"Acho que mais uma forma de Empower Jace Vale a pena no deck, não?"* (sem carta nem slot). Nenhuma carta foi trocada e nenhum Bracket mudou.
+- `references/goldfish-sim-card-rules.md`: entrada nova **"A/B de 'mais uma carta de X': calibrar a métrica com as cartas de X que JÁ estão na lista, antes de ler o número da carta nova"** (8 das 10 fontes de Empower Jace que o usuário já joga dão soma negativa contra o corpo inerte: a métrica `soma` mede tempo, não o valor do motor; veredito "o simulador não mostra ganho", nunca "a carta não vale a pena"; corpo inerte nos slots de corte também é positivo; métrica escolhida depois de ver o resultado é descrição, não teste; candidatas, slots e finalistas escolhidos por mim se declaram).
+- `CLAUDE.md` e `references/user-standing-rules.md`: **sem alteração nesta etapa** (a rodada não achou classe nova de motor); a seção 21 recebe o bullet da rodada quando ela fechar (nova entrada neste README se isso ocorrer).
+- **Como foi feito (Regra #9):** a pasta viva da skill (`/root/.claude/skills/synced/<id>/mtg-commander/`) **não existe neste contêiner** (o `sincronizar-skill.sh` responde "skill viva não encontrada"; a pasta `synced/<id>/` tem só as skills do aplicativo), então **não rodei `--para-skill` nem `--para-backup`**: copiei `references/goldfish-sim-card-rules.md` direto para `skills-backup/mtg-commander/references/`, regenerei `SHA256SUMS` e refiz `mtg-commander.zip`. Os outros 3 espelhos já estavam idênticos ao repositório (`cmp`). **A skill viva e a skill da conta NÃO foram atualizadas**: o backup do GitHub é a cópia durável; só o usuário consegue reenviar `mtg-commander.zip` à conta.
+
 ## Como restaurar / reinstalar
 
 1. **Claude Code (pasta de skills):** copie `skills-backup/mtg-commander/` inteira para `~/.claude/skills/mtg-commander/`.

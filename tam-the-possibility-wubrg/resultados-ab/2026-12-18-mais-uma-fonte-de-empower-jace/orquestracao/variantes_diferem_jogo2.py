@@ -11,7 +11,7 @@ DADOS = os.path.join(AQUI, "..", "dados")
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 2000
 S0 = int(sys.argv[2]) if len(sys.argv) > 2 else 1000000
 VARS = {}
-for cfg in ("config.json", "config2.json", "config4.json"):          # config4 = 3a parte (Avatar, Cryomancer)
+for cfg in (("config5.json",) if N == 10000 else ("config.json", "config2.json", "config4.json")):          # config4 = 3a parte (Avatar, Cryomancer); config5 = lote N=10.000 das 5 finalistas
     if os.path.exists(os.path.join(AQUI, cfg)):
         VARS.update(json.load(open(os.path.join(AQUI, cfg)))["variantes"])
 MODOS = ("padrao", "resiliencia", "playtester")
