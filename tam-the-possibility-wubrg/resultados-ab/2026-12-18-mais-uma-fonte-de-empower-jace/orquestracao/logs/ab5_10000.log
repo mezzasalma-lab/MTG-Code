@@ -1,0 +1,17 @@
+ab_N10000_s3000000_padrao__base: 97s
+ab_N10000_s3000000_padrao__inerte_S1: 90s
+ab_N10000_s3000000_padrao__inerte_S2: 94s
+ab_N10000_s3000000_padrao__inerte_S3: 94s
+ab_N10000_s3000000_padrao__inerte_Birds: 98s
+ab_N10000_s3000000_padrao__Rewrite_S1: 92s
+ab_N10000_s3000000_padrao__Rewrite_S2: 91s
+ab_N10000_s3000000_padrao__Rewrite_S3: 93s
+ab_N10000_s3000000_padrao__TamRes_S1: 89s
+ab_N10000_s3000000_padrao__TamRes_S2: 92s
+ab_N10000_s3000000_padrao__TamRes_S3: 91s
+ab_N10000_s3000000_padrao__Avatar_S1: 96s
+ab_N10000_s3000000_padrao__Avatar_S2: 97s
+ab_N10000_s3000000_padrao__Avatar_S3: 95s
+ab_N10000_s3000000_padrao__JaceRS_S1: 90s
+ab_N10000_s3000000_padrao__JaceRS_S2: 92s
+ab_N10000_s3000000_padrao__JaceRS_S3: 96s
