@@ -1,6 +1,6 @@
 """Confere que um simulador ESTENDIDO reproduz, bit a bit, as variantes da 1a metade ja' arquivadas (mesma semente, mesmas chaves de `config.json`): so' assim os brutos da 1a e da 2a metade podem ser
 combinados numa mesma tabela pareada (Regra #10: verificacao que nao compara nada e' vacua: o script imprime quantas partidas comparou e FALHA se comparou 0).
-Uso: python3 -I confere_variantes_antigas.py <sim.py> <N> <modo> <variante> [<variante> ...]  (as N primeiras sementes de 1.000.000; N <= 2.000). Escreve uma linha por variante."""
+Uso: [CFG_FILE=config2.json] python3 -I confere_variantes_antigas.py <sim.py> <N> <modo> <variante> [<variante> ...]  (as N primeiras sementes de 1.000.000; N <= 2.000). Escreve uma linha por variante."""
 import json, os, sys
 if os.environ.get("PYTHONHASHSEED") != "0":            # como o ab_empower.py: os brutos foram gerados com PYTHONHASHSEED=0 (`python3 -I` ignora a variavel: re-executa)
     os.environ["PYTHONHASHSEED"] = "0"
@@ -11,7 +11,7 @@ import abgen as A
 ARQ = os.path.abspath(os.path.join(AQUI, ".."))
 DECK = os.path.abspath(os.path.join(ARQ, "..", ".."))
 sim, N, modo, vs = os.path.abspath(sys.argv[1]), int(sys.argv[2]), sys.argv[3], sys.argv[4:]
-CFG = json.load(open(os.path.join(AQUI, "config.json")))
+CFG = json.load(open(os.path.join(AQUI, os.environ.get("CFG_FILE", "config.json"))))          # CFG_FILE=config2.json para as variantes da 2a metade, config4.json para a 3a
 tot_ok = tot = 0
 for v in vs:
     fl = dict(CFG["variantes"][v])

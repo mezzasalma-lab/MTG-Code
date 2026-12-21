@@ -315,6 +315,62 @@
   "Keeper_S1__sem_empower": {
    "soma": 0.05000000000000002,
    "soma_ic": 0.8484727685786443
+  },
+  "Avatar_S1": {
+   "soma": -0.6,
+   "soma_ic": 1.231583459985337
+  },
+  "Avatar_S2": {
+   "soma": 1.3499999999999999,
+   "soma_ic": 1.103498694464267
+  },
+  "Avatar_S3": {
+   "soma": 1.35,
+   "soma_ic": 1.2878290499250729
+  },
+  "Avatar_Birds": {
+   "soma": -6.2,
+   "soma_ic": 1.505501375354934
+  },
+  "Cryo_S1": {
+   "soma": 0.19999999999999996,
+   "soma_ic": 1.0644216009985592
+  },
+  "Cryo_S2": {
+   "soma": 0.5,
+   "soma_ic": 0.8080335754964422
+  },
+  "Cryo_S3": {
+   "soma": 0.2,
+   "soma_ic": 1.1002481561004775
+  },
+  "Cryo_Birds": {
+   "soma": -5.3500000000000005,
+   "soma_ic": 1.4646597010978386
+  },
+  "Avatar_S1__sem_landfall": {
+   "soma": -0.8499999999999999,
+   "soma_ic": 1.0129660409411807
+  },
+  "Avatar_S1__sem_menos10": {
+   "soma": -0.6,
+   "soma_ic": 1.231583459985337
+  },
+  "Avatar_S1__terreno_primeiro": {
+   "soma": -0.55,
+   "soma_ic": 1.1716389456267893
+  },
+  "Avatar_S1__menos10_nao_ult": {
+   "soma": -0.6,
+   "soma_ic": 1.231583459985337
+  },
+  "Cryo_S1__sem_empower": {
+   "soma": -0.35,
+   "soma_ic": 0.8925049470676731
+  },
+  "Cryo_S1__sem_copia": {
+   "soma": 0.2,
+   "soma_ic": 1.0644712497389304
   }
  },
  "resiliencia": {
@@ -558,13 +614,137 @@
    "soma": 0.4,
    "soma_ic": 0.6928675751818446
   },
+  "Amphisbaena_S3": {
+   "soma": 0.15000000000000005,
+   "soma_ic": 0.8816894567528153
+  },
   "Amphisbaena_Birds": {
    "soma": -2.85,
    "soma_ic": 1.0848550065297187
   },
+  "Keeper_S1": {
+   "soma": 0.05000000000000006,
+   "soma_ic": 0.6269929904752145
+  },
+  "Keeper_S2": {
+   "soma": 0.2,
+   "soma_ic": 0.4801900449193214
+  },
+  "Keeper_S3": {
+   "soma": 0.45,
+   "soma_ic": 0.7900100429323459
+  },
   "Keeper_Birds": {
    "soma": -2.5500000000000003,
    "soma_ic": 1.0941067849293387
+  },
+  "Oculus_S1__sem_empower": {
+   "soma": -1.05,
+   "soma_ic": 0.6854114533841809
+  },
+  "Proxy_S1__sem_empower": {
+   "soma": -1.0,
+   "soma_ic": 0.7584588993155631
+  },
+  "Proxy_S1__sem_protecao": {
+   "soma": -0.4,
+   "soma_ic": 0.7462298851699523
+  },
+  "TamRes_S1__sem_empower": {
+   "soma": -0.3499999999999999,
+   "soma_ic": 0.8584479252815572
+  },
+  "TamRes_S1__sem_contador": {
+   "soma": -0.050000000000000044,
+   "soma_ic": 0.9133838344390091
+  },
+  "VFM_S1__sem_empower": {
+   "soma": -0.44999999999999996,
+   "soma_ic": 0.6998737154721589
+  },
+  "VFM_S1__sem_modo_destruir": {
+   "soma": -0.1,
+   "soma_ic": 0.7334827594969358
+  },
+  "Rewrite_S1__sem_empower": {
+   "soma": 0.45,
+   "soma_ic": 0.42686831960352906
+  },
+  "Rewrite_S1__sem_reanimacao": {
+   "soma": 0.39999999999999997,
+   "soma_ic": 0.41554761930728945
+  },
+  "Fatehold_S1__sem_empower": {
+   "soma": 0.14999999999999997,
+   "soma_ic": 0.685551629360079
+  },
+  "Fatehold_S1__sem_compra": {
+   "soma": 0.1,
+   "soma_ic": 0.7061099430158259
+  },
+  "Amphisbaena_S1__sem_empower": {
+   "soma": -1.1,
+   "soma_ic": 0.7585032390054711
+  },
+  "Keeper_S1__sem_empower": {
+   "soma": -0.39999999999999997,
+   "soma_ic": 0.5713492031638602
+  },
+  "Avatar_S1": {
+   "soma": -1.05,
+   "soma_ic": 0.8360433327448484
+  },
+  "Avatar_S2": {
+   "soma": -0.3,
+   "soma_ic": 0.7065316677253394
+  },
+  "Avatar_S3": {
+   "soma": 0.35,
+   "soma_ic": 0.8814169603138825
+  },
+  "Avatar_Birds": {
+   "soma": -2.5500000000000003,
+   "soma_ic": 1.10259273413563
+  },
+  "Cryo_S1": {
+   "soma": -0.85,
+   "soma_ic": 0.6570823484208833
+  },
+  "Cryo_S2": {
+   "soma": -0.09999999999999999,
+   "soma_ic": 0.4383241312339659
+  },
+  "Cryo_S3": {
+   "soma": -0.2,
+   "soma_ic": 0.7334958596256995
+  },
+  "Cryo_Birds": {
+   "soma": -2.4,
+   "soma_ic": 1.081033024564976
+  },
+  "Avatar_S1__sem_landfall": {
+   "soma": -1.4,
+   "soma_ic": 0.7950083818197023
+  },
+  "Avatar_S1__sem_menos10": {
+   "soma": -1.05,
+   "soma_ic": 0.8360433327448484
+  },
+  "Avatar_S1__terreno_primeiro": {
+   "soma": -0.7000000000000001,
+   "soma_ic": 0.8746785782832764
+  },
+  "Avatar_S1__menos10_nao_ult": {
+   "soma": -1.05,
+   "soma_ic": 0.8360433327448484
+  },
+  "Cryo_S1__sem_empower": {
+   "soma": -1.1,
+   "soma_ic": 0.6495556953030667
+  },
+  "Cryo_S1__sem_copia": {
+   "soma": -0.8,
+   "soma_ic": 0.6643429865678578
   }
  },
  "playtester": {
@@ -703,6 +883,242 @@
   "JaceRS_S1__zero": {
    "soma": 0.75,
    "soma_ic": 0.9239323500634377
+  },
+  "Oculus_S1": {
+   "soma": 0.85,
+   "soma_ic": 0.9642418405999512
+  },
+  "Oculus_S2": {
+   "soma": 0.85,
+   "soma_ic": 0.7651659071291116
+  },
+  "Oculus_S3": {
+   "soma": 0.55,
+   "soma_ic": 1.1467547938764586
+  },
+  "Oculus_Birds": {
+   "soma": -4.8500000000000005,
+   "soma_ic": 1.3209416389101765
+  },
+  "Proxy_S1": {
+   "soma": 0.15,
+   "soma_ic": 1.0322939607547383
+  },
+  "Proxy_S2": {
+   "soma": 1.0,
+   "soma_ic": 0.8867236635095027
+  },
+  "Proxy_S3": {
+   "soma": 0.2,
+   "soma_ic": 1.151339485688584
+  },
+  "Proxy_Birds": {
+   "soma": -4.7,
+   "soma_ic": 1.3031620250881375
+  },
+  "TamRes_S1": {
+   "soma": 0.9999999999999999,
+   "soma_ic": 1.23824395498061
+  },
+  "TamRes_S2": {
+   "soma": 1.75,
+   "soma_ic": 1.201908003727703
+  },
+  "TamRes_S3": {
+   "soma": 1.2999999999999998,
+   "soma_ic": 1.3282411423631375
+  },
+  "TamRes_Birds": {
+   "soma": -3.5999999999999996,
+   "soma_ic": 1.4314767140234574
+  },
+  "VFM_S1": {
+   "soma": 0.4,
+   "soma_ic": 0.9292961291471217
+  },
+  "VFM_S2": {
+   "soma": 1.25,
+   "soma_ic": 1.0130419245867788
+  },
+  "VFM_S3": {
+   "soma": 0.8,
+   "soma_ic": 1.1422947091715432
+  },
+  "VFM_Birds": {
+   "soma": -4.75,
+   "soma_ic": 1.298887628910318
+  },
+  "Rewrite_S1": {
+   "soma": 1.5999999999999999,
+   "soma_ic": 0.7184267036129934
+  },
+  "Rewrite_S2": {
+   "soma": 1.4,
+   "soma_ic": 0.9079948432219527
+  },
+  "Rewrite_S3": {
+   "soma": 1.05,
+   "soma_ic": 1.0311530751213254
+  },
+  "Rewrite_Birds": {
+   "soma": -4.25,
+   "soma_ic": 1.314849991919468
+  },
+  "Fatehold_S1": {
+   "soma": 0.45,
+   "soma_ic": 1.032470801513529
+  },
+  "Fatehold_S2": {
+   "soma": 0.9500000000000001,
+   "soma_ic": 1.077910860837739
+  },
+  "Fatehold_S3": {
+   "soma": 1.05,
+   "soma_ic": 1.2510112759708856
+  },
+  "Fatehold_Birds": {
+   "soma": -5.05,
+   "soma_ic": 1.4383856752190414
+  },
+  "Amphisbaena_S1": {
+   "soma": 0.9999999999999999,
+   "soma_ic": 1.0155783848270226
+  },
+  "Amphisbaena_S2": {
+   "soma": 0.9500000000000001,
+   "soma_ic": 0.9029408890534099
+  },
+  "Amphisbaena_S3": {
+   "soma": 1.15,
+   "soma_ic": 1.1703424442095394
+  },
+  "Amphisbaena_Birds": {
+   "soma": -4.65,
+   "soma_ic": 1.3359971055855873
+  },
+  "Keeper_S1": {
+   "soma": 0.7000000000000001,
+   "soma_ic": 0.8537760307922551
+  },
+  "Keeper_S2": {
+   "soma": 0.65,
+   "soma_ic": 0.6859159528303548
+  },
+  "Keeper_S3": {
+   "soma": 1.05,
+   "soma_ic": 1.0682760302648464
+  },
+  "Keeper_Birds": {
+   "soma": -4.4,
+   "soma_ic": 1.2886439328196118
+  },
+  "Oculus_S1__sem_empower": {
+   "soma": 0.3499999999999999,
+   "soma_ic": 0.8699944408808494
+  },
+  "Proxy_S1__sem_empower": {
+   "soma": -0.49999999999999994,
+   "soma_ic": 0.9291823835776135
+  },
+  "Proxy_S1__sem_protecao": {
+   "soma": 0.8000000000000002,
+   "soma_ic": 1.045388995099689
+  },
+  "TamRes_S1__sem_empower": {
+   "soma": 0.75,
+   "soma_ic": 1.1446580952745404
+  },
+  "TamRes_S1__sem_contador": {
+   "soma": 0.6500000000000001,
+   "soma_ic": 1.227145884363695
+  },
+  "VFM_S1__sem_empower": {
+   "soma": 0.15,
+   "soma_ic": 0.8920795844500065
+  },
+  "VFM_S1__sem_modo_destruir": {
+   "soma": 0.4,
+   "soma_ic": 0.9292961291471217
+  },
+  "Rewrite_S1__sem_empower": {
+   "soma": 1.5,
+   "soma_ic": 0.6774266672081358
+  },
+  "Rewrite_S1__sem_reanimacao": {
+   "soma": 1.3,
+   "soma_ic": 0.6633370033323898
+  },
+  "Fatehold_S1__sem_empower": {
+   "soma": 0.6,
+   "soma_ic": 1.0368982355928125
+  },
+  "Fatehold_S1__sem_compra": {
+   "soma": 1.0499999999999998,
+   "soma_ic": 1.0401388938306408
+  },
+  "Amphisbaena_S1__sem_empower": {
+   "soma": 0.04999999999999992,
+   "soma_ic": 0.9023607313290635
+  },
+  "Keeper_S1__sem_empower": {
+   "soma": -2.7755575615628914e-17,
+   "soma_ic": 0.7591173938257536
+  },
+  "Avatar_S1": {
+   "soma": 0.95,
+   "soma_ic": 1.127944391925257
+  },
+  "Avatar_S2": {
+   "soma": 1.35,
+   "soma_ic": 1.050164616077132
+  },
+  "Avatar_S3": {
+   "soma": 0.35,
+   "soma_ic": 1.1793920980150876
+  },
+  "Avatar_Birds": {
+   "soma": -4.55,
+   "soma_ic": 1.3430341545806588
+  },
+  "Cryo_S1": {
+   "soma": 0.3999999999999999,
+   "soma_ic": 0.9395893369238661
+  },
+  "Cryo_S2": {
+   "soma": 1.0,
+   "soma_ic": 0.7459916324985684
+  },
+  "Cryo_S3": {
+   "soma": 0.30000000000000004,
+   "soma_ic": 1.108769431769479
+  },
+  "Cryo_Birds": {
+   "soma": -4.55,
+   "soma_ic": 1.3430556180577922
+  },
+  "Avatar_S1__sem_landfall": {
+   "soma": 0.30000000000000004,
+   "soma_ic": 1.0169682611675308
+  },
+  "Avatar_S1__sem_menos10": {
+   "soma": 0.8,
+   "soma_ic": 1.124042392283238
+  },
+  "Avatar_S1__terreno_primeiro": {
+   "soma": 1.05,
+   "soma_ic": 1.1018212100833304
+  },
+  "Avatar_S1__menos10_nao_ult": {
+   "soma": 0.95,
+   "soma_ic": 1.127944391925257
+  },
+  "Cryo_S1__sem_empower": {
+   "soma": -0.10000000000000006,
+   "soma_ic": 0.8650961447549255
+  },
+  "Cryo_S1__sem_copia": {
+   "soma": 0.44999999999999996,
+   "soma_ic": 0.9446709986274712
   }
  }
 }

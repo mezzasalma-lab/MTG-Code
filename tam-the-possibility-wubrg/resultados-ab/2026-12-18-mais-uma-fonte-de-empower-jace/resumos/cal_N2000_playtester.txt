@@ -1,0 +1,326 @@
+A/B cal: N=2000 sementes 1000000..1001999, 12 turnos, modo playtester; variante - base (mesma semente, troca na mesma posicao); IC95% = 1,96*dp(dif)/raiz(N). So' os indicadores listados (limitados); `*` = |dif| > IC.
+
+[sem_Way_of_the_Paradox - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1805      +0.0015 ±0.0017  
+   commander_cast_turn__ate_T3                  0.9070       0.9080      +0.0010 ±0.0014  
+   commander_cast_turn__ate_T4                  0.9610       0.9610      +0.0000 ±0.0020  
+   commander_cast_turn__ate_T6                  0.9865       0.9860      -0.0005 ±0.0017  
+  *first_pw_by_T4                               0.6030       0.6235      +0.0205 ±0.0067  
+  *pws_T4                                       0.9750       0.9655      -0.0095 ±0.0078  
+  *pws_T6                                       2.5855       2.5605      -0.0250 ±0.0209  
+   pws_T8                                       4.0410       4.0160      -0.0250 ±0.0473  
+  *pw_types_T6                                  2.4890       2.4630      -0.0260 ±0.0201  
+   pw_types_T8                                  3.7920       3.7695      -0.0225 ±0.0435  
+   first_tam_activation_by_T6                   0.0305       0.0320      +0.0015 ±0.0033  
+   first_tam_activation_by_T8                   0.2240       0.2230      -0.0010 ±0.0085  
+   first_ultimate_by_T8                         0.5600       0.5635      +0.0035 ±0.0080  
+   first_ultimate_by_T10                        0.8135       0.8100      -0.0035 ±0.0077  
+   mana_T4                                      4.0350       4.0310      -0.0040 ±0.0069  
+  *mana_T6                                      6.7555       6.6930      -0.0625 ±0.0314  
+   hand_T4                                      5.2790       5.2800      +0.0010 ±0.0129  
+  *hand_T6                                      4.2510       4.3075      +0.0565 ±0.0262  
+   cleared_T8                                   0.0720       0.0685      -0.0035 ±0.0053  
+   cleared_T10                                  0.4090       0.4115      +0.0025 ±0.0105  
+   first_elim_T8                                0.3630       0.3690      +0.0060 ±0.0082  
+   self_lost                                    0.0115       0.0095      -0.0020 ±0.0046  
+   first_empower_turn__ate_T2                   0.0670       0.0660      -0.0010 ±0.0014  
+  *first_empower_turn__ate_T3                   0.1110       0.1030      -0.0080 ±0.0039  
+  *first_empower_turn__ate_T4                   0.2585       0.2175      -0.0410 ±0.0088  
+  *first_empower_turn__ate_T5                   0.4320       0.3845      -0.0475 ±0.0094  
+  *first_empower_turn__ate_T6                   0.5880       0.5375      -0.0505 ±0.0098  
+  *m_empower_events                             3.8995       3.3800      -0.5195 ±0.1474  
+  *m_empower_loyalty                           18.1755      15.5265      -2.6490 ±0.9641  
+  *m_jace_tokens_created                        1.4925       1.4130      -0.0795 ±0.0232  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 709 (35.5%)
+
+[sem_Way_of_the_Pyromancer - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1790      +0.0000 ±0.0014  
+   commander_cast_turn__ate_T3                  0.9070       0.9050      -0.0020 ±0.0028  
+  *commander_cast_turn__ate_T4                  0.9610       0.9580      -0.0030 ±0.0024  
+  *commander_cast_turn__ate_T6                  0.9865       0.9840      -0.0025 ±0.0022  
+   first_pw_by_T4                               0.6030       0.6060      +0.0030 ±0.0055  
+  *pws_T4                                       0.9750       0.9305      -0.0445 ±0.0114  
+  *pws_T6                                       2.5855       2.5405      -0.0450 ±0.0219  
+   pws_T8                                       4.0410       4.0220      -0.0190 ±0.0421  
+  *pw_types_T6                                  2.4890       2.4460      -0.0430 ±0.0214  
+   pw_types_T8                                  3.7920       3.7775      -0.0145 ±0.0403  
+   first_tam_activation_by_T6                   0.0305       0.0315      +0.0010 ±0.0039  
+   first_tam_activation_by_T8                   0.2240       0.2210      -0.0030 ±0.0081  
+   first_ultimate_by_T8                         0.5600       0.5570      -0.0030 ±0.0075  
+   first_ultimate_by_T10                        0.8135       0.8080      -0.0055 ±0.0077  
+   mana_T4                                      4.0350       4.0335      -0.0015 ±0.0067  
+   mana_T6                                      6.7555       6.7640      +0.0085 ±0.0303  
+  *hand_T4                                      5.2790       5.3255      +0.0465 ±0.0154  
+  *hand_T6                                      4.2510       4.3440      +0.0930 ±0.0257  
+   cleared_T8                                   0.0720       0.0720      +0.0000 ±0.0050  
+   cleared_T10                                  0.4090       0.4080      -0.0010 ±0.0090  
+   first_elim_T8                                0.3630       0.3600      -0.0030 ±0.0068  
+   self_lost                                    0.0115       0.0130      +0.0015 ±0.0033  
+  *first_empower_turn__ate_T2                   0.0670       0.0350      -0.0320 ±0.0077  
+  *first_empower_turn__ate_T3                   0.1110       0.0715      -0.0395 ±0.0085  
+  *first_empower_turn__ate_T4                   0.2585       0.2085      -0.0500 ±0.0096  
+  *first_empower_turn__ate_T5                   0.4320       0.3780      -0.0540 ±0.0101  
+  *first_empower_turn__ate_T6                   0.5880       0.5360      -0.0520 ±0.0097  
+  *m_empower_events                             3.8995       3.5885      -0.3110 ±0.1121  
+  *m_empower_loyalty                           18.1755      17.4825      -0.6930 ±0.6438  
+  *m_jace_tokens_created                        1.4925       1.4030      -0.0895 ±0.0193  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 523 (26.1%)
+
+[sem_Way_of_the_Mind_Sculptor - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1795      +0.0005 ±0.0010  
+   commander_cast_turn__ate_T6                  0.9865       0.9870      +0.0005 ±0.0010  
+  *first_pw_by_T4                               0.6030       0.6065      +0.0035 ±0.0029  
+   pws_T4                                       0.9750       0.9750      +0.0000 ±0.0044  
+   pws_T6                                       2.5855       2.5880      +0.0025 ±0.0173  
+   pws_T8                                       4.0410       4.0135      -0.0275 ±0.0479  
+   pw_types_T6                                  2.4890       2.4865      -0.0025 ±0.0171  
+   pw_types_T8                                  3.7920       3.7505      -0.0415 ±0.0435  
+   first_tam_activation_by_T6                   0.0305       0.0325      +0.0020 ±0.0024  
+  *first_tam_activation_by_T8                   0.2240       0.2445      +0.0205 ±0.0087  
+   first_ultimate_by_T8                         0.5600       0.5635      +0.0035 ±0.0073  
+   first_ultimate_by_T10                        0.8135       0.8070      -0.0065 ±0.0074  
+   mana_T4                                      4.0350       4.0360      +0.0010 ±0.0014  
+   mana_T6                                      6.7555       6.7620      +0.0065 ±0.0147  
+  *hand_T4                                      5.2790       5.2615      -0.0175 ±0.0083  
+  *hand_T6                                      4.2510       4.1600      -0.0910 ±0.0238  
+   cleared_T8                                   0.0720       0.0725      +0.0005 ±0.0047  
+   cleared_T10                                  0.4090       0.4090      +0.0000 ±0.0097  
+   first_elim_T8                                0.3630       0.3655      +0.0025 ±0.0069  
+  *self_lost                                    0.0115       0.0045      -0.0070 ±0.0039  
+   first_empower_turn__ate_T3                   0.1110       0.1105      -0.0005 ±0.0010  
+  *first_empower_turn__ate_T4                   0.2585       0.2530      -0.0055 ±0.0035  
+  *first_empower_turn__ate_T5                   0.4320       0.4150      -0.0170 ±0.0060  
+  *first_empower_turn__ate_T6                   0.5880       0.5610      -0.0270 ±0.0072  
+  *m_empower_events                             3.8995       3.4660      -0.4335 ±0.1229  
+  *m_empower_loyalty                           18.1755      15.9315      -2.2440 ±0.7725  
+  *m_jace_tokens_created                        1.4925       1.4120      -0.0805 ±0.0207  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 624 (31.2%)
+
+[sem_Overwrite_the_Multiverse - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   first_pw_by_T4                               0.6030       0.6045      +0.0015 ±0.0017  
+   pws_T4                                       0.9750       0.9755      +0.0005 ±0.0017  
+   pws_T6                                       2.5855       2.5880      +0.0025 ±0.0069  
+   pws_T8                                       4.0410       4.0550      +0.0140 ±0.0171  
+   pw_types_T6                                  2.4890       2.4915      +0.0025 ±0.0063  
+   pw_types_T8                                  3.7920       3.8045      +0.0125 ±0.0162  
+   first_tam_activation_by_T6                   0.0305       0.0310      +0.0005 ±0.0010  
+   first_tam_activation_by_T8                   0.2240       0.2260      +0.0020 ±0.0028  
+   first_ultimate_by_T8                         0.5600       0.5605      +0.0005 ±0.0029  
+   first_ultimate_by_T10                        0.8135       0.8120      -0.0015 ±0.0029  
+   mana_T4                                      4.0350       4.0340      -0.0010 ±0.0014  
+   mana_T6                                      6.7555       6.7565      +0.0010 ±0.0072  
+   hand_T4                                      5.2790       5.2795      +0.0005 ±0.0022  
+   hand_T6                                      4.2510       4.2540      +0.0030 ±0.0090  
+   cleared_T8                                   0.0720       0.0725      +0.0005 ±0.0026  
+   cleared_T10                                  0.4090       0.4135      +0.0045 ±0.0051  
+  *first_elim_T8                                0.3630       0.3665      +0.0035 ±0.0032  
+   self_lost                                    0.0115       0.0110      -0.0005 ±0.0029  
+   first_empower_turn__ate_T4                   0.2585       0.2580      -0.0005 ±0.0017  
+   first_empower_turn__ate_T5                   0.4320       0.4315      -0.0005 ±0.0017  
+   first_empower_turn__ate_T6                   0.5880       0.5895      +0.0015 ±0.0022  
+  *m_empower_events                             3.8995       3.9460      +0.0465 ±0.0414  
+  *m_empower_loyalty                           18.1755      18.4595      +0.2840 ±0.2476  
+   m_jace_tokens_created                        1.4925       1.4910      -0.0015 ±0.0081  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 228 (11.4%)
+
+[sem_Way_of_the_Warlord - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1805      +0.0015 ±0.0017  
+   commander_cast_turn__ate_T3                  0.9070       0.9055      -0.0015 ±0.0022  
+   commander_cast_turn__ate_T4                  0.9610       0.9595      -0.0015 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9865       0.9870      +0.0005 ±0.0017  
+   first_pw_by_T4                               0.6030       0.6055      +0.0025 ±0.0040  
+   pws_T4                                       0.9750       0.9705      -0.0045 ±0.0064  
+   pws_T6                                       2.5855       2.5720      -0.0135 ±0.0142  
+   pws_T8                                       4.0410       4.0120      -0.0290 ±0.0364  
+   pw_types_T6                                  2.4890       2.4755      -0.0135 ±0.0139  
+   pw_types_T8                                  3.7920       3.7670      -0.0250 ±0.0339  
+  *first_tam_activation_by_T6                   0.0305       0.0335      +0.0030 ±0.0024  
+  *first_tam_activation_by_T8                   0.2240       0.2350      +0.0110 ±0.0073  
+   first_ultimate_by_T8                         0.5600       0.5585      -0.0015 ±0.0067  
+   first_ultimate_by_T10                        0.8135       0.8090      -0.0045 ±0.0064  
+   mana_T4                                      4.0350       4.0385      +0.0035 ±0.0058  
+   mana_T6                                      6.7555       6.7620      +0.0065 ±0.0160  
+  *hand_T4                                      5.2790       5.2630      -0.0160 ±0.0123  
+  *hand_T6                                      4.2510       4.2250      -0.0260 ±0.0205  
+   cleared_T8                                   0.0720       0.0750      +0.0030 ±0.0037  
+   cleared_T10                                  0.4090       0.4110      +0.0020 ±0.0087  
+   first_elim_T8                                0.3630       0.3655      +0.0025 ±0.0058  
+  *self_lost                                    0.0115       0.0160      +0.0045 ±0.0032  
+  *first_empower_turn__ate_T2                   0.0670       0.0650      -0.0020 ±0.0020  
+  *first_empower_turn__ate_T3                   0.1110       0.1060      -0.0050 ±0.0034  
+  *first_empower_turn__ate_T4                   0.2585       0.2470      -0.0115 ±0.0049  
+  *first_empower_turn__ate_T5                   0.4320       0.4070      -0.0250 ±0.0074  
+  *first_empower_turn__ate_T6                   0.5880       0.5575      -0.0305 ±0.0080  
+  *m_empower_events                             3.8995       3.6110      -0.2885 ±0.0626  
+  *m_empower_loyalty                           18.1755      16.6600      -1.5155 ±0.3924  
+  *m_jace_tokens_created                        1.4925       1.4280      -0.0645 ±0.0191  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 522 (26.1%)
+
+[sem_Way_of_the_Necromancer - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T3                  0.9070       0.9055      -0.0015 ±0.0026  
+   commander_cast_turn__ate_T4                  0.9610       0.9595      -0.0015 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9865       0.9860      -0.0005 ±0.0010  
+   first_pw_by_T4                               0.6030       0.6025      -0.0005 ±0.0033  
+  *pws_T4                                       0.9750       0.9330      -0.0420 ±0.0093  
+  *pws_T6                                       2.5855       2.5495      -0.0360 ±0.0205  
+   pws_T8                                       4.0410       4.0405      -0.0005 ±0.0422  
+  *pw_types_T6                                  2.4890       2.4565      -0.0325 ±0.0193  
+   pw_types_T8                                  3.7920       3.7920      +0.0000 ±0.0393  
+   first_tam_activation_by_T6                   0.0305       0.0295      -0.0010 ±0.0024  
+   first_tam_activation_by_T8                   0.2240       0.2230      -0.0010 ±0.0081  
+  *first_ultimate_by_T8                         0.5600       0.5525      -0.0075 ±0.0074  
+   first_ultimate_by_T10                        0.8135       0.8110      -0.0025 ±0.0067  
+   mana_T4                                      4.0350       4.0325      -0.0025 ±0.0047  
+   mana_T6                                      6.7555       6.7470      -0.0085 ±0.0187  
+  *hand_T4                                      5.2790       5.3145      +0.0355 ±0.0102  
+  *hand_T6                                      4.2510       4.3070      +0.0560 ±0.0205  
+   cleared_T8                                   0.0720       0.0720      +0.0000 ±0.0042  
+   cleared_T10                                  0.4090       0.4050      -0.0040 ±0.0091  
+   first_elim_T8                                0.3630       0.3660      +0.0030 ±0.0066  
+   self_lost                                    0.0115       0.0110      -0.0005 ±0.0035  
+  *first_empower_turn__ate_T2                   0.0670       0.0385      -0.0285 ±0.0074  
+  *first_empower_turn__ate_T3                   0.1110       0.0775      -0.0335 ±0.0079  
+  *first_empower_turn__ate_T4                   0.2585       0.2140      -0.0445 ±0.0091  
+  *first_empower_turn__ate_T5                   0.4320       0.3850      -0.0470 ±0.0093  
+  *first_empower_turn__ate_T6                   0.5880       0.5435      -0.0445 ±0.0090  
+  *m_empower_events                             3.8995       3.3815      -0.5180 ±0.2540  
+  *m_empower_loyalty                           18.1755      16.3900      -1.7855 ±1.3201  
+  *m_jace_tokens_created                        1.4925       1.4195      -0.0730 ±0.0193  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 612 (30.6%)
+
+[sem_Way_of_the_Deathbringer - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1790       0.1810      +0.0020 ±0.0020  
+   commander_cast_turn__ate_T3                  0.9070       0.9060      -0.0010 ±0.0020  
+   commander_cast_turn__ate_T4                  0.9610       0.9605      -0.0005 ±0.0010  
+  *first_pw_by_T4                               0.6030       0.6095      +0.0065 ±0.0040  
+  *pws_T4                                       0.9750       0.9680      -0.0070 ±0.0063  
+   pws_T6                                       2.5855       2.5790      -0.0065 ±0.0164  
+   pws_T8                                       4.0410       4.0175      -0.0235 ±0.0410  
+   pw_types_T6                                  2.4890       2.4835      -0.0055 ±0.0161  
+   pw_types_T8                                  3.7920       3.7710      -0.0210 ±0.0379  
+  *first_tam_activation_by_T6                   0.0305       0.0355      +0.0050 ±0.0044  
+  *first_tam_activation_by_T8                   0.2240       0.2330      +0.0090 ±0.0083  
+   first_ultimate_by_T8                         0.5600       0.5660      +0.0060 ±0.0080  
+   first_ultimate_by_T10                        0.8135       0.8125      -0.0010 ±0.0071  
+   mana_T4                                      4.0350       4.0385      +0.0035 ±0.0058  
+   mana_T6                                      6.7555       6.7720      +0.0165 ±0.0196  
+  *hand_T4                                      5.2790       5.2610      -0.0180 ±0.0111  
+  *hand_T6                                      4.2510       4.2250      -0.0260 ±0.0228  
+  *cleared_T8                                   0.0720       0.0760      +0.0040 ±0.0037  
+   cleared_T10                                  0.4090       0.4135      +0.0045 ±0.0095  
+  *first_elim_T8                                0.3630       0.3740      +0.0110 ±0.0072  
+   self_lost                                    0.0115       0.0125      +0.0010 ±0.0042  
+   first_empower_turn__ate_T2                   0.0670       0.0655      -0.0015 ±0.0022  
+  *first_empower_turn__ate_T3                   0.1110       0.1065      -0.0045 ±0.0035  
+  *first_empower_turn__ate_T4                   0.2585       0.2425      -0.0160 ±0.0058  
+  *first_empower_turn__ate_T5                   0.4320       0.4070      -0.0250 ±0.0071  
+  *first_empower_turn__ate_T6                   0.5880       0.5485      -0.0395 ±0.0087  
+  *m_empower_events                             3.8995       3.6970      -0.2025 ±0.1252  
+  *m_empower_loyalty                           18.1755      17.0755      -1.1000 ±0.7929  
+  *m_jace_tokens_created                        1.4925       1.4230      -0.0695 ±0.0200  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 626 (31.3%)
+
+[sem_Way_of_the_Healer - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.9070       0.9065      -0.0005 ±0.0017  
+   commander_cast_turn__ate_T4                  0.9610       0.9600      -0.0010 ±0.0014  
+   commander_cast_turn__ate_T6                  0.9865       0.9860      -0.0005 ±0.0010  
+  *first_pw_by_T4                               0.6030       0.6065      +0.0035 ±0.0029  
+   pws_T4                                       0.9750       0.9730      -0.0020 ±0.0034  
+  *pws_T6                                       2.5855       2.5535      -0.0320 ±0.0146  
+  *pws_T8                                       4.0410       3.9870      -0.0540 ±0.0336  
+  *pw_types_T6                                  2.4890       2.4555      -0.0335 ±0.0144  
+  *pw_types_T8                                  3.7920       3.7480      -0.0440 ±0.0299  
+   first_tam_activation_by_T6                   0.0305       0.0330      +0.0025 ±0.0026  
+  *first_tam_activation_by_T8                   0.2240       0.2370      +0.0130 ±0.0078  
+   first_ultimate_by_T8                         0.5600       0.5625      +0.0025 ±0.0064  
+   first_ultimate_by_T10                        0.8135       0.8175      +0.0040 ±0.0069  
+   mana_T4                                      4.0350       4.0330      -0.0020 ±0.0031  
+   mana_T6                                      6.7555       6.7695      +0.0140 ±0.0151  
+  *hand_T4                                      5.2790       5.2715      -0.0075 ±0.0049  
+  *hand_T6                                      4.2510       4.2310      -0.0200 ±0.0166  
+   cleared_T8                                   0.0720       0.0705      -0.0015 ±0.0040  
+   cleared_T10                                  0.4090       0.4030      -0.0060 ±0.0083  
+   first_elim_T8                                0.3630       0.3645      +0.0015 ±0.0058  
+   self_lost                                    0.0115       0.0135      +0.0020 ±0.0034  
+  *first_empower_turn__ate_T3                   0.1110       0.1080      -0.0030 ±0.0024  
+  *first_empower_turn__ate_T4                   0.2585       0.2515      -0.0070 ±0.0039  
+  *first_empower_turn__ate_T5                   0.4320       0.4160      -0.0160 ±0.0058  
+  *first_empower_turn__ate_T6                   0.5880       0.5635      -0.0245 ±0.0068  
+  *m_empower_events                             3.8995       3.6120      -0.2875 ±0.1151  
+  *m_empower_loyalty                           18.1755      16.7460      -1.4295 ±0.6372  
+  *m_jace_tokens_created                        1.4925       1.4515      -0.0410 ±0.0177  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 571 (28.6%)
+
+[sem_Way_of_the_Wildspeaker - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.9070       0.9075      +0.0005 ±0.0010  
+  *first_pw_by_T4                               0.6030       0.6105      +0.0075 ±0.0040  
+   pws_T4                                       0.9750       0.9800      +0.0050 ±0.0052  
+  *pws_T6                                       2.5855       2.6095      +0.0240 ±0.0179  
+  *pws_T8                                       4.0410       4.1485      +0.1075 ±0.0495  
+  *pw_types_T6                                  2.4890       2.5065      +0.0175 ±0.0173  
+  *pw_types_T8                                  3.7920       3.8860      +0.0940 ±0.0459  
+   first_tam_activation_by_T6                   0.0305       0.0315      +0.0010 ±0.0031  
+  *first_tam_activation_by_T8                   0.2240       0.2405      +0.0165 ±0.0088  
+  *first_ultimate_by_T8                         0.5600       0.5815      +0.0215 ±0.0083  
+  *first_ultimate_by_T10                        0.8135       0.8305      +0.0170 ±0.0083  
+   mana_T4                                      4.0350       4.0360      +0.0010 ±0.0031  
+  *mana_T6                                      6.7555       6.7770      +0.0215 ±0.0182  
+   hand_T4                                      5.2790       5.2825      +0.0035 ±0.0064  
+  *hand_T6                                      4.2510       4.2285      -0.0225 ±0.0215  
+   cleared_T8                                   0.0720       0.0760      +0.0040 ±0.0048  
+  *cleared_T10                                  0.4090       0.4270      +0.0180 ±0.0103  
+  *first_elim_T8                                0.3630       0.3770      +0.0140 ±0.0081  
+  *self_lost                                    0.0115       0.0190      +0.0075 ±0.0051  
+   first_empower_turn__ate_T2                   0.0670       0.0675      +0.0005 ±0.0010  
+   first_empower_turn__ate_T3                   0.1110       0.1095      -0.0015 ±0.0022  
+  *first_empower_turn__ate_T4                   0.2585       0.2480      -0.0105 ±0.0049  
+  *first_empower_turn__ate_T5                   0.4320       0.4020      -0.0300 ±0.0076  
+  *first_empower_turn__ate_T6                   0.5880       0.5445      -0.0435 ±0.0089  
+  *m_empower_events                             3.8995       3.1285      -0.7710 ±0.2571  
+  *m_empower_loyalty                           18.1755      12.3325      -5.8430 ±1.4203  
+  *m_jace_tokens_created                        1.4925       1.3675      -0.1250 ±0.0251  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 690 (34.5%)
+
+[sem_Sanctum_Lurker - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0017  
+   commander_cast_turn__ate_T3                  0.9070       0.9055      -0.0015 ±0.0022  
+   commander_cast_turn__ate_T4                  0.9610       0.9600      -0.0010 ±0.0020  
+   commander_cast_turn__ate_T6                  0.9865       0.9860      -0.0005 ±0.0010  
+  *first_pw_by_T4                               0.6030       0.6115      +0.0085 ±0.0047  
+  *pws_T4                                       0.9750       0.9620      -0.0130 ±0.0081  
+  *pws_T6                                       2.5855       2.5625      -0.0230 ±0.0219  
+   pws_T8                                       4.0410       4.0140      -0.0270 ±0.0484  
+  *pw_types_T6                                  2.4890       2.4630      -0.0260 ±0.0221  
+   pw_types_T8                                  3.7920       3.7615      -0.0305 ±0.0447  
+   first_tam_activation_by_T6                   0.0305       0.0320      +0.0015 ±0.0035  
+  *first_tam_activation_by_T8                   0.2240       0.2340      +0.0100 ±0.0089  
+  *first_ultimate_by_T8                         0.5600       0.5695      +0.0095 ±0.0086  
+   first_ultimate_by_T10                        0.8135       0.8170      +0.0035 ±0.0077  
+   mana_T4                                      4.0350       4.0420      +0.0070 ±0.0082  
+   mana_T6                                      6.7555       6.7710      +0.0155 ±0.0198  
+   hand_T4                                      5.2790       5.2750      -0.0040 ±0.0113  
+   hand_T6                                      4.2510       4.2520      +0.0010 ±0.0218  
+   cleared_T8                                   0.0720       0.0675      -0.0045 ±0.0051  
+   cleared_T10                                  0.4090       0.4025      -0.0065 ±0.0104  
+   first_elim_T8                                0.3630       0.3625      -0.0005 ±0.0079  
+   self_lost                                    0.0115       0.0135      +0.0020 ±0.0039  
+   first_empower_turn__ate_T2                   0.0670       0.0660      -0.0010 ±0.0024  
+  *first_empower_turn__ate_T3                   0.1110       0.1050      -0.0060 ±0.0039  
+  *first_empower_turn__ate_T4                   0.2585       0.2275      -0.0310 ±0.0077  
+  *first_empower_turn__ate_T5                   0.4320       0.3870      -0.0450 ±0.0092  
+  *first_empower_turn__ate_T6                   0.5880       0.5355      -0.0525 ±0.0101  
+   m_empower_events                             3.8995       3.6280      -0.2715 ±0.3001  
+   m_empower_loyalty                           18.1755      18.4070      +0.2315 ±1.6288  
+  *m_jace_tokens_created                        1.4925       1.4685      -0.0240 ±0.0228  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m): 748 (37.4%)

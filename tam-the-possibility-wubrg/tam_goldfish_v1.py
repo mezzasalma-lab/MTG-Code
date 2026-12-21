@@ -121,6 +121,12 @@ REWRITE_RECURSION = True              # Rewrite Regrets "Return target creature 
 FATEHOLD_DRAW = True                  # Fatehold Charm, modo 1: "Draw a card." (False = sensibilidade)
 FATEHOLD_EMPOWER = True               # Fatehold Charm, modo 1: "Empower Jace 2." (False = sensibilidade). Modos 2 (devolver magia/criatura) e 3 (+1/+2) nao sao escolhidos: POLITICA MINHA, ver checklist
 BLINK_ETB_CREATURES = True            # blink_value das criaturas com "empower Jace N" no ETB (valor MEU: 8*N + 14, na escala dos Ways)
+AVATAR_LANDFALL = True                # Avatar of Burgeoning Echoes "Landfall — Whenever a land you control enters, empower Jace 2." (todo ponto de entrada de terreno passa por `land_enters`: jogar, fetch e o terreno que a fetch busca)
+AVATAR_MINUS10 = True                 # Avatar of Burgeoning Echoes "Planeswalkers you control have '[-10]: Put a +1/+1 counter on target creature for each land you control.'" (False = sensibilidade: so' o landfall). POLITICA MINHA de quando ativar: ver `_avatar_minus10_s`
+AVATAR_MINUS10_IS_ULT = True          # CONVENCAO MINHA: o [-10] concedido conta como "ultimate" nos contadores (como o [-8] da Kiora e o [-12] do Gauntlet, que tambem sao habilidades concedidas)
+AVATAR_FIRST = True                   # POLITICA MINHA (classe "ordem terreno x payoff de landfall", Regra #10): com o Avatar na mao e um terreno por jogar, conjura o Avatar ANTES do terreno do turno se um ensaio a seco da fase mostrar que o turno nao perde jogada (comandante, planeswalker, mana gasta); False = o terreno vem sempre antes da conjuracao (ordem do motor)
+CRYO_ETB = True                       # Way of the Cryomancer "When ~ enters, empower Jace 5." (False = sensibilidade: so' a habilidade concedida)
+CRYO_COPY = True                      # Way of the Cryomancer "Planeswalkers you control have '[-3]: When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.'" (False = sensibilidade: so' o empower). POLITICA MINHA de quando ativar: ver `_cryo_minus3_s`
 JACERS_ZERO = True                    # Jace, Reality Sculptor 0: "Exile all but the bottom card of each opponent's library. Activate only if there are twenty-five or more loyalty counters among Jaces you control." (biblioteca de oponente nao e' modelada: metrica proxy, nada de estado inventado)
 OPP_PLAYTESTER = False                # perfil do oponente do playtester do Archidekt, calibrado nas taxas dos 5 goldfish manuais do usuario (resultados-ab/2026-10-22-calibracao-playtester/): criatura de oponente de vez em quando em vez de arquetipo, magias raras, atencao baixa. False = o oponente de sempre
 OPP_PLAYTESTER_DEV_PROB = 0.118       # P(o oponente poe 1 criatura em campo) por turno dele, a partir do 3o turno dele (11 criaturas em 31 turnos do usuario x 3 oponentes)
@@ -206,6 +212,7 @@ TAGS = {
     "Way of the Deathbringer": {"way"}, "Way of the Healer": {"way"}, "Way of the Wildspeaker": {"way"},
     "Way of the Mentor": {"way", "mentor"}, "Protege's Awakening": {"protege"}, "Jace's Machinations": {"machinations"},
     "Mindseeker Oculus": {"etbempower"}, "Theorist's Proxy": {"etbempower", "proxy"}, "Arcane Amphisbaena": {"etbempower"}, "Keeper of the Quiet Hour": {"etbempower"},
+    "Avatar of Burgeoning Echoes": {"avatar"}, "Way of the Cryomancer": {"way", "cryo"},
     "Tam's Resistance": {"tamres"}, "Vraska's Final Mercy": {"vfm"}, "Rewrite Regrets": {"rewrite"}, "Fatehold Charm": {"fatehold"},      # candidatas da rodada de 2026-12-18 (fora da lista)
 }
 for _n, _d in _DATA.items():
@@ -1303,7 +1310,13 @@ def enter_triggers(state: GameState, p: Permanent, from_cast: bool = True):
 
 def land_enters(state: GameState, p: Permanent, source: str = ""):
     state.m["lands_entered_total"] += 1
-    # (nenhuma carta da lista tem landfall / "land enters": categoria N/A; Yavimaya/Wrenn/World Tree sao estaticos)
+    # (nenhuma carta da LISTA tem landfall / "land enters": categoria N/A; Yavimaya/Wrenn/World Tree sao estaticos). So' a candidata Avatar of Burgeoning Echoes (2026-12-18) o tem
+    if AVATAR_LANDFALL:
+        for _ in range(count_named(state, "Avatar of Burgeoning Echoes")):
+            if state.game_over:
+                return
+            state.m["avatar_landfall"] += 1
+            empower_jace(state, 2, "avatar")
 
 
 def die_trigger_creature(state: GameState, p: Permanent):
@@ -2240,6 +2253,14 @@ def cast_card(state: GameState, name: str, zone: str = "hand", free: bool = Fals
     on_cast(state, name, zone)
     if state.game_over:
         return True
+    if (CRYO_COPY and getattr(state, "cryo_armed", False) and getattr(state, "cryo_armed_turn", None) == state.turn_id
+            and ("instant" in c.types or "sorcery" in c.types)):
+        # Way of the Cryomancer [-3]: "When you next cast an instant or sorcery spell this turn, copy that spell." A copia nao e' conjurada (nao dispara 'whenever you cast'), e' posta na pilha acima da original e resolve antes dela
+        state.cryo_armed = False
+        state.m["cryo_copies"] += 1
+        resolve_instant_sorcery(state, name, is_copy=True)
+        if state.game_over:
+            return True
     if counterspell_check(state, name):
         if "commander" in c.tags:
             state.commander_in_cz = True
@@ -2287,7 +2308,7 @@ def resolve_spell(state: GameState, name: str, life_pips: int = 0):
 def apply_etb(state: GameState, p: Permanent, from_cast: bool):
     nm = p.card.name
     if "way" in p.card.tags:
-        if nm != "Way of the Mentor" or MENTOR_EMPOWER:
+        if (nm != "Way of the Mentor" or MENTOR_EMPOWER) and (nm != "Way of the Cryomancer" or CRYO_ETB):
             m = re.search(r"empower Jace (\d+)", p.card.text)
             empower_jace(state, int(m.group(1)), "way")
     elif nm == "Sanctum Lurker":
@@ -2400,6 +2421,8 @@ GRANTED = {
     "Ichormoon Gauntlet": [("0", 0), ("-12", -12)],
     "Kiora of Salt and Sand": [("-8", -8)],
     "Sanctum Lurker": [("+2", 2)],
+    "Avatar of Burgeoning Echoes": [("-10", -10)],         # candidata (2026-12-18)
+    "Way of the Cryomancer": [("-3", -3)],                 # candidata (2026-12-18)
 }
 KASMINA = "Kasmina, Enigma Sage"
 EFFECT = {}          # (fonte, chave) -> fn(state, host, x)
@@ -2541,7 +2564,7 @@ def remove_ult(src: str, key: str, cost) -> bool:
            ("Oko, Thief of Crowns", "-5"), ("The Eternal Wanderer", "-4"), ("Vraska, Betrayal's Sting", "-9"), ("Elspeth, Sun's Champion", "-7"), ("Kasmina, Enigma Sage", "-8"),
            ("Vronos, Masked Inquisitor", "-7"), ("Aminatou, the Fateshifter", "-6"), ("Tezzeret the Seeker", "-5"), ("Garruk Wildspeaker", "-4"), ("Garruk, Curse Breaker", "-4"),
            ("Ichormoon Gauntlet", "-12"), ("Kiora of Salt and Sand", "-8"), ("Teferi's Talent", "-12"), ("Liliana's Talent", "-8")}
-    return (src, key) in ult
+    return (src, key) in ult or (AVATAR_MINUS10_IS_ULT and (src, key) == ("Avatar of Burgeoning Echoes", "-10"))
 
 
 # ---------- helpers de politica ----------
@@ -4311,6 +4334,51 @@ def _kiora_leviathan_s(state, host):
     return 72
 
 
+def avatar_target(state: GameState) -> Optional[Permanent]:
+    """Alvo do [-10] do Avatar: a criatura que ataca neste turno com mais poder; sem atacante pronto, nenhum (a habilidade nao vale a pena)."""
+    cs = [p for p in creatures(state) if can_attack(state, p)]
+    return max(cs, key=lambda q: (power(state, q), -q.uid)) if cs else None
+
+
+@eff("Avatar of Burgeoning Echoes", "-10")
+def _avatar_minus10(state, host, x):
+    n = n_lands(state)
+    tgt = avatar_target(state) or (max(creatures(state), key=lambda q: (power(state, q), -q.uid)) if creatures(state) else None)
+    state.m["avatar_m10_resolved"] += 1
+    if tgt is not None and n > 0:
+        put_counters(state, tgt, "p1p1", n, "avatar")
+        state.m["avatar_m10_counters"] += n
+
+
+@sc("Avatar of Burgeoning Echoes", "-10")
+def _avatar_minus10_s(state, host):
+    """POLITICA MINHA: so' com um atacante pronto neste turno (a criatura que ganha os contadores ataca de verdade) e ate' o fim da fase 1; valor 44 (abaixo do [-3] da Jace token, 54, que compra uma carta)."""
+    if not AVATAR_MINUS10 or state.phase != "main1":
+        return None
+    return 44 if avatar_target(state) is not None else None
+
+
+COPY_WORTHY = {"ripples", "entrust", "protege", "machinations", "vfm", "tamres", "rewrite", "fatehold"}
+
+
+@eff("Way of the Cryomancer", "-3")
+def _cryo_minus3(state, host, x):
+    state.cryo_armed = True
+    state.cryo_armed_turn = state.turn_id
+    state.m["cryo_arms"] += 1
+
+
+@sc("Way of the Cryomancer", "-3")
+def _cryo_minus3_s(state, host):
+    """POLITICA MINHA: so' arma a copia se ha' na mao uma magia que vale copiar (proliferate de novo, 2o Entrust, empower de novo) JA' conjuravel com o mana de agora, e o planeswalker sobrevive (lealdade >= 4);
+    nao arma duas vezes no mesmo turno."""
+    if not CRYO_COPY or getattr(state, "cryo_armed_turn", None) == state.turn_id or loyalty(host) < 4:
+        return None
+    if any((CARD_DB[h].tags & COPY_WORTHY) and can_cast_name(state, h) for h in dict.fromkeys(state.hand)):
+        return 50
+    return None
+
+
 @eff("Sanctum Lurker", "+2")
 def _lurker_plus2(state, host, x):
     damage_each_opp(state, 1, "sanctum_lurker")
@@ -4373,7 +4441,7 @@ CARD_PRIORITY = {
     "Way of the Wildspeaker": 70, "Way of the Mind Sculptor": 66, "Way of the Paradox": 72, "Way of the Necromancer": 55, "Way of the Deathbringer": 62, "Way of the Healer": 60,
     "Way of the Pyromancer": 50, "Way of the Warlord": 52,
     "Way of the Mentor": 58, "Protege's Awakening": 54, "Jace's Machinations": 50, "Jace, Reality Sculptor": 62,       # candidatas (2026-12-18): prioridades MINHAS, na faixa dos Ways e PWs de custo parecido
-    "Mindseeker Oculus": 56, "Theorist's Proxy": 50, "Tam's Resistance": 52, "Vraska's Final Mercy": 52, "Fatehold Charm": 46, "Rewrite Regrets": 48, "Arcane Amphisbaena": 44, "Keeper of the Quiet Hour": 44,
+    "Avatar of Burgeoning Echoes": 60, "Way of the Cryomancer": 52, "Mindseeker Oculus": 56, "Theorist's Proxy": 50, "Tam's Resistance": 52, "Vraska's Final Mercy": 52, "Fatehold Charm": 46, "Rewrite Regrets": 48, "Arcane Amphisbaena": 44, "Keeper of the Quiet Hour": 44,
 }
 THREAT_POWER = 3
 WIPE_MIN_OPP_POWER = 8
@@ -4470,7 +4538,7 @@ def pw_keep_value(state: GameState, p: Permanent) -> float:
     return v
 
 
-def resolve_instant_sorcery(state: GameState, name: str):
+def resolve_instant_sorcery(state: GameState, name: str, is_copy: bool = False):
     t = CARD_DB[name].tags
     dest = "graveyard"
     if "blasphemous" in t:
@@ -4593,6 +4661,8 @@ def resolve_instant_sorcery(state: GameState, name: str):
                 if b is not None and (p.ctr.get("loyalty", 0), p.ctr.get("p1p1", 0), p.ctr.get("time", 0)) != b and is_pw(p):
                     phase_out(state, p)
             state.m["ripples_phase_outs"] += 1
+    if is_copy:
+        return                                    # a copia deixa de existir ao resolver: nao vai ao cemiterio nem arma rebound
     if state.rebound_armed and state.cast_zone == "hand" and name in ("Entrust the Spark", "Ripples of Potential", "Overwrite the Multiverse", "Blasphemous Act", "Promise of Loyalty") and name not in state.rebound_pending:
         state.rebound_armed = False
         state.rebound_pending.append(name)
@@ -5380,10 +5450,56 @@ def main_phase(state: GameState, phase: str):
         empty_pool(state)
 
 
+AVATAR_PROBE_ANYWHERE = 0      # diagnostico: ensaios a seco do Avatar rodados (inclusive nas copias); nao afeta o jogo
+
+
+def _probe_value(state: GameState) -> tuple:
+    """O que o ensaio compara: comandante em campo (1/0), planeswalkers que NAO sao a ficha de Jace, mana gasta no turno."""
+    return (0 if state.commander_in_cz else 1,
+            sum(1 for p in state.battlefield if is_pw(p) and p.card.name != "Jace Token"),
+            state.m["mana_spent_total"])
+
+
+def avatar_first(state: GameState):
+    """AVATAR_FIRST (politica minha): o terreno do turno so' dispara o landfall do Avatar se o Avatar ja' estiver em campo. Com o Avatar na mao, castavel SEM o terreno, e um terreno por jogar, roda dois ensaios a seco
+    da fase (copia profunda; `memo` novo por copia; as cartas de CARD_DB nao sao copiadas): A = a ordem do motor (terreno primeiro); B = conjura o Avatar e depois a ordem do motor. Conjura o Avatar antes
+    se B nao perde nada em (comandante, planeswalkers, mana gasta) em relacao a A; empate = Avatar primeiro (so' ele traz o landfall). So' le o estado real (o que muda e' a ordem)."""
+    global AVATAR_PROBE_ANYWHERE
+    av = "Avatar of Burgeoning Echoes"
+    if getattr(state, "_probe", False) or av not in state.hand or state.lands_played_this_turn >= land_drops_available(state):
+        return
+    if not any("land" in CARD_DB[c].types for c in state.hand) or not can_cast_name(state, av):
+        return
+    AVATAR_PROBE_ANYWHERE += 1
+    keep = {id(c): c for c in CARD_DB.values()}
+    a = copy.deepcopy(state, dict(keep))
+    b = copy.deepcopy(state, dict(keep))
+    for x in (a, b):
+        x._probe = True
+        x.log = []
+        x.verbose = False
+    _main_phase_body(a)
+    cast_card(b, av)
+    _main_phase_body(b)
+    if _probe_value(b) >= _probe_value(a):
+        state.m["avatar_first_casts"] += 1
+        cast_card(state, av)
+    else:
+        state.m["avatar_first_rejected"] += 1
+
+
 def _main_phase(state: GameState, phase: str):
     if state.game_over:
         return
     state.phase = phase
+    if AVATAR_LANDFALL and AVATAR_FIRST:
+        avatar_first(state)
+        if state.game_over:
+            return
+    _main_phase_body(state)
+
+
+def _main_phase_body(state: GameState):
     play_land_phase(state)
     activate_planeswalkers(state, pre=True)
     if COMBO_EXECUTE:
