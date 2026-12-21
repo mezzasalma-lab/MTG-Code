@@ -411340,5 +411340,113 @@
     "toughness": null,
     "type_line": "Artifact — Equipment",
     "game_changer": false
+  },
+  "Zombify": {
+    "cmc": 4.0,
+    "collector_number": "187",
+    "color_identity": [
+      "B"
+    ],
+    "colors": [
+      "B"
+    ],
+    "keywords": [],
+    "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "legal",
+      "predh": "legal",
+      "tlr": "not_legal"
+    },
+    "loyalty": null,
+    "mana_cost": "{3}{B}",
+    "name": "Zombify",
+    "oracle_text": "Return target creature card from your graveyard to the battlefield.",
+    "power": null,
+    "prices": {
+      "usd": "0.27",
+      "usd_foil": "0.31",
+      "usd_etched": null,
+      "eur": "0.16",
+      "eur_foil": "0.20",
+      "tix": "0.03"
+    },
+    "released_at": "2024-11-15",
+    "scryfall_uri": "https://scryfall.com/card/fdn/187/zombify?utm_source=api",
+    "set": "fdn",
+    "toughness": null,
+    "type_line": "Sorcery",
+    "game_changer": false
+  },
+  "Hive of the Eye Tyrant": {
+    "cmc": 0.0,
+    "collector_number": "258",
+    "color_identity": [
+      "B"
+    ],
+    "colors": [],
+    "keywords": [],
+    "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+    },
+    "loyalty": null,
+    "mana_cost": "",
+    "name": "Hive of the Eye Tyrant",
+    "oracle_text": "If you control two or more other lands, this land enters tapped.\n{T}: Add {B}.\n{3}{B}: Until end of turn, this land becomes a 3/3 black Beholder creature with menace and \"Whenever this creature attacks, exile target card from defending player's graveyard.\" It's still a land.",
+    "power": null,
+    "prices": {
+      "usd": "0.39",
+      "usd_foil": "0.55",
+      "usd_etched": null,
+      "eur": "1.17",
+      "eur_foil": "1.19",
+      "tix": "0.02"
+    },
+    "released_at": "2021-07-23",
+    "scryfall_uri": "https://scryfall.com/card/afr/258/hive-of-the-eye-tyrant?utm_source=api",
+    "set": "afr",
+    "toughness": null,
+    "type_line": "Land",
+    "game_changer": false
   }
 }
