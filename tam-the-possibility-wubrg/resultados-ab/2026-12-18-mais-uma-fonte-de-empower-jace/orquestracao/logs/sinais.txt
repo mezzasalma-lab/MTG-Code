@@ -7,3 +7,4 @@ ab5_10000 fim 19:38:34
 bateria inicio 2026-12-21 19:51:38 sim=ca62de8d2e83
 smoke fim 19:57:22
 bitid fim 20:20:56
+reg_lista fim 20:30:18
