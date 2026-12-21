@@ -163,7 +163,8 @@
    "status": "a confirmar",
    "nos_decks_do_repositorio": [
     "tam-the-possibility-wubrg"
-   ]
+   ],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 5"
   },
   {
    "nome_informado": "Way of the Healer",
@@ -176,7 +177,8 @@
    "status": "a confirmar",
    "nos_decks_do_repositorio": [
     "tam-the-possibility-wubrg"
-   ]
+   ],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 6"
   },
   {
    "nome_informado": "Way of the Mentor",
@@ -187,7 +189,8 @@
    "valor_informado": null,
    "observacao": "Aparece na foto da outra conversa e NAO estava na lista confirmada; posse e acabamento a confirmar pelo usuario.",
    "status": "a confirmar",
-   "nos_decks_do_repositorio": []
+   "nos_decks_do_repositorio": [],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 7"
   },
   {
    "nome_informado": "Way of the Warlord",
@@ -200,7 +203,8 @@
    "status": "a confirmar",
    "nos_decks_do_repositorio": [
     "tam-the-possibility-wubrg"
-   ]
+   ],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 8"
   },
   {
    "nome_informado": "Way of the Wildspeaker",
@@ -213,7 +217,8 @@
    "status": "a confirmar",
    "nos_decks_do_repositorio": [
     "tam-the-possibility-wubrg"
-   ]
+   ],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 9"
   },
   {
    "nome_informado": "Chandra, Chill of Compliance",
@@ -226,7 +231,8 @@
    "status": "a confirmar",
    "nos_decks_do_repositorio": [
     "tam-the-possibility-wubrg"
-   ]
+   ],
+   "visivel_na_foto_2026-12-21": "nao encontrada em nenhuma posicao legivel"
   },
   {
    "nome_informado": "Command Tower",
@@ -237,7 +243,8 @@
    "valor_informado": null,
    "observacao": "Aparece na foto da outra conversa e NAO estava na lista confirmada; posse e acabamento a confirmar pelo usuario.",
    "status": "a confirmar",
-   "nos_decks_do_repositorio": "47 listas (terreno de identidade)"
+   "nos_decks_do_repositorio": "47 listas (terreno de identidade)",
+   "visivel_na_foto_2026-12-21": "fileira 2, pos. 4"
   },
   {
    "nome_informado": "Hall of Echoes",
@@ -248,7 +255,8 @@
    "valor_informado": null,
    "observacao": "Aparece na foto da outra conversa e NAO estava na lista confirmada; posse e acabamento a confirmar pelo usuario.",
    "status": "a confirmar",
-   "nos_decks_do_repositorio": []
+   "nos_decks_do_repositorio": [],
+   "visivel_na_foto_2026-12-21": "fileira 2, pos. 5"
   },
   {
    "nome_informado": "Academy Manufactor",
@@ -262,7 +270,8 @@
    "nos_decks_do_repositorio": [
     "captain-storm-izzet",
     "vihaan-goldwaker-mardu"
-   ]
+   ],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 4"
   },
   {
    "nome_informado": "Hive of the Eye Tyrant",
@@ -273,7 +282,8 @@
    "valor_informado": null,
    "observacao": "Aparece na foto da outra conversa e NAO estava na lista confirmada; posse e acabamento a confirmar pelo usuario.",
    "status": "a confirmar",
-   "nos_decks_do_repositorio": []
+   "nos_decks_do_repositorio": [],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 3"
   },
   {
    "nome_informado": "Yuna, Hope of Spira",
@@ -284,7 +294,8 @@
    "valor_informado": null,
    "observacao": "Aparece na foto da outra conversa e NAO estava na lista confirmada; posse e acabamento a confirmar pelo usuario.",
    "status": "a confirmar",
-   "nos_decks_do_repositorio": []
+   "nos_decks_do_repositorio": [],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 11"
   },
   {
    "nome_informado": "Vraska's Final Mercy",
@@ -295,7 +306,8 @@
    "valor_informado": null,
    "observacao": "Aparece na foto da outra conversa e NAO estava na lista confirmada; posse e acabamento a confirmar pelo usuario.",
    "status": "a confirmar",
-   "nos_decks_do_repositorio": []
+   "nos_decks_do_repositorio": [],
+   "visivel_na_foto_2026-12-21": "fileira 3, pos. 10"
   }
  ],
  "nao_identificadas": [
@@ -306,6 +318,198 @@
   {
    "descricao": "os dois Jaces (a outra conversa os considerou do usuario porque ele disse isso; nao apareceram na foto nem na lista; nomes nao informados)",
    "status": "nao identificada"
+  },
+  {
+   "descricao": "Identity Echo: aparece na foto de 2026-12-21 (fileira 2, pos. 3) e nao estava em nenhuma lista dele; posse a confirmar",
+   "status": "a confirmar"
   }
- ]
+ ],
+ "foto_2026-12-21": {
+  "arquivo": "dados/2026-12-21-foto-foil-enviada-pelo-usuario.webp",
+  "origem": "foto enviada pelo usuario em 2026-12-21 com a frase 'A foto foil essa aqui' (resposta a pergunta sobre as 12 cartas a confirmar); 31 cartas em 3 fileiras",
+  "metodo": "leitura por mim, a olho, em recortes ampliados da foto (1456x819, baixa nitidez); titulo, tipo e texto so entram como legiveis quando aparecem na foto; 'texto bate' = o texto parcial visivel confere com o oraculo do cache; foil NAO se decide por foto",
+  "fileira_1": [
+   {
+    "pos": 1,
+    "leitura": "Legendary Enchantment azul-acinzentada, titulo 'Way of the ...' parcial",
+    "status": "compativel com Way of the Cryomancer (confirmada, foil); nao e leitura certa"
+   },
+   {
+    "pos": 2,
+    "leitura": "Legendary Enchantment vermelho-amarronzada, titulo 'Way of the ...' parcial",
+    "status": "compativel com Way of the Pyromancer (confirmada, foil); nao e leitura certa"
+   },
+   {
+    "pos": 3,
+    "leitura": "Legendary Enchantment cinza-azulada, titulo 'Way of the ...' parcial",
+    "status": "compativel com Way of the Mind Sculptor (confirmada, foil); nao e leitura certa"
+   },
+   {
+    "pos": 4,
+    "leitura": "Legendary Enchantment esverdeada, titulo 'Way of the ...' parcial",
+    "status": "compativel com Way of the Paradox (confirmada, foil); nao e leitura certa"
+   },
+   {
+    "pos": 5,
+    "leitura": "carta amassada amarelo-esverdeada",
+    "status": "ilegivel"
+   },
+   {
+    "pos": 6,
+    "leitura": "carta clara, arte em tons de cinza",
+    "status": "ilegivel"
+   },
+   {
+    "pos": 7,
+    "leitura": "Legendary Creature laranja",
+    "status": "ilegivel"
+   },
+   {
+    "pos": 8,
+    "leitura": "Legendary Creature escura",
+    "status": "ilegivel"
+   },
+   {
+    "pos": 9,
+    "leitura": "Creature — Human Wizard azul, com texto 'Whenever you cast a noncreature spell ...'",
+    "status": "ilegivel (o oraculo de Seasoned Cryomancer, a unica FRA Human Wizard azul que testei, NAO bate)"
+   }
+  ],
+  "fileira_2": [
+   {
+    "pos": 1,
+    "leitura": "Legendary Planeswalker escuro, arte estendida, 3 habilidades de lealdade, titulo ilegivel",
+    "status": "ilegivel; pode ser um dos dois Jaces, mas nao leio isso"
+   },
+   {
+    "pos": 2,
+    "leitura": "Sorcery vermelha, arte estendida, titulo ilegivel",
+    "status": "ilegivel"
+   },
+   {
+    "pos": 3,
+    "leitura": "Enchantment vermelha, titulo cortado ('...ity Echo')",
+    "nome": "Identity Echo",
+    "status": "texto bate com o oraculo; NAO estava em nenhuma lista do usuario"
+   },
+   {
+    "pos": 4,
+    "leitura": "Land, titulo 'Command Tow...'",
+    "nome": "Command Tower",
+    "status": "legivel"
+   },
+   {
+    "pos": 5,
+    "leitura": "Land, titulo 'Hall of Echoes'",
+    "nome": "Hall of Echoes",
+    "status": "legivel"
+   },
+   {
+    "pos": 6,
+    "leitura": "Land — Island, titulo 'Theorist's Sanc...'",
+    "nome": "Theorist's Sanctum",
+    "status": "legivel (confirmada, foil)"
+   },
+   {
+    "pos": 7,
+    "leitura": "Legendary Planeswalker, titulo 'Garruk, Veiled Bu...'",
+    "nome": "Garruk, Veiled Butcher",
+    "status": "legivel (confirmada, extended)"
+   },
+   {
+    "pos": 8,
+    "leitura": "Legendary Planeswalker, habilidades +2 / -3 / -4 com 'Untap up to ...', 'Create a 4/4 ...', titulo ilegivel",
+    "nome": "Garruk, Curse Breaker",
+    "status": "texto bate com o oraculo (confirmada, extended)"
+   },
+   {
+    "pos": 9,
+    "leitura": "Creature — Elf Druid, 'Vigilance', titulo parcial 'Emeritus of Abunda...'",
+    "nome": "Emeritus of Abundance",
+    "status": "legivel (confirmada, extended foil)"
+   },
+   {
+    "pos": 10,
+    "leitura": "Creature — Horror, titulo 'Sanctum Lurker'",
+    "nome": "Sanctum Lurker",
+    "status": "legivel (confirmada)"
+   },
+   {
+    "pos": 11,
+    "leitura": "carta escura com simbolo de infinito e caixa de texto em rolo, titulo ilegivel",
+    "status": "ilegivel; a moldura e compativel com o 'silver scroll' do Zombify (confirmada), nao e leitura certa"
+   }
+  ],
+  "fileira_3": [
+   {
+    "pos": 1,
+    "leitura": "Legendary Planeswalker, titulo 'Ajani Resolute'",
+    "nome": "Ajani Resolute",
+    "status": "legivel (confirmada, extended)"
+   },
+   {
+    "pos": 2,
+    "leitura": "Legendary Planeswalker, titulo 'Ajani Unrelenting'",
+    "nome": "Ajani Unrelenting",
+    "status": "legivel (confirmada, extended)"
+   },
+   {
+    "pos": 3,
+    "leitura": "Land, moldura de dungeon, titulo '... Hive ... Eye T...', texto 'becomes a 3/3 black ...'",
+    "nome": "Hive of the Eye Tyrant",
+    "status": "legivel"
+   },
+   {
+    "pos": 4,
+    "leitura": "Artifact Creature, titulo 'Academ...', texto 'If you would create a ... Treasure tok... of each'",
+    "nome": "Academy Manufactor",
+    "status": "legivel; texto bate"
+   },
+   {
+    "pos": 5,
+    "leitura": "Legendary Enchantment, titulo 'Way of the De...'",
+    "nome": "Way of the Deathbringer",
+    "status": "titulo parcial; no cache so ha uma carta 'Way of the De...'"
+   },
+   {
+    "pos": 6,
+    "leitura": "Legendary Enchantment, titulo 'Way of the Heal...'",
+    "nome": "Way of the Healer",
+    "status": "legivel"
+   },
+   {
+    "pos": 7,
+    "leitura": "Legendary Enchantment, titulo 'Way of the Me...'",
+    "nome": "Way of the Mentor",
+    "status": "titulo parcial; 'Me...' separa Mentor de Mind Sculptor"
+   },
+   {
+    "pos": 8,
+    "leitura": "Legendary Enchantment vermelha, titulo 'Way of the W...'",
+    "nome": "Way of the Warlord",
+    "status": "titulo parcial; pela cor vermelha (Wildspeaker e verde)"
+   },
+   {
+    "pos": 9,
+    "leitura": "Legendary Enchantment, titulo 'Way of the Wild...'",
+    "nome": "Way of the Wildspeaker",
+    "status": "legivel"
+   },
+   {
+    "pos": 10,
+    "leitura": "Sorcery, titulo 'Vraska's Final Mer...', 'Choose one — You lose 2 life ...'",
+    "nome": "Vraska's Final Mercy",
+    "status": "legivel; texto bate"
+   },
+   {
+    "pos": 11,
+    "leitura": "Legendary Creature — Human Cleric, 3/5, em sleeve, titulo 'Yuna, Hope of Spira'",
+    "nome": "Yuna, Hope of Spira",
+    "status": "legivel"
+   }
+  ],
+  "contagem": "31 cartas: 19 legiveis ou com texto que bate, 4 compativeis com a lista confirmada, 8 ilegiveis (fileira 1: posicoes 5 a 9; fileira 2: posicoes 1, 2 e 11)",
+  "das_12_a_confirmar": "11 aparecem na foto (Deathbringer, Healer, Mentor, Warlord, Wildspeaker, Command Tower, Hall of Echoes, Academy Manufactor, Hive of the Eye Tyrant, Yuna, Vraska's Final Mercy); Chandra, Chill of Compliance NAO aparece em nenhuma posicao legivel",
+  "os_dois_jaces": "nenhum Jace legivel na foto; a fileira 2, posicao 1, e um Planeswalker de 3 habilidades com titulo ilegivel"
+ }
 }
