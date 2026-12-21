@@ -10,3 +10,6 @@ bitid fim 20:20:56
 reg_lista fim 20:30:18
 reg_cands fim 21:24:36
 det1 fim 21:26:02
+det2 fim 21:27:40
+det3 fim 21:29:06
+bateria fim 2026-12-21 21:29:06
