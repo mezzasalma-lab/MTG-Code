@@ -1,0 +1,78 @@
+DEPOIS (arquivo vivo): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas=[] | candidatas na biblioteca=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+   200 partidas modo playtester: excecoes=0
+ANTES (snapshot): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas=[] | candidatas na biblioteca=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+   200 partidas modo playtester: excecoes=0
+VARIANTE Way of the Mentor no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | mentor_triggers: soma=179 partidas>0=17
+   200 partidas, modo resiliencia: excecoes=0 | mentor_triggers: soma=141 partidas>0=11
+   200 partidas, modo playtester: excecoes=0 | mentor_triggers: soma=195 partidas>0=14
+VARIANTE Protege's Awakening no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | protege_resolved: soma=76 partidas>0=76
+   200 partidas, modo resiliencia: excecoes=0 | protege_resolved: soma=41 partidas>0=41
+   200 partidas, modo playtester: excecoes=0 | protege_resolved: soma=65 partidas>0=65
+VARIANTE Jace's Machinations no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | machinations_resolved: soma=76 partidas>0=76
+   200 partidas, modo resiliencia: excecoes=0 | machinations_resolved: soma=41 partidas>0=41
+   200 partidas, modo playtester: excecoes=0 | machinations_resolved: soma=66 partidas>0=66
+VARIANTE Jace, Reality Sculptor no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | jace_rs_plus1_islands: soma=263 partidas>0=44 | jace_rs_minus3: soma=0 partidas>0=0 | jace_rs_zero_activations: soma=14 partidas>0=14
+   200 partidas, modo resiliencia: excecoes=0 | jace_rs_plus1_islands: soma=101 partidas>0=22 | jace_rs_minus3: soma=71 partidas>0=34 | jace_rs_zero_activations: soma=6 partidas>0=6
+   200 partidas, modo playtester: excecoes=0 | jace_rs_plus1_islands: soma=258 partidas>0=46 | jace_rs_minus3: soma=15 partidas>0=6 | jace_rs_zero_activations: soma=16 partidas>0=16
+VARIANTE Mindseeker Oculus no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | etb_creature_empowers: soma=67 partidas>0=53
+   200 partidas, modo resiliencia: excecoes=0 | etb_creature_empowers: soma=42 partidas>0=40
+   200 partidas, modo playtester: excecoes=0 | etb_creature_empowers: soma=56 partidas>0=48
+VARIANTE Theorist's Proxy no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | etb_creature_empowers: soma=62 partidas>0=53 | proxy_activations: soma=0 partidas>0=0
+   200 partidas, modo resiliencia: excecoes=0 | etb_creature_empowers: soma=53 partidas>0=50 | proxy_activations: soma=38 partidas>0=37
+   200 partidas, modo playtester: excecoes=0 | etb_creature_empowers: soma=66 partidas>0=56 | proxy_activations: soma=49 partidas>0=44
+VARIANTE Tam's Resistance no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | tamres_resolved: soma=87 partidas>0=87 | tamres_counters: soma=74 partidas>0=74
+   200 partidas, modo resiliencia: excecoes=0 | tamres_resolved: soma=68 partidas>0=68 | tamres_counters: soma=51 partidas>0=51
+   200 partidas, modo playtester: excecoes=0 | tamres_resolved: soma=84 partidas>0=84 | tamres_counters: soma=71 partidas>0=71
+VARIANTE Vraska's Final Mercy no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | vfm_resolved: soma=45 partidas>0=45 | vfm_mode_empower: soma=45 partidas>0=45
+   200 partidas, modo resiliencia: excecoes=0 | vfm_resolved: soma=37 partidas>0=37 | vfm_mode_empower: soma=24 partidas>0=24
+   200 partidas, modo playtester: excecoes=0 | vfm_resolved: soma=48 partidas>0=48 | vfm_mode_empower: soma=48 partidas>0=48
+VARIANTE Rewrite Regrets no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | rewrite_resolved: soma=27 partidas>0=27 | rewrite_returns: soma=20 partidas>0=20
+   200 partidas, modo resiliencia: excecoes=0 | rewrite_resolved: soma=20 partidas>0=20 | rewrite_returns: soma=20 partidas>0=20
+   200 partidas, modo playtester: excecoes=0 | rewrite_resolved: soma=29 partidas>0=29 | rewrite_returns: soma=28 partidas>0=28
+VARIANTE Fatehold Charm no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | fatehold_resolved: soma=78 partidas>0=78
+   200 partidas, modo resiliencia: excecoes=0 | fatehold_resolved: soma=57 partidas>0=57
+   200 partidas, modo playtester: excecoes=0 | fatehold_resolved: soma=72 partidas>0=72
+VARIANTE Arcane Amphisbaena no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | etb_creature_empowers: soma=64 partidas>0=53
+   200 partidas, modo resiliencia: excecoes=0 | etb_creature_empowers: soma=56 partidas>0=50
+   200 partidas, modo playtester: excecoes=0 | etb_creature_empowers: soma=64 partidas>0=56
+VARIANTE Keeper of the Quiet Hour no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | etb_creature_empowers: soma=46 partidas>0=40
+   200 partidas, modo resiliencia: excecoes=0 | etb_creature_empowers: soma=27 partidas>0=27
+   200 partidas, modo playtester: excecoes=0 | etb_creature_empowers: soma=45 partidas>0=40
+VARIANTE Avatar of Burgeoning Echoes no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | avatar_landfall: soma=281 partidas>0=59 | avatar_first_casts: soma=17 partidas>0=17
+   200 partidas, modo resiliencia: excecoes=0 | avatar_landfall: soma=157 partidas>0=45 | avatar_first_casts: soma=11 partidas>0=11
+   200 partidas, modo playtester: excecoes=0 | avatar_landfall: soma=250 partidas>0=56 | avatar_first_casts: soma=15 partidas>0=15
+VARIANTE Way of the Cryomancer no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | cryo_arms: soma=5 partidas>0=4
+   200 partidas, modo resiliencia: excecoes=0 | cryo_arms: soma=7 partidas>0=5
+   200 partidas, modo playtester: excecoes=0 | cryo_arms: soma=6 partidas>0=4
+VARIANTE Way of the Mentor no lugar de Teferi's Talent {'FOOD_SACRIFICE_LIFE': True}: cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | mentor_triggers: soma=180 partidas>0=18 | food_sacrifices: soma=5 partidas>0=5
+   200 partidas, modo resiliencia: excecoes=0 | mentor_triggers: soma=144 partidas>0=14 | food_sacrifices: soma=4 partidas>0=4
+   200 partidas, modo playtester: excecoes=0 | mentor_triggers: soma=198 partidas>0=15 | food_sacrifices: soma=6 partidas>0=6
+VARIANTE Jace's Machinations no lugar de Teferi's Talent {'MACH_OPP_TURN': True}: cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | machinations_resolved: soma=61 partidas>0=61 | machinations_cast_in_opp_turn: soma=18 partidas>0=18
+   200 partidas, modo resiliencia: excecoes=0 | machinations_resolved: soma=37 partidas>0=37 | machinations_cast_in_opp_turn: soma=22 partidas>0=22
+   200 partidas, modo playtester: excecoes=0 | machinations_resolved: soma=54 partidas>0=54 | machinations_cast_in_opp_turn: soma=19 partidas>0=19
+VARIANTE Controle inerte (harness) no lugar de Teferi's Talent : cartas=99 | distintas=99 | presente=1 | Teferi's Talent presente=0 | desconhecidas=[]
+   200 partidas, modo padrao: excecoes=0 | (sem contador: corpo inerte)
+   200 partidas, modo resiliencia: excecoes=0 | (sem contador: corpo inerte)
+   200 partidas, modo playtester: excecoes=0 | (sem contador: corpo inerte)
+contadores de uso com soma 0 nos 3 modos (esperado vazio, senao a verificacao e' vacua): nenhum
+chaves no arquivo vivo: MENTOR_EMPOWER=True, MENTOR_LIFEGAIN=True, FOOD_SACRIFICE_LIFE=False, PROTEGE_EMPOWER=True, PROTEGE_DRAW=True, MACH_EMPOWER=True, MACH_OPP_TURN=False, JACERS_PLUS1=True, JACERS_MINUS3=True, JACERS_ZERO=True, ETB_CREATURE_EMPOWER=True, PROXY_PROTECT=True, TAMRES_EMPOWER=True, TAMRES_COUNTER=True, VFM_EMPOWER=True, VFM_KILL_MODE=True, REWRITE_EMPOWER=True, REWRITE_RECURSION=True, FATEHOLD_DRAW=True, FATEHOLD_EMPOWER=True, BLINK_ETB_CREATURES=True, AVATAR_LANDFALL=True, AVATAR_MINUS10=True, AVATAR_MINUS10_IS_ULT=True, AVATAR_FIRST=True, CRYO_ETB=True, CRYO_COPY=True

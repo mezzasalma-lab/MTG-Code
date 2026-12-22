@@ -1,0 +1,16 @@
+
+######## NOSSA
+compra/impulse: 12 -> ['Big Score', 'Black Market Connections', "Caretaker's Talent", 'Deadly Dispute', 'Gleaming Splendor', 'Inspired Tinkering', 'Mari, the Killing Quill', 'Professional Face-Breaker', 'Prosper, Tome-Bound', 'Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel', 'Smothering Tithe', 'Unexpected Windfall']
+remocao direcionada: 5 -> ['Deadly Derision', 'Mayhem Devil', 'Path to Exile', 'Requisition Raid', 'Shoot the Sheriff']
+varredura de mesa: 2 -> ['Blasphemous Act', 'Mythos of Snapdax']
+recursao (cemiterio): 5 -> ['Back in Town', "Lich-Knights' Conquest", 'Phyrexian Reclamation', "Sevinne's Reclamation", 'Witch of the Moors']
+protecao: 2 -> ['Boros Charm', "Teferi's Protection"]
+tutor: 0 -> []
+
+######## OLIVIA
+compra/impulse: 13 -> ['Bennie Bracks, Zoologist', 'Black Market Connections', 'Breena, the Demagogue', "Caretaker's Talent", 'Charming Scoundrel', 'Dihada, Binder of Wills', 'Discerning Financier', 'Mari, the Killing Quill', 'Moonstone Eulogist', 'Rabble Rousing', 'Seize the Spotlight', 'Smothering Tithe', "Smuggler's Share"]
+remocao direcionada: 7 -> ['Alibou, Ancient Witness', 'Anguished Unmaking', 'Hell to Pay', 'Lobelia Sackville-Baggins', 'Misfortune Teller', 'Rose Room Treasurer', 'Swords to Plowshares']
+varredura de mesa: 2 -> ['Austere Command', 'Structural Assault']
+recursao (cemiterio): 1 -> ['Layla Hassan']
+protecao: 3 -> ['Boros Charm', 'Dihada, Binder of Wills', 'Purphoros, Bronze-Blooded']
+tutor: 0 -> []

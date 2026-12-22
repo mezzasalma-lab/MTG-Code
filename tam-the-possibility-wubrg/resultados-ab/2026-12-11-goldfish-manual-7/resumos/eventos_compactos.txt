@@ -1,0 +1,160 @@
+=== T1 (9 eventos)
+   0 Zagoth Triome                      IiOJwY  library→hand               
+   1 Garruk Wildspeaker                 UHTkEz  library→hand               
+   2 Chromatic Orrery                   ebQqaO  library→hand               
+   3 Overwrite the Multiverse           Q1Qpro  library→hand               
+   4 Undergrowth Stadium                sMVSQy  library→hand               
+   5 Spara's Headquarters               EUX8zr  library→hand               
+   6 Bloom Tender                       Dz3CWR  library→hand               
+   7 Mossfire Valley                    emyL2U  library→hand               
+   8 Spara's Headquarters               EUX8zr  hand→battlefield           TAP
+=== T2 (6 eventos)
+   0 Spara's Headquarters               EUX8zr  ·                          
+   1 Tamiyo, Field Researcher           lkYnoB  library→hand               
+   2 Undergrowth Stadium                sMVSQy  hand→battlefield           
+   3 Undergrowth Stadium                sMVSQy  ·                          TAP
+   4 Spara's Headquarters               EUX8zr  ·                          TAP
+   5 Bloom Tender                       Dz3CWR  hand→battlefield           
+=== T3 (8 eventos)
+   0 Undergrowth Stadium                sMVSQy  ·                          
+   1 Spara's Headquarters               EUX8zr  ·                          
+   2 Boseiju, Who Endures               QvKMrP  library→hand               
+   3 Mossfire Valley                    emyL2U  hand→battlefield           
+   4 Undergrowth Stadium                sMVSQy  ·                          TAP
+   5 Spara's Headquarters               EUX8zr  ·                          TAP
+   6 Mossfire Valley                    emyL2U  ·                          TAP
+   7 Tam, the Possibility               29r1Dg  commandZone→battlefield    
+=== T4 (13 eventos)
+   0 Mossfire Valley                    emyL2U  ·                          
+   1 Undergrowth Stadium                sMVSQy  ·                          
+   2 Spara's Headquarters               EUX8zr  ·                          
+   3 Fellwar Stone                      gMsWrq  library→hand               
+   4 Zagoth Triome                      IiOJwY  hand→battlefield           TAP
+   5 Mossfire Valley                    emyL2U  ·                          TAP
+   6 Undergrowth Stadium                sMVSQy  ·                          TAP
+   7 Spara's Headquarters               EUX8zr  ·                          TAP
+   8 Garruk Wildspeaker                 UHTkEz  hand→battlefield           L3
+   9 Garruk Wildspeaker                 UHTkEz  ·                          L2
+  10 Beast                              _X6j1q  None→battlefield           TOKEN
+  11 Bloom Tender                       Dz3CWR  ·                          TAP
+  12 Fellwar Stone                      gMsWrq  hand→battlefield           
+=== T5 (31 eventos)
+   0 Zagoth Triome                      IiOJwY  ·                          
+   1 Mossfire Valley                    emyL2U  ·                          
+   2 Bloom Tender                       Dz3CWR  ·                          
+   3 Undergrowth Stadium                sMVSQy  ·                          
+   4 Spara's Headquarters               EUX8zr  ·                          
+   5 Saheeli, Sublime Artificer         v93HvD  library→hand               
+   6 Fellwar Stone                      gMsWrq  ·                          TAP
+   7 Mossfire Valley                    emyL2U  ·                          TAP
+   8 Spara's Headquarters               EUX8zr  ·                          TAP
+   9 Saheeli, Sublime Artificer         v93HvD  hand→battlefield           L5
+  10 Garruk Wildspeaker                 UHTkEz  ·                          L3
+  11 Mossfire Valley                    emyL2U  ·                          
+  12 Spara's Headquarters               EUX8zr  ·                          
+  13 Spara's Headquarters               EUX8zr  ·                          TAP
+  14 Undergrowth Stadium                sMVSQy  ·                          TAP
+  15 Zagoth Triome                      IiOJwY  ·                          TAP
+  16 Tamiyo, Field Researcher           lkYnoB  hand→battlefield           L4
+  17 Servo                              9GAXuC  None→battlefield           TOKEN
+  18 Tamiyo, Field Researcher           lkYnoB  ·                          L5
+  19 Bloom Tender                       Dz3CWR  ·                          TAP
+  20 Tam, the Possibility               29r1Dg  ·                          TAP
+  21 Tamiyo, Field Researcher           lkYnoB  ·                          L6
+  22 Garruk Wildspeaker                 UHTkEz  ·                          L4
+  23 Saheeli, Sublime Artificer         v93HvD  ·                          L6
+  24 Tamiyo, Field Researcher           lkYnoB  ·                          L7
+  25 Garruk Wildspeaker                 UHTkEz  ·                          L5
+  26 Saheeli, Sublime Artificer         v93HvD  ·                          L7
+  27 Tamiyo, Field Researcher           lkYnoB  ·                          L8
+  28 Garruk Wildspeaker                 UHTkEz  ·                          L6
+  29 Saheeli, Sublime Artificer         v93HvD  ·                          L8
+  30 Archivist of Oghma                 I569pN  None→opponentsCards        
+=== T6 (87 eventos)
+   0 Fellwar Stone                      gMsWrq  ·                          
+   1 Zagoth Triome                      IiOJwY  ·                          
+   2 Tam, the Possibility               29r1Dg  ·                          
+   3 Bloom Tender                       Dz3CWR  ·                          
+   4 Undergrowth Stadium                sMVSQy  ·                          
+   5 Spara's Headquarters               EUX8zr  ·                          
+   6 Staff of Compleation               a4WNC5  library→hand               
+   7 Boseiju, Who Endures               QvKMrP  hand→battlefield           
+   8 Garruk Wildspeaker                 WX3q9p  None→battlefield           
+   9 Garruk Wildspeaker                 MBMS0T  None→battlefield           
+  10 Garruk Wildspeaker                 NYSlIh  None→battlefield           
+  11 Garruk Wildspeaker                 qO7tU_  None→battlefield           
+  12 Garruk Wildspeaker                 bq_2ja  None→battlefield           
+  13 Garruk Wildspeaker                 wCQdIu  None→battlefield           
+  14 Garruk Wildspeaker                 UHTkEz  ·                          L5
+  15 Beast                              C0kGBh  None→battlefield           TOKEN
+  16 Tamiyo, Field Researcher           lkYnoB  ·                          L7
+  17 Tamiyo, Field Researcher           lkYnoB  ·                          L6
+  18 Tamiyo, Field Researcher           lkYnoB  ·                          L5
+  19 Tamiyo, Field Researcher           lkYnoB  ·                          L4
+  20 Tamiyo, Field Researcher           lkYnoB  ·                          L3
+  21 Tamiyo, Field Researcher           lkYnoB  ·                          L2
+  22 Tamiyo, Field Researcher           lkYnoB  ·                          L1
+  23 Overflowing Basin                  wztGkZ  library→hand               
+  24 Plaza of Heroes                    2BEu5O  library→hand               
+  25 Way of the Wildspeaker             RU11JD  library→hand               
+  26 Tamiyo, Field Researcher Emblem    MRCvzX  None→battlefield           TOKEN
+  27 Chromatic Orrery                   ebQqaO  hand→battlefield           
+  28 Servo                              KZMEPJ  None→battlefield           TOKEN
+  29 Way of the Wildspeaker             RU11JD  hand→battlefield           
+  30 Jace                               oDz6PY  None→battlefield           TOKEN
+  31 Jace                               oDz6PY  ·                          L1 TOKEN
+  32 Jace                               oDz6PY  ·                          L2 TOKEN
+  33 Jace                               oDz6PY  ·                          L3 TOKEN
+  34 Jace                               oDz6PY  ·                          L4 TOKEN
+  35 Jace                               oDz6PY  ·                          L5 TOKEN
+  36 Jace                               oDz6PY  ·                          L6 TOKEN
+  37 Jace                               oDz6PY  ·                          L7 TOKEN
+  38 Jace                               oDz6PY  ·                          L6 TOKEN
+  39 Jace                               oDz6PY  ·                          L5 TOKEN
+  40 Jace                               oDz6PY  ·                          L4 TOKEN
+  41 Chandra, Legacy of Fire            jMMqj7  library→hand               
+  42 Servo                              65TIxB  None→battlefield           TOKEN
+  43 Chandra, Legacy of Fire            jMMqj7  hand→battlefield           L3
+  44 Servo                              H44o9a  None→battlefield           TOKEN
+  45 Chromatic Orrery                   ebQqaO  ·                          TAP
+  46 Tam, the Possibility               29r1Dg  ·                          TAP
+  47 Chandra, Legacy of Fire            jMMqj7  ·                          L4
+  48 Jace                               oDz6PY  ·                          L5 TOKEN
+  49 Tamiyo, Field Researcher           lkYnoB  ·                          L2
+  50 Garruk Wildspeaker                 UHTkEz  ·                          L6
+  51 Saheeli, Sublime Artificer         v93HvD  ·                          L9
+  52 Chandra, Legacy of Fire            jMMqj7  ·                          L5
+  53 Jace                               oDz6PY  ·                          L6 TOKEN
+  54 Tamiyo, Field Researcher           lkYnoB  ·                          L3
+  55 Garruk Wildspeaker                 UHTkEz  ·                          L7
+  56 Saheeli, Sublime Artificer         v93HvD  ·                          L10
+  57 Chandra, Legacy of Fire            jMMqj7  ·                          L6
+  58 Jace                               oDz6PY  ·                          L7 TOKEN
+  59 Tamiyo, Field Researcher           lkYnoB  ·                          L4
+  60 Garruk Wildspeaker                 UHTkEz  ·                          L8
+  61 Saheeli, Sublime Artificer         v93HvD  ·                          L11
+  62 Chandra, Legacy of Fire            jMMqj7  ·                          L7
+  63 Jace                               oDz6PY  ·                          L8 TOKEN
+  64 Tamiyo, Field Researcher           lkYnoB  ·                          L5
+  65 Garruk Wildspeaker                 UHTkEz  ·                          L9
+  66 Saheeli, Sublime Artificer         v93HvD  ·                          L12
+  67 Chandra, Legacy of Fire            jMMqj7  ·                          L8
+  68 Jace                               oDz6PY  ·                          L9 TOKEN
+  69 Tamiyo, Field Researcher           lkYnoB  ·                          L6
+  70 Garruk Wildspeaker                 UHTkEz  ·                          L10
+  71 Saheeli, Sublime Artificer         v93HvD  ·                          L13
+  72 Chandra, Legacy of Fire            jMMqj7  ·                          L7
+  73 Jace                               oDz6PY  ·                          L8 TOKEN
+  74 Saheeli, Sublime Artificer         v93HvD  ·                          L12
+  75 Tamiyo, Field Researcher           lkYnoB  ·                          L5
+  76 Garruk Wildspeaker                 UHTkEz  ·                          L9
+  77 Oath of Teferi                     SF_afw  library→exile              
+  78 Wooded Foothills                   wiQ9SI  library→exile              
+  79 Verdant Catacombs                  6RXR1D  library→exile              
+  80 The World Tree                     xZGsu1  library→exile              
+  81 Way of the Pyromancer              lib1T3  library→exile              
+  82 Way of the Pyromancer              lib1T3  exile→battlefield          
+  83 Oath of Teferi                     SF_afw  exile→battlefield          
+  84 Tam, the Possibility               29r1Dg  battlefield→exile          
+  85 Jace                               oDz6PY  ·                          L9 TOKEN
+  86 Jace                               oDz6PY  ·                          L10 TOKEN

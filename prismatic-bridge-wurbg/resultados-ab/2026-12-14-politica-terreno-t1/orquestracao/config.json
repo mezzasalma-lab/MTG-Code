@@ -1,0 +1,45 @@
+{
+ "flags_off": {
+  "T1_TAPPED_LAND_FIRST": false
+ },
+ "flags_depois": {
+  "T1_TAPPED_LAND_FIRST": true,
+  "T1_MANA_GENERATORS_IMPORTANT": true,
+  "T1_ALL_ONE_DROPS_IMPORTANT": false
+ },
+ "ignora_campos": [],
+ "ignora_se_ligada": [
+  "tapped_land_first_plays_total",
+  "tapped_land_skipped_for_play_total"
+ ],
+ "sensibilidade": {
+  "T1_sem_geradores": {
+   "T1_TAPPED_LAND_FIRST": true,
+   "T1_MANA_GENERATORS_IMPORTANT": false,
+   "T1_ALL_ONE_DROPS_IMPORTANT": false
+  },
+  "T1_todos_1drops": {
+   "T1_TAPPED_LAND_FIRST": true,
+   "T1_MANA_GENERATORS_IMPORTANT": true,
+   "T1_ALL_ONE_DROPS_IMPORTANT": true
+  }
+ },
+ "turns": 8,
+ "extra": [
+  false
+ ],
+ "destaque": [
+  "bridge_cast_turn__ate_T2",
+  "bridge_cast_turn__ate_T3",
+  "bridge_cast_turn__ate_T4",
+  "bridge_cast_turn__ate_T5",
+  "bridge_cast_turn__ate_T6",
+  "bridge_cast_turn__nunca",
+  "tapped_land_first_plays_total",
+  "tapped_land_skipped_for_play_total",
+  "lands_played_total"
+ ],
+ "deck": "prismatic-bridge-wurbg",
+ "sim": "prismatic_bridge_goldfish_v1.py",
+ "snapshot": "codigo/prismatic_bridge_goldfish_v1_ANTES_a62dc75.py"
+}

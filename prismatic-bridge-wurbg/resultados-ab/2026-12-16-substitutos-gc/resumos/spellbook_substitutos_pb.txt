@@ -1,0 +1,18 @@
+Commander Spellbook, 2026-12-16. Base = lista atual da Prismatic Bridge (Mana Drain inclusa): 12 combos.
+  base: [4 cartas, tag R] Aminatou, the Fateshifter + Doubling Season + Ichormoon Gauntlet + Liliana, Dreadhorde General
+  base: [4 cartas, tag R] Aminatou, the Fateshifter + Doubling Season + Ichormoon Gauntlet + Ugin, the Spirit Dragon
+  base: [4 cartas, tag R] Aminatou, the Fateshifter + Ichormoon Gauntlet + Liliana, Dreadhorde General + Vorinclex, Monstrous Raider
+  base: [4 cartas, tag R] Aminatou, the Fateshifter + Ichormoon Gauntlet + Ugin, the Spirit Dragon + Vorinclex, Monstrous Raider
+  base: [3 cartas, tag R] Aminatou, the Fateshifter + Nicol Bolas, Dragon-God + Oath of Teferi
+  base: [3 cartas, tag R] Aminatou, the Fateshifter + Nicol Bolas, Dragon-God + The Chain Veil
+  base: [3 cartas, tag E] Carth the Lion + Teferi, Temporal Archmage + The Chain Veil
+  base: [2 cartas, tag S] Innkeeper's Talent + Vraska, Betrayal's Sting
+  base: [2 cartas, tag S] Teferi, Temporal Archmage + The Chain Veil
+  base: [2 cartas, tag S] Teferi, Who Slows the Sunset + The Chain Veil
+  base: [2 cartas, tag S] Teferi, Who Slows the Sunset + The Peregrine Dynamo
+  base: [2 cartas, tag S] Vorinclex, Monstrous Raider + Vraska, Betrayal's Sting
+
+
+sem nenhuma mudanca nos combos (9): An Offer You Can't Refuse; Arcane Denial; Counterflux; Disallow; Fellwar Stone; Force of Negation; Heroic Intervention; Negate; Pact of Negation
+
+controles: positivo ok (Basalt Monolith + Rings of Brighthearth aparece); corte ok (sem The Chain Veil os combos dela somem: ['Teferi, Temporal Archmage + The Chain Veil', 'Teferi, Who Slows the Sunset + The Chain Veil', 'Carth the Lion + Teferi, Temporal Archmage + The Chain Veil', 'Aminatou, the Fateshifter + Nicol Bolas, Dragon-God + The Chain Veil']); generico ok (Ghostly Prison + Sphere of Safety: 0 combos novos)

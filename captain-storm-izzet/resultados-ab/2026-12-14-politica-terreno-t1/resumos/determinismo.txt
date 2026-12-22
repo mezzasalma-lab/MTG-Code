@@ -1,0 +1,2 @@
+captain-storm-izzet        padrao       N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+captain-storm-izzet        resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []

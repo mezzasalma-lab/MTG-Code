@@ -1,0 +1,29 @@
+Regressao Prismatic Bridge (substitutos da Mana Drain): sementes 5000000+i, 10 turnos; atual N=20000, candidatas N=1000 por variante e modo
+(0 excecoes esperadas; 'carta acima do baralho'/'campos negativos' so' sao checados no modo resiliencia (GameState); diferente de 0 tem de ser lido a mao)
+lista atual (Mana Drain)                     padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual (Mana Drain)                     resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+arcane_denial (Arcane Denial)                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+arcane_denial (Arcane Denial)                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+an_offer_you_can_t_refuse (An Offer You Can't Refuse) padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+an_offer_you_can_t_refuse (An Offer You Can't Refuse) resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+negate (Negate)                              padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+negate (Negate)                              resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+disallow (Disallow)                          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+disallow (Disallow)                          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+force_of_negation (Force of Negation)        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+force_of_negation (Force of Negation)        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+counterflux (Counterflux)                    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+counterflux (Counterflux)                    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+pact_of_negation (Pact of Negation)          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+pact_of_negation (Pact of Negation)          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+heroic_intervention (Heroic Intervention)    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+heroic_intervention (Heroic Intervention)    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+fellwar_stone (Fellwar Stone)                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+fellwar_stone (Fellwar Stone)                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+control_dead_card (Control Dead Card)        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+control_dead_card (Control Dead Card)        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+force_of_negation_sem_pitch (Force of Negation) {'FORCE_OF_NEGATION_PITCH': False} padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+force_of_negation_sem_pitch (Force of Negation) {'FORCE_OF_NEGATION_PITCH': False} resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+mana_drain_sem_bonus_de_mana (None) {'ASSUMED_OPP_SPELL_MV': {'removal': 0, 'wipe': 0, 'counter': 0}} padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+mana_drain_sem_bonus_de_mana (None) {'ASSUMED_OPP_SPELL_MV': {'removal': 0, 'wipe': 0, 'counter': 0}} resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Linhas com excecoes != 0: 0 de 26

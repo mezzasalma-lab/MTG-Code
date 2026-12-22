@@ -1,0 +1,7 @@
+OK    mutacao: a Unmaking tira 2 de vida em vez de 3                          | invariante esperado `vida_3`: 541 violacoes (config unm_main, N=2000 x 2 modos)
+OK    mutacao: a Unmaking nao comete crime                                    | invariante esperado `crime`: 493 violacoes (config unm_main, N=2000 x 2 modos)
+OK    mutacao: a politica `held` deixa a Unmaking sair na main phase          | invariante esperado `held_fora_da_janela`: 453 violacoes (config unm_held, N=2000 x 2 modos)
+OK    mutacao: a cor nao e' conferida na janela nem no can_cast               | invariante esperado `cor_unm`: 20 violacoes (config unm_main_cor, N=2000 x 2 modos)
+OK    mutacao: a janela gasta mana de Treasure (cap sem teto de terreno/rocha) | invariante esperado `janela_sem_mana_de_terreno`: 578 violacoes (config unm_held, N=2000 x 2 modos)
+OK    mutacao: a janela nao zera a contagem de magias                         | invariante esperado `janela_nao_zerou`: 100 violacoes (config unm_held, N=2000 x 2 modos)
+OK    mutacao: a chave da Raid fica DESLIGADA na variante raid2 (Raid custa 1) | invariante esperado `raid2_sem_mana`: 249 violacoes (config base_raid2, N=2000 x 2 modos)

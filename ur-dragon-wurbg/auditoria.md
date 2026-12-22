@@ -178,6 +178,18 @@ Varredura de `oracle_text` das 100 cartas.
 > Bracket na prática (ver critério oficial: precisa ser rápido E
 > provável, não só existir). Registrado aqui como curiosidade de fim de
 > jogo pro grupo saber, não como wincon planejado.
+>
+> **Atualização (2026-09-28):** o simulador agora EXECUTA os dois
+> infinitos (antes nenhum dos dois: a Terror nunca mirava a Bladewing, e o
+> Charger tinha teto de 1 combate extra). Medido em 3.000 partidas:
+> - Miirym + Bladewing + Terror sai em 0,4% até o T6, 5,8% até o T8 e
+>   13,0% até o T10. É ~20× a hipergeométrica pura (0,29% até o T8): o
+>   motor de compra da Ur-Dragon, Herald's Horn, Triumph, Orb, Magda e
+>   Voyage acham as peças.
+> - Com a Tiamat (candidata; busca as 3 peças numa conjuração só): 0,8% /
+>   8,4% / 17,0%.
+> - Continua tardio e de 3 peças: Bracket 3 mantido. Detalhe em
+>   `goldfish-log.md`, seção "Combos no simulador + Tiamat reavaliada".
 
 ---
 
@@ -193,3 +205,32 @@ Base: 3 Game Changers, sem negação de terras em massa, sem turno extra, sem co
 
 - EDHREC: https://edhrec.com/commanders/the-ur-dragon
 - Scryfall Game Changers (fonte usada): https://api.scryfall.com/cards/search?q=is:gamechanger
+<!-- bracket-2026-12-14 -->
+
+---
+
+## Adendo de 2026-12-14: Game Changers e Brackets oficiais novos
+
+> **O Bracket declarado acima NÃO foi alterado e nenhuma carta da lista foi trocada.** Este adendo só registra o que o anúncio da Wizards de 2026-12-14 muda para este deck; a decisão (subir o Bracket declarado ou trocar cartas) é do usuário.
+
+- **Bracket declarado (escala antiga, Upgraded):** 3, fonte: auditoria.md §5 'Bracket 3 (Upgraded), no teto de Game Changers (3 de 3)'.
+- **Game Changers (lista antiga → nova):** 3 → 3 (Ancient Tomb, Smothering Tithe, Teferi's Protection).
+- **Permanent Fast Mana entre os Game Changers:** Ancient Tomb.
+- **Cartas de turno extra próprias (regex no oráculo, leitura à mão dos acertos):** nenhuma.
+- **Combos de 2 cartas no Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 2: Ancient Gold Dragon + Dragon Tempest; Hellkite Charger + Old Gnawbone.
+
+- **Pelo critério duro, o deck exige no mínimo o Bracket 4 (High-Power):** o texto do Bracket 3 (Clash) não admite Permanent Fast Mana de Game Changer e o deck tem 1 (Ancient Tomb).
+- **Duas saídas, as duas suas:** declarar o deck como Bracket 4 (High-Power) ou trocar as cartas que passam do limite. Nenhuma troca foi feita; a Regra #4 do repositório exige a análise completa (motores, combos, Spellbook antes/depois) antes de qualquer sugestão de corte.
+
+Detalhes e fatos por script: `ur-dragon-wurbg/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
+**Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).
+
+## Adendo de 2026-12-16: substitutos do Ancient Tomb (Game Changer + Permanent Fast Mana)
+
+> **Nenhuma carta foi trocada e o Bracket declarado NÃO foi alterado.** Pedido do usuário: *"Tb preciso tirar o Ancient Tomb do Ur Dragon, procure alternativas nas listas disponíveis na internet e no EDHREC"*. A decisão (trocar, qual candidata, e qual Bracket declarar) é dele.
+
+- **Sem o Ancient Tomb (lista vigente de Game Changers de 2026-12-14):** 2 Game Changers (Smothering Tithe, Teferi's Protection) e **0 de Permanent Fast Mana**; o critério duro do Bracket 3 (Clash: até 3 Game Changers, nenhuma Permanent Fast Mana) passa a caber.
+- **Nenhuma das 40 candidatas medidas é Game Changer nem Permanent Fast Mana** (`resultados-ab/2026-12-16-substitutos-gc/resumos/candidatas_vs_game_changers.txt`). **Mox Jasper** (`{0}`, "Activate only if you control a Dragon") **não** está nas 12 da lista oficial; se deve ser lido como fast mana no espírito do Bracket 3 é pergunta de intenção para o usuário.
+- **Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** a lista atual tem 3 combos (Ancient Gold Dragon + Dragon Tempest; Bladewing the Risen + Miirym, Sentinel Wyrm + Terror of the Peaks; Hellkite Charger + Old Gnawbone); **nenhuma candidata muda nenhum**. Os dois de 2 cartas continuam sendo pergunta de intenção do Bracket 3 (sem a cláusula do turno 6).
+- **Custo medido da saída do Tomb:** comandante em campo até o T5 −1,62 a −2,70 pontos e até o T6 −2,17 a −3,27 pontos conforme a candidata (padrão, N=10.000); a melhor por papel é o Fellwar Stone (tempo + cor); detalhes no LEIAME da rodada.
+- **Não verificado:** intenção (combos, experiência na mesa), probabilidade/turno dos combos de 2 cartas (não recalculada), candidatas fora da lista medida.

@@ -1,0 +1,9 @@
+Correcoes do usuario nesta sessao (2026-12-11), literais.
+
+1) "Vc errou, Undergrowth Stadium entra desvirado em um jogo tipico de commander com 3 oponentes!"
+   (eu tinha tratado o Stadium como terreno que entra virado e escrito que a Tam so seria possivel a partir do T4;
+   a documentacao do Tam ja dizia mesa de 4 / NUM_OPPONENTS = 3 e "Undergrowth Stadium ... entra virado a menos
+   que haja 2+ oponentes" ✅ `alive_opps` (checklist-oraculo.md linha 59; auditoria.md linha 18) e eu nao li.
+   Ruling 2020-11-10 (dados/rulings_ao_vivo.json): conta os oponentes de AGORA.)
+2) "Não é para vc analisar o que eu mando sem ler as regras e segui-las!"
+3) "Do que adianta nós criarmos regras se vc não as segue?"

@@ -1,0 +1,12 @@
+{
+  "_nota": "Candidatas a mass land denial (regex no oraculo do cache + flag massLandDenial do Spellbook) lidas A MAO em 2026-12-14, com a clausula do oraculo (cache, Regra 14). 'nao_mld' = afeta so' os terrenos do PROPRIO jogador (devolve do cemiterio, sacrifica como custo), nao nega terreno ao oponente. 'sinal' = nao e' MLD pelos exemplos oficiais (Armageddon, Ravages of War, Jokulhaups...), mas atinge terrenos do oponente: decisao do usuario, NAO entra no piso duro.",
+  "Lumra, Bellow of the Woods": {"decisao": "nao_mld", "clausula": "When Lumra enters, mill four cards. Then return all land cards from your graveyard to the battlefield tapped."},
+  "Aftermath Analyst": {"decisao": "nao_mld", "clausula": "{3}{G}, Sacrifice this creature: Return all land cards from your graveyard to the battlefield tapped."},
+  "Multani, Yavimaya's Avatar": {"decisao": "nao_mld", "clausula": "{1}{G}, Return two lands you control to their owner's hand: Return this card from your graveyard to your hand."},
+  "Splendid Reclamation": {"decisao": "nao_mld", "clausula": "Return all land cards from your graveyard to the battlefield tapped."},
+  "The Mending of Dominaria": {"decisao": "nao_mld", "clausula": "III — Return all land cards from your graveyard to the battlefield, then shuffle your graveyard into your library."},
+  "Lotus Field": {"decisao": "nao_mld", "clausula": "When this land enters, sacrifice two lands."},
+  "Will of the Sultai": {"decisao": "nao_mld", "clausula": "• Target player mills three cards. Return all land cards from your graveyard to the battlefield tapped."},
+  "Planar Engineering": {"decisao": "nao_mld", "clausula": "Sacrifice two lands. Search your library for four basic land cards, put them onto the battlefield tapped, then shuffle."},
+  "Liliana, Dreadhorde General": {"decisao": "sinal", "clausula": "−9: Each opponent chooses a permanent they control of each permanent type and sacrifices the rest. (Spellbook marca massLandDenial; deixa 1 terreno de pe por oponente; ultimate unico de planeswalker, nao um efeito repetivel.)"}
+}

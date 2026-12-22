@@ -1,0 +1,3 @@
+Determinismo, AVATAR no S1 + CRYOMANCER no S2 + PROTEGE no S3 + MACHINATIONS no lugar da Birds, 2026-12-21 21:26:02 UTC, simulador ca62de8d2e83
+tam-the-possibility-wubrg  padrao       N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+tam-the-possibility-wubrg  resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []

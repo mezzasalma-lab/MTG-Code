@@ -1,0 +1,1148 @@
+{
+ "padrao": {
+  "Overwrite_the_Multiverse": {
+   "1a ativacao da Tam ate T8": [
+    -0.3,
+    0.30970160726539886
+   ],
+   "1o PW ate T4": [
+    -0.15,
+    0.16965604494621875
+   ],
+   "PWs no T6": [
+    -0.0055,
+    0.007265692736792049
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.0375,
+    0.03170585285957116
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.0325,
+    0.032197544874539324
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.0,
+    0.13862759034334468
+   ],
+   "mesa limpa ate T8": [
+    -0.15,
+    0.294
+   ],
+   "soma": [
+    -0.6,
+    0.4991363346223856
+   ]
+  },
+  "Sanctum_Lurker": {
+   "1a ativacao da Tam ate T8": [
+    -1.0,
+    0.9391955302928463
+   ],
+   "1o PW ate T4": [
+    -0.95,
+    0.46826073084984177
+   ],
+   "PWs no T6": [
+    0.0105,
+    0.018618967876399356
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.316,
+    0.07199490140359979
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.21909080855023472
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.121,
+    0.12737423312755378
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    3.15,
+    0.778141127178678
+   ],
+   "mesa limpa ate T8": [
+    -0.2,
+    0.7202767296557913
+   ],
+   "soma": [
+    -2.0,
+    1.3483270348459413
+   ]
+  },
+  "Way_of_the_Deathbringer": {
+   "1a ativacao da Tam ate T8": [
+    -0.65,
+    0.7897849974335328
+   ],
+   "1o PW ate T4": [
+    -0.6,
+    0.39121482144502034
+   ],
+   "PWs no T6": [
+    0.021,
+    0.021095047468869487
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.225,
+    0.059809009846589295
+   ],
+   "comandante ate T3": [
+    0.1,
+    0.19599999999999998
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.245,
+    0.08554541126614768
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.8,
+    0.6149192392789623
+   ],
+   "mesa limpa ate T8": [
+    0.2,
+    0.5715089493959126
+   ],
+   "soma": [
+    -0.95,
+    1.1125652244652195
+   ]
+  },
+  "Way_of_the_Healer": {
+   "1a ativacao da Tam ate T8": [
+    -1.2,
+    0.818443017250586
+   ],
+   "1o PW ate T4": [
+    -0.3,
+    0.27694309296021297
+   ],
+   "PWs no T6": [
+    0.0105,
+    0.014432573623255668
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.229,
+    0.05444657511699872
+   ],
+   "comandante ate T3": [
+    0.05,
+    0.16976928109761846
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.318,
+    0.07133431511591408
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.7,
+    0.39089539214961566
+   ],
+   "mesa limpa ate T8": [
+    0.25,
+    0.5961590834889737
+   ],
+   "soma": [
+    -1.2,
+    1.0360592441451837
+   ]
+  },
+  "Way_of_the_Mind_Sculptor": {
+   "1a ativacao da Tam ate T8": [
+    -1.8,
+    0.9056106632193928
+   ],
+   "1o PW ate T4": [
+    -0.4,
+    0.3094843490083797
+   ],
+   "PWs no T6": [
+    -0.004,
+    0.01725810500298764
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.258,
+    0.061191732144477005
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.5145,
+    0.09316753644227886
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.65,
+    0.37857644150294206
+   ],
+   "mesa limpa ate T8": [
+    -0.2,
+    0.6198994318861942
+   ],
+   "soma": [
+    -2.4,
+    1.1467108026143367
+   ]
+  },
+  "Way_of_the_Necromancer": {
+   "1a ativacao da Tam ate T8": [
+    -0.05,
+    0.8930430902148507
+   ],
+   "1o PW ate T4": [
+    0.15,
+    0.294
+   ],
+   "PWs no T6": [
+    0.0295,
+    0.01649783358676309
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.24,
+    0.058246687960167874
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.25926509829824335
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2615,
+    0.10590383744507464
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.35,
+    0.9048862202154301
+   ],
+   "mesa limpa ate T8": [
+    0.1,
+    0.5715593862986006
+   ],
+   "soma": [
+    0.35,
+    1.1638754250359018
+   ]
+  },
+  "Way_of_the_Paradox": {
+   "1a ativacao da Tam ate T8": [
+    0.85,
+    0.9445794498974579
+   ],
+   "1o PW ate T4": [
+    -2.35,
+    0.7196327658318715
+   ],
+   "PWs no T6": [
+    0.02,
+    0.01868132157765997
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.275,
+    0.0674644382264657
+   ],
+   "comandante ate T3": [
+    -0.1,
+    0.1385582592110546
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.463,
+    0.09328958086382891
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.4,
+    0.9097181462149562
+   ],
+   "mesa limpa ate T8": [
+    -0.2,
+    0.7202767296557913
+   ],
+   "soma": [
+    -1.8,
+    1.4974090038671568
+   ]
+  },
+  "Way_of_the_Pyromancer": {
+   "1a ativacao da Tam ate T8": [
+    0.4,
+    0.8081405927243133
+   ],
+   "1o PW ate T4": [
+    0.1,
+    0.518678422197055
+   ],
+   "PWs no T6": [
+    0.079,
+    0.020456801498860516
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.3585,
+    0.06656979668825462
+   ],
+   "comandante ate T3": [
+    0.2,
+    0.2771165184221092
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.293,
+    0.06703258255775454
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    5.0,
+    0.9554247318387276
+   ],
+   "mesa limpa ate T8": [
+    1.05,
+    0.6259730338597341
+   ],
+   "soma": [
+    1.75,
+    1.3525517543236791
+   ]
+  },
+  "Way_of_the_Warlord": {
+   "1a ativacao da Tam ate T8": [
+    -1.1,
+    0.8187130006838441
+   ],
+   "1o PW ate T4": [
+    -0.25,
+    0.3794890722774359
+   ],
+   "PWs no T6": [
+    0.0265,
+    0.015173088990537074
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2105,
+    0.0527366347819432
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.21909080855023472
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2575,
+    0.07610886699207528
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.25,
+    0.5063940831839782
+   ],
+   "mesa limpa ate T8": [
+    -0.25,
+    0.5961590834889737
+   ],
+   "soma": [
+    -1.45,
+    1.2028669762202473
+   ]
+  },
+  "Way_of_the_Wildspeaker": {
+   "1a ativacao da Tam ate T8": [
+    -1.8,
+    0.8731997749217884
+   ],
+   "1o PW ate T4": [
+    -0.85,
+    0.42565104417316163
+   ],
+   "PWs no T6": [
+    -0.036,
+    0.022892616258076964
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.383,
+    0.06739227424648954
+   ],
+   "comandante ate T3": [
+    -0.05,
+    0.09799999999999999
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.7785,
+    0.12661061864858447
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.1,
+    0.49749732038664884
+   ],
+   "mesa limpa ate T8": [
+    -0.9,
+    0.6779867144660698
+   ],
+   "soma": [
+    -3.6,
+    1.2758559229662587
+   ]
+  }
+ },
+ "playtester": {
+  "Overwrite_the_Multiverse": {
+   "1a ativacao da Tam ate T8": [
+    -0.2,
+    0.2771165184221092
+   ],
+   "1o PW ate T4": [
+    -0.15,
+    0.16965604494621875
+   ],
+   "PWs no T6": [
+    -0.0025,
+    0.006860840368736372
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.0195,
+    0.02720492730802487
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "eventos de Empower Jace (uso)": [
+    -0.0465,
+    0.04143406256898405
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.05,
+    0.16976928109761846
+   ],
+   "mesa limpa ate T8": [
+    -0.05,
+    0.2593392110985275
+   ],
+   "soma": [
+    -0.4,
+    0.45944119874860345
+   ]
+  },
+  "Sanctum_Lurker": {
+   "1a ativacao da Tam ate T8": [
+    -1.0,
+    0.8865665232231872
+   ],
+   "1o PW ate T4": [
+    -0.85,
+    0.46862994890905896
+   ],
+   "PWs no T6": [
+    0.023,
+    0.021895744075146252
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.382,
+    0.07637205199523567
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.21909080855023472
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2715,
+    0.3000952356926759
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    3.1,
+    0.772331120491619
+   ],
+   "mesa limpa ate T8": [
+    0.45,
+    0.5089681348386562
+   ],
+   "soma": [
+    -1.25,
+    1.1952862019417256
+   ]
+  },
+  "Way_of_the_Deathbringer": {
+   "1a ativacao da Tam ate T8": [
+    -0.9,
+    0.830829278880639
+   ],
+   "1o PW ate T4": [
+    -0.65,
+    0.4031596840774542
+   ],
+   "PWs no T6": [
+    0.0065,
+    0.016429431192364886
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.29,
+    0.06769939086699288
+   ],
+   "comandante ate T3": [
+    0.1,
+    0.19599999999999998
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2025,
+    0.12520683835631977
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.6,
+    0.5839496987115522
+   ],
+   "mesa limpa ate T8": [
+    -0.4,
+    0.36635471866750263
+   ],
+   "soma": [
+    -1.85,
+    1.0662412941021484
+   ]
+  },
+  "Way_of_the_Healer": {
+   "1a ativacao da Tam ate T8": [
+    -1.3,
+    0.7821225644698703
+   ],
+   "1o PW ate T4": [
+    -0.35,
+    0.2936729880529633
+   ],
+   "PWs no T6": [
+    0.032,
+    0.014603743885310157
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.224,
+    0.0578896600920474
+   ],
+   "comandante ate T3": [
+    0.05,
+    0.16976928109761846
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2875,
+    0.11512638497433432
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.7,
+    0.39089539214961566
+   ],
+   "mesa limpa ate T8": [
+    0.15,
+    0.4041119092746572
+   ],
+   "soma": [
+    -1.45,
+    0.9633345860926936
+   ]
+  },
+  "Way_of_the_Mind_Sculptor": {
+   "1a ativacao da Tam ate T8": [
+    -2.05,
+    0.8666137246050498
+   ],
+   "1o PW ate T4": [
+    -0.35,
+    0.2936729880529633
+   ],
+   "PWs no T6": [
+    -0.0025,
+    0.01728646308250914
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2745,
+    0.06578824580761536
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.4335,
+    0.1228992638575527
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.55,
+    0.3526090250720777
+   ],
+   "mesa limpa ate T8": [
+    -0.05,
+    0.47010392132849116
+   ],
+   "soma": [
+    -2.45,
+    1.1081517938437404
+   ]
+  },
+  "Way_of_the_Necromancer": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.8083189232851539
+   ],
+   "1o PW ate T4": [
+    0.05,
+    0.32510312828702675
+   ],
+   "PWs no T6": [
+    0.036,
+    0.02045421791991465
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2965,
+    0.06876526216659411
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.25926509829824335
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.518,
+    0.25397496195777
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.45,
+    0.9145192894441225
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.4158827710300341
+   ],
+   "soma": [
+    0.3,
+    1.0373105294786529
+   ]
+  },
+  "Way_of_the_Paradox": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.8545466148540284
+   ],
+   "1o PW ate T4": [
+    -2.05,
+    0.6659861911506887
+   ],
+   "PWs no T6": [
+    0.025,
+    0.02085757942115179
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.379,
+    0.07179730213243912
+   ],
+   "comandante ate T3": [
+    -0.1,
+    0.1385582592110546
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.5195,
+    0.14739978888954466
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.1,
+    0.8802469933971329
+   ],
+   "mesa limpa ate T8": [
+    0.35,
+    0.5276551070121258
+   ],
+   "soma": [
+    -1.7,
+    1.2983049279129002
+   ]
+  },
+  "Way_of_the_Pyromancer": {
+   "1a ativacao da Tam ate T8": [
+    0.3,
+    0.8082238185493144
+   ],
+   "1o PW ate T4": [
+    -0.3,
+    0.5543543833967541
+   ],
+   "PWs no T6": [
+    0.045,
+    0.021917850626556518
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.4095,
+    0.07192367256430646
+   ],
+   "comandante ate T3": [
+    0.2,
+    0.2771165184221092
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.311,
+    0.11214517097444027
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    5.0,
+    0.9554247318387276
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.49982888517694596
+   ],
+   "soma": [
+    0.2,
+    1.1924873924241484
+   ]
+  },
+  "Way_of_the_Warlord": {
+   "1a ativacao da Tam ate T8": [
+    -1.1,
+    0.7319615535381137
+   ],
+   "1o PW ate T4": [
+    -0.25,
+    0.40401678774822114
+   ],
+   "PWs no T6": [
+    0.0135,
+    0.014226578364666011
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2595,
+    0.05978948267813879
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.21909080855023472
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2885,
+    0.06261714419848438
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.15,
+    0.48752290334982756
+   ],
+   "mesa limpa ate T8": [
+    -0.3,
+    0.36653826969577924
+   ],
+   "soma": [
+    -1.5,
+    1.0165760736200358
+   ]
+  },
+  "Way_of_the_Wildspeaker": {
+   "1a ativacao da Tam ate T8": [
+    -1.65,
+    0.8792503412460472
+   ],
+   "1o PW ate T4": [
+    -0.75,
+    0.4028258734765817
+   ],
+   "PWs no T6": [
+    -0.024,
+    0.017883711381208967
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.3695,
+    0.07597967854351444
+   ],
+   "comandante ate T3": [
+    -0.05,
+    0.09799999999999999
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.771,
+    0.2571329142583607
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.05,
+    0.4879563184183008
+   ],
+   "mesa limpa ate T8": [
+    -0.4,
+    0.47989980611785615
+   ],
+   "soma": [
+    -2.85,
+    1.123548611650324
+   ]
+  }
+ },
+ "resiliencia": {
+  "Overwrite_the_Multiverse": {
+   "1a ativacao da Tam ate T8": [
+    -0.05,
+    0.2593392110985275
+   ],
+   "1o PW ate T4": [
+    -0.1,
+    0.1385582592110546
+   ],
+   "PWs no T6": [
+    0.0005,
+    0.005093455746909249
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.044,
+    0.032512943221715086
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.026,
+    0.03313530010814189
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.0,
+    0.13862759034334468
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    -0.15,
+    0.294
+   ]
+  },
+  "Sanctum_Lurker": {
+   "1a ativacao da Tam ate T8": [
+    0.25,
+    0.5961590834889737
+   ],
+   "1o PW ate T4": [
+    -0.95,
+    0.4883499983213168
+   ],
+   "PWs no T6": [
+    0.025,
+    0.016248135306873687
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.376,
+    0.06955768336321609
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.21909080855023472
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2355,
+    0.07761956422304293
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    2.9,
+    0.7485761518560177
+   ],
+   "mesa limpa ate T8": [
+    -0.1,
+    0.1385582592110546
+   ],
+   "soma": [
+    -0.65,
+    0.8137539921744715
+   ]
+  },
+  "Way_of_the_Deathbringer": {
+   "1a ativacao da Tam ate T8": [
+    -0.15,
+    0.579883535252751
+   ],
+   "1o PW ate T4": [
+    -0.55,
+    0.44855719789107157
+   ],
+   "PWs no T6": [
+    -0.0005,
+    0.017671606113517684
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.3305,
+    0.061094828134731716
+   ],
+   "comandante ate T3": [
+    0.1,
+    0.19599999999999998
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2815,
+    0.0625555791791845
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.65,
+    0.6078744752733448
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.16976928109761846
+   ],
+   "soma": [
+    -0.55,
+    0.8256172114787487
+   ]
+  },
+  "Way_of_the_Healer": {
+   "1a ativacao da Tam ate T8": [
+    -0.15,
+    0.42722832773823766
+   ],
+   "1o PW ate T4": [
+    -0.45,
+    0.2934111160837652
+   ],
+   "PWs no T6": [
+    0.0155,
+    0.012105907826435449
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.212,
+    0.050118350824270665
+   ],
+   "comandante ate T3": [
+    0.05,
+    0.16976928109761846
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.1485,
+    0.06609858508073253
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.8,
+    0.4144014385546194
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.09799999999999999
+   ],
+   "soma": [
+    -0.5,
+    0.5182336182085457
+   ]
+  },
+  "Way_of_the_Mind_Sculptor": {
+   "1a ativacao da Tam ate T8": [
+    -0.2,
+    0.5880817018442437
+   ],
+   "1o PW ate T4": [
+    -0.45,
+    0.2934111160837652
+   ],
+   "PWs no T6": [
+    0.0205,
+    0.013446143803767525
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.264,
+    0.061830143186824754
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.3685,
+    0.09301185864783351
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.55,
+    0.32421523060750695
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.2191785062655652
+   ],
+   "soma": [
+    -0.6,
+    0.678624179784875
+   ]
+  },
+  "Way_of_the_Necromancer": {
+   "1a ativacao da Tam ate T8": [
+    0.45,
+    0.5627622843566785
+   ],
+   "1o PW ate T4": [
+    0.15,
+    0.3795903402527606
+   ],
+   "PWs no T6": [
+    0.0435,
+    0.018422754005103747
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.3165,
+    0.06371333327191656
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.25926509829824335
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2625,
+    0.0480538849931144
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.4,
+    0.920219927168054
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.1960490183826596
+   ],
+   "soma": [
+    0.75,
+    0.8016912775203593
+   ]
+  },
+  "Way_of_the_Paradox": {
+   "1a ativacao da Tam ate T8": [
+    -0.05,
+    0.627659283439705
+   ],
+   "1o PW ate T4": [
+    -1.9,
+    0.6595964264024339
+   ],
+   "PWs no T6": [
+    0.0215,
+    0.017646467326480737
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.371,
+    0.06747845165620621
+   ],
+   "comandante ate T3": [
+    -0.1,
+    0.1385582592110546
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.32,
+    0.10116585266221223
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    3.55,
+    0.8459662803408519
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.27725518068668936
+   ],
+   "soma": [
+    -2.05,
+    1.0288348208260993
+   ]
+  },
+  "Way_of_the_Pyromancer": {
+   "1a ativacao da Tam ate T8": [
+    0.35,
+    0.5455616562409606
+   ],
+   "1o PW ate T4": [
+    -0.1,
+    0.5368844516813917
+   ],
+   "PWs no T6": [
+    0.0435,
+    0.017785857712443433
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.39,
+    0.06886736292931811
+   ],
+   "comandante ate T3": [
+    0.2,
+    0.2771165184221092
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.21,
+    0.09496647637886702
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.8,
+    0.9371061049454128
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.16976928109761846
+   ],
+   "soma": [
+    0.5,
+    0.9601899720321992
+   ]
+  },
+  "Way_of_the_Warlord": {
+   "1a ativacao da Tam ate T8": [
+    -0.3,
+    0.5543543833967541
+   ],
+   "1o PW ate T4": [
+    -0.15,
+    0.4041119092746572
+   ],
+   "PWs no T6": [
+    0.016,
+    0.012223149262319613
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2615,
+    0.05653418993419608
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.21909080855023472
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.243,
+    0.0691465610442929
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.2,
+    0.4970528933517988
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.09799999999999999
+   ],
+   "soma": [
+    -0.25,
+    0.7779682302534221
+   ]
+  },
+  "Way_of_the_Wildspeaker": {
+   "1a ativacao da Tam ate T8": [
+    -0.7,
+    0.6192015126407786
+   ],
+   "1o PW ate T4": [
+    -0.7,
+    0.39089539214961566
+   ],
+   "PWs no T6": [
+    -0.0085,
+    0.013035988289935968
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2335,
+    0.06138835661070983
+   ],
+   "comandante ate T3": [
+    -0.05,
+    0.09799999999999999
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.3775,
+    0.09080894188880012
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.85,
+    0.46862994890905896
+   ],
+   "mesa limpa ate T8": [
+    -0.05,
+    0.16976928109761846
+   ],
+   "soma": [
+    -1.5,
+    0.7690396029824977
+   ]
+  }
+ }
+}

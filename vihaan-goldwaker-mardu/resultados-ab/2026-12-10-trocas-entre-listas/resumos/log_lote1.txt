@@ -1,0 +1,21 @@
+nomes a resolver: 152 | NAO reconhecidos: []
+== o_teysa: cartas=99 combos=4 quase=101 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_unmaking: cartas=99 combos=4 quase=98 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_talent: cartas=100 combos=4 quase=98 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_layla: cartas=100 combos=4 quase=98 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_maskwood: cartas=100 combos=4 quase=104 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_heist: cartas=100 combos=4 quase=99 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_dihada: cartas=100 combos=4 quase=101 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_marchesa: cartas=100 combos=4 quase=98 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_swords: cartas=100 combos=4 quase=98 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_todas9: cartas=108 combos=4 quase=111 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== o_ctrl_corte_tithe: cartas=98 combos=1 quase=96 tag=P GC=["Teferi's Protection"] ctrl+=True ctrl-corte=True
+== h_splendor: cartas=99 combos=1 quase=32 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_bats: cartas=99 combos=0 quase=27 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_teferi: cartas=99 combos=0 quase=32 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+== h_xorn: cartas=99 combos=0 quase=28 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_revel_altar: cartas=101 combos=1 quase=50 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_academy: cartas=100 combos=0 quase=26 tag=P GC=['Smothering Tithe'] ctrl+=True ctrl-corte=True
+== h_ctrl_corte: cartas=99 combos=0 quase=26 tag=E GC=[] ctrl+=True ctrl-corte=True
+== h_quatro: cartas=99 combos=2 quase=39 tag=P GC=['Smothering Tithe', "Teferi's Protection"] ctrl+=True ctrl-corte=True
+rc=0

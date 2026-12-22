@@ -1,0 +1,52 @@
+## Banlist Commander (atualizado 2025)
+
+As seguintes cartas são **banidas** em Commander:
+
+### Terrenos banidos
+- Tolarian Academy
+- Gaea's Cradle
+- Serra's Sanctum
+- Karakas
+
+### Feitiços/Mágicas banidas
+- Ancestral Recall
+- Balance
+- Biorhythm
+- Black Lotus
+- Braids, Cabal Minion (como comandante apenas)
+- Channel
+- Coalition Victory
+- Contract from Below
+- Crush of Tentacles (não, esta não é banida — exemplo incorreto, remover)
+- Emrakul, the Aeons Torn
+- Erayo, Soratami Ascendant
+- Fastbond
+- Flash
+- Gifts Ungiven
+- Golos, Tireless Pilgrim
+- Hullbreacher
+- Iona, Shield of Emeria
+- Leovold, Emissary of Trest
+- Library of Alexandria
+- Limited Resources
+- Lutri, the Spellchaser (como companheiro apenas)
+- Mox Emerald / Jet / Pearl / Ruby / Sapphire
+- Panoptic Mirror
+- Paradox Engine
+- Primeval Titan
+- Prophet of Kruphix
+- Recurring Nightmare
+- Rofellos, Llanowar Emissary
+- Sway of the Stars
+- Sundering Titan
+- Sylvan Primordial
+- Time Vault
+- Time Walk
+- Tinker
+- Tolaria West (não banida — verificar fonte)
+- Trade Secrets
+- Upheaval
+- Worldfire
+- Yawgmoth's Bargain
+
+> ⚠️ Sempre verificar a banlist atualizada via Scryfall (`legalities.commander`) ou https://mtgcommander.net/index.php/banned-list/

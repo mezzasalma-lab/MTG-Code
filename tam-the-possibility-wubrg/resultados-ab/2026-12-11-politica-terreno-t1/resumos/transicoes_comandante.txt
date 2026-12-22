@@ -1,0 +1,37 @@
+== raw_ab_10000  (N=10000)
+   variante             ganha ate T2   perde ate T2   ganha ate T3   perde ate T3 saldo ate T3
+   depois                        509              0             91            106          -15
+   so_T1                         506              0             83             30          +53
+   so_T2                         508              0             23            155         -132
+   T1_sem_geradores                1            442             86             80           +6
+   T1_todos_1drops               509              0             89            126          -37
+   sem_fetch                     382              0             13             50          -37
+
+== raw_ab_10000_resiliencia  (N=10000)
+   variante             ganha ate T2   perde ate T2   ganha ate T3   perde ate T3 saldo ate T3
+   depois                        509              0             91            106          -15
+   so_T1                         506              0             83             30          +53
+   so_T2                         508              0             23            155         -132
+   T1_sem_geradores                1            442             86             80           +6
+   T1_todos_1drops               509              0             89            126          -37
+   sem_fetch                     382              0             13             50          -37
+
+== raw_ab_2000  (N=2000)
+   variante             ganha ate T2   perde ate T2   ganha ate T3   perde ate T3 saldo ate T3
+   depois                        106              0             22             22           +0
+   so_T1                         104              0             19              7          +12
+   so_T2                         108              0              4             29          -25
+   T1_sem_geradores                0             85             23             20           +3
+   T1_todos_1drops               106              0             21             25           -4
+   sem_fetch                      77              0              1             11          -10
+
+== raw_ab_2000_resiliencia  (N=2000)
+   variante             ganha ate T2   perde ate T2   ganha ate T3   perde ate T3 saldo ate T3
+   depois                        106              0             22             22           +0
+   so_T1                         104              0             19              7          +12
+   so_T2                         108              0              4             29          -25
+   T1_sem_geradores                0             85             23             20           +3
+   T1_todos_1drops               106              0             21             25           -4
+   sem_fetch                      77              0              1             11          -10
+
+pares (antes, variante) comparados: 144000

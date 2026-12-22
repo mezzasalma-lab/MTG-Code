@@ -1,0 +1,95 @@
+Regressao Ur-Dragon (substitutos do Ancient Tomb): sementes 5000000+i, 8 turnos; atual N=20000, candidatas N=2000 por variante e modo
+(0 excecoes e 0 'carta acima do baralho'/'campos negativos' esperados; um 'campos negativos' ou 'acima do baralho' diferente de 0 tem de ser lido a mao)
+lista atual (Ancient Tomb)                   padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual (Ancient Tomb)                   resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+volcanic_island (Volcanic Island)            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+volcanic_island (Volcanic Island)            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+badlands (Badlands)                          padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+badlands (Badlands)                          resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+plateau (Plateau)                            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+plateau (Plateau)                            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+scrubland (Scrubland)                        padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+scrubland (Scrubland)                        resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+tundra (Tundra)                              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+tundra (Tundra)                              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+underground_sea (Underground Sea)            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+underground_sea (Underground Sea)            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+savai_triome (Savai Triome)                  padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+savai_triome (Savai Triome)                  resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+indatha_triome (Indatha Triome)              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+indatha_triome (Indatha Triome)              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+raugrin_triome (Raugrin Triome)              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+raugrin_triome (Raugrin Triome)              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+spara_s_headquarters (Spara's Headquarters)  padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+spara_s_headquarters (Spara's Headquarters)  resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+xander_s_lounge (Xander's Lounge)            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+xander_s_lounge (Xander's Lounge)            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+frontier_bivouac (Frontier Bivouac)          padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+frontier_bivouac (Frontier Bivouac)          resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+opulent_palace (Opulent Palace)              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+opulent_palace (Opulent Palace)              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+mystic_monastery (Mystic Monastery)          padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+mystic_monastery (Mystic Monastery)          resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+jungle_shrine (Jungle Shrine)                padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+jungle_shrine (Jungle Shrine)                resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+spire_garden (Spire Garden)                  padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+spire_garden (Spire Garden)                  resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+verdant_catacombs (Verdant Catacombs)        padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+verdant_catacombs (Verdant Catacombs)        resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+scalding_tarn (Scalding Tarn)                padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+scalding_tarn (Scalding Tarn)                resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+polluted_delta (Polluted Delta)              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+polluted_delta (Polluted Delta)              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+flooded_strand (Flooded Strand)              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+flooded_strand (Flooded Strand)              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+evolving_wilds (Evolving Wilds)              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+evolving_wilds (Evolving Wilds)              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_of_the_spirit_dragon (Maelstrom of the Spirit Dragon) padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_of_the_spirit_dragon (Maelstrom of the Spirit Dragon) resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+unclaimed_territory (Unclaimed Territory)    padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+unclaimed_territory (Unclaimed Territory)    resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+temple_of_the_dragon_queen (Temple of the Dragon Queen) padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+temple_of_the_dragon_queen (Temple of the Dragon Queen) resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+crucible_of_the_spirit_dragon (Crucible of the Spirit Dragon) padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+crucible_of_the_spirit_dragon (Crucible of the Spirit Dragon) resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+reflecting_pool (Reflecting Pool)            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+reflecting_pool (Reflecting Pool)            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+the_world_tree (The World Tree)              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+the_world_tree (The World Tree)              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+city_of_brass (City of Brass)                padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+city_of_brass (City of Brass)                resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+forbidden_orchard (Forbidden Orchard)        padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+forbidden_orchard (Forbidden Orchard)        resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+boseiju_who_endures (Boseiju, Who Endures)   padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+boseiju_who_endures (Boseiju, Who Endures)   resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+reliquary_tower (Reliquary Tower)            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+reliquary_tower (Reliquary Tower)            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+island (Island)                              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+island (Island)                              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+chromatic_lantern (Chromatic Lantern)        padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+chromatic_lantern (Chromatic Lantern)        resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+fellwar_stone (Fellwar Stone)                padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+fellwar_stone (Fellwar Stone)                resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+mox_jasper (Mox Jasper)                      padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+mox_jasper (Mox Jasper)                      resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+dragonstorm_globe (Dragonstorm Globe)        padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+dragonstorm_globe (Dragonstorm Globe)        resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+carnelian_orb_of_dragonkind (Carnelian Orb of Dragonkind) padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+carnelian_orb_of_dragonkind (Carnelian Orb of Dragonkind) resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+jade_orb_of_dragonkind (Jade Orb of Dragonkind) padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+jade_orb_of_dragonkind (Jade Orb of Dragonkind) resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lapis_orb_of_dragonkind (Lapis Orb of Dragonkind) padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lapis_orb_of_dragonkind (Lapis Orb of Dragonkind) resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+commander_s_sphere (Commander's Sphere)      padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+commander_s_sphere (Commander's Sphere)      resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+wastes (Wastes)                              padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+wastes (Wastes)                              resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_semcombo (Maelstrom of the Spirit Dragon) {'MAELSTROM_COMBO_AWARE': False} padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_semcombo (Maelstrom of the Spirit Dragon) {'MAELSTROM_COMBO_AWARE': False} resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_min4 (Maelstrom of the Spirit Dragon) {'MAELSTROM_MIN_LANDS': 4} padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_min4 (Maelstrom of the Spirit Dragon) {'MAELSTROM_MIN_LANDS': 4} resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_min6 (Maelstrom of the Spirit Dragon) {'MAELSTROM_MIN_LANDS': 6} padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_min6 (Maelstrom of the Spirit Dragon) {'MAELSTROM_MIN_LANDS': 6} resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_sem_tutor (Maelstrom of the Spirit Dragon) {'MAELSTROM_TUTOR': False} padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+maelstrom_sem_tutor (Maelstrom of the Spirit Dragon) {'MAELSTROM_TUTOR': False} resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Linhas com excecoes != 0: 0 de 92

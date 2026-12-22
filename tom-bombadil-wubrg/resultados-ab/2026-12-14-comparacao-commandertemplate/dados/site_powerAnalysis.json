@@ -1,0 +1,175 @@
+{
+ "power": 4.23,
+ "formulaVersion": 9,
+ "bracket": 3,
+ "position": "mid",
+ "pushing": false,
+ "bracketFloor": {
+  "applied": false,
+  "reason": null,
+  "count": 0,
+  "unflooredBracket": 3
+ },
+ "bracketCap": {
+  "applied": false,
+  "reason": null,
+  "preCapBracket": 3
+ },
+ "components": {
+  "engine": 10,
+  "speed": 6.6,
+  "consistency": 6.4,
+  "interaction": 10
+ },
+ "commander": {
+  "name": "Tom Bombadil",
+  "tier": "low"
+ },
+ "analyzed_count": 99,
+ "breakdown": {
+  "classificationSource": "tags",
+  "scoringModel": "v9-index",
+  "engine": {
+   "combos": [
+    {
+     "pieces": [
+      "There and Back Again",
+      "Clockspinning"
+     ],
+     "tier": "C"
+    },
+    {
+     "pieces": [
+      "Terra, Magical Adept // Esper Terra",
+      "Estrid's Invocation"
+     ],
+     "tier": "R"
+    },
+    {
+     "pieces": [
+      "Terra, Magical Adept // Esper Terra",
+      "Summon: Esper Valigarmanda",
+      "Clash of the Eikons"
+     ],
+     "tier": "S"
+    },
+    {
+     "pieces": [
+      "Terra, Magical Adept // Esper Terra",
+      "The Apprentice's Folly"
+     ],
+     "tier": "R"
+    },
+    {
+     "pieces": [
+      "Terra, Magical Adept // Esper Terra",
+      "Yenna, Redtooth Regent"
+     ],
+     "tier": "R"
+    },
+    {
+     "pieces": [
+      "Yenna, Redtooth Regent",
+      "Three Blind Mice",
+      "Barbara Wright"
+     ],
+     "tier": "E"
+    }
+   ],
+   "combosSource": "spellbook",
+   "commander": {
+    "name": "Tom Bombadil",
+    "tier": "low"
+   },
+   "constructionQuality": "average",
+   "gameChangers": []
+  },
+  "speed": {
+   "fastMana": [
+    "Bloom Tender",
+    "Jukai Naturalist",
+    "Sanctum Weaver",
+    "Scholar of New Horizons",
+    "Sol Ring",
+    "Utopia Sprawl"
+   ],
+   "pace": "Fast",
+   "avgMv": 3.17,
+   "ramp": [
+    "Bloom Tender",
+    "City of Death",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Jugan Defends the Temple // Remnant of the Rising Star",
+    "Jukai Naturalist",
+    "Kiora Bests the Sea God",
+    "Sanctum Weaver",
+    "Scholar of New Horizons",
+    "Summon: Esper Valigarmanda",
+    "Summon: Fenrir",
+    "Summon: Titan",
+    "Terra, Magical Adept // Esper Terra",
+    "The Bath Song",
+    "The Flux",
+    "The Misty Mountains Cold",
+    "There and Back Again",
+    "Utopia Sprawl"
+   ]
+  },
+  "consistency": {
+   "tutors": [
+    "Muddle the Mixture",
+    "Search for Glory",
+    "Sterling Grove",
+    "The Cruelty of Gix",
+    "War of the Last Alliance"
+   ],
+   "draw": [
+    "Abundant Growth",
+    "Ballad of the Black Flag",
+    "Birth of the Imperium",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Goldberry, River-Daughter",
+    "Heaven Sent",
+    "Narci, Fable Singer",
+    "O'aka, Traveling Merchant",
+    "Setessan Champion",
+    "Summon: Bahamut",
+    "Summon: Fenrir",
+    "Sythis, Harvest's Hand",
+    "Terra, Magical Adept // Esper Terra",
+    "The Bath Song",
+    "The Horus Heresy",
+    "The Legend of Yangchen // Avatar Yangchen"
+   ]
+  },
+  "interaction": {
+   "interaction": [
+    "Awaken the Honored Dead",
+    "Birth of the Imperium",
+    "Bombadil's Song",
+    "Boseiju, Who Endures",
+    "Clash of the Eikons",
+    "Firja's Retribution",
+    "Heroic Intervention",
+    "Kardur's Vicious Return",
+    "Lightning Greaves",
+    "Muddle the Mixture",
+    "One Ring to Rule Them All",
+    "Sterling Grove",
+    "Strix Serenade",
+    "Summon: Bahamut",
+    "Swan Song",
+    "The Flux",
+    "The Horus Heresy",
+    "The Kami War // O-Kagachi Made Manifest",
+    "The Legend of Yangchen // Avatar Yangchen",
+    "Yuna, Hope of Spira"
+   ],
+   "stax": [
+    "Yuna, Hope of Spira"
+   ]
+  }
+ },
+ "analyzedAt": 1791531276992,
+ "signature": "$3a"
+}

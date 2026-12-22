@@ -1,0 +1,70 @@
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo padrao
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1676 (83.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1655       0.1675      +0.0020 ±0.0020  
+  *commander_cast_turn__ate_T3                  0.7955       0.8160      +0.0205 ±0.0076  
+  *tapped_land_first_plays_total                0.3285       0.4495      +0.1210 ±0.0161  
+  *tapped_land_skipped_for_play_total           0.4790       0.2995      -0.1795 ±0.0235  
+  *len_battlefield                             16.9665      17.0095      +0.0430 ±0.0325  
+   len_hand                                     3.2060       3.2155      +0.0095 ±0.0137  
+  *commander_uid                                5.3275       5.2745      -0.0530 ±0.0185  
+  *kutzil_draws_total                           4.3605       4.4020      +0.0415 ±0.0166  
+  *cards_drawn_extra                           14.0180      14.0770      +0.0590 ±0.0273  
+  *recursion_events_total                       0.0525       0.0430      -0.0095 ±0.0047  
+  *warp_plot_free_casts_total                   0.0585       0.0490      -0.0095 ±0.0049  
+  *len_library                                 76.1180      76.0570      -0.0610 ±0.0344  
+  *commander_damage_win                         0.7115       0.7195      +0.0080 ±0.0046  
+  *saddle_activations_total                     1.0265       1.0185      -0.0080 ±0.0065  
+  *len_graveyard                                0.2990       0.2940      -0.0050 ±0.0044  
+  *ramp_pieces_in_play                          1.2365       1.2415      +0.0050 ±0.0044  
+   next_uid                                    18.6820      18.7140      +0.0320 ±0.0334  
+   commander_damage_dealt                      43.5435      43.7845      +0.2410 ±0.2851  
+   life_total                                  39.4735      39.4675      -0.0060 ±0.0082  
+   fetches_cracked_total                        0.1955       0.1945      -0.0010 ±0.0014  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1399 (70.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1655       0.1305      -0.0350 ±0.0081  
+  *commander_cast_turn__ate_T3                  0.7955       0.8210      +0.0255 ±0.0084  
+  *tapped_land_first_plays_total                0.3285       0.5425      +0.2140 ±0.0200  
+  *tapped_land_skipped_for_play_total           0.4790       0.1485      -0.3305 ±0.0269  
+   len_battlefield                             16.9665      16.9650      -0.0015 ±0.0425  
+   len_hand                                     3.2060       3.2135      +0.0075 ±0.0183  
+  *recursion_events_total                       0.0525       0.0395      -0.0130 ±0.0060  
+  *warp_plot_free_casts_total                   0.0585       0.0455      -0.0130 ±0.0062  
+  *saddle_activations_total                     1.0265       1.0110      -0.0155 ±0.0091  
+  *commander_damage_win                         0.7115       0.7195      +0.0080 ±0.0063  
+  *interaction_plays                            1.1775       1.1635      -0.0140 ±0.0121  
+  *commander_damage_dealt                      43.5435      42.7945      -0.7490 ±0.6519  
+  *len_graveyard                                0.2990       0.2940      -0.0050 ±0.0050  
+   proxy_damage_total                         139.4340     136.9170      -2.5170 ±2.5580  
+   kutzil_draws_total                           4.3605       4.3775      +0.0170 ±0.0215  
+   counters_placed_total                       64.7415      63.4045      -1.3370 ±1.8129  
+   craterhoof_cast                              0.0895       0.0870      -0.0025 ±0.0040  
+   finisher_resolved_total                      0.0895       0.0870      -0.0025 ±0.0040  
+   first_finisher_turn__nunca                   0.9105       0.9130      +0.0025 ±0.0040  
+   restoration_seminar_active                   0.0570       0.0555      -0.0015 ±0.0026  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1958 (97.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1655       0.1675      +0.0020 ±0.0020  
+   commander_cast_turn__ate_T3                  0.7955       0.7945      -0.0010 ±0.0014  
+  *tapped_land_first_plays_total                0.3285       0.3200      -0.0085 ±0.0047  
+  *tapped_land_skipped_for_play_total           0.4790       0.4995      +0.0205 ±0.0071  
+   len_battlefield                             16.9665      16.9700      +0.0035 ±0.0070  
+   len_hand                                     3.2060       3.2060      +0.0000 ±0.0039  
+   commander_uid                                5.3275       5.3325      +0.0050 ±0.0052  
+   life_total                                  39.4735      39.4715      -0.0020 ±0.0028  
+   recursion_events_total                       0.0525       0.0535      +0.0010 ±0.0014  
+   warp_plot_free_casts_total                   0.0585       0.0595      +0.0010 ±0.0014  
+   kutzil_draws_total                           4.3605       4.3645      +0.0040 ±0.0057  
+   cards_drawn_extra                           14.0180      14.0255      +0.0075 ±0.0109  
+   len_library                                 76.1180      76.1115      -0.0065 ±0.0110  
+   proxy_damage_total                         139.4340     139.6090      +0.1750 ±0.3041  
+   next_uid                                    18.6820      18.6860      +0.0040 ±0.0076  
+   commander_damage_win                         0.7115       0.7120      +0.0005 ±0.0010  
+   craterhoof_cast                              0.0895       0.0900      +0.0005 ±0.0010  
+   finisher_resolved_total                      0.0895       0.0900      +0.0005 ±0.0010  
+   first_finisher_turn__nunca                   0.9105       0.9100      -0.0005 ±0.0010  
+   len_graveyard                                0.2990       0.2995      +0.0005 ±0.0010  

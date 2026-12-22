@@ -1,0 +1,55 @@
+== modo padrao, N=2000 (11 indicadores; significativo = |dif| > IC95%, sem correcao para multiplas comparacoes)
+slot (a Sanctum no lugar de ...)              melhora  piora  saldo
+Baxter Building                                     0      2     -2
+Great Hall of the Citadel                           0      7     -7
+Starting Town                                       1      5     -4
+Exotic Orchard                                      0      4     -4
+Plaza of Heroes                                     0      9     -9
+Flooded Grove                                       0      6     -6
+Leyline Immersion (37º terreno)                     0      0     +0
+Command Tower (controle de corte)                   0      8     -8
+
+== modo resiliencia, N=2000 (11 indicadores; significativo = |dif| > IC95%, sem correcao para multiplas comparacoes)
+slot (a Sanctum no lugar de ...)              melhora  piora  saldo
+Baxter Building                                     1      2     -1
+Great Hall of the Citadel                           1      5     -4
+Starting Town                                       1      4     -3
+Exotic Orchard                                      0      1     -1
+Plaza of Heroes                                     0      8     -8
+Flooded Grove                                       0      7     -7
+Leyline Immersion (37º terreno)                     0      0     +0
+Command Tower (controle de corte)                   0      7     -7
+
+== modo playtester, N=2000 (11 indicadores; significativo = |dif| > IC95%, sem correcao para multiplas comparacoes)
+slot (a Sanctum no lugar de ...)              melhora  piora  saldo
+Baxter Building                                     0      2     -2
+Great Hall of the Citadel                           0      6     -6
+Starting Town                                       1      5     -4
+Exotic Orchard                                      0      3     -3
+Plaza of Heroes                                     0      9     -9
+Flooded Grove                                       0      6     -6
+Leyline Immersion (37º terreno)                     0      0     +0
+Command Tower (controle de corte)                   0      7     -7
+
+== modo padrao, N=10000 (11 indicadores; significativo = |dif| > IC95%, sem correcao para multiplas comparacoes)
+slot (a Sanctum no lugar de ...)              melhora  piora  saldo
+Baxter Building                                     1      9     -8
+Great Hall of the Citadel                           0     10    -10
+Starting Town                                       1      8     -7
+Exotic Orchard                                      0      8     -8
+Plaza of Heroes                                     0     10    -10
+Flooded Grove                                       0      7     -7
+Leyline Immersion (37º terreno)                     1      1     +0
+Command Tower (controle de corte)                   1      9     -8
+
+== modo resiliencia, N=10000 (11 indicadores; significativo = |dif| > IC95%, sem correcao para multiplas comparacoes)
+slot (a Sanctum no lugar de ...)              melhora  piora  saldo
+Baxter Building                                     1      6     -5
+Great Hall of the Citadel                           0     10    -10
+Starting Town                                       1      6     -5
+Exotic Orchard                                      0      6     -6
+Plaza of Heroes                                     0      7     -7
+Flooded Grove                                       0      5     -5
+Leyline Immersion (37º terreno)                     1      2     -1
+Command Tower (controle de corte)                   1      6     -5
+

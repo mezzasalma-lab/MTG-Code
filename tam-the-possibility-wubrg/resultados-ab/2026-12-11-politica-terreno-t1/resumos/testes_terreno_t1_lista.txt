@@ -1,0 +1,29 @@
+OK     T1 (magia importante): Zagoth Triome + Breeding Pool + Birds of Paradise: joga o Breeding Pool DESVIRADO (libera o gerador de mana de 1); a62dc75 jogava o Triome (o fallback por pontuacao ignorava a Birds)
+OK     T1: Noble Hierarch tambem ({G}, gerador de mana de 1): joga o desvirado; controle com T1_MANA_GENERATORS_IMPORTANT=False joga o Triome
+OK     T1: Sol Ring ({1}, artefato de mana): qualquer desvirado paga; joga o Command Tower e nao o Triome
+OK     T1: Oath of Nissa ({G}, nao e' gerador de mana nem esta em T1_IMPORTANT_SPELLS): o terreno de T1 e' o VIRADO; controle T1_ALL_ONE_DROPS_IMPORTANT=True joga o desvirado que paga a Oath
+OK     T1: os exemplos do usuario (Esper Sentinel, Authority of the Consuls) estao em T1_IMPORTANT_SPELLS e a chave vale para QUALQUER nome (stand-in: Oath of Nissa) ; nenhuma das duas esta na lista do Tam
+OK     T1: o terreno desvirado tem de LIBERAR a magia (cor): Birds ({G}) com Watery Grave (U/B) nao conta; joga o Triome
+OK     T1: fetch nao entra no ensaio (nao da' mana em campo): Triome + Windswept Heath + Birds joga o Triome virado
+OK     T1: so' terrenos VIRADOS na mao (Zagoth Triome + Spara's Headquarters): `t1_land_pick` devolve None (segue a pontuacao de sempre) e entra um virado
+OK     T1: so' terrenos DESVIRADOS (Breeding Pool + Command Tower): `t1_land_pick` devolve None e joga um desvirado, pela pontuacao
+OK     T1: sem magia de T1 na mao, o terreno virado vem primeiro (Triome + Breeding Pool + Garruk): joga o Triome
+OK     T1: com o terreno ja' em campo no T1 (2o land drop, ex.: efeito de terreno extra) a politica de T1 continua valendo pela mao restante
+OK     T2 (goldfish manual #7): Zagoth Triome em campo, mao Spara's Headquarters + Undergrowth Stadium + Bloom Tender, 3 oponentes: joga o Stadium DESVIRADO e o Bloom Tender sai; a62dc75 jogava o Spara's virado
+OK     T2: se o terreno desvirado NAO libera nada, o virado continua primeiro (Triome em campo; Spara's + Breeding Pool; mao so' com Garruk, 4 de mana)
+OK     T2: entre dois desvirados que liberam, joga o de maior pontuacao (nao o primeiro da mao)
+OK     T3 em diante a politica nao se aplica (TAPPED_LAND_FIRST_MAX_TURN = 2): o terreno do T3 e' o mesmo com as chaves novas ligadas ou desligadas
+OK     Diagnostico LAND_POLICY_CHANGES_ANYWHERE: sobe so' quando a politica nova escolhe um terreno DIFERENTE do que a62dc75 escolheria
+OK     Chaves novas desligadas: `turn_land_pick` e' exatamente `tapped_first_pick` (a62dc75), inclusive os contadores
+OK     Partida de T1 a T2 (play_turn): com Birds + Breeding Pool/Command Tower, a Birds sai no T1 e a Tam ({1}{G}{U}) sai no T2 (2 terrenos + Birds); com a chave de geradores desligada o T1 e' o Triome, a Birds nao sai no T1 e a Tam nao sai no T2
+OK     Fetch (T1, magia importante): Windswept Heath + Bountiful Promenade + Noble Hierarch: joga o Promenade DESVIRADO (a fetch buscaria o Ketria Triome, virado); lote 1 e a62dc75 jogavam a fetch e o Hierarch nao saia
+OK     Fetch (T1, nada importante): Windswept Heath + Command Tower + Garruk: a fetch que busca triome e' o terreno VIRADO do T1 (a regra do usuario); lote 1 e a62dc75 jogavam o Command Tower
+OK     Fetch (T1): fetch que busca terreno DESVIRADO e libera a magia importante conta como terreno desvirado: Windswept Heath + Zagoth Triome + Birds, biblioteca so' com Breeding Pool: joga a fetch (Birds sai); lote 1 jogava o Triome
+OK     Fetch sem alvo (biblioteca sem Forest/Plains) ou com vida <= 3: `fetch_landing` e' None e a politica a ignora (nao conta como virado nem como terreno que libera)
+OK     Fetch (T2, goldfish medido): Watery Grave em campo; mao Promenade, Wooded Foothills, Fire-Lit Thicket, Ripples of Potential...; biblioteca com Jetmir's Garden: joga o Promenade (Ripples sai); lote 1 e a62dc75 jogavam a fetch -> Jetmir's Garden virado, nada sai
+OK     Fetch (T2, goldfish medido): Zagoth Triome em campo; mao Breeding Pool, Windswept Heath, Stomping Ground, Fellwar Stone...: joga um choque desvirado (Fellwar Stone sai); lote 1 jogava a fetch -> Jetmir's Garden virado
+OK     Fetch (T2): com so' fetch que busca terreno virado e NENHUM terreno desvirado que libere magia, a escolha e' a de sempre (a62dc75): so' protegi o terreno que libera, nao criei tapped-first para a fetch
+OK     FETCH_TARGET_AS_LAND ligada sozinha (as outras duas desligadas) nao muda nada: e' a62dc75 em T1 e T2
+OK     O alvo que a politica PREVE para a fetch (`fetch_landing`) e' o MESMO que `crack_fetch` escolhe: 300 partidas, toda fetch quebrada confere (e ha' ao menos 1: o teste nao e' vacuo)
+OK     Diagnostico LAND_POLICY_CHANGES_ANYWHERE conta a fetch: Windswept Heath + Promenade + Noble Hierarch (nova: Promenade; a62dc75: fetch) sobe 1; com as 3 chaves desligadas nao sobe
+28 passaram, 0 falharam, 28 testes da politica de terreno T1-T2

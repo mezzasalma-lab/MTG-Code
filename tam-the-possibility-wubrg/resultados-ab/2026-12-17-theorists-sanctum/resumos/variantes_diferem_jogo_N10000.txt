@@ -1,0 +1,11 @@
+== padrao (N=10000; a Sanctum entrou em campo em 2589 partidas = 25.9%)
+   baxter__sem_behold                 difere de `baxter` em  711 partidas (  7.1% do total;  27.5% das em que a Sanctum entrou); fora dessas: 0
+   baxter__sem_empower                difere de `baxter` em  890 partidas (  8.9% do total;  34.4% das em que a Sanctum entrou); fora dessas: 0
+   baxter__ilha_virada_sem_texto      difere de `baxter` em 1265 partidas ( 12.7% do total;  48.9% das em que a Sanctum entrou); fora dessas: 0
+   baxter__so_main2                   difere de `baxter` em  686 partidas (  6.9% do total;  26.5% das em que a Sanctum entrou); fora dessas: 0
+== resiliencia (N=10000; a Sanctum entrou em campo em 2497 partidas = 25.0%)
+   baxter__sem_behold                 difere de `baxter` em  438 partidas (  4.4% do total;  17.5% das em que a Sanctum entrou); fora dessas: 1
+   baxter__sem_empower                difere de `baxter` em 1094 partidas ( 10.9% do total;  43.8% das em que a Sanctum entrou); fora dessas: 0
+   baxter__ilha_virada_sem_texto      difere de `baxter` em 1327 partidas ( 13.3% do total;  53.1% das em que a Sanctum entrou); fora dessas: 1
+   baxter__so_main2                   difere de `baxter` em  481 partidas (  4.8% do total;  19.3% das em que a Sanctum entrou); fora dessas: 0
+== playtester: sem bruto de N=10000 (modo nao rodado nesse N)

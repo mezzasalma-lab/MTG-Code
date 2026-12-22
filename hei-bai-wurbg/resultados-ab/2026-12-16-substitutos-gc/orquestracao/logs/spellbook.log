@@ -1,0 +1,33 @@
+resolucao rodada 1: 8 nomes
+nomes unicos: 112 | herdados: 104 | NAO reconhecidos: 0 []
+Commander Spellbook, 2026-12-16. Base = lista atual do Hei Bai (4 Game Changers inclusos): 0 combos completos, 94 'quase' (faltando 1 carta).
+
+== O que cada Game Changer faz nos combos 'quase' da base (cartas que faltam entre parenteses)
+Aura Shards: 0 combos 'quase'
+Displacer Kitten: 5 combos 'quase'
+    [R] Blazing Firesinger // Seething Song + Displacer Kitten  (falta: Blazing Firesinger // Seething Song) -> Infinite creature ETB, Infinite creature LTB, Infinite magecraft triggers
+    [P] Chancellor of the Spires + Displacer Kitten  (falta: Chancellor of the Spires) -> Near-infinite magecraft triggers, Near-infinite creature ETB, Near-infinite creature LTB
+    [P] Displacer Kitten + Goblin Glasswright // Craft with Pride  (falta: Goblin Glasswright // Craft with Pride) -> Infinite artifact ETB, Infinite artifact LTB, Infinite creature ETB
+    [P] Displacer Kitten + Neera, Wild Mage  (falta: Neera, Wild Mage) -> Cast any spell of your choice from your library, Infinite cast triggers for all spells in your library, Infinite magecraft triggers
+    [P] Displacer Kitten + Sol Ring + Teferi, Time Raveler  (falta: Teferi, Time Raveler) -> Infinite card draw, Infinite draw triggers, Near-infinite colorless mana
+Seedborn Muse: 0 combos 'quase'
+Teferi's Protection: 7 combos 'quase'
+    [R] Ad Nauseam + Teferi's Protection  (falta: Ad Nauseam) -> Infinite card draw
+    [R] Apocalypse + Teferi's Protection  (falta: Apocalypse) -> Discard your hand, Exile all permanents opponents control, Mass Land Denial
+    [R] Balancing Act + Teferi's Protection  (falta: Balancing Act) -> Each opponent sacrifices all permanents they control, Mass Land Denial
+    [R] Obliterate + Teferi's Protection  (falta: Obliterate) -> Mass Land Denial, Destroy all lands, creatures, and artifacts your opponents control
+    [S] Spellbinder + Teferi's Protection  (falta: Spellbinder) -> Permanents you control phase out during your opponents' turns, You have protection from everything during your opponents' turns, Your life total can't change during your opponents' turns
+    [R] Teferi's Protection + Worldfire  (falta: Worldfire) -> Each opponent's life total becomes 1, Exile all cards in hands and graveyards, Exile all permanents opponents control
+    [S] Teferi's Protection + Zethi, Arcane Blademaster  (falta: Zethi, Arcane Blademaster) -> Permanents you control phase out during your opponents' turns, Your life total can't change during your opponents' turns, Lock
+
+== So' o corte (lista sem a carta): combos completos que somem
+Aura Shards: combos completos que somem = -; 'quase' que somem = 0
+Displacer Kitten: combos completos que somem = -; 'quase' que somem = 5
+Seedborn Muse: combos completos que somem = -; 'quase' que somem = 0
+Teferi's Protection: combos completos que somem = -; 'quase' que somem = 7
+
+== Trocas (corte -> candidata): combos completos NOVOS / que SUMIRAM
+
+sem nenhuma mudanca nos combos completos (56 de 56): Aura Shards -> Honden of Infinite Rage; Aura Shards -> Honden of Cleansing Fire; Aura Shards -> Honden of Night's Reach; Aura Shards -> Go-Shintai of Boundless Vigor; Aura Shards -> Sanctum of Tranquil Light; Aura Shards -> Cloudshift; Aura Shards -> Flicker of Fate; Aura Shards -> Soulherder; Aura Shards -> Eidolon of Blossoms; Aura Shards -> Setessan Champion; Aura Shards -> Jukai Naturalist; Aura Shards -> Chromatic Lantern; Aura Shards -> Fellwar Stone; Aura Shards -> Rampant Growth; Displacer Kitten -> Honden of Infinite Rage; Displacer Kitten -> Honden of Cleansing Fire; Displacer Kitten -> Honden of Night's Reach; Displacer Kitten -> Go-Shintai of Boundless Vigor; Displacer Kitten -> Sanctum of Tranquil Light; Displacer Kitten -> Cloudshift; Displacer Kitten -> Flicker of Fate; Displacer Kitten -> Soulherder; Displacer Kitten -> Eidolon of Blossoms; Displacer Kitten -> Setessan Champion; Displacer Kitten -> Jukai Naturalist; Displacer Kitten -> Chromatic Lantern; Displacer Kitten -> Fellwar Stone; Displacer Kitten -> Rampant Growth; Seedborn Muse -> Honden of Infinite Rage; Seedborn Muse -> Honden of Cleansing Fire; Seedborn Muse -> Honden of Night's Reach; Seedborn Muse -> Go-Shintai of Boundless Vigor; Seedborn Muse -> Sanctum of Tranquil Light; Seedborn Muse -> Cloudshift; Seedborn Muse -> Flicker of Fate; Seedborn Muse -> Soulherder; Seedborn Muse -> Eidolon of Blossoms; Seedborn Muse -> Setessan Champion; Seedborn Muse -> Jukai Naturalist; Seedborn Muse -> Chromatic Lantern; Seedborn Muse -> Fellwar Stone; Seedborn Muse -> Rampant Growth; Teferi's Protection -> Honden of Infinite Rage; Teferi's Protection -> Honden of Cleansing Fire; Teferi's Protection -> Honden of Night's Reach; Teferi's Protection -> Go-Shintai of Boundless Vigor; Teferi's Protection -> Sanctum of Tranquil Light; Teferi's Protection -> Cloudshift; Teferi's Protection -> Flicker of Fate; Teferi's Protection -> Soulherder; Teferi's Protection -> Eidolon of Blossoms; Teferi's Protection -> Setessan Champion; Teferi's Protection -> Jukai Naturalist; Teferi's Protection -> Chromatic Lantern; Teferi's Protection -> Fellwar Stone; Teferi's Protection -> Rampant Growth
+
+controles: positivo ok (Basalt Monolith + Rings of Brighthearth aparece); corte ok (so' Basalt Monolith, sem o Rings: o combo nao aparece); generico ok (Ghostly Prison + Propaganda: 0 combos novos)

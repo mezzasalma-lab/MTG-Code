@@ -1,0 +1,358 @@
+{
+ "reconhece": {
+  "Ajani Unrelenting": "Ajani Unrelenting",
+  "All Will Be One": "All Will Be One",
+  "Aminatou, the Fateshifter": "Aminatou, the Fateshifter",
+  "Arcane Amphisbaena": "Arcane Amphisbaena",
+  "Arcane Signet": "Arcane Signet",
+  "Baxter Building": "Baxter Building",
+  "Birds of Paradise": "Birds of Paradise",
+  "Blasphemous Act": "Blasphemous Act",
+  "Bloom Tender": "Bloom Tender",
+  "Boseiju, Who Endures": "Boseiju, Who Endures",
+  "Bountiful Promenade": "Bountiful Promenade",
+  "Breeding Pool": "Breeding Pool",
+  "Chandra, Legacy of Fire": "Chandra, Legacy of Fire",
+  "Chromatic Orrery": "Chromatic Orrery",
+  "City of Brass": "City of Brass",
+  "Command Tower": "Command Tower",
+  "Dack Fayden": "Dack Fayden",
+  "Demonic Consultation": "Demonic Consultation",
+  "Dihada, Binder of Wills": "Dihada, Binder of Wills",
+  "Displacer Kitten": "Displacer Kitten",
+  "Domri, Chaos Bringer": "Domri, Chaos Bringer",
+  "Dreamtide Whale": "Dreamtide Whale",
+  "Elspeth, Sun's Champion": "Elspeth, Sun's Champion",
+  "Entrust the Spark": "Entrust the Spark",
+  "Exotic Orchard": "Exotic Orchard",
+  "Faeburrow Elder": "Faeburrow Elder",
+  "Fatehold Charm": "Fatehold Charm",
+  "Fellwar Stone": "Fellwar Stone",
+  "Fire-Lit Thicket": "Fire-Lit Thicket",
+  "Flooded Grove": "Flooded Grove",
+  "Flux Channeler": "Flux Channeler",
+  "Garruk Wildspeaker": "Garruk Wildspeaker",
+  "Garruk, Curse Breaker": "Garruk, Curse Breaker",
+  "Garruk, Veiled Butcher": "Garruk, Veiled Butcher",
+  "Great Hall of the Citadel": "Great Hall of the Citadel",
+  "Hallowed Fountain": "Hallowed Fountain",
+  "Ichormoon Gauntlet": "Ichormoon Gauntlet",
+  "Ignoble Hierarch": "Ignoble Hierarch",
+  "Indatha Triome": "Indatha Triome",
+  "Jetmir's Garden": "Jetmir's Garden",
+  "Kasmina, Enigma Sage": "Kasmina, Enigma Sage",
+  "Keeper of the Quiet Hour": "Keeper of the Quiet Hour",
+  "Ketria Triome": "Ketria Triome",
+  "Kiora of Salt and Sand": "Kiora of Salt and Sand",
+  "Leyline Immersion": "Leyline Immersion",
+  "Liliana's Talent": "Liliana's Talent",
+  "Mind Stone": "Mind Stone",
+  "Mindseeker Oculus": "Mindseeker Oculus",
+  "Minsc & Boo, Timeless Heroes": "Minsc & Boo, Timeless Heroes",
+  "Misty Rainforest": "Misty Rainforest",
+  "Mossfire Valley": "Mossfire Valley",
+  "Narset Transcendent": "Narset Transcendent",
+  "Nissa, Ascended Animist": "Nissa, Ascended Animist",
+  "Noble Hierarch": "Noble Hierarch",
+  "Oath of Nissa": "Oath of Nissa",
+  "Oath of Teferi": "Oath of Teferi",
+  "Oko, Thief of Crowns": "Oko, Thief of Crowns",
+  "Onakke Oathkeeper": "Onakke Oathkeeper",
+  "Overflowing Basin": "Overflowing Basin",
+  "Overgrown Tomb": "Overgrown Tomb",
+  "Overwrite the Multiverse": "Overwrite the Multiverse",
+  "Patrolling Peacemaker": "Patrolling Peacemaker",
+  "Plaza of Heroes": "Plaza of Heroes",
+  "Professor Dellian Fel": "Professor Dellian Fel",
+  "Promise of Loyalty": "Promise of Loyalty",
+  "Rejuvenating Springs": "Rejuvenating Springs",
+  "Rewrite Regrets": "Rewrite Regrets",
+  "Ripples of Potential": "Ripples of Potential",
+  "Saheeli, Sublime Artificer": "Saheeli, Sublime Artificer",
+  "Sanctum Lurker": "Sanctum Lurker",
+  "Sol Ring": "Sol Ring",
+  "Spara's Headquarters": "Spara's Headquarters",
+  "Spire Garden": "Spire Garden",
+  "Staff of Compleation": "Staff of Compleation",
+  "Starting Town": "Starting Town",
+  "Steam Vents": "Steam Vents",
+  "Stomping Ground": "Stomping Ground",
+  "Tam's Resistance": "Tam's Resistance",
+  "Tam, the Possibility": "Tam, the Possibility",
+  "Tamiyo, Field Researcher": "Tamiyo, Field Researcher",
+  "Teferi's Talent": "Teferi's Talent",
+  "Teferi, Hero of Dominaria": "Teferi, Hero of Dominaria",
+  "Teferi, Temporal Archmage": "Teferi, Temporal Archmage",
+  "Temple Garden": "Temple Garden",
+  "Tezzeret the Seeker": "Tezzeret the Seeker",
+  "Thassa's Oracle": "Thassa's Oracle",
+  "The Chain Veil": "The Chain Veil",
+  "The Eternal Wanderer": "The Eternal Wanderer",
+  "The World Tree": "The World Tree",
+  "Theorist's Proxy": "Theorist's Proxy",
+  "Twilight Mire": "Twilight Mire",
+  "Undergrowth Stadium": "Undergrowth Stadium",
+  "Verdant Catacombs": "Verdant Catacombs",
+  "Vraska's Final Mercy": "Vraska's Final Mercy",
+  "Vraska, Betrayal's Sting": "Vraska, Betrayal's Sting",
+  "Vronos, Masked Inquisitor": "Vronos, Masked Inquisitor",
+  "Watery Grave": "Watery Grave",
+  "Way of the Deathbringer": "Way of the Deathbringer",
+  "Way of the Healer": "Way of the Healer",
+  "Way of the Mind Sculptor": "Way of the Mind Sculptor",
+  "Way of the Necromancer": "Way of the Necromancer",
+  "Way of the Paradox": "Way of the Paradox",
+  "Way of the Pyromancer": "Way of the Pyromancer",
+  "Way of the Warlord": "Way of the Warlord",
+  "Way of the Wildspeaker": "Way of the Wildspeaker",
+  "Windswept Heath": "Windswept Heath",
+  "Wooded Bastion": "Wooded Bastion",
+  "Wooded Foothills": "Wooded Foothills",
+  "Wrenn and Realmbreaker": "Wrenn and Realmbreaker",
+  "Yavimaya, Cradle of Growth": "Yavimaya, Cradle of Growth",
+  "Zagoth Triome": "Zagoth Triome"
+ },
+ "nao_reconhecidos": [],
+ "slots": [
+  "Teferi's Talent",
+  "Kiora of Salt and Sand",
+  "The Eternal Wanderer"
+ ],
+ "base": {
+  "incluidos": {
+   "Chromatic Orrery + Tezzeret the Seeker + The Chain Veil": {
+    "produz": [
+     "Infinite card draw",
+     "Infinite colored mana",
+     "Infinite colorless mana",
+     "Infinite planeswalker activations"
+    ],
+    "id": "1124-1283-2495",
+    "bracket": "E",
+    "popularidade": 942,
+    "descricao": "Tap Chromatic Orrery for {5}.\nPay {4} and tap The Chain Veil to allow you to activate Tezzeret's ability.\n+1 Tezzeret to untap Chromatic Orrery and The Chain Veil.\nRepeat."
+   }
+  },
+  "quase_n": 92
+ },
+ "trocas": {
+  "Mindseeker Oculus <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Theorist's Proxy <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Tam's Resistance <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Vraska's Final Mercy <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Rewrite Regrets <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Fatehold Charm <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Arcane Amphisbaena <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Keeper of the Quiet Hour <- Teferi's Talent": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Mindseeker Oculus <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Theorist's Proxy <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Tam's Resistance <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Vraska's Final Mercy <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Rewrite Regrets <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Fatehold Charm <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Arcane Amphisbaena <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Keeper of the Quiet Hour <- Kiora of Salt and Sand": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Mindseeker Oculus <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Theorist's Proxy <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Tam's Resistance <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Vraska's Final Mercy <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Rewrite Regrets <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Fatehold Charm <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Arcane Amphisbaena <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  },
+  "Keeper of the Quiet Hour <- The Eternal Wanderer": {
+   "n_combos": 1,
+   "somem": [],
+   "aparecem": {},
+   "quase_novos_com_a_candidata": [],
+   "quase_que_viraram_combo": []
+  }
+ },
+ "candidata_como_carta_100": {
+  "Mindseeker Oculus": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Theorist's Proxy": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Tam's Resistance": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Vraska's Final Mercy": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Rewrite Regrets": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Fatehold Charm": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Arcane Amphisbaena": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  },
+  "Keeper of the Quiet Hour": {
+   "n_combos": 1,
+   "novos": {},
+   "quase_novos_com_a_candidata": []
+  }
+ },
+ "controle_positivo_thassa_consultation": true,
+ "controle_de_corte_thassa_sem_consultation_sumiu": true,
+ "controle_de_corte_chain_veil": {
+  "combos_com_veil_na_base": [
+   "Chromatic Orrery + Tezzeret the Seeker + The Chain Veil"
+  ],
+  "combos_com_veil_com_o_veil_cortado": []
+ }
+}

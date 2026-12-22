@@ -1,0 +1,46 @@
+Uso da Theorist's Sanctum (N=2000, sementes 1000000..1001999): partidas em que ela entrou em campo; entrada virada x desvirada (behold com a ficha de Jace); partidas com >= 1 `Empower Jace 2` e total de ativacoes.
+
+== modo padrao
+variante                           entrou     virada  desvirada   c/ empower   empowers
+baxter                           512 (25.6%)        303        209          161        300
+great_hall                       490 (24.5%)        272        218          177        311
+starting_town                    486 (24.3%)        289        197          156        263
+exotic_orchard                   487 (24.4%)        279        208          157        254
+plaza                            498 (24.9%)        276        223          162        259
+flooded_grove                    487 (24.4%)        275        212          155        252
+leyline_immersion_37             472 (23.6%)        270        202          163        285
+controle_command_tower           486 (24.3%)        282        204          163        297
+baxter__sem_behold               511 (25.6%)        511          0          127        249
+baxter__sem_empower              512 (25.6%)        303        209            0          0
+baxter__ilha_virada_sem_texto    511 (25.6%)        511          0            0          0
+baxter__so_main2                 512 (25.6%)        303        209           79        141
+
+== modo resiliencia
+variante                           entrou     virada  desvirada   c/ empower   empowers
+baxter                           499 (24.9%)        385        114          202        382
+great_hall                       494 (24.7%)        340        157          195        349
+starting_town                    478 (23.9%)        337        141          196        338
+exotic_orchard                   482 (24.1%)        339        143          199        327
+plaza                            489 (24.4%)        353        136          193        359
+flooded_grove                    495 (24.8%)        362        133          200        345
+leyline_immersion_37             470 (23.5%)        337        135          205        342
+controle_command_tower           472 (23.6%)        328        144          204        384
+baxter__sem_behold               498 (24.9%)        498          0          195        368
+baxter__sem_empower              499 (24.9%)        385        115            0          0
+baxter__ilha_virada_sem_texto    498 (24.9%)        499          0            0          0
+baxter__so_main2                 499 (24.9%)        385        115          168        300
+
+== modo playtester
+variante                           entrou     virada  desvirada   c/ empower   empowers
+baxter                           530 (26.5%)        313        217          202        335
+great_hall                       523 (26.1%)        288        235          182        319
+starting_town                    527 (26.4%)        289        238          191        289
+exotic_orchard                   520 (26.0%)        302        218          191        323
+plaza                            535 (26.8%)        307        229          189        316
+flooded_grove                    515 (25.8%)        293        222          173        299
+leyline_immersion_37             500 (25.0%)        303        199          183        301
+controle_command_tower           513 (25.6%)        296        217          173        287
+baxter__sem_behold               530 (26.5%)        530          0          161        270
+baxter__sem_empower              530 (26.5%)        313        217            0          0
+baxter__ilha_virada_sem_texto    530 (26.5%)        530          0            0          0
+baxter__so_main2                 530 (26.5%)        313        217          100        168

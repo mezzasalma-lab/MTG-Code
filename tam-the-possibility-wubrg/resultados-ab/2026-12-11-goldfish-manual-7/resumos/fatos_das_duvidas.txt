@@ -1,0 +1,27 @@
+== (a) terrenos hand→battlefield por turno; Boseiju (QvKMrP) na mao desde quando
+T1: ["Spara's Headquarters"]
+T2: ['Undergrowth Stadium']
+T3: ['Mossfire Valley']
+T4: ['Zagoth Triome']
+T5: []
+T6: ['Boseiju, Who Endures']
+Boseiju library→hand: [(3, 2)]
+== (b) fichas-copia (tokenCopy) em todo o log
+T6 ev8: Garruk Wildspeaker id=WX3q9puPQ counters={} None→battlefield
+T6 ev9: Garruk Wildspeaker id=MBMS0TQdUB counters={} None→battlefield
+T6 ev10: Garruk Wildspeaker id=NYSlIhxOs6 counters={} None→battlefield
+T6 ev11: Garruk Wildspeaker id=qO7tU_LkF7 counters={} None→battlefield
+T6 ev12: Garruk Wildspeaker id=bq_2jamjG8 counters={} None→battlefield
+T6 ev13: Garruk Wildspeaker id=wCQdIuZ6X7 counters={} None→battlefield
+eventos posteriores dessas 6 ids (alem da entrada): 0
+== (c) eventos com tapped=True no T6 (indice, carta)
+[(45, 'Chromatic Orrery'), (46, 'Tam, the Possibility')]
+== (d) Servos criados no T6 e magias conjuradas (hand/exile→battlefield de nao-terreno, nao-ficha) no T6
+Servos T6: [28, 42, 44]
+entradas no campo vindas de hand/exile no T6: [(27, 'Chromatic Orrery', 'hand'), (29, 'Way of the Wildspeaker', 'hand'), (43, 'Chandra, Legacy of Fire', 'hand'), (82, 'Way of the Pyromancer', 'exile'), (83, 'Oath of Teferi', 'exile')]
+== (e) Jace T6: indice e lealdade, em ordem
+[(31, 1), (32, 2), (33, 3), (34, 4), (35, 5), (36, 6), (37, 7), (38, 6), (39, 5), (40, 4), (48, 5), (53, 6), (58, 7), (63, 8), (68, 9), (73, 8), (85, 9), (86, 10)]
+== (f) T6: carta que sai do campo / exilios
+[(77, 'Oath of Teferi', 'library', 'exile'), (78, 'Wooded Foothills', 'library', 'exile'), (79, 'Verdant Catacombs', 'library', 'exile'), (80, 'The World Tree', 'library', 'exile'), (81, 'Way of the Pyromancer', 'library', 'exile'), (84, 'Tam, the Possibility', 'battlefield', 'exile')]
+== (g) opponentsCards em todo o log
+[(5, 30, 'Archivist of Oghma')]

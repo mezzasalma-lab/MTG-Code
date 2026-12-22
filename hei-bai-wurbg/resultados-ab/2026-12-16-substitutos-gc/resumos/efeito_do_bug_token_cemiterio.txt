@@ -1,0 +1,48 @@
+Efeito do bug 'ficha vai ao cemiterio como carta' (CR 111.7) na base do Hei Bai: chave ligada (`depois`) menos desligada (`sem_token_cemiterio`), N=2.000 pareado, sementes 6.000.000+.
+
+## modo padrao
+controle: variante `sem_token_cemiterio` (simulador vivo, chave desligada) == lote `depois` do v2 superado em 100 de 100 campos comuns (campos novos do vivo: ['tokens_ceased_total']); campos que diferem: []
+fichas que iriam ao cemiterio (contador)       desligada      0.000  ligada      0.000  ligada-desligada    +0.000 ±0.000
+cartas no cemiterio no fim                     desligada     10.643  ligada     10.643  ligada-desligada    +0.000 ±0.000
+reanimacoes do Go-Shintai of Life's Origin     desligada      0.049  ligada      0.049  ligada-desligada    +0.000 ±0.000
+retornos do Hall of Heliod's Generosity        desligada      0.045  ligada      0.045  ligada-desligada    +0.000 ±0.000
+retornos da Replenish                          desligada      0.312  ligada      0.312  ligada-desligada    +0.000 ±0.000
+exilio de cemiterio pelo oponente              desligada      0.000  ligada      0.000  ligada-desligada    +0.000 ±0.000
+exilio de 1 carta do cemiterio                 desligada      0.000  ligada      0.000  ligada-desligada    +0.000 ±0.000
+fichas criadas (sem teto)                      desligada     61.265  ligada     61.265  ligada-desligada    +0.000 ±0.000
+fichas ate o T8 (teto 60)                      desligada     15.765  ligada     15.765  ligada-desligada    +0.000 ±0.000
+P(fichas>=10 no T7) (pp)                       desligada     27.800  ligada     27.800  ligada-desligada    +0.000 ±0.000
+P(fichas>=20 no T8) (pp)                       desligada     27.050  ligada     27.050  ligada-desligada    +0.000 ±0.000
+Shrines no T8 (teto 12)                        desligada      5.064  ligada      5.064  ligada-desligada    +0.000 ±0.000
+compra extra ate o T8 (teto 30)                desligada      9.261  ligada      9.261  ligada-desligada    +0.000 ±0.000
+P(dano mesa>=40 no T8) (pp)                    desligada     35.000  ligada     35.000  ligada-desligada    +0.000 ±0.000
+P(dano mesa>=120 no T8) (pp)                   desligada     15.700  ligada     15.700  ligada-desligada    +0.000 ±0.000
+dano mesa ate o T8 (teto 300)                  desligada     58.171  ligada     58.171  ligada-desligada    +0.000 ±0.000
+comandante ate o T3 (pp)                       desligada     53.550  ligada     53.550  ligada-desligada    +0.000 ±0.000
+comandante ate o T5 (pp)                       desligada     96.600  ligada     96.600  ligada-desligada    +0.000 ±0.000
+partidas com fichas criadas identicas (chave ligada x desligada): 2000 de 2000
+partidas em que alguma ficha iria ao cemiterio (chave ligada): 0 de 2000 (0.0%)
+
+## modo resiliencia
+controle: variante `sem_token_cemiterio` (simulador vivo, chave desligada) == lote `depois` do v2 superado em 100 de 100 campos comuns (campos novos do vivo: ['tokens_ceased_total']); campos que diferem: []
+fichas que iriam ao cemiterio (contador)       desligada      0.000  ligada      3.018  ligada-desligada    +3.018 ±0.829*
+cartas no cemiterio no fim                     desligada      9.304  ligada      7.053  ligada-desligada    -2.251 ±0.283*
+reanimacoes do Go-Shintai of Life's Origin     desligada      0.013  ligada      0.013  ligada-desligada    +0.000 ±0.000
+retornos do Hall of Heliod's Generosity        desligada      0.117  ligada      0.116  ligada-desligada    -0.001 ±0.001
+retornos da Replenish                          desligada      0.162  ligada      0.159  ligada-desligada    -0.004 ±0.007
+exilio de cemiterio pelo oponente              desligada      0.459  ligada      0.459  ligada-desligada    -0.001 ±0.001
+exilio de 1 carta do cemiterio                 desligada      0.352  ligada      0.352  ligada-desligada    +0.000 ±0.001
+fichas criadas (sem teto)                      desligada     10.623  ligada     10.588  ligada-desligada    -0.035 ±0.058
+fichas ate o T8 (teto 60)                      desligada      6.809  ligada      6.806  ligada-desligada    -0.004 ±0.007
+P(fichas>=10 no T7) (pp)                       desligada     10.100  ligada     10.100  ligada-desligada    +0.000 ±0.000
+P(fichas>=20 no T8) (pp)                       desligada      7.750  ligada      7.750  ligada-desligada    +0.000 ±0.000
+Shrines no T8 (teto 12)                        desligada      2.962  ligada      2.958  ligada-desligada    -0.005 ±0.007
+compra extra ate o T8 (teto 30)                desligada      4.883  ligada      4.878  ligada-desligada    -0.005 ±0.008
+P(dano mesa>=40 no T8) (pp)                    desligada     13.900  ligada     13.850  ligada-desligada    -0.050 ±0.098
+P(dano mesa>=120 no T8) (pp)                   desligada      3.200  ligada      3.200  ligada-desligada    +0.000 ±0.000
+dano mesa ate o T8 (teto 300)                  desligada     21.028  ligada     20.981  ligada-desligada    -0.047 ±0.079
+comandante ate o T3 (pp)                       desligada     51.000  ligada     51.000  ligada-desligada    +0.000 ±0.000
+comandante ate o T5 (pp)                       desligada     92.750  ligada     92.750  ligada-desligada    +0.000 ±0.000
+partidas com fichas criadas identicas (chave ligada x desligada): 1996 de 2000
+partidas em que alguma ficha iria ao cemiterio (chave ligada): 604 de 2000 (30.2%)
+

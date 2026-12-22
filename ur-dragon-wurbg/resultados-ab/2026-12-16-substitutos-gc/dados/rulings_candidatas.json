@@ -1,0 +1,101 @@
+{
+ "Maelstrom of the Spirit Dragon": [],
+ "Temple of the Dragon Queen": [
+  [
+   "2021-07-23",
+   "A Dragon card is a card with the creature type Dragon in its type line. Similarly, a creature on the battlefield is a Dragon if it has the Dragon creature type. A card that has \"Dragon\" in the name (such as Temple of the Dragon Queen) isn't a Dragon card unless it also has the Dragon creature type."
+  ]
+ ],
+ "Reflecting Pool": [
+  [
+   "2025-07-25",
+   "Reflecting Pool’s ability checks the effects of all mana-producing abilities of lands you control, but it doesn’t check their costs or legality. For example, Spire of Industry says “{T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.” If you control Spire of Industry and Reflecting Pool, you can tap Reflecting Pool for any color of mana. It doesn’t matter whether you control an artifact, whether you can pay 1 life, or whether Spire of Industry is untapped."
+  ],
+  [
+   "2025-07-25",
+   "Multiple Reflecting Pools won’t help each other produce mana. If you control a Reflecting Pool, and all other lands you control either lack mana abilities or are other Reflecting Pools, you may still activate Reflecting Pool’s ability—it just won’t produce any mana."
+  ],
+  [
+   "2025-07-25",
+   "Any change to a land’s type or abilities gained by a land can affect the types of mana a land can produce."
+  ],
+  [
+   "2025-07-25",
+   "The types of mana are white, blue, black, red, green, and colorless."
+  ],
+  [
+   "2025-07-25",
+   "Reflecting Pool’s ability doesn’t care about any restrictions or riders your lands put on the mana they produce, such as those of Plaza of Heroes or Power Depot. It just produces one mana of the appropriate type, with no restrictions or riders."
+  ]
+ ],
+ "The World Tree": [
+  [
+   "2021-02-05",
+   "The World Tree’s third ability doesn’t cause lands you control to lose any of their abilities. It also doesn’t cause lands you control to gain or lose any land types."
+  ]
+ ],
+ "Unclaimed Territory": [
+  [
+   "2018-01-19",
+   "To choose a creature type, you must choose an existing creature type, such as Vampire or Knight. You can't choose multiple creature types, such as \"Vampire Knight.\" Card types such as artifact can't be chosen, nor can subtypes that aren't creature types, such as Jace, Vehicle, or Treasure."
+  ]
+ ],
+ "Mox Jasper": [],
+ "Dragonstorm Globe": [
+  [
+   "2025-04-04",
+   "Dragons you control that enter at the same time as Dragonstorm Globe won’t enter with an additional +1/+1 counter."
+  ]
+ ],
+ "Chromatic Lantern": [
+  [
+   "2018-10-05",
+   "Lands you control won't lose any other abilities they had. They also won't gain or lose any land types."
+  ]
+ ],
+ "Fellwar Stone": [
+  [
+   "2009-10-01",
+   "When determining what colors of mana your opponents' lands could produce, take into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there is more than one, consider them in any possible order."
+  ],
+  [
+   "2009-10-01",
+   "Fellwar Stone checks the effects of all mana-producing abilities of lands your opponents control, but it doesn't check their costs. For example, Vivid Crag has the ability \"{T}, Remove a charge counter from Vivid Crag: Add one mana of any color.\" If an opponent controls Vivid Crag and you control Fellwar Stone, you can tap Fellwar Stone for any color of mana. It doesn't matter whether Vivid Crag has a charge counter on it, and it doesn't matter whether it's untapped."
+  ],
+  [
+   "2009-10-01",
+   "The colors of mana are white, blue, black, red, and green. Fellwar Stone can't be tapped for colorless mana, even if a land an opponent controls could produce colorless mana."
+  ],
+  [
+   "2009-10-01",
+   "Fellwar Stone doesn't care about any restrictions or riders your opponents' lands (such as Ancient Ziggurat or Hall of the Bandit Lord) put on the mana they produce. It just cares about colors of mana."
+  ],
+  [
+   "2004-10-04",
+   "It only produces one mana even if the land can produce more than one."
+  ],
+  [
+   "2004-10-04",
+   "The ability can be activated if the opponent has no lands that produce mana, but the effect will not be able to generate any mana."
+  ],
+  [
+   "2004-10-04",
+   "This works even if the opponent's lands are tapped. It only checks what kinds of mana can be produced, not if the abilities that produce them are usable right now."
+  ]
+ ],
+ "City of Brass": [
+  [
+   "2004-10-04",
+   "The first ability triggers no matter how the land becomes tapped."
+  ],
+  [
+   "2004-10-04",
+   "On the other hand, you can tap City of Brass, put its triggered ability on the stack, and then respond to that ability by casting an instant or activating an ability using that mana. In that case, the instant spell or activated ability will resolve first."
+  ],
+  [
+   "2004-10-04",
+   "If you tap City of Brass while you are casting a spell or activating an ability, its ability will trigger and wait. When you finish casting that spell or activating that ability, City of Brass's triggered ability is put on the stack on top of it. City of Brass's ability will resolve first."
+  ]
+ ],
+ "Savai Triome": []
+}

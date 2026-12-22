@@ -1,0 +1,37 @@
+data: 2026-12-10 | nomes resolvidos: 152 | nao reconhecidos: []
+
+== nossa: combos=4 quase=98 tag=P GC=['Smothering Tithe', "Teferi's Protection"] banidas=[] mass_land_denial=[] extra_turn=[] controle+=True controle-corte=True nao_reconhecidos=0
+  combo: P | Anointed Procession + Gleaming Splendor + Smothering Tithe -> Infinite card draw for any number of players; Infinite draw triggers for any number of players; Near-infinite Treasure tokens; Near-infinite colored mana
+  combo: E | Ashnod's Altar + Mahadi, Emporium Master + Revel in Riches -> Win the game at the beginning of your next upkeep
+  combo: P | Gleaming Splendor + Goldspan Dragon + Smothering Tithe -> Infinite card draw for any number of players; Infinite draw triggers for any number of players; Near-infinite Treasure tokens; Near-infinite colored mana
+  combo: P | Gleaming Splendor + Smothering Tithe + Xorn -> Infinite card draw for any number of players; Infinite draw triggers for any number of players; Near-infinite Treasure tokens; Near-infinite colored mana
+
+== olivia: combos=0 quase=26 tag=P GC=['Smothering Tithe'] banidas=[] mass_land_denial=[] extra_turn=[] controle+=True controle-corte=True nao_reconhecidos=0
+
+'quase' da Olivia ( 26 ):
+   S | Aggravated Assault + The Reaver Cleaver -> Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+   S | Boros Charm + Boros Reckoner -> Infinite lifegain; Infinite lifegain triggers
+   S | Helm of the Host + Port Razer -> Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste
+   P | Anointed Procession + Gleaming Splendor + Smothering Tithe -> Infinite card draw for any number of players; Infinite draw triggers for any number of players; Near-infinite Treasure tokens
+   O | Hellkite Charger + The Reaver Cleaver -> Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+   S | Delina, Wild Mage + Port Razer -> Infinite combat damage; Infinite combat phases; Infinite creature ETB
+   E | Maskwood Nexus + Realmbreaker, the Invasion Tree -> Put all creature cards from your library onto the battlefield
+   S | Kiki-Jiki, Mirror Breaker + Port Razer -> Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste
+   S | Port Razer + Rionya, Fire Dancer -> Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste
+   S | Calamity, Galloping Inferno + Port Razer -> Infinite combat damage; Infinite combat phases; Infinite copies of nonlegendary creatures you control
+   S | Aggravated Assault + Hoard Hauler -> Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+   S | Port Razer + Splinter Twin -> Infinite combat damage; Infinite combat phases; Infinite creature tokens with haste
+   S | Mirage Phalanx + Port Razer -> Infinite combat damage; Infinite combat phases; Infinite creature ETB
+   S | Duke Ulder Ravengard + Port Razer -> Near-infinite combat damage; Near-infinite combat phases; Near-infinite creature ETB
+   E | Anointed Procession + Spawnsire of Ulamog -> Infinite death triggers; Infinite creature ETB; Infinite creature LTB
+   S | Mardu Siegebreaker + Port Razer -> Infinite creature ETB; Infinite combat phases; Infinite untap of creatures you control
+   R | Nadier's Nightblade + Tombstone Stairwell -> Near-infinite lifeloss; Near-infinite creature ETB; Near-infinite creature LTB
+   O | Hellkite Charger + Hoard Hauler -> Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+   S | Port Razer + Sandstorm Crasher -> Infinite combat phases; Infinite untap of creatures you control; Infinite mana creatures you control can produce
+   S | Port Razer + The Neutrinos -> Infinite creature ETB; Infinite creature LTB; Infinite combat damage
+   E | Anointed Procession + Tooth and Claw -> Infinite death triggers; Infinite creature ETB; Infinite creature LTB
+   S | Great Train Heist + Spellbinder -> Infinite storm count; Infinite combat phases; Infinite untap of creatures you control
+   S | Koh, the Face Stealer + Port Razer -> Infinite combat phases; Infinite untap of creatures you control; Infinite mana creatures you control can produce
+   E | Anointed Procession + Dihada, Binder of Wills + Meticulous Excavation -> Infinite self-mill; Near-infinite storm count; Near-infinite colored mana
+   E | Anointed Procession + Burakos, Party Leader + Hellkite Charger -> Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers
+   E | Breath of Fury + Orochi Soul-Reaver + Purphoros, Bronze-Blooded -> Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers

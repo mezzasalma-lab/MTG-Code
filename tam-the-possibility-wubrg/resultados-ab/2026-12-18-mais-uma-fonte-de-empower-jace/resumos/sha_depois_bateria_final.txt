@@ -1,0 +1,2 @@
+simulador vivo apos a bateria final (2026-12-21 21:29 UTC)
+ca62de8d2e83977dc7ec8f36d383abbfca12a6b894062659f04834f99b72a140  tam_goldfish_v1.py

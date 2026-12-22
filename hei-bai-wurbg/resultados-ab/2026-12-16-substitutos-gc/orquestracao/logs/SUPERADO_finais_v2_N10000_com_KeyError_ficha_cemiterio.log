@@ -1,0 +1,120 @@
+     16s  padrao      depois base
+     34s  padrao      depois aura_shards__control_blank_enchantment
+     48s  padrao      depois displacer_kitten__control_blank_creature_4
+     58s  padrao      depois seedborn_muse__control_blank_creature_5
+     76s  padrao      depois teferi_s_protection__control_blank_instant
+     97s  padrao      depois aura_shards__jukai_naturalist
+    115s  padrao      depois aura_shards__fellwar_stone
+    133s  padrao      depois aura_shards__rampant_growth
+    155s  padrao      depois aura_shards__eidolon_of_blossoms
+    179s  padrao      depois aura_shards__setessan_champion
+    200s  padrao      depois aura_shards__sanctum_of_tranquil_light
+    220s  padrao      depois aura_shards__honden_of_infinite_rage
+    241s  padrao      depois aura_shards__go_shintai_of_boundless_vigor
+    261s  padrao      depois aura_shards__cloudshift
+    282s  padrao      depois displacer_kitten__jukai_naturalist
+    299s  padrao      depois displacer_kitten__fellwar_stone
+    316s  padrao      depois displacer_kitten__rampant_growth
+    334s  padrao      depois displacer_kitten__eidolon_of_blossoms
+    352s  padrao      depois displacer_kitten__setessan_champion
+    367s  padrao      depois displacer_kitten__sanctum_of_tranquil_light
+    381s  padrao      depois displacer_kitten__honden_of_infinite_rage
+    396s  padrao      depois displacer_kitten__go_shintai_of_boundless_vigor
+    411s  padrao      depois displacer_kitten__cloudshift
+    424s  padrao      depois seedborn_muse__jukai_naturalist
+    435s  padrao      depois seedborn_muse__fellwar_stone
+    445s  padrao      depois seedborn_muse__rampant_growth
+    456s  padrao      depois seedborn_muse__eidolon_of_blossoms
+    467s  padrao      depois seedborn_muse__setessan_champion
+    478s  padrao      depois seedborn_muse__sanctum_of_tranquil_light
+    489s  padrao      depois seedborn_muse__honden_of_infinite_rage
+    499s  padrao      depois seedborn_muse__go_shintai_of_boundless_vigor
+    510s  padrao      depois seedborn_muse__cloudshift
+    528s  padrao      depois teferi_s_protection__jukai_naturalist
+    545s  padrao      depois teferi_s_protection__fellwar_stone
+    561s  padrao      depois teferi_s_protection__rampant_growth
+    578s  padrao      depois teferi_s_protection__eidolon_of_blossoms
+    596s  padrao      depois teferi_s_protection__setessan_champion
+    614s  padrao      depois teferi_s_protection__sanctum_of_tranquil_light
+    630s  padrao      depois teferi_s_protection__honden_of_infinite_rage
+    647s  padrao      depois teferi_s_protection__go_shintai_of_boundless_vigor
+    664s  padrao      depois teferi_s_protection__cloudshift
+    673s  resiliencia depois base
+    681s  resiliencia depois aura_shards__control_blank_enchantment
+    689s  resiliencia depois displacer_kitten__control_blank_creature_4
+    695s  resiliencia depois seedborn_muse__control_blank_creature_5
+    703s  resiliencia depois teferi_s_protection__control_blank_instant
+    713s  resiliencia depois aura_shards__jukai_naturalist
+    721s  resiliencia depois aura_shards__fellwar_stone
+    730s  resiliencia depois aura_shards__rampant_growth
+    739s  resiliencia depois aura_shards__eidolon_of_blossoms
+    748s  resiliencia depois aura_shards__setessan_champion
+    757s  resiliencia depois aura_shards__sanctum_of_tranquil_light
+    767s  resiliencia depois aura_shards__honden_of_infinite_rage
+    776s  resiliencia depois aura_shards__go_shintai_of_boundless_vigor
+    785s  resiliencia depois aura_shards__cloudshift
+    793s  resiliencia depois displacer_kitten__jukai_naturalist
+    800s  resiliencia depois displacer_kitten__fellwar_stone
+    808s  resiliencia depois displacer_kitten__rampant_growth
+    817s  resiliencia depois displacer_kitten__eidolon_of_blossoms
+    825s  resiliencia depois displacer_kitten__setessan_champion
+    833s  resiliencia depois displacer_kitten__sanctum_of_tranquil_light
+    841s  resiliencia depois displacer_kitten__honden_of_infinite_rage
+    850s  resiliencia depois displacer_kitten__go_shintai_of_boundless_vigor
+    859s  resiliencia depois displacer_kitten__cloudshift
+    868s  resiliencia depois seedborn_muse__jukai_naturalist
+    876s  resiliencia depois seedborn_muse__fellwar_stone
+    884s  resiliencia depois seedborn_muse__rampant_growth
+    893s  resiliencia depois seedborn_muse__eidolon_of_blossoms
+    903s  resiliencia depois seedborn_muse__setessan_champion
+    912s  resiliencia depois seedborn_muse__sanctum_of_tranquil_light
+    921s  resiliencia depois seedborn_muse__honden_of_infinite_rage
+    929s  resiliencia depois seedborn_muse__go_shintai_of_boundless_vigor
+    937s  resiliencia depois seedborn_muse__cloudshift
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "/home/user/MTG-Code/hei-bai-wurbg/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_hei_bai.py", line 158, in _job
+    r = A.chama(m, modo, sd, TURNS, extra)
+  File "/home/user/MTG-Code/hei-bai-wurbg/resultados-ab/2026-12-16-substitutos-gc/orquestracao/abgen.py", line 96, in chama
+    return fn(seed, turns, *extra)
+  File "/home/user/MTG-Code/hei-bai-wurbg/heibai_goldfish_v1.py", line 2371, in simulate_one_with_interaction
+    play_turn(state, is_first_turn=(t == 0), on_play=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MTG-Code/hei-bai-wurbg/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_hei_bai.py", line 132, in play_turn
+    r = orig(state, *a, **k)
+  File "/home/user/MTG-Code/hei-bai-wurbg/heibai_goldfish_v1.py", line 2652, in play_turn
+    end_step(state)
+    ~~~~~~~~^^^^^^^
+  File "/home/user/MTG-Code/hei-bai-wurbg/heibai_goldfish_v1.py", line 1924, in end_step
+    worst = min(state.hand, key=lambda n: effective_cost(state, n) if n not in LAND_NAMES else 0)
+  File "/home/user/MTG-Code/hei-bai-wurbg/heibai_goldfish_v1.py", line 1924, in <lambda>
+    worst = min(state.hand, key=lambda n: effective_cost(state, n) if n not in LAND_NAMES else 0)
+                                          ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/user/MTG-Code/hei-bai-wurbg/heibai_goldfish_v1.py", line 1072, in effective_cost
+    mv -= min(reducers, GENERIC_COST_ENCHANTMENTS[name])
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'Shrine Token'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/MTG-Code/hei-bai-wurbg/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_hei_bai.py", line 216, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MTG-Code/hei-bai-wurbg/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_hei_bai.py", line 208, in main
+    rs = roda_variante(chaves, corte, cand, md, N, seed0)
+  File "/home/user/MTG-Code/hei-bai-wurbg/resultados-ab/2026-12-16-substitutos-gc/orquestracao/ab_hei_bai.py", line 170, in roda_variante
+    partes = p.map(_job, args)
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 774, in get
+    raise self._value
+KeyError: 'Shrine Token'

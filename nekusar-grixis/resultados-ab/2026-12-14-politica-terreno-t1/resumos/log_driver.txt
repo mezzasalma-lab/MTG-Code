@@ -1,0 +1,240 @@
+DEPOIS (arquivo vivo): cartas na biblioteca=99 | distintas=94 | desconhecidas (fora do CARD_DB)=[] | duplicadas nao-basicas=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+ANTES (snapshot): cartas na biblioteca=99 | distintas=94 | desconhecidas (fora do CARD_DB)=[] | duplicadas nao-basicas=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+chaves da correcao no arquivo vivo: T1_TAPPED_LAND_FIRST=True
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo padrao
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1765 (88.2%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.1050       0.1045      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T4                  0.3100       0.3105      +0.0005 ±0.0038  
+   commander_cast_turn__ate_T5                  0.7030       0.7070      +0.0040 ±0.0050  
+   commander_cast_turn__ate_T6                  0.8020       0.8020      +0.0000 ±0.0046  
+   commander_cast_turn__nunca                   0.0850       0.0860      +0.0010 ±0.0037  
+  *tapped_land_first_plays_total                0.1680       0.2715      +0.1035 ±0.0138  
+  *tapped_land_skipped_for_play_total           0.2395       0.0650      -0.1745 ±0.0226  
+   len_battlefield                             14.7855      14.7895      +0.0040 ±0.0660  
+   len_hand                                     5.3740       5.3840      +0.0100 ±0.0164  
+  *sensei_top_draws_total                       2.1185       2.0780      -0.0405 ±0.0329  
+   reanimator_targets_total                     0.0335       0.0355      +0.0020 ±0.0037  
+   spells_cast_this_turn                        4.6770       4.7220      +0.0450 ±0.0881  
+   fetch_no_target_total                        0.0095       0.0090      -0.0005 ±0.0010  
+   interaction_spells_cast_total                3.3420       3.3255      -0.0165 ±0.0328  
+   rituals_cast_total                           0.8885       0.8935      +0.0050 ±0.0113  
+   puzzle_box_events_total                      0.4960       0.5000      +0.0040 ±0.0091  
+   len_graveyard                               17.1605      17.0940      -0.0665 ±0.1534  
+   small_wheel_lands_used_total                 0.2900       0.2870      -0.0030 ±0.0071  
+   proxy_damage_total                         440.3320     433.6810      -6.6510 ±16.3448 
+   bonus_mana_pool                              5.0810       5.1410      +0.0600 ±0.1825  
+   mana_spent_this_turn                        12.2960      12.3595      +0.0635 ±0.1946  
+   waste_not_draws_total                       14.1400      13.8910      -0.2490 ±0.8001  
+   zombie_tokens_total                          1.9795       1.9455      -0.0340 ±0.1112  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1712 (85.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0165       0.0145      -0.0020 ±0.0020  
+  *commander_cast_turn__ate_T3                  0.1050       0.1110      +0.0060 ±0.0039  
+   commander_cast_turn__ate_T4                  0.3100       0.3095      -0.0005 ±0.0040  
+   commander_cast_turn__ate_T5                  0.7030       0.7070      +0.0040 ±0.0050  
+   commander_cast_turn__ate_T6                  0.8020       0.8020      +0.0000 ±0.0046  
+   commander_cast_turn__nunca                   0.0850       0.0860      +0.0010 ±0.0037  
+  *tapped_land_first_plays_total                0.1680       0.2865      +0.1185 ±0.0146  
+  *tapped_land_skipped_for_play_total           0.2395       0.0315      -0.2080 ±0.0240  
+   len_battlefield                             14.7855      14.7755      -0.0100 ±0.0758  
+   len_hand                                     5.3740       5.3850      +0.0110 ±0.0201  
+  *sensei_top_draws_total                       2.1185       2.0690      -0.0495 ±0.0376  
+   the_one_ring_burden                          0.3300       0.3065      -0.0235 ±0.0252  
+   small_wheel_lands_used_total                 0.2900       0.2820      -0.0080 ±0.0094  
+   surveil_mills_total                          0.0270       0.0250      -0.0020 ±0.0024  
+   bonus_mana_pool                              5.0810       5.3180      +0.2370 ±0.3022  
+   spells_cast_this_turn                        4.6770       4.7610      +0.0840 ±0.1079  
+   mana_spent_this_turn                        12.2960      12.5290      +0.2330 ±0.3041  
+   len_graveyard                               17.1605      17.0655      -0.0950 ±0.1716  
+   rituals_cast_total                           0.8885       0.8950      +0.0065 ±0.0124  
+   faerie_mastermind_draws_total                1.0380       1.0215      -0.0165 ±0.0318  
+   breach_loops_total                           0.4965       0.5010      +0.0045 ±0.0093  
+   lands_played_this_turn                       0.7505       0.7535      +0.0030 ±0.0065  
+   interaction_spells_cast_total                3.3420       3.3250      -0.0170 ±0.0384  
+   len_tapped_lands_this_turn                   0.0440       0.0450      +0.0010 ±0.0024  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 2000 (100.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo resiliencia
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1765 (88.2%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.0995       0.0990      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T4                  0.2695       0.2685      -0.0010 ±0.0034  
+   commander_cast_turn__ate_T5                  0.6395       0.6450      +0.0055 ±0.0056  
+   commander_cast_turn__ate_T6                  0.7710       0.7710      +0.0000 ±0.0046  
+   commander_cast_turn__nunca                   0.1105       0.1095      -0.0010 ±0.0042  
+  *tapped_land_first_plays_total                0.1680       0.2715      +0.1035 ±0.0138  
+  *tapped_land_skipped_for_play_total           0.2395       0.0650      -0.1745 ±0.0226  
+   len_battlefield                             11.2775      11.2820      +0.0045 ±0.0350  
+   len_hand                                     4.4975       4.4980      +0.0005 ±0.0225  
+  *len_smart_counter_log                        0.0975       0.0920      -0.0055 ±0.0032  
+  *smart_counters_total                         0.0975       0.0920      -0.0055 ±0.0032  
+  *fetches_cracked_total                        1.6035       1.5890      -0.0145 ±0.0103  
+   reanimator_targets_total                     0.0320       0.0350      +0.0030 ±0.0031  
+   sensei_top_draws_total                       1.5755       1.5485      -0.0270 ±0.0286  
+   commander_cast_count                         1.1480       1.1545      +0.0065 ±0.0078  
+   faerie_mastermind_draws_total                0.6765       0.6615      -0.0150 ±0.0190  
+   len_smart_artifact_wipe_log                  0.2545       0.2510      -0.0035 ±0.0049  
+   smart_artifact_wipes_total                   0.2545       0.2510      -0.0035 ±0.0049  
+   graveyard_wipe_used                          0.3605       0.3575      -0.0030 ±0.0046  
+   len_smart_graveyard_wipe_log                 0.3605       0.3575      -0.0030 ±0.0046  
+   smart_graveyard_wipes_total                  0.3605       0.3575      -0.0030 ±0.0046  
+   len_smart_wipe_log                           0.4575       0.4620      +0.0045 ±0.0074  
+   smart_wipes_total                            0.4575       0.4620      +0.0045 ±0.0074  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1712 (85.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0165       0.0145      -0.0020 ±0.0020  
+  *commander_cast_turn__ate_T3                  0.0995       0.1050      +0.0055 ±0.0038  
+   commander_cast_turn__ate_T4                  0.2695       0.2680      -0.0015 ±0.0038  
+   commander_cast_turn__ate_T5                  0.6395       0.6450      +0.0055 ±0.0056  
+   commander_cast_turn__ate_T6                  0.7710       0.7710      +0.0000 ±0.0046  
+   commander_cast_turn__nunca                   0.1105       0.1095      -0.0010 ±0.0042  
+  *tapped_land_first_plays_total                0.1680       0.2865      +0.1185 ±0.0146  
+  *tapped_land_skipped_for_play_total           0.2395       0.0315      -0.2080 ±0.0240  
+   len_battlefield                             11.2775      11.2600      -0.0175 ±0.0463  
+   len_hand                                     4.4975       4.4970      -0.0005 ±0.0268  
+  *len_smart_counter_log                        0.0975       0.0925      -0.0050 ±0.0042  
+  *smart_counters_total                         0.0975       0.0925      -0.0050 ±0.0042  
+  *sensei_top_draws_total                       1.5755       1.5380      -0.0375 ±0.0349  
+  *fetches_cracked_total                        1.6035       1.5920      -0.0115 ±0.0113  
+   puzzle_box_events_total                      0.3035       0.2935      -0.0100 ±0.0105  
+   commander_cast_count                         1.1480       1.1560      +0.0080 ±0.0089  
+   graveyard_wipe_used                          0.3605       0.3560      -0.0045 ±0.0053  
+   len_smart_graveyard_wipe_log                 0.3605       0.3560      -0.0045 ±0.0053  
+   smart_graveyard_wipes_total                  0.3605       0.3560      -0.0045 ±0.0053  
+   small_wheel_lands_used_total                 0.3005       0.2930      -0.0075 ±0.0088  
+   surveil_mills_total                          0.0245       0.0225      -0.0020 ±0.0024  
+   faerie_mastermind_draws_total                0.6765       0.6495      -0.0270 ±0.0327  
+   reanimator_targets_total                     0.0320       0.0350      +0.0030 ±0.0042  
+   len_smart_graveyard_snipe_log                0.1285       0.1330      +0.0045 ±0.0067  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 2000 (100.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo padrao
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8798 (88.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.0993       0.0997      +0.0004 ±0.0007  
+  *commander_cast_turn__ate_T4                  0.3055       0.3076      +0.0021 ±0.0018  
+  *commander_cast_turn__ate_T5                  0.7084       0.7132      +0.0048 ±0.0023  
+  *commander_cast_turn__ate_T6                  0.8117       0.8155      +0.0038 ±0.0019  
+  *commander_cast_turn__nunca                   0.0815       0.0780      -0.0035 ±0.0015  
+  *tapped_land_first_plays_total                0.1641       0.2701      +0.1060 ±0.0063  
+  *tapped_land_skipped_for_play_total           0.2397       0.0622      -0.1775 ±0.0101  
+  *len_battlefield                             14.8322      14.8710      +0.0388 ±0.0254  
+   len_hand                                     5.3323       5.3311      -0.0012 ±0.0089  
+  *sensei_top_draws_total                       2.2868       2.2436      -0.0432 ±0.0123  
+  *commander_cast_count                         0.9185       0.9220      +0.0035 ±0.0015  
+  *commander_in_play                            0.9185       0.9220      +0.0035 ±0.0015  
+  *len_tapped_lands_this_turn                   0.0428       0.0447      +0.0019 ±0.0012  
+  *self_damage_total                           13.7990      13.9410      +0.1420 ±0.1052  
+  *lands_played_this_turn                       0.7579       0.7610      +0.0031 ±0.0025  
+  *len_creature_cast_turn                       3.2153       3.2248      +0.0095 ±0.0084  
+  *puzzle_box_events_total                      0.4632       0.4671      +0.0039 ±0.0037  
+   surveil_mills_total                          0.0275       0.0268      -0.0007 ±0.0008  
+   full_wheels_total                            2.0905       2.0978      +0.0073 ±0.0091  
+   life                                        28.2174      28.1462      -0.0712 ±0.1193  
+   spells_cast_this_turn                        4.3883       4.4079      +0.0196 ±0.0376  
+   tutors_used_total                            0.9353       0.9334      -0.0019 ±0.0038  
+   mana_spent_this_turn                        11.5078      11.5654      +0.0576 ±0.1256  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8565 (85.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0161       0.0155      -0.0006 ±0.0005  
+  *commander_cast_turn__ate_T3                  0.0993       0.1027      +0.0034 ±0.0016  
+  *commander_cast_turn__ate_T4                  0.3055       0.3073      +0.0018 ±0.0018  
+  *commander_cast_turn__ate_T5                  0.7084       0.7132      +0.0048 ±0.0023  
+  *commander_cast_turn__ate_T6                  0.8117       0.8156      +0.0039 ±0.0019  
+  *commander_cast_turn__nunca                   0.0815       0.0780      -0.0035 ±0.0015  
+  *tapped_land_first_plays_total                0.1641       0.2833      +0.1192 ±0.0066  
+  *tapped_land_skipped_for_play_total           0.2397       0.0331      -0.2066 ±0.0106  
+   len_battlefield                             14.8322      14.8567      +0.0245 ±0.0278  
+   len_hand                                     5.3323       5.3296      -0.0027 ±0.0098  
+  *sensei_top_draws_total                       2.2868       2.2324      -0.0544 ±0.0138  
+  *commander_cast_count                         0.9185       0.9220      +0.0035 ±0.0015  
+  *commander_in_play                            0.9185       0.9220      +0.0035 ±0.0015  
+  *surveil_mills_total                          0.0275       0.0260      -0.0015 ±0.0011  
+  *len_tapped_lands_this_turn                   0.0428       0.0446      +0.0018 ±0.0014  
+  *lands_played_this_turn                       0.7579       0.7609      +0.0030 ±0.0027  
+   tutors_used_total                            0.9353       0.9319      -0.0034 ±0.0045  
+   len_creature_cast_turn                       3.2153       3.2218      +0.0065 ±0.0092  
+   spells_cast_this_turn                        4.3883       4.4183      +0.0300 ±0.0427  
+   mana_spent_this_turn                        11.5078      11.6022      +0.0944 ±0.1392  
+   faerie_mastermind_draws_total                1.0437       1.0359      -0.0078 ±0.0116  
+   fetch_no_target_total                        0.0108       0.0102      -0.0006 ±0.0010  
+   bonus_mana_pool                              4.0339       4.1272      +0.0933 ±0.1550  
+   small_wheel_lands_used_total                 0.2834       0.2817      -0.0017 ±0.0031  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 10000 (100.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo resiliencia
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8798 (88.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.0927       0.0930      +0.0003 ±0.0007  
+  *commander_cast_turn__ate_T4                  0.2680       0.2699      +0.0019 ±0.0018  
+  *commander_cast_turn__ate_T5                  0.6547       0.6583      +0.0036 ±0.0024  
+  *commander_cast_turn__ate_T6                  0.7753       0.7787      +0.0034 ±0.0021  
+  *commander_cast_turn__nunca                   0.1045       0.1006      -0.0039 ±0.0017  
+  *tapped_land_first_plays_total                0.1641       0.2701      +0.1060 ±0.0063  
+  *tapped_land_skipped_for_play_total           0.2397       0.0622      -0.1775 ±0.0101  
+  *len_battlefield                             11.1736      11.2076      +0.0340 ±0.0200  
+   len_hand                                     4.3928       4.4029      +0.0101 ±0.0117  
+  *sensei_top_draws_total                       1.6376       1.6012      -0.0364 ±0.0129  
+  *puzzle_box_events_total                      0.2713       0.2767      +0.0054 ±0.0038  
+  *commander_in_play                            0.7821       0.7853      +0.0032 ±0.0024  
+  *len_smart_counter_log                        0.1058       0.1082      +0.0024 ±0.0019  
+  *smart_counters_total                         0.1058       0.1082      +0.0024 ±0.0019  
+  *surveil_mills_total                          0.0264       0.0255      -0.0009 ±0.0008  
+  *commander_cast_count                         1.1540       1.1572      +0.0032 ±0.0031  
+   lands_played_this_turn                       0.6972       0.6998      +0.0026 ±0.0028  
+   small_wheel_lands_used_total                 0.2865       0.2835      -0.0030 ±0.0034  
+   full_wheels_total                            1.6089       1.6163      +0.0074 ±0.0088  
+   spells_cast_this_turn                        3.2622       3.2855      +0.0233 ±0.0291  
+   interaction_spells_cast_total                2.6578       2.6676      +0.0098 ±0.0125  
+   storm_count_max                              4.9576       4.9948      +0.0372 ±0.0476  
+   len_smart_artifact_wipe_log                  0.2717       0.2698      -0.0019 ±0.0025  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8565 (85.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0161       0.0155      -0.0006 ±0.0005  
+  *commander_cast_turn__ate_T3                  0.0927       0.0952      +0.0025 ±0.0015  
+   commander_cast_turn__ate_T4                  0.2680       0.2696      +0.0016 ±0.0019  
+  *commander_cast_turn__ate_T5                  0.6547       0.6583      +0.0036 ±0.0025  
+  *commander_cast_turn__ate_T6                  0.7753       0.7787      +0.0034 ±0.0021  
+  *commander_cast_turn__nunca                   0.1045       0.1007      -0.0038 ±0.0017  
+  *tapped_land_first_plays_total                0.1641       0.2833      +0.1192 ±0.0066  
+  *tapped_land_skipped_for_play_total           0.2397       0.0331      -0.2066 ±0.0106  
+  *len_battlefield                             11.1736      11.2122      +0.0386 ±0.0240  
+   len_hand                                     4.3928       4.4034      +0.0106 ±0.0130  
+  *sensei_top_draws_total                       1.6376       1.5946      -0.0430 ±0.0141  
+  *len_smart_counter_log                        0.1058       0.1089      +0.0031 ±0.0021  
+  *smart_counters_total                         0.1058       0.1089      +0.0031 ±0.0021  
+  *commander_in_play                            0.7821       0.7855      +0.0034 ±0.0026  
+  *fetches_cracked_total                        1.6307       1.6252      -0.0055 ±0.0047  
+  *len_smart_artifact_wipe_log                  0.2717       0.2685      -0.0032 ±0.0028  
+  *smart_artifact_wipes_total                   0.2717       0.2685      -0.0032 ±0.0028  
+  *len_smart_enchantment_wipe_log               0.1334       0.1356      +0.0022 ±0.0020  
+  *smart_enchantment_wipes_total                0.1334       0.1356      +0.0022 ±0.0020  
+  *surveil_mills_total                          0.0264       0.0251      -0.0013 ±0.0012  
+  *small_wheel_lands_used_total                 0.2865       0.2823      -0.0042 ±0.0041  
+   spells_cast_this_turn                        3.2622       3.2900      +0.0278 ±0.0323  
+   puzzle_box_events_total                      0.2713       0.2748      +0.0035 ±0.0043  
+   mana_spent_this_turn                         8.7216       8.8026      +0.0810 ±0.1062  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 10000 (100.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+Regressao: N=20000 por configuracao/modo, sementes 5_000_000+i; excecoes + invariantes genericas (carta acima do baralho em alguma zona; contadores negativos)
+depois (repositorio)   padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+depois (repositorio)   resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+chave_desligada        padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+chave_desligada        resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}

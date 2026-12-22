@@ -237,3 +237,33 @@ Base: 3 Game Changers (teto exato), sem negação de terras em massa, sem turnos
 - EDHREC: https://edhrec.com/commanders/toph-the-first-metalbender
 - Scryfall Game Changers (fonte usada): https://api.scryfall.com/cards/search?q=is:gamechanger
 - Scryfall (comandante): https://scryfall.com/search?q=%21%22Toph%2C+the+First+Metalbender%22
+<!-- bracket-2026-12-14 -->
+
+---
+
+## Adendo de 2026-12-14: Game Changers e Brackets oficiais novos
+
+> **O Bracket declarado acima NÃO foi alterado e nenhuma carta da lista foi trocada.** Este adendo só registra o que o anúncio da Wizards de 2026-12-14 muda para este deck; a decisão (subir o Bracket declarado ou trocar cartas) é do usuário.
+
+- **Bracket declarado (escala antiga, Upgraded):** 3, fonte: lista.md:2 'Bracket 3 estrito', auditoria.md §12.
+- **Game Changers (lista antiga → nova):** 3 → 4 (Enlightened Tutor, Field of the Dead, Mox Opal, Teferi's Protection).
+- **Entraram hoje na lista e estão neste deck:** Mox Opal.
+- **Permanent Fast Mana entre os Game Changers:** Mox Opal.
+- **Cartas de turno extra próprias (regex no oráculo, leitura à mão dos acertos):** nenhuma.
+- **Combos de 2 cartas no Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 4: Springheart Nantuko + Tireless Provisioner; Lotus Cobra + Springheart Nantuko; Nissa, Resurgent Animist + Springheart Nantuko; The Stasis Coffin + Toph, the First Metalbender.
+
+- **Pelo critério duro, o deck exige no mínimo o Bracket 4 (High-Power):** o texto do Bracket 3 (Clash) não admite Permanent Fast Mana de Game Changer e o deck tem 1 (Mox Opal); o Bracket 3 admite até 3 Game Changers e o deck tem 4.
+- **Duas saídas, as duas suas:** declarar o deck como Bracket 4 (High-Power) ou trocar as cartas que passam do limite. Nenhuma troca foi feita; a Regra #4 do repositório exige a análise completa (motores, combos, Spellbook antes/depois) antes de qualquer sugestão de corte.
+
+Detalhes e fatos por script: `toph-naya/resultados-ab/2026-12-14-bracket/LEIAME.md`; regra, lista e banlist vigentes: `game-changers/LISTA-VIGENTE.md`; arquivo da rodada: `game-changers/2026-12-14-atualizacao-oficial/LEIAME.md`.
+**Não verificado:** intenção (combo e turno extra), a experiência que o deck cria na mesa, combos de 2 cartas além dos que o Spellbook lista; os simuladores não foram reexecutados (nenhuma carta mudou).
+
+## Adendo de 2026-12-16: substitutos do Mox Opal (Game Changer + Permanent Fast Mana)
+
+> **Nenhuma carta foi trocada e o Bracket declarado NÃO foi alterado.** Pedido do usuário: *"Me ajude a achar um substituto pra Mana Drain na Prismatic Bridge, e pra Mox opal no Toph"*. A decisão (trocar, qual candidata, e qual Bracket declarar) é dele.
+
+- **Sem o Mox Opal (lista vigente de Game Changers de 2026-12-14):** 3 Game Changers (Enlightened Tutor, Field of the Dead, Teferi's Protection) e **0 de Permanent Fast Mana**; o critério duro do Bracket 3 (Clash: até 3 Game Changers, nenhuma Permanent Fast Mana) passa a caber.
+- **Nenhuma das 13 candidatas medidas é Game Changer nem Permanent Fast Mana** (`resultados-ab/2026-12-16-substitutos-gc/resumos/candidatas_vs_game_changers.txt`).
+- **Commander Spellbook (lista de hoje, nomes resolvidos, controles positivo e de corte passaram):** 29 combos; **nenhum envolve o Mox Opal** e **nenhuma candidata muda nenhum**. Os **4 combos de 2 cartas** (Springheart Nantuko + Tireless Provisioner; Lotus Cobra + Springheart Nantuko; Nissa, Resurgent Animist + Springheart Nantuko; The Stasis Coffin + Toph) continuam sendo pergunta de intenção do Bracket 3 (sem a cláusula do turno 6): **tirar o Mox Opal não os resolve**.
+- **Custo medido da saída do Mox Opal (padrão, N=10.000):** as que aceleram (Birds, Fellwar, Ornithopter, Talisman of Conviction) ganham +0,3 a +2,8 pontos de Toph em campo até T3–T5 mas perdem 0,4 a 0,6 ponto de finalizador até T6 e 0,3 a 0,7 de dano da mesa ≥ 40 no T8; a Fellwar Stone é a única sem perda significativa de dano da mesa na resiliência; detalhes no LEIAME da rodada.
+- **Não verificado:** intenção (combos, experiência na mesa), probabilidade/turno dos 4 combos de 2 cartas (não recalculada), candidatas fora da lista medida, o desvirar da Bender's Waterskin no turno do oponente (📊).

@@ -1,0 +1,15 @@
+== padrao (N=2000; a Sanctum entrou em campo em 512 partidas = 25.6%)
+   baxter__sem_behold                 difere de `baxter` em  135 partidas (  6.8% do total;  26.4% das em que a Sanctum entrou); fora dessas: 0
+   baxter__sem_empower                difere de `baxter` em  161 partidas (  8.1% do total;  31.4% das em que a Sanctum entrou); fora dessas: 0
+   baxter__ilha_virada_sem_texto      difere de `baxter` em  234 partidas ( 11.7% do total;  45.7% das em que a Sanctum entrou); fora dessas: 0
+   baxter__so_main2                   difere de `baxter` em  124 partidas (  6.2% do total;  24.2% das em que a Sanctum entrou); fora dessas: 0
+== resiliencia (N=2000; a Sanctum entrou em campo em 499 partidas = 24.9%)
+   baxter__sem_behold                 difere de `baxter` em   57 partidas (  2.9% do total;  11.4% das em que a Sanctum entrou); fora dessas: 0
+   baxter__sem_empower                difere de `baxter` em  202 partidas ( 10.1% do total;  40.5% das em que a Sanctum entrou); fora dessas: 0
+   baxter__ilha_virada_sem_texto      difere de `baxter` em  237 partidas ( 11.8% do total;  47.5% das em que a Sanctum entrou); fora dessas: 0
+   baxter__so_main2                   difere de `baxter` em   83 partidas (  4.2% do total;  16.6% das em que a Sanctum entrou); fora dessas: 0
+== playtester (N=2000; a Sanctum entrou em campo em 530 partidas = 26.5%)
+   baxter__sem_behold                 difere de `baxter` em  139 partidas (  7.0% do total;  26.2% das em que a Sanctum entrou); fora dessas: 0
+   baxter__sem_empower                difere de `baxter` em  202 partidas ( 10.1% do total;  38.1% das em que a Sanctum entrou); fora dessas: 0
+   baxter__ilha_virada_sem_texto      difere de `baxter` em  272 partidas ( 13.6% do total;  51.3% das em que a Sanctum entrou); fora dessas: 0
+   baxter__so_main2                   difere de `baxter` em  154 partidas (  7.7% do total;  29.1% das em que a Sanctum entrou); fora dessas: 0

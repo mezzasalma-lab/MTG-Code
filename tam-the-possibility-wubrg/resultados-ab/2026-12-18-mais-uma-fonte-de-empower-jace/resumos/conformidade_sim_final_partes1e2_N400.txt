@@ -1,0 +1,70 @@
+== parte 1, padrao
+base                                 padrao       400/400 partidas identicas (impressao digital e numericos)
+inerte_S1                            padrao       400/400 partidas identicas (impressao digital e numericos)
+Mentor_S1                            padrao       400/400 partidas identicas (impressao digital e numericos)
+Protege_S2                           padrao       400/400 partidas identicas (impressao digital e numericos)
+Machinations_S3                      padrao       400/400 partidas identicas (impressao digital e numericos)
+JaceRS_S1                            padrao       400/400 partidas identicas (impressao digital e numericos)
+JaceRS_Birds                         padrao       400/400 partidas identicas (impressao digital e numericos)
+Mentor_S1__sem_vida                  padrao       400/400 partidas identicas (impressao digital e numericos)
+Machinations_S1__turno_oponente      padrao       400/400 partidas identicas (impressao digital e numericos)
+Protege_S1__sem_compra               padrao       400/400 partidas identicas (impressao digital e numericos)
+TOTAL 4000/4000 BIT-IDENTICO
+== parte 2, padrao
+Oculus_S1                            padrao       400/400 partidas identicas (impressao digital e numericos)
+Proxy_S1__sem_protecao               padrao       400/400 partidas identicas (impressao digital e numericos)
+TamRes_S2                            padrao       400/400 partidas identicas (impressao digital e numericos)
+VFM_S1__sem_modo_destruir            padrao       400/400 partidas identicas (impressao digital e numericos)
+Rewrite_S3                           padrao       400/400 partidas identicas (impressao digital e numericos)
+Fatehold_S1__sem_compra              padrao       400/400 partidas identicas (impressao digital e numericos)
+Amphisbaena_Birds                    padrao       400/400 partidas identicas (impressao digital e numericos)
+Keeper_S1                            padrao       400/400 partidas identicas (impressao digital e numericos)
+Rewrite_S1__sem_reanimacao           padrao       400/400 partidas identicas (impressao digital e numericos)
+TOTAL 3600/3600 BIT-IDENTICO
+== parte 1, resiliencia
+base                                 resiliencia  400/400 partidas identicas (impressao digital e numericos)
+inerte_S1                            resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Mentor_S1                            resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Protege_S2                           resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Machinations_S3                      resiliencia  400/400 partidas identicas (impressao digital e numericos)
+JaceRS_S1                            resiliencia  400/400 partidas identicas (impressao digital e numericos)
+JaceRS_Birds                         resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Mentor_S1__sem_vida                  resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Machinations_S1__turno_oponente      resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Protege_S1__sem_compra               resiliencia  400/400 partidas identicas (impressao digital e numericos)
+TOTAL 4000/4000 BIT-IDENTICO
+== parte 2, resiliencia
+Oculus_S1                            resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Proxy_S1__sem_protecao               resiliencia  400/400 partidas identicas (impressao digital e numericos)
+TamRes_S2                            resiliencia  400/400 partidas identicas (impressao digital e numericos)
+VFM_S1__sem_modo_destruir            resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Rewrite_S3                           resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Fatehold_S1__sem_compra              resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Amphisbaena_Birds                    resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Keeper_S1                            resiliencia  400/400 partidas identicas (impressao digital e numericos)
+Rewrite_S1__sem_reanimacao           resiliencia  400/400 partidas identicas (impressao digital e numericos)
+TOTAL 3600/3600 BIT-IDENTICO
+== parte 1, playtester
+base                                 playtester   400/400 partidas identicas (impressao digital e numericos)
+inerte_S1                            playtester   400/400 partidas identicas (impressao digital e numericos)
+Mentor_S1                            playtester   400/400 partidas identicas (impressao digital e numericos)
+Protege_S2                           playtester   400/400 partidas identicas (impressao digital e numericos)
+Machinations_S3                      playtester   400/400 partidas identicas (impressao digital e numericos)
+JaceRS_S1                            playtester   400/400 partidas identicas (impressao digital e numericos)
+JaceRS_Birds                         playtester   400/400 partidas identicas (impressao digital e numericos)
+Mentor_S1__sem_vida                  playtester   400/400 partidas identicas (impressao digital e numericos)
+Machinations_S1__turno_oponente      playtester   400/400 partidas identicas (impressao digital e numericos)
+Protege_S1__sem_compra               playtester   400/400 partidas identicas (impressao digital e numericos)
+TOTAL 4000/4000 BIT-IDENTICO
+== parte 2, playtester
+Oculus_S1                            playtester   400/400 partidas identicas (impressao digital e numericos)
+Proxy_S1__sem_protecao               playtester   400/400 partidas identicas (impressao digital e numericos)
+TamRes_S2                            playtester   400/400 partidas identicas (impressao digital e numericos)
+VFM_S1__sem_modo_destruir            playtester   400/400 partidas identicas (impressao digital e numericos)
+Rewrite_S3                           playtester   400/400 partidas identicas (impressao digital e numericos)
+Fatehold_S1__sem_compra              playtester   400/400 partidas identicas (impressao digital e numericos)
+Amphisbaena_Birds                    playtester   400/400 partidas identicas (impressao digital e numericos)
+Keeper_S1                            playtester   400/400 partidas identicas (impressao digital e numericos)
+Rewrite_S1__sem_reanimacao           playtester   400/400 partidas identicas (impressao digital e numericos)
+TOTAL 3600/3600 BIT-IDENTICO
+FIM

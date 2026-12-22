@@ -1,0 +1,317 @@
+DEPOIS (arquivo vivo): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas nao-basicas=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+ANTES (snapshot): cartas na biblioteca=99 | distintas=99 | desconhecidas (fora do CARD_DB)=[] | duplicadas nao-basicas=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+chaves da correcao no arquivo vivo: T1_TAPPED_LAND_FIRST=True
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo padrao
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 860 (43.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   bridge_cast_turn__ate_T4                     0.1115       0.1095      -0.0020 ±0.0044  
+   bridge_cast_turn__ate_T5                     0.2965       0.2920      -0.0045 ±0.0066  
+  *bridge_cast_turn__ate_T6                     0.4415       0.4340      -0.0075 ±0.0067  
+   bridge_cast_turn__nunca                      0.1015       0.1020      +0.0005 ±0.0029  
+  *tapped_land_first_plays_total                0.1105       0.6280      +0.5175 ±0.0223  
+  *tapped_land_skipped_for_play_total           0.0375       0.0595      +0.0220 ±0.0110  
+   lands_played_total                           6.2650       6.2680      +0.0030 ±0.0100  
+  *sphinx_extra_beginning_phases_total          0.2230       0.2335      +0.0105 ±0.0074  
+  *bridge_first_cast_turn__ate_T3               0.0725       0.0755      +0.0030 ±0.0024  
+  *pw_activations_total                        11.0870      11.2820      +0.1950 ±0.1674  
+  *pw_ultimates_used_total                      2.4375       2.5090      +0.0715 ±0.0646  
+  *board_cap_hits_total                        32.3670      35.0765      +2.7095 ±2.5531  
+  *first_pw_hit_turn__ate_T4                    0.0335       0.0355      +0.0020 ±0.0020  
+   bridge_hits_creature                         0.7805       0.7900      +0.0095 ±0.0100  
+   pw_draws_total                               7.4155       7.5870      +0.1715 ±0.1838  
+   pw_removal_proxy_total                       1.0090       1.0240      +0.0150 ±0.0162  
+   all_will_be_one_triggers_total             709.1940     889.7260    +180.5320 ±200.6401
+   bridge_cast_count                            1.4720       1.4795      +0.0075 ±0.0086  
+   pw_life_gained_total                         3.8545       3.9720      +0.1175 ±0.1455  
+   gauntlet_extra_turns_total                   0.0925       0.0975      +0.0050 ±0.0062  
+   first_ult_turn__ate_T6                       0.0645       0.0670      +0.0025 ±0.0032  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 838 (41.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+   bridge_cast_turn__ate_T3                     0.0150       0.0145      -0.0005 ±0.0017  
+   bridge_cast_turn__ate_T4                     0.1115       0.1110      -0.0005 ±0.0049  
+   bridge_cast_turn__ate_T5                     0.2965       0.2930      -0.0035 ±0.0069  
+  *bridge_cast_turn__ate_T6                     0.4415       0.4335      -0.0080 ±0.0072  
+   bridge_cast_turn__nunca                      0.1015       0.1025      +0.0010 ±0.0031  
+  *tapped_land_first_plays_total                0.1105       0.6565      +0.5460 ±0.0221  
+  *tapped_land_skipped_for_play_total           0.0375       0.0190      -0.0185 ±0.0104  
+   lands_played_total                           6.2650       6.2665      +0.0015 ±0.0106  
+   sphinx_extra_beginning_phases_total          0.2230       0.2305      +0.0075 ±0.0076  
+   bridge_hits_planeswalker                     1.2110       1.1975      -0.0135 ±0.0151  
+   board_cap_hits_total                        32.3670      34.4690      +2.1020 ±2.3903  
+   all_will_be_one_triggers_total             709.1940     885.3180    +176.1240 ±200.5581
+   bridge_first_cast_turn__ate_T3               0.0725       0.0700      -0.0025 ±0.0029  
+   bridge_first_cast_turn__ate_T2               0.0115       0.0105      -0.0010 ±0.0014  
+   first_pw_hit_turn__nunca                     0.3915       0.3950      +0.0035 ±0.0051  
+   first_pw_hit_turn__ate_T4                    0.0335       0.0320      -0.0015 ±0.0022  
+   urza_pw_tutored_total                        0.0115       0.0130      +0.0015 ±0.0022  
+   planeswalkers_in_play_end                    3.0000       2.9730      -0.0270 ±0.0422  
+   chain_veil_activations_total                 0.1455       0.1420      -0.0035 ±0.0058  
+   late_pw_activations_total                    2.3880       2.3670      -0.0210 ±0.0350  
+   commander_land_overrides_total               0.0390       0.0360      -0.0030 ±0.0050  
+   first_pw_hit_turn__ate_T6                    0.3755       0.3725      -0.0030 ±0.0050  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 877 (43.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+   bridge_cast_turn__ate_T4                     0.1115       0.1125      +0.0010 ±0.0042  
+   bridge_cast_turn__ate_T5                     0.2965       0.2950      -0.0015 ±0.0064  
+   bridge_cast_turn__ate_T6                     0.4415       0.4380      -0.0035 ±0.0069  
+   bridge_cast_turn__nunca                      0.1015       0.1000      -0.0015 ±0.0026  
+  *tapped_land_first_plays_total                0.1105       0.5155      +0.4050 ±0.0221  
+  *tapped_land_skipped_for_play_total           0.0375       0.1890      +0.1515 ±0.0161  
+  *lands_played_total                           6.2650       6.2765      +0.0115 ±0.0094  
+  *pw_activations_total                        11.0870      11.4565      +0.3695 ±0.2213  
+  *turns_with_ult                               0.5555       0.5705      +0.0150 ±0.0092  
+  *pw_removal_proxy_total                       1.0090       1.0365      +0.0275 ±0.0176  
+  *pw_ultimates_used_total                      2.4375       2.5725      +0.1350 ±0.0942  
+  *pw_draws_total                               7.4155       7.7390      +0.3235 ±0.2438  
+  *first_ult_turn__ate_T6                       0.0645       0.0695      +0.0050 ±0.0039  
+  *interaction_spells_cast_total                2.6640       2.7025      +0.0385 ±0.0312  
+  *carth_tutors_total                           0.3720       0.3875      +0.0155 ±0.0127  
+  *gauntlet_extra_turns_total                   0.0925       0.1000      +0.0075 ±0.0063  
+  *pw_wipe_proxy_total                          0.3210       0.3350      +0.0140 ±0.0119  
+  *pw_life_gained_total                         3.8545       4.0725      +0.2180 ±0.1905  
+  *bridge_first_cast_turn__ate_T3               0.0725       0.0750      +0.0025 ±0.0022  
+  *pw_recursion_total                           0.2310       0.2460      +0.0150 ±0.0131  
+  *bridge_hits_creature                         0.7805       0.7945      +0.0140 ±0.0128  
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo resiliencia
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 878 (43.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *bridge_cast_turn__ate_T3                     0.0610       0.0630      +0.0020 ±0.0020  
+   bridge_cast_turn__ate_T4                     0.2945       0.2965      +0.0020 ±0.0054  
+   bridge_cast_turn__ate_T5                     0.5940       0.5945      +0.0005 ±0.0067  
+   bridge_cast_turn__ate_T6                     0.6955       0.6950      -0.0005 ±0.0063  
+   bridge_cast_turn__nunca                      0.1410       0.1385      -0.0025 ±0.0032  
+  *tapped_land_first_plays_total                0.1155       0.6325      +0.5170 ±0.0222  
+  *tapped_land_skipped_for_play_total           0.0240       0.0550      +0.0310 ±0.0093  
+   lands_played_total                           6.2000       6.2060      +0.0060 ±0.0128  
+  *shock_life_paid_total                        1.1430       0.9230      -0.2200 ±0.0339  
+  *life                                   1000000006856.8290 1000000006857.2885      +0.4595 ±0.2916  
+  *bridge_first_cast_turn__ate_T3               0.0715       0.0750      +0.0035 ±0.0026  
+  *bridge_cast_count                            1.0005       1.0085      +0.0080 ±0.0060  
+  *first_pw_hit_turn__ate_T4                    0.0480       0.0510      +0.0030 ±0.0024  
+  *nesting_moves_total                          0.0330       0.0290      -0.0040 ±0.0034  
+  *face_combat_damage_total                    15.4570      15.2495      -0.2075 ±0.2019  
+   died_turn__ate_T6                            0.0290       0.0255      -0.0035 ±0.0035  
+   bridge_in_play                               0.7665       0.7720      +0.0055 ±0.0056  
+   urza_pw_cheated_total                        0.0475       0.0505      +0.0030 ±0.0031  
+   pw_turns_alive_total                         6.7315       6.7990      +0.0675 ±0.0701  
+   len_smart_wipe_log                           0.3205       0.3295      +0.0090 ±0.0094  
+   smart_wipes_total                            0.3205       0.3295      +0.0090 ±0.0094  
+   bridge_hits_creature                         1.1145       1.1265      +0.0120 ±0.0130  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 855 (42.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+   bridge_cast_turn__ate_T2                     0.0125       0.0120      -0.0005 ±0.0010  
+  *bridge_cast_turn__ate_T3                     0.0610       0.0575      -0.0035 ±0.0032  
+   bridge_cast_turn__ate_T4                     0.2945       0.2970      +0.0025 ±0.0056  
+   bridge_cast_turn__ate_T5                     0.5940       0.5945      +0.0005 ±0.0070  
+   bridge_cast_turn__ate_T6                     0.6955       0.6960      +0.0005 ±0.0063  
+   bridge_cast_turn__nunca                      0.1410       0.1390      -0.0020 ±0.0037  
+  *tapped_land_first_plays_total                0.1155       0.6630      +0.5475 ±0.0220  
+  *tapped_land_skipped_for_play_total           0.0240       0.0125      -0.0115 ±0.0080  
+   lands_played_total                           6.2000       6.2025      +0.0025 ±0.0138  
+  *shock_life_paid_total                        1.1430       0.8920      -0.2510 ±0.0342  
+  *our_wipes_cast_total                         0.3975       0.4060      +0.0085 ±0.0073  
+  *nesting_moves_total                          0.0330       0.0300      -0.0030 ±0.0028  
+  *first_pw_hit_turn__ate_T4                    0.0480       0.0445      -0.0035 ±0.0032  
+  *len_smart_removal_log                        0.4910       0.5040      +0.0130 ±0.0130  
+  *smart_removals_total                         0.4910       0.5040      +0.0130 ±0.0130  
+   bridge_cast_count                            1.0005       1.0065      +0.0060 ±0.0060  
+   died_turn__ate_T6                            0.0290       0.0255      -0.0035 ±0.0035  
+   bridge_first_cast_turn__ate_T3               0.0715       0.0685      -0.0030 ±0.0031  
+   our_counters_cast_total                      0.2935       0.2855      -0.0080 ±0.0087  
+   len_smart_wipe_log                           0.3205       0.3280      +0.0075 ±0.0090  
+   smart_wipes_total                            0.3205       0.3280      +0.0075 ±0.0090  
+   crime_this_turn                              0.6015       0.5950      -0.0065 ±0.0080  
+   bridge_first_cast_turn__ate_T6               0.7565       0.7605      +0.0040 ±0.0052  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 884 (44.2%)
+   campo                                          base     variante dif. pareada (IC95%)
+   bridge_cast_turn__ate_T3                     0.0610       0.0625      +0.0015 ±0.0017  
+   bridge_cast_turn__ate_T4                     0.2945       0.2965      +0.0020 ±0.0057  
+   bridge_cast_turn__ate_T5                     0.5940       0.5950      +0.0010 ±0.0072  
+   bridge_cast_turn__ate_T6                     0.6955       0.6960      +0.0005 ±0.0066  
+   bridge_cast_turn__nunca                      0.1410       0.1385      -0.0025 ±0.0032  
+  *tapped_land_first_plays_total                0.1155       0.6070      +0.4915 ±0.0222  
+  *tapped_land_skipped_for_play_total           0.0240       0.0855      +0.0615 ±0.0107  
+   lands_played_total                           6.2000       6.2110      +0.0110 ±0.0130  
+  *shock_life_paid_total                        1.1430       0.9530      -0.1900 ±0.0353  
+  *life                                   1000000006856.8290 1000000006857.3900      +0.5610 ±0.2879  
+  *urza_chapter                                 0.2150       0.2280      +0.0130 ±0.0093  
+  *opp_eliminated_total                         0.1530       0.1625      +0.0095 ±0.0071  
+  *bridge_cast_count                            1.0005       1.0090      +0.0085 ±0.0064  
+  *teferi_emblem_exiles_total                   0.1675       0.1840      +0.0165 ±0.0129  
+  *bridge_in_play                               0.7665       0.7740      +0.0075 ±0.0060  
+  *bridge_first_cast_turn__ate_T3               0.0715       0.0745      +0.0030 ±0.0024  
+  *pw_turns_alive_total                         6.7315       6.8220      +0.0905 ±0.0724  
+  *len_library                                 74.1095      73.9010      -0.2085 ±0.1672  
+  *len_creature_cast_turn                       2.5245       2.5555      +0.0310 ±0.0258  
+  *late_pw_activations_total                    2.1080       2.1475      +0.0395 ±0.0331  
+  *teferi_ta_emblem                             0.0665       0.0700      +0.0035 ±0.0029  
+  *urza_pw_cheated_total                        0.0475       0.0510      +0.0035 ±0.0029  
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo padrao
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 4401 (44.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *bridge_cast_turn__ate_T3                     0.0120       0.0126      +0.0006 ±0.0006  
+   bridge_cast_turn__ate_T4                     0.1072       0.1077      +0.0005 ±0.0020  
+   bridge_cast_turn__ate_T5                     0.2976       0.2974      -0.0002 ±0.0027  
+   bridge_cast_turn__ate_T6                     0.4433       0.4407      -0.0026 ±0.0030  
+   bridge_cast_turn__nunca                      0.1095       0.1106      +0.0011 ±0.0013  
+  *tapped_land_first_plays_total                0.0950       0.5973      +0.5023 ±0.0099  
+  *tapped_land_skipped_for_play_total           0.0349       0.0661      +0.0312 ±0.0052  
+   lands_played_total                           6.2410       6.2363      -0.0047 ±0.0051  
+  *bridge_first_cast_turn__ate_T3               0.0659       0.0703      +0.0044 ±0.0013  
+  *first_pw_hit_turn__ate_T4                    0.0296       0.0323      +0.0027 ±0.0010  
+  *commander_land_overrides_total               0.0370       0.0328      -0.0042 ±0.0021  
+  *bridge_first_cast_turn__ate_T6               0.7946       0.7919      -0.0027 ±0.0018  
+  *protectors_removed_count                     0.0540       0.0516      -0.0024 ±0.0017  
+  *gauntlet_extra_turns_total                   0.0985       0.1015      +0.0030 ±0.0024  
+  *opp_eliminated_total                         0.2252       0.2303      +0.0051 ±0.0043  
+  *innkeepers_talent_in_play                    0.2056       0.2078      +0.0022 ±0.0019  
+  *pw_ultimates_used_total                      2.4269       2.4715      +0.0446 ±0.0400  
+  *turns_with_ult                               0.5522       0.5568      +0.0046 ±0.0043  
+  *pw_draws_total                               7.4380       7.5440      +0.1060 ±0.1026  
+  *bridge_first_cast_turn__ate_T5               0.6946       0.6923      -0.0023 ±0.0022  
+   pw_life_gained_total                         3.8745       3.9528      +0.0783 ±0.0822  
+   pw_activations_total                        10.9422      11.0354      +0.0932 ±0.0995  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 4306 (43.1%)
+   campo                                          base     variante dif. pareada (IC95%)
+   bridge_cast_turn__ate_T2                     0.0008       0.0007      -0.0001 ±0.0002  
+   bridge_cast_turn__ate_T3                     0.0120       0.0114      -0.0006 ±0.0008  
+  *bridge_cast_turn__ate_T4                     0.1072       0.1095      +0.0023 ±0.0022  
+   bridge_cast_turn__ate_T5                     0.2976       0.2967      -0.0009 ±0.0029  
+   bridge_cast_turn__ate_T6                     0.4433       0.4414      -0.0019 ±0.0032  
+   bridge_cast_turn__nunca                      0.1095       0.1108      +0.0013 ±0.0013  
+  *tapped_land_first_plays_total                0.0950       0.6361      +0.5411 ±0.0099  
+  *tapped_land_skipped_for_play_total           0.0349       0.0178      -0.0171 ±0.0045  
+  *lands_played_total                           6.2410       6.2304      -0.0106 ±0.0055  
+  *bridge_first_cast_turn__ate_T3               0.0659       0.0607      -0.0052 ±0.0016  
+  *commander_land_overrides_total               0.0370       0.0298      -0.0072 ±0.0024  
+  *first_pw_hit_turn__ate_T4                    0.0296       0.0270      -0.0026 ±0.0011  
+  *bridge_first_cast_turn__ate_T2               0.0095       0.0079      -0.0016 ±0.0008  
+  *bridge_first_cast_turn__ate_T5               0.6946       0.6902      -0.0044 ±0.0024  
+  *bridge_first_cast_turn__ate_T6               0.7946       0.7910      -0.0036 ±0.0020  
+  *first_ult_turn__ate_T5                       0.0110       0.0096      -0.0014 ±0.0008  
+  *first_pw_hit_turn__ate_T3                    0.0039       0.0031      -0.0008 ±0.0006  
+  *bridge_cast_count                            1.4466       1.4411      -0.0055 ±0.0040  
+  *bridge_hits_creature                         0.7861       0.7782      -0.0079 ±0.0062  
+  *late_pw_activations_total                    2.3400       2.3138      -0.0262 ±0.0229  
+  *bridge_removed_count                         0.7328       0.7285      -0.0043 ±0.0038  
+  *carth_tutors_total                           0.3920       0.3847      -0.0073 ±0.0067  
+  *protectors_removed_count                     0.0540       0.0521      -0.0019 ±0.0018  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 4476 (44.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *bridge_cast_turn__ate_T3                     0.0120       0.0127      +0.0007 ±0.0005  
+  *bridge_cast_turn__ate_T4                     0.1072       0.1098      +0.0026 ±0.0020  
+   bridge_cast_turn__ate_T5                     0.2976       0.2989      +0.0013 ±0.0027  
+   bridge_cast_turn__ate_T6                     0.4433       0.4416      -0.0017 ±0.0028  
+   bridge_cast_turn__nunca                      0.1095       0.1101      +0.0006 ±0.0012  
+  *tapped_land_first_plays_total                0.0950       0.4995      +0.4045 ±0.0099  
+  *tapped_land_skipped_for_play_total           0.0349       0.1788      +0.1439 ±0.0071  
+   lands_played_total                           6.2410       6.2413      +0.0003 ±0.0049  
+  *bridge_first_cast_turn__ate_T3               0.0659       0.0701      +0.0042 ±0.0013  
+  *turns_with_ult                               0.5522       0.5637      +0.0115 ±0.0040  
+  *first_pw_hit_turn__ate_T4                    0.0296       0.0322      +0.0026 ±0.0010  
+  *pw_activations_total                        10.9422      11.1785      +0.2363 ±0.0941  
+  *pw_ultimates_used_total                      2.4269       2.5163      +0.0894 ±0.0374  
+  *bridge_first_cast_turn__ate_T4               0.3539       0.3593      +0.0054 ±0.0023  
+  *pw_draws_total                               7.4380       7.6603      +0.2223 ±0.0989  
+  *opp_eliminated_total                         0.2252       0.2342      +0.0090 ±0.0041  
+  *interaction_spells_cast_total                2.6507       2.6807      +0.0300 ±0.0137  
+  *pw_wipe_proxy_total                          0.3064       0.3181      +0.0117 ±0.0057  
+  *pw_life_gained_total                         3.8745       4.0353      +0.1608 ±0.0797  
+  *planeswalkers_in_play_end                    3.0006       3.0353      +0.0347 ±0.0175  
+  *first_ult_turn__nunca                        0.6277       0.6229      -0.0048 ±0.0025  
+  *late_pw_activations_total                    2.3400       2.3727      +0.0327 ±0.0169  
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo resiliencia
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 4468 (44.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *bridge_cast_turn__ate_T3                     0.0546       0.0585      +0.0039 ±0.0013  
+  *bridge_cast_turn__ate_T4                     0.2930       0.2967      +0.0037 ±0.0025  
+   bridge_cast_turn__ate_T5                     0.5775       0.5793      +0.0018 ±0.0030  
+   bridge_cast_turn__ate_T6                     0.6819       0.6819      +0.0000 ±0.0028  
+  *bridge_cast_turn__nunca                      0.1459       0.1478      +0.0019 ±0.0018  
+  *tapped_land_first_plays_total                0.1007       0.6037      +0.5030 ±0.0099  
+  *tapped_land_skipped_for_play_total           0.0203       0.0601      +0.0398 ±0.0043  
+   lands_played_total                           6.1490       6.1492      +0.0002 ±0.0060  
+  *shock_life_paid_total                        1.1752       0.9520      -0.2232 ±0.0158  
+  *bridge_first_cast_turn__ate_T3               0.0655       0.0702      +0.0047 ±0.0014  
+  *first_pw_hit_turn__ate_T4                    0.0438       0.0472      +0.0034 ±0.0012  
+  *life                                   400000000026.8190 400000000027.1554      +0.3364 ±0.1367  
+  *pw_turns_alive_total                         6.4389       6.5062      +0.0673 ±0.0339  
+  *commander_land_overrides_total               0.0320       0.0284      -0.0036 ±0.0019  
+  *bridge_first_cast_turn__ate_T4               0.3397       0.3437      +0.0040 ±0.0023  
+  *bridge_cast_count                            1.0003       0.9953      -0.0050 ±0.0029  
+  *len_pw_enter_turn                            3.7525       3.7852      +0.0327 ±0.0198  
+  *first_pw_hit_turn__ate_T5                    0.2233       0.2268      +0.0035 ±0.0022  
+  *bridge_hits_planeswalker                     1.7281       1.7400      +0.0119 ±0.0078  
+  *turns_with_ult                               0.3509       0.3576      +0.0067 ±0.0045  
+  *pw_activations_total                         9.4535       9.5927      +0.1392 ±0.0935  
+  *first_pw_hit_turn__ate_T6                    0.4751       0.4790      +0.0039 ±0.0027  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 4373 (43.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *bridge_cast_turn__ate_T2                     0.0088       0.0074      -0.0014 ±0.0007  
+  *bridge_cast_turn__ate_T3                     0.0546       0.0500      -0.0046 ±0.0016  
+   bridge_cast_turn__ate_T4                     0.2930       0.2946      +0.0016 ±0.0027  
+   bridge_cast_turn__ate_T5                     0.5775       0.5771      -0.0004 ±0.0032  
+   bridge_cast_turn__ate_T6                     0.6819       0.6805      -0.0014 ±0.0029  
+  *bridge_cast_turn__nunca                      0.1459       0.1486      +0.0027 ±0.0019  
+  *tapped_land_first_plays_total                0.1007       0.6430      +0.5423 ±0.0099  
+  *tapped_land_skipped_for_play_total           0.0203       0.0109      -0.0094 ±0.0033  
+   lands_played_total                           6.1490       6.1427      -0.0063 ±0.0065  
+  *shock_life_paid_total                        1.1752       0.9040      -0.2712 ±0.0161  
+  *bridge_first_cast_turn__ate_T3               0.0655       0.0599      -0.0056 ±0.0017  
+  *commander_land_overrides_total               0.0320       0.0260      -0.0060 ±0.0022  
+  *first_pw_hit_turn__ate_T4                    0.0438       0.0402      -0.0036 ±0.0014  
+  *bridge_first_cast_turn__ate_T2               0.0108       0.0092      -0.0016 ±0.0008  
+  *bridge_cast_count                            1.0003       0.9944      -0.0059 ±0.0032  
+  *first_pw_hit_turn__ate_T3                    0.0066       0.0055      -0.0011 ±0.0006  
+  *bridge_first_cast_turn__ate_T6               0.7518       0.7482      -0.0036 ±0.0023  
+  *bridge_hits_creature                         1.1134       1.1027      -0.0107 ±0.0073  
+  *bridge_first_cast_turn__nunca                0.1459       0.1486      +0.0027 ±0.0019  
+  *pain_life_lost_total                         0.5591       0.5513      -0.0078 ±0.0057  
+  *dynamo_copies_total                          0.2997       0.2941      -0.0056 ±0.0044  
+  *turns_with_ult                               0.3509       0.3449      -0.0060 ±0.0050  
+  *len_tamiyo_fr_marked                         0.0952       0.0915      -0.0037 ±0.0032  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 4489 (44.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *bridge_cast_turn__ate_T3                     0.0546       0.0584      +0.0038 ±0.0013  
+  *bridge_cast_turn__ate_T4                     0.2930       0.2975      +0.0045 ±0.0025  
+   bridge_cast_turn__ate_T5                     0.5775       0.5792      +0.0017 ±0.0030  
+   bridge_cast_turn__ate_T6                     0.6819       0.6819      +0.0000 ±0.0029  
+  *bridge_cast_turn__nunca                      0.1459       0.1480      +0.0021 ±0.0018  
+  *tapped_land_first_plays_total                0.1007       0.5812      +0.4805 ±0.0099  
+  *tapped_land_skipped_for_play_total           0.0203       0.0862      +0.0659 ±0.0049  
+   lands_played_total                           6.1490       6.1497      +0.0007 ±0.0060  
+  *shock_life_paid_total                        1.1752       0.9792      -0.1960 ±0.0160  
+  *bridge_first_cast_turn__ate_T3               0.0655       0.0700      +0.0045 ±0.0014  
+  *first_pw_hit_turn__ate_T4                    0.0438       0.0471      +0.0033 ±0.0012  
+  *life                                   400000000026.8190 400000000027.1373      +0.3183 ±0.1376  
+  *pw_turns_alive_total                         6.4389       6.5100      +0.0711 ±0.0327  
+  *len_pw_enter_turn                            3.7525       3.7902      +0.0377 ±0.0196  
+  *bridge_first_cast_turn__ate_T4               0.3397       0.3442      +0.0045 ±0.0023  
+  *turns_with_ult                               0.3509       0.3594      +0.0085 ±0.0045  
+  *first_pw_hit_turn__ate_T5                    0.2233       0.2274      +0.0041 ±0.0022  
+  *len_library                                 74.3241      74.1792      -0.1449 ±0.0813  
+  *pw_activations_total                         9.4535       9.6155      +0.1620 ±0.0912  
+  *pw_deaths_total                              1.3149       1.3299      +0.0150 ±0.0087  
+  *commander_land_overrides_total               0.0320       0.0286      -0.0034 ±0.0020  
+  *first_ult_turn__nunca                        0.7586       0.7537      -0.0049 ±0.0029  
+Regressao: N=20000 por configuracao/modo, sementes 5_000_000+i; excecoes + invariantes genericas (carta acima do baralho em alguma zona; contadores negativos)
+depois (repositorio)   padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+depois (repositorio)   resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+chave_desligada        padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+chave_desligada        resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
