@@ -106,5 +106,35 @@ for modo in ("padrao", "resiliencia"):
             L.append(f"| disparos do landfall até T{T}, média nas partidas em que o Avatar estava em campo até T{T - 2} | " + " | ".join(
                 (lambda sel: f"{st.mean(x['lf_T' + str(T)] for x in sel):.2f} (n={len(sel)})" if sel else "n/d")([x for x in ob_A[s] if x["campo"] is not None and x["campo"] <= T - 2]) for s in sc) + " |")
         L.append("")
+# ---- E/F/G (acrescentado em 2026-12-27 depois dos lotes S4-S8): resumo por slot, controle de corte e sensibilidade, tudo funcao so' dos brutos arquivados ----
+L += ["", "## E. RESUMO por modo: troca real (A1) e texto (A3) em soma dos 4 de tempo, slots ordenados pela MAGNITUDE de A1 (não pela contagem de asteriscos)", ""]
+for modo in ("padrao", "resiliencia"):
+    base = raw(modo, "base")
+    linhas = []
+    for s in SLOTS:
+        a, i = raw(modo, f"Avatar_{s}"), raw(modo, f"inerte_{s}")
+        linhas.append((s, dif(soma(base), soma(a)), dif(soma(i), soma(a)), dif(soma(base), soma(i))))
+    linhas.sort(key=lambda x: -x[1][0])
+    L += [f"**Modo {modo}** — N = {N} pareado; ±IC95%; `*` = |dif| > IC", "", "| slot | carta que sai | A1 troca real (Avatar − base) | A3 texto (Avatar − inerte) | A2 corpo (inerte − base) |", "|---|---|---|---|---|"]
+    for s, a1, a3, a2 in linhas:
+        L.append(f"| {s} | {SLOTS[s]} | {f(*a1)} | {f(*a3)} | {f(*a2)} |")
+    L.append(f"| **média simples dos 8 slots (sem IC)** | | **{st.mean(x[1][0] for x in linhas):+.2f}** | **{st.mean(x[2][0] for x in linhas):+.2f}** | **{st.mean(x[3][0] for x in linhas):+.2f}** |")
+    L.append("")
+L += ["## F. CONTROLE DE CORTE (rodada de 2026-12-18, mesmas sementes): Birds of Paradise trocado pelo Avatar e pelo corpo inerte; o método tem de detectar uma troca ruim", ""]
+for modo in ("padrao", "resiliencia"):
+    base, a, i = raw(modo, "base"), raw(modo, "Avatar_Birds"), raw(modo, "inerte_Birds")
+    L += [f"**Modo {modo}**", "", "| indicador | Avatar − base | inerte − base | Avatar − inerte |", "|---|---|---|---|", f"| **soma dos 4 de tempo (pontos)** | {f(*dif(soma(base), soma(a)))} | {f(*dif(soma(base), soma(i)))} | {f(*dif(soma(i), soma(a)))} |"]
+    for c, rot, e in IND:
+        L.append(f"| {rot} | " + " | ".join(f(*dif(col(x, c, e), col(y, c, e))) for x, y in ((base, a), (base, i), (i, a))) + " |")
+    L.append("")
+L += ["## G. SENSIBILIDADE (rodada de 2026-12-18): Avatar no S1 com a cláusula de landfall desligada; a diferença é o valor da cláusula de landfall", ""]
+for modo in ("padrao", "resiliencia"):
+    base, a, sl = raw(modo, "base"), raw(modo, "Avatar_S1"), raw(modo, "Avatar_S1__sem_landfall")
+    if sl is None:
+        L.append(f"Modo {modo}: variante sem_landfall ausente."); continue
+    L += [f"**Modo {modo}**: partidas em que o resultado difere entre Avatar_S1 e Avatar_S1__sem_landfall: {sum(1 for k in range(N) if any(a[c][k] != sl[c][k] for c in CAMPOS))}/{N}", "", "| indicador | Avatar_S1 − sem_landfall (valor do landfall) | sem_landfall − base (o resto da carta) |", "|---|---|---|", f"| **soma dos 4 de tempo (pontos)** | {f(*dif(soma(sl), soma(a)))} | {f(*dif(soma(base), soma(sl)))} |"]
+    for c, rot, e in IND + EXTRA[:2]:
+        L.append(f"| {rot} | " + " | ".join(f(*dif(col(x, c, e), col(y, c, e))) for x, y in ((sl, a), (base, sl))) + " |")
+    L.append("")
 open(os.path.join(ARQ, "resumos", "analise_avatar_N10000.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 print("\n".join(L))
