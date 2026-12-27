@@ -46,14 +46,27 @@ Arquivo: `dados/2026-12-21-foto-foil-enviada-pelo-usuario.webp` (sha256 `a1dd389
 - **Compatíveis com a lista confirmada, não lidas com certeza (4):** fileira 1, posições 1 a 4, quatro Legendary Enchantment "Way of the ..." nas cores de Cryomancer, Pyromancer, Mind Sculptor e Paradox.
 - **Ilegíveis (8):** fileira 1, posições 5 a 9; fileira 2, posições 1 (Planeswalker escuro de 3 habilidades), 2 (Sorcery vermelha) e 11 (carta escura com símbolo de infinito, de moldura compatível com o "silver scroll" do Zombify).
 - **Das 12 "a confirmar":** 11 aparecem na foto (coluna acima); **Chandra, Chill of Compliance não aparece** em posição legível.
-- **Os dois Jaces:** nenhum Jace legível na foto.
+- **Os dois Jaces:** nenhum Jace legível na foto (identificados depois, pelas fotos de 2026-12-27: seção abaixo).
 - **Carta nova, fora de qualquer lista dele:** Identity Echo (fileira 2, posição 3).
 - **O que a foto NÃO resolve:** quem é o dono de cada carta e o acabamento. Por isso o status das 12 continua "a confirmar" até ele dizer.
+
+## Fotos enviadas pelo usuário em 2026-12-27 ("Esses aqui"): os dois Jaces
+
+Resposta à minha pergunta "quais são os dois Jaces?". Arquivos: `dados/2026-12-27-foto-jace-multiverse-architect-enviada-pelo-usuario.jpg` (sha256 `27a09a5e...75685c`) e `dados/2026-12-27-foto-jace-reality-sculptor-enviada-pelo-usuario.jpg` (sha256 `540890a9...ec20`). Detalhe de cada uma em `colecao-usuario.json`, chave `fotos_2026-12-27`. Li título, custo, tipo, texto, lealdade e linha do colecionador nas fotos e conferi com o Scryfall ao vivo (`/cards/frc/1`, `/cards/fra/216`) e com o `scryfall-cache/oracle-cache.json` (oráculo e custo iguais nas duas; as duas já estavam no cache).
+
+| Carta | Impressão lida na foto | Acabamento | Nos decks do repositório |
+|---|---|---|---|
+| Jace, Multiverse Architect | FRC #1, mythic, borderless, Volkan Baǵa; `{1}{W}{U}{B}{R}`, lealdade 4 | estrela de foil legível na linha do colecionador (lida na foto, não confirmada de outra forma) | nenhum `lista.md` |
+| Jace, Reality Sculptor | FRA #216, rare, Martina Fačková; `{3}{U}{U}`, lealdade 5 | **não decidido**: foto borrada, o símbolo entre FRA e EN é ilegível | nenhum `lista.md` |
+
+- Valor e impressão informados pelo usuário: nenhum (só as fotos). Nenhuma das duas é Game Changer (Scryfall e lista vigente); as duas são legais em Commander.
+- A resposta cobre **só os dois Jaces**. Seguem sem resposta: as 11 cartas da foto de 2026-12-21 em "a confirmar", Identity Echo e a Chandra, Chill of Compliance.
+- Jace, Reality Sculptor foi finalista do A/B de Empower Jace de 2026-12-18 (soma −1,47 ±0,30 no padrão e −0,01 ±0,18 na resiliência contra um corpo inerte no mesmo slot, N = 10.000). Jace, Multiverse Architect **não foi candidata daquele A/B** (não tem Empower Jace) e nunca foi simulada; o EDHREC a mostra em 47% a 48,2% dos decks do Tam. Nenhuma carta foi trocada e nenhum Bracket mudou.
 
 ## Não identificadas
 
 - cinco cartas na fileira de cima da foto de 2026-12-21 (posições 5 a 9) e três na fileira do meio (posições 1, 2 e 11): ilegíveis
-- os dois Jaces (a outra conversa os considerou do usuario porque ele disse isso; nao apareceram na lista, e a foto de 2026-12-21 tambem nao mostra nenhum Jace legivel; nomes nao informados)
+- ~~os dois Jaces~~: **identificados em 2026-12-27** pelas duas fotos que o usuário mandou (seção acima)
 - Identity Echo: aparece na foto de 2026-12-21 e nao estava em nenhuma lista dele; posse a confirmar
 
 ## Limites

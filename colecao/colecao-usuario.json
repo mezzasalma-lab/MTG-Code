@@ -316,8 +316,8 @@
    "status": "nao identificada"
   },
   {
-   "descricao": "os dois Jaces (a outra conversa os considerou do usuario porque ele disse isso; nao apareceram na foto nem na lista; nomes nao informados)",
-   "status": "nao identificada"
+   "descricao": "os dois Jaces (a outra conversa os considerou do usuario porque ele disse isso; nao apareceram na foto de 2026-12-21 nem na lista)",
+   "status": "identificadas em 2026-12-27: o usuario mandou uma foto de cada uma (ver chave fotos_2026-12-27)"
   },
   {
    "descricao": "Identity Echo: aparece na foto de 2026-12-21 (fileira 2, pos. 3) e nao estava em nenhuma lista dele; posse a confirmar",
@@ -511,5 +511,40 @@
   "contagem": "31 cartas: 19 legiveis ou com texto que bate, 4 compativeis com a lista confirmada, 8 ilegiveis (fileira 1: posicoes 5 a 9; fileira 2: posicoes 1, 2 e 11)",
   "das_12_a_confirmar": "11 aparecem na foto (Deathbringer, Healer, Mentor, Warlord, Wildspeaker, Command Tower, Hall of Echoes, Academy Manufactor, Hive of the Eye Tyrant, Yuna, Vraska's Final Mercy); Chandra, Chill of Compliance NAO aparece em nenhuma posicao legivel",
   "os_dois_jaces": "nenhum Jace legivel na foto; a fileira 2, posicao 1, e um Planeswalker de 3 habilidades com titulo ilegivel"
+ },
+ "fotos_2026-12-27": {
+  "origem": "duas fotos enviadas pelo usuario em 2026-12-27 com a frase 'Esses aqui', em resposta a minha pergunta 'quais sao os dois Jaces?'. A resposta cobre SO' os dois Jaces; as outras partes da pergunta (11 cartas da foto de 2026-12-21, Identity Echo, Chandra Chill of Compliance) continuam sem resposta.",
+  "metodo": "li a carta nas fotos (titulo, custo, tipo, texto, lealdade, linha do colecionador) e conferi com o Scryfall ao vivo (/cards/frc/1 e /cards/fra/216) e com o scryfall-cache/oracle-cache.json: oraculo e custo do cache iguais ao do Scryfall nas duas.",
+  "cartas": [
+   {
+    "nome": "Jace, Multiverse Architect",
+    "arquivo": "dados/2026-12-27-foto-jace-multiverse-architect-enviada-pelo-usuario.jpg",
+    "sha256": "27a09a5e85cd7cb13fe4437db04e4f3eca360dd08aaaf7b13e70bfad8375685c",
+    "lido_na_foto": "M 0001, FRC, EN, artista Volkan Baga, custo {1}{W}{U}{B}{R}, Legendary Planeswalker - Jace, lealdade 4, moldura sem borda (borderless), texto completo legivel",
+    "scryfall": "frc #1, mythic, borderless, artista Volkan Baga, finishes nonfoil e foil, lancada em 2026-10-02, legal em Commander, nao e Game Changer (Scryfall; confere com a lista vigente de 59), identidade de cor WUBR",
+    "acabamento": "a estrela de foil aparece legivel na linha do colecionador (FRC [estrela] EN); foi lida na foto, nao confirmada de outra forma",
+    "valor_informado": null,
+    "impressao_informada": null,
+    "status": "mostrada pelo usuario em foto",
+    "nos_decks_do_repositorio": []
+   },
+   {
+    "nome": "Jace, Reality Sculptor",
+    "arquivo": "dados/2026-12-27-foto-jace-reality-sculptor-enviada-pelo-usuario.jpg",
+    "sha256": "540890a9552af7299bf02c23eaad8e12088b4db3dc57035da0ab4ccb28f9ec20",
+    "lido_na_foto": "R 0216, FRA, EN, artista Martina Fackova, custo {3}{U}{U}, Legendary Planeswalker - Jace, lealdade 5, os tres textos legiveis (+1 Empower Jace X, -3, 0)",
+    "scryfall": "fra #216, rare, moldura preta, artista Martina Fackova, finishes nonfoil e foil, lancada em 2026-10-02, legal em Commander, nao e Game Changer, identidade de cor U",
+    "acabamento": "foto borrada: o simbolo entre FRA e EN na linha do colecionador NAO da para ler; acabamento nao decidido",
+    "valor_informado": null,
+    "impressao_informada": null,
+    "status": "mostrada pelo usuario em foto",
+    "nos_decks_do_repositorio": []
+   }
+  ],
+  "observacoes": [
+   "Nenhuma das duas esta em nenhum dos 47 lista.md (busca por nome em 2026-12-27).",
+   "Jace, Reality Sculptor foi finalista e medida no A/B de 2026-12-18 (Empower Jace): soma -1,47 +-0,30 no padrao e -0,01 +-0,18 na resiliencia contra um corpo inerte no mesmo slot, N=10.000; esta registrado em tam-the-possibility-wubrg/resultados-ab/2026-12-18-mais-uma-fonte-de-empower-jace/.",
+   "Jace, Multiverse Architect NAO foi candidata daquele A/B (nao tem Empower Jace; as 24 candidatas eram fontes de Empower Jace). Aparece no EDHREC do Tam com 47% a 48,2% dos decks e em 'fora' da lista/sideboard em 2026-10-19; nunca foi simulada. Medi-la e' pedido novo, nao feito."
+  ]
  }
 }
