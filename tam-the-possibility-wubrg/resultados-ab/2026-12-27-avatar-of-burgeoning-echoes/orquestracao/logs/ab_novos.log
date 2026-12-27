@@ -4,3 +4,10 @@ ab_N10000_s3000000_padrao__Avatar_S5: 103s
 ab_N10000_s3000000_padrao__inerte_S5: 95s
 ab_N10000_s3000000_padrao__Avatar_S6: 103s
 ab_N10000_s3000000_padrao__inerte_S6: 112s
+ab_N10000_s3000000_padrao__Avatar_S7: 102s
+ab_N10000_s3000000_padrao__inerte_S7: 97s
+ab_N10000_s3000000_padrao__Avatar_S8: 90s
+ab_N10000_s3000000_padrao__inerte_S8: 90s
+ab_N10000_s3000000_resiliencia__Avatar_S4: 60s
+ab_N10000_s3000000_resiliencia__inerte_S4: 67s
+ab_N10000_s3000000_resiliencia__Avatar_S5: 69s
