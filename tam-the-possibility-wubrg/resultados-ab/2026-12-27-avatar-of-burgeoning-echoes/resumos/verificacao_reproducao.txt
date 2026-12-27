@@ -1,0 +1,7 @@
+xz -t e sinais conferidos: 106 ok, 0 falhas ate aqui
+IGUAL   | resumos/analise_avatar_N10000.md
+IGUAL   | resumos/enumera_landfall.txt
+IGUAL   | resumos/edhrec_avatar_2026-12-27.txt
+SHA256  | SHA256SUMS confere
+---
+110 conferencias ok, 0 falhas
