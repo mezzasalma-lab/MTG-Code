@@ -1,0 +1,110 @@
+Lista lida de lista.md: 100 nomes (comandante + deck); todos no cache: True
+
+######## (A) terreno entra em campo por caminho que NAO e' o land drop (cada um dispara o landfall do Avatar)
+
+== busca/poe terreno em campo (texto 'land' + 'onto the battlefield'): 6
+   - Boseiju, Who Endures | Legendary Land | {T}: Add {G}. / Channel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlef
+   - Misty Rainforest | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Island card, put it onto the battlefield, then shuffle.
+   - The World Tree | Land | This land enters tapped. / {T}: Add {G}. / As long as you control six or more lands, lands you control have "{T}: Add one mana of any color." / {W}{W}{U}{U}{B}{B}{R}{R}{G}{G}, {T}, Sacrifice this land: Search your library for any 
+   - Verdant Catacombs | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle.
+   - Windswept Heath | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle.
+   - Wooded Foothills | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Forest card, put it onto the battlefield, then shuffle.
+
+== fetch land (terreno que se sacrifica para buscar terreno: ELA entra e o terreno buscado entra = 2 disparos): 4
+   - Misty Rainforest | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Island card, put it onto the battlefield, then shuffle.
+   - Verdant Catacombs | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle.
+   - Windswept Heath | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle.
+   - Wooded Foothills | Land | {T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Forest card, put it onto the battlefield, then shuffle.
+
+== 'play lands from the top of your library' / 'additional land' (B: land drop extra ou do topo): 1
+   - Way of the Paradox | Legendary Enchantment | When Way of the Paradox enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Whene
+
+######## (C) reentrada / retorno de permanente (terreno que sai e volta dispara o landfall)
+
+== blink / 'exile ... then return' / 'return ... to the battlefield' (qualquer permanente): 5
+   - The Eternal Wanderer | Legendary Planeswalker | No more than one creature can attack The Eternal Wanderer each combat. / +1: Exile up to one target artifact or creature. Return that card to the battlefield under its owner's control at the beginning of that player's next end ste
+   - Onakke Oathkeeper | Creature — Ogre Spirit | Creatures can't attack planeswalkers you control unless their controller pays {1} for each creature they control that's attacking a planeswalker you control. / {4}{W}{W}, Exile this card from your graveyard: Return target planeswa
+   - Aminatou, the Fateshifter | Legendary Planeswalker — Aminatou | +1: Draw a card, then put a card from your hand on top of your library. / −1: Exile another target permanent you own, then return it to the battlefield under your control. / −6: Choose left or right. Each player gains control of a
+   - Displacer Kitten | Creature — Cat Beast | Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.
+   - Oath of Teferi | Legendary Enchantment | When Oath of Teferi enters, exile another target permanent you control. Return it to the battlefield under its owner's control at the beginning of the next end step. / You may activate the loyalty abilities of planeswalkers you co
+
+== bounce (devolve permanente a mao; terreno devolvido e rejogado = outro land drop, so' conta com land drop extra): 1
+   - Vronos, Masked Inquisitor | Legendary Planeswalker — Vronos | +1: Up to two other target planeswalkers you control phase out at the beginning of the next end step. (Treat them and anything attached to them as though they don't exist until your next turn.) / −2: For each opponent, return up t
+
+######## (D) Empower Jace e fichas de Jace
+
+== 'empower Jace' (as 10 fontes atuais; o Avatar seria a 11a): 10
+   - Way of the Paradox | Legendary Enchantment | When Way of the Paradox enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Whene
+   - Way of the Pyromancer | Legendary Enchantment | When Way of the Pyromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Pla
+   - Way of the Mind Sculptor | Legendary Enchantment | When Way of the Mind Sculptor enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") /
+   - Overwrite the Multiverse | Sorcery | Exile all creatures. Empower Jace X, where X is the number of creatures exiled this way. (Put that many loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]
+   - Way of the Warlord | Legendary Enchantment | When Way of the Warlord enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Plane
+   - Way of the Necromancer | Legendary Enchantment | When Way of the Necromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Wh
+   - Way of the Deathbringer | Legendary Enchantment | When Way of the Deathbringer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / 
+   - Way of the Healer | Legendary Enchantment | When Way of the Healer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Planes
+   - Way of the Wildspeaker | Legendary Enchantment | When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / 
+   - Sanctum Lurker | Creature — Horror | When this creature enters, empower Jace 1. / Planeswalkers you control aren't put into their owners' graveyards for having 0 loyalty. / Planeswalkers you control have "[+2]: This planeswalker deals 1 damage to each opponent and yo
+
+== 'Jace' no type_line (planeswalker Jace nao-token na lista): 0
+
+######## (E) escala com o numero de terrenos (o '[-10]' do Avatar e' 'um +1/+1 por terreno que voce controla')
+
+== texto com 'for each land' / 'number of lands' / 'lands you control': 2
+   - The World Tree | Land | This land enters tapped. / {T}: Add {G}. / As long as you control six or more lands, lands you control have "{T}: Add one mana of any color." / {W}{W}{U}{U}{B}{B}{R}{R}{G}{G}, {T}, Sacrifice this land: Search your library for any 
+   - Wrenn and Realmbreaker | Legendary Planeswalker — Wrenn | Lands you control have "{T}: Add one mana of any color." / +1: Up to one target land you control becomes a 3/3 Elemental creature with vigilance, hexproof, and haste until your next turn. It's still a land. / −2: Mill three cards.
+
+######## (F) PWs: quem aumenta lealdade (o '[-10]' exige 10) e quem ativa PW mais de uma vez
+
+== proliferate / 'loyalty counter' / 'activate loyalty abilities' no oraculo (nao terreno): 21
+   - Tam, the Possibility | Legendary Creature — Gorgon Wizard | Planeswalker spells you cast cost {1} less to cast. / {W}{U}{B}{R}{G}, {T}: Proliferate X times, where X is the number of planeswalker types among planeswalkers you control. (To proliferate, choose any number of permanents and/or 
+   - Chandra, Legacy of Fire | Legendary Planeswalker — Chandra | At the beginning of your end step, Chandra deals X damage to each opponent, where X is the number of planeswalkers you control. / +1: Add {R} for each planeswalker you control. / 0: Remove a loyalty counter from each of any number
+   - Way of the Paradox | Legendary Enchantment | When Way of the Paradox enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Whene
+   - Way of the Pyromancer | Legendary Enchantment | When Way of the Pyromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Pla
+   - Teferi, Temporal Archmage | Legendary Planeswalker — Teferi | +1: Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library. / −1: Untap up to four target permanents. / −10: You get an emblem with "You may activate loyalty abilities
+   - Way of the Mind Sculptor | Legendary Enchantment | When Way of the Mind Sculptor enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") /
+   - Nissa, Ascended Animist | Legendary Planeswalker — Nissa | Compleated ({G/P} can be paid with {G} or 2 life. For each {G/P} paid with life, this planeswalker enters with two fewer loyalty counters.) / +1: Create an X/X green Phyrexian Horror creature token, where X is Nissa's loyalty. / −
+   - Overwrite the Multiverse | Sorcery | Exile all creatures. Empower Jace X, where X is the number of creatures exiled this way. (Put that many loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]
+   - Way of the Warlord | Legendary Enchantment | When Way of the Warlord enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Plane
+   - Dreamtide Whale | Creature — Whale | Vanishing 2 (This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.) / Whenever a player casts their second spell each turn, proli
+   - Flux Channeler | Creature — Human Wizard | Whenever you cast a noncreature spell, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+   - Ichormoon Gauntlet | Artifact | Planeswalkers you control have "[0]: Proliferate" and "[−12]: Take an extra turn after this one." / Whenever you cast a noncreature spell, choose a counter on target permanent. Put an additional counter of that kind on that perman
+   - Patrolling Peacemaker | Artifact Creature — Robot Soldier | This creature enters with two +1/+1 counters on it. / Whenever an opponent commits a crime, proliferate. (They commit a crime if they target an opponent, anything an opponent controls, and/or cards in an opponent's graveyard. To p
+   - Staff of Compleation | Artifact | {T}, Pay 1 life: Destroy target permanent you own. / {T}, Pay 2 life: Add one mana of any color. / {T}, Pay 3 life: Proliferate. / {T}, Pay 4 life: Draw a card. / {5}: Untap this artifact.
+   - Teferi's Talent | Enchantment — Aura | Enchant planeswalker / Enchanted planeswalker has "[−12]: You get an emblem with 'You may activate loyalty abilities of planeswalkers you control on any player's turn any time you could cast an instant.'" / Whenever you draw a car
+   - Vraska, Betrayal's Sting | Legendary Planeswalker — Vraska | Compleated ({B/P} can be paid with {B} or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.) / 0: You draw a card and lose 1 life. Proliferate. / −2: Target creature becomes a Treasure artifact wi
+   - Way of the Necromancer | Legendary Enchantment | When Way of the Necromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Wh
+   - Way of the Deathbringer | Legendary Enchantment | When Way of the Deathbringer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / 
+   - Way of the Healer | Legendary Enchantment | When Way of the Healer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Planes
+   - Way of the Wildspeaker | Legendary Enchantment | When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / 
+   - Ripples of Potential | Instant | Proliferate, then choose any number of permanents you control that had a counter put on them this way. Those permanents phase out. (To proliferate, choose any number of permanents and/or players, then give each another counter of 
+
+== planeswalkers na lista (type_line): 25
+   Chandra, Legacy of Fire (3); Domri, Chaos Bringer (5); Garruk Wildspeaker (3); Wrenn and Realmbreaker (4); Dack Fayden (3); Dihada, Binder of Wills (5); Garruk, Curse Breaker (5); Minsc & Boo, Timeless Heroes (3); Narset Transcendent (6); Professor Dellian Fel (5); Tamiyo, Field Researcher (4); Teferi, Hero of Dominaria (4); Teferi, Temporal Archmage (5); Garruk, Veiled Butcher (5); Nissa, Ascended Animist (7); Oko, Thief of Crowns (4); The Eternal Wanderer (5); Vraska, Betrayal's Sting (6); Ajani Unrelenting (5); Elspeth, Sun's Champion (4); Kasmina, Enigma Sage (2); Saheeli, Sublime Artificer (5); Vronos, Masked Inquisitor (5); Aminatou, the Fateshifter (3); Tezzeret the Seeker (4)
+
+######## (G) criaturas (o Avatar e' criatura 2/3: o que mata, ataca ou usa criatura)
+== criaturas na lista (type_line, sem terreno): 13 -> Tam, the Possibility, Birds of Paradise, Bloom Tender, Faeburrow Elder, Ignoble Hierarch, Noble Hierarch, Dreamtide Whale, Flux Channeler, Patrolling Peacemaker, Kiora of Salt and Sand, Onakke Oathkeeper, Sanctum Lurker, Displacer Kitten
+
+== cura/protege/reanima criatura ou cria fichas de criatura (o Avatar volta?): 15
+   - Domri, Chaos Bringer | Legendary Planeswalker — Domri | +1: Add {R} or {G}. If that mana is spent on a creature spell, it gains riot. (It enters with your choice of a +1/+1 counter or haste.) / −3: Look at the top four cards of your library. You may reveal up to two creature cards from
+   - Garruk Wildspeaker | Legendary Planeswalker — Garruk | +1: Untap two target lands. / −1: Create a 3/3 green Beast creature token. / −4: Creatures you control get +3/+3 and gain trample until end of turn.
+   - Garruk, Curse Breaker | Legendary Planeswalker — Garruk | Whenever a creature you control with power 4 or greater enters, draw a card. / +2: Untap up to two target lands. / −3: Create a 4/4 green Beast creature token with trample. / −4: Until your next turn, whenever one or more creature
+   - Minsc & Boo, Timeless Heroes | Legendary Planeswalker — Minsc | When Minsc & Boo enters and at the beginning of your upkeep, you may create Boo, a legendary 1/1 red Hamster creature token with trample and haste. / +1: Put three +1/+1 counters on up to one target creature with trample or haste.
+   - Garruk, Veiled Butcher | Legendary Planeswalker — Garruk | If a creature an opponent controls would die, exile it instead. / +2: Up to one target creature gets -4/-1 until your next turn. / −2: Each player sacrifices a creature of their choice. If you sacrificed a creature this way, creat
+   - Nissa, Ascended Animist | Legendary Planeswalker — Nissa | Compleated ({G/P} can be paid with {G} or 2 life. For each {G/P} paid with life, this planeswalker enters with two fewer loyalty counters.) / +1: Create an X/X green Phyrexian Horror creature token, where X is Nissa's loyalty. / −
+   - The Eternal Wanderer | Legendary Planeswalker | No more than one creature can attack The Eternal Wanderer each combat. / +1: Exile up to one target artifact or creature. Return that card to the battlefield under its owner's control at the beginning of that player's next end ste
+   - Ajani Unrelenting | Legendary Planeswalker — Ajani | Whenever you activate a loyalty ability, create a 2/2 colorless Wizard Soldier creature token named Cadet. / +1: Creatures you control get +1/+0 and gain haste until end of turn. / −2: Discard your hand, then draw a card for each 
+   - Elspeth, Sun's Champion | Legendary Planeswalker — Elspeth | +1: Create three 1/1 white Soldier creature tokens. / −3: Destroy all creatures with power 4 or greater. / −7: You get an emblem with "Creatures you control get +2/+2 and have flying."
+   - Kasmina, Enigma Sage | Legendary Planeswalker — Kasmina | Each other planeswalker you control has the loyalty abilities of Kasmina. / +2: Scry 1. / −X: Create a 0/0 green and blue Fractal creature token. Put X +1/+1 counters on it. / −8: Search your library for an instant or sorcery card
+   - Kiora of Salt and Sand | Legendary Creature — Merfolk Noble | Whenever you attack, if you've activated a loyalty ability this turn, untap target attacking creature. It can't be blocked this turn. / Planeswalkers you control have "[−8]: Create an 8/8 blue Leviathan creature token with hexproo
+   - Saheeli, Sublime Artificer | Legendary Planeswalker — Saheeli | Whenever you cast a noncreature spell, create a 1/1 colorless Servo artifact creature token. / −2: Target artifact you control becomes a copy of another target artifact or creature you control until end of turn, except it's an art
+   - Way of the Deathbringer | Legendary Enchantment | When Way of the Deathbringer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / 
+   - Way of the Healer | Legendary Enchantment | When Way of the Healer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / Planes
+   - Way of the Wildspeaker | Legendary Enchantment | When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.") / 
+
+######## Terrenos da lista (36 por contagem) por arquetipo de entrada (texto do oraculo, nao inferido pelo nome)
+terrenos: 36; fetches: 4; basicos: 0
+   entra virado sempre: 6 -> Indatha Triome, Jetmir's Garden, Ketria Triome, Spara's Headquarters, The World Tree, Zagoth Triome
+   shock (paga 2 de vida): 7 -> Breeding Pool, Hallowed Fountain, Overgrown Tomb, Steam Vents, Stomping Ground, Temple Garden, Watery Grave
+   condicional (check/slow/fast/etc, 'unless'): 5 -> Bountiful Promenade, Rejuvenating Springs, Spire Garden, Starting Town, Undergrowth Stadium
+   outro: 14 -> Baxter Building, Boseiju, Who Endures, City of Brass, Command Tower, Exotic Orchard, Fire-Lit Thicket, Flooded Grove, Great Hall of the Citadel, Mossfire Valley, Overflowing Basin, Plaza of Heroes, Twilight Mire, Wooded Bastion, Yavimaya, Cradle of Growth
+   fetch: 4 -> Misty Rainforest, Verdant Catacombs, Windswept Heath, Wooded Foothills
