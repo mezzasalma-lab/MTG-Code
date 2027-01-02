@@ -1,0 +1,148 @@
+ 
+ Skip to the content (site.css) -->
+ spell analytics 
+ beta 
+ My decks 
+ Card search 
+ My collection 
+ Precons 
+ How we test 
+ Strategy guides 
+ Calibration 
+ Commander rules 
+ What's new 
+ About 
+ Mode
+ Auto Light or dark, as your device is set 
+ Light Bone pages, ink text 
+ Dark Ink pages, bone text 
+ Purple Lavender pages, violet text 
+ Beta. The bots don't play every card yet ( what they skip ). Something wrong? Tell us . 
+ × 
+Privacy
+ Spellanalytics keeps as little as it can. Without an account, your decks and cards are kept in your browser. A deck's card list leaves it in five
+ cases, with nothing about you: to look up its combos, when the bots test it, when you report an error in a test, when you report a play or a game, and when you send a game you played against the bots. There are no ads, and we never sell your data. We count visits with Google Analytics, loaded through Google Tag Manager (which collects nothing on its own), and you can say no ( how ).
+ Last changed December 29, 2026.
+Without an account
+Your decks, collection, notes, test results and settings are kept in your browser (its local storage), on your device only. We
+ don't see them, except a deck's card list when the site looks up its combos, the bots test it, you report an error, you report a play or you send a game you played against the bots ( The services the site uses , When you run a test , If you report an error in a test , If you report a play or a whole game , If you send a game you played against the bots ). Clearing the browser's site data deletes them, so download a copy now and then: Your data .
+The bots play your deck in your browser . The games never reach our server; only the deck's card list does ( When you run a test ), and, if you report an error, what we need to play the failed games again ( If you report an error in a test ); if you report a play or a game, what we need to play that game again ( If you report a play or a whole game ); if you send a game you played against the bots, that game ( If you send a game you played against the bots ).
+A list from your collection reaches our server only when you share it with a link ( If you share a list from your collection ).
+To answer you, our server receives what any website does: the page or the card search you asked for. Its log keeps the request and
+ the time, not your IP address .
+Counting visits: Google Analytics
+ We use Google Analytics , loaded through Google Tag Manager (which collects nothing on its own), to count visits and see which pages people use, so we know what to fix and what to build next. We see
+ totals and trends, not people. It's never used for ads.
+ What it collects: the page you open (its address without anything after ? or # , so never your deck or
+ what a share link holds), its title, which view of the deck page you open (Summary, All details...), what you search for on the Card search
+ page and how many cards it found, which of the site's features you use (for example that you ran a test or imported a list, never what is
+ in them), the site you came from, your browser,
+ device type, screen size and language, and your approximate location (country and city), which Google works out from your IP address
+ and doesn't keep. A random id in a cookie lets a return visit count as the same visitor.
+ What it doesn't: no ads and no ad profiles (Google Signals and the ad features are off); nothing from your decks, collection or
+ notes; never your email, your name or your account.
+ When it runs: in the European Economic Area, the UK and Switzerland, or when we can't tell where you are, nothing loads until
+ you press Accept on the bar at the bottom of the page. Elsewhere it runs unless you press Decline. To decide which, our server reads the
+ country Cloudflare gives for the request and answers only "ask" or "don't ask"; it keeps nothing. It also answers whether that country speaks Spanish, so we can
+ offer the Spanish site; that yes or no stays in your browser while the tab is open.
+ How to say no: press Analytics choices at the bottom of any page, then Decline . Google's scripts won't load again
+ in this browser, and its cookies are deleted. Your choice is kept in your browser's local storage ( sa-analytics ); clearing
+ the site data asks again.
+ Who handles it: Google (Google LLC; Google Ireland Limited for visitors in Europe) processes this data for us, as our processor,
+ under its data processing terms , and may store it in the USA.
+ Google keeps it for 14 months; we see only reports. See also how
+ Google uses information from sites that use its services .
+ Links to Card Kingdom: when you press one, we add one to a count of our own for that day: whether it was for a card or a whole list, and on which page. Never which card, your deck or anything about you. It isn't part of Google Analytics, so it also counts if you press Decline. Not your IP address : so that one person can't swell the count, the server remembers it in its memory only, for that day, and forgets it when it restarts.
+If you ask us to teach the bots a card
+ The bots don't fully play every card yet. Where a card isn't fully played, the site offers a button: Ask us to teach the bots these cards .
+ It does nothing until you press it, and you don't need an account.
+ What it sends: only the names of the cards it lists, 100 at most. Never your deck list, your commander, an email address, an
+ account, or anything else about you or your deck.
+ What we keep: a count for each card for each day ("Sol Ring: 12 requests on November 9"), in a file on our server with its nightly
+ backup. Nothing in it says who asked. Not your IP address : so that one person can't count a card many times, the server remembers it
+ in its memory only, for that day, and forgets it when it restarts. The most requested cards are the first ones we teach the bots.
+ In your browser: it remembers which cards you asked for today (in its local storage, on your device only: an account doesn't keep
+ it), so a card goes once a day. Clearing the browser's site data forgets it.
+If you report an error in a test
+ Sometimes a few games of a bot test fail: the bots hit a card or a moment they don't handle. The test finishes with the other games and tells you how many failed. You can then press Send report . It does nothing until you press it, and you don't need an account.
+ What it sends: of your deck, only its card list (the commander and the cards: never its name or your notes). With it, what we need to play the failed games again: how the test was set up (how many games, the opponents, the shuffles' number), which games failed, the error and the step it happened in, the site's version, and your browser's name and version number. Never an email address, an account, or anything else about you.
+ What we keep: each report, for a year, in a file on our server with its nightly backup, under the day it came in (not the time). Nothing in it says who sent it. We keep a random five-character code with each report so we can find it if you choose to share the code on Discord. Not your IP address : so that one person can't send many reports, the server remembers it in its memory only, for that day, and forgets it when it restarts.
+ What we do with it: we play those games again on our own computer, find what went wrong, and fix the bots. The deck list stays on that computer. It is never published or shared.
+If you report a play or a whole game
+ When you watch a game the bots played, you can tell us they got something wrong: one play, or the whole game. You pick one reason, and you can add a short note. It does nothing until you press it, and you don't need an account.
+ What it sends: of your deck, only its card list (the commander and the cards: never its name or your notes). With it, what we need to play that game again: how the test was set up (how many games, the opponents, the shuffles' number), which game it was, and for a play, the moment you were looking at. Then the reason you picked, and your note if you wrote one. The site's version, and your browser's name and version number. Never an email address, an account, or anything else about you.
+ Your note: it's optional, 200 characters at most. Don't write anything about yourself in it. We take out any email address or web link before it's kept.
+ What we keep: each report, for a year, in a file on our server with its nightly backup, under the day it came in (not the time). Nothing in it says who sent it. We keep a random five-character code with each report so we can find it if you choose to share the code on Discord. Not your IP address : so that one person can't send many reports, the server remembers it in its memory only, for that day, and forgets it when it restarts.
+ What we do with it: we play that game again on our own computer, look at the play or the game you reported, and fix the bots. The deck list stays on that computer. Your note is read by the person who runs the site, with the AI tools we use to fix the bots. Neither is ever published.
+If you tell us the bots have a card wrong
+ The Card check says what the bots think each card of your deck does. When it doesn't match the card, you can press This is wrong , write why, and press Send report . Nothing is sent before that press, and you don't need an account.
+ What it sends: the card's name, your words and the site's version. Never your deck, its commander, your browser, an email address, an account, or anything else about you.
+ Your words: 500 characters at most. Don't write anything about yourself in them. We take out any email address or web link before they're kept.
+ What we keep: each report, for a year, in a file on our server with its nightly backup, under the day it came in (not the time). Nothing in it says who sent it. We keep a random five-character code with each report so we can find it if you choose to share the code on Discord. Not your IP address : so that one person can't send many reports, the server remembers it in its memory only, for that day, and forgets it when it restarts.
+ What we do with it: we compare what you wrote with the card, and fix the bots. Your report is read by the person who runs the site, with the AI tools we use to fix the bots. It is never published.
+ In your browser: nothing is kept. A report you wrote before the site could send it to us is still only there: it is sent only if you press Send on it, and Delete removes it.
+If you send a game you played against the bots
+ When a game against the bots ends, you can press Send this game , so the bots learn from your choices. Nothing is sent before that press, and you don't need an account.
+ What it sends: of your deck, only its card list (the commander and the cards: never its name or your notes), with the turn it aims to win by and the way the bots play it. The three opponents' decks, precons of the site. What we need to play the game again: the game's seed, each of your choices in order (and what you changed by hand), who won and on which turn, and the site's version. Never an email address, an account, your browser, or anything else about you.
+ What we keep: each game, for a year, in a file on our server with its nightly backup, under the day it came in (not the time). Nothing in it says who sent it. Not your IP address : so that one person can't send many games, the server remembers it in its memory only, for that day, and forgets it when it restarts.
+ What we do with it: we play the game again on our own computer, look at where you chose differently from the bots, and teach them to play better. The deck list stays on that computer. It is never published or shared.
+ In your browser: it remembers which way you chose to play (in its local storage, on your device only), so the page asks the same next time. Clearing the browser's site data forgets it.
+If you share a list from your collection
+ In My collection, Share on a list (your Wish list, For sale / trade, or one of your folders) makes a link to it. Copy link and Share picture… send the list to our server, so the link can be short. You don't need an account.
+ What it sends: the list's cards: their names, versions and counts, and their conditions and asking prices where the list has them. With them, the folder's name, the day you shared it and, if you're signed in with Google, your account's first name, so the list's page says whose it is. Never what you paid, an email address, your account, or anything else about you.
+ What we keep: the list, in a file on our server with its nightly backup, until a year passes without anyone opening its link. Anyone with the link can open it, so share it only with people you want to see it. Nothing in it says who sent it, except the first name it shows. Not your IP address : so that one person can't send many lists, the server remembers it in its memory only, for that day, and forgets it when it restarts.
+ Nothing is sent by Copy as text , Download as file or Download as picture : they stay on your device.
+When you run a test
+ When the bots test a deck, the site sends us that deck's card list: the commander and the cards, nothing else.
+ We use the lists to see which commanders and cards people test, and to teach the bots the cards they can't play yet.
+ We don't keep who sent a list: no address, no account, no cookie, and not the deck's name or your notes. We delete each list after two years. You can turn this off under Your data .
+If you make an account
+ It's optional: everything works without one. An account keeps your data so it comes to any device where you sign in.
+ What we keep: your email address; your password as a one-way hash (we can't read it); if you sign in with Google, your Google
+ account's id and the name Google gives us; the devices you're signed in on (like "Chrome on Android") and when; and the data the site
+ saves for you: your decks, collection, notes, test results and settings. Your badges too, and three marks for them that say nothing else: that you played a game against the bots, that you sent us a report, and that you made the Christmas video (never which game or which report).
+ What we don't: we don't sell or share it, show your email to anyone, track you across sites, or use ads. The server's logs don't
+ keep your email, your address or your IP address.
+ Where: on our server at DigitalOcean (San Francisco, USA), with backups in Cloudflare R2. Emails (confirming your
+ address, resetting your password) are sent through Resend. If you use Google sign-in, Google tells us your email and name, nothing else.
+ How long: until you delete your account. A backup made every 15 minutes, when something changed, is kept for 2 days, and a nightly copy for 30 days. A sign-up whose confirmation link is never
+ opened is deleted after 7 days. You stay signed in on a device for 90 days after you last used it.
+ Your choices: download everything at any time ( Your data ); change your email or password;
+ sign out of one device or all, which takes your decks out of that browser (your account keeps them); on a device no one else uses, "sign out and keep a copy in this browser". Delete your account on the
+ Account page : it's deleted at once, and from the backups within 30 days. Or write to us and we'll do it.
+Cookies
+ Google Analytics: _ga and _ga_… (a random id, kept up to 13 months), only once you accept in Europe;
+ elsewhere unless you decline ( Counting visits ). No advertising cookies.
+With an account: sa_session keeps you signed in, and sa_oauth lasts 10 minutes while you sign in with Google.
+ Both are needed for the account to work.
+The services the site uses
+ Cloudflare carries every request to our server (security and speed). It handles your IP address to do
+ that, under its privacy policy ; we see only its
+ traffic totals.
+ EDHREC (what other players run, in Suggestions) and Commander Spellbook (combos) are asked by our server , not by
+ your browser, so they never see you. So is Scryfall for card data; the card images load from Scryfall's image server, which
+ sees those requests, as any image host would.
+When you open a deck, our server finds its combos in our own copy of Commander Spellbook's public data. Your list goes to Commander
+ Spellbook only if that copy fails, without anything about you, and we keep that answer for a day.
+ DigitalOcean hosts our server; Resend sends the account emails; Google counts visits (Google
+ Analytics, loaded through Google Tag Manager from googletagmanager.com, above ) and signs you in if you choose its sign-in.
+Questions, requests, corrections
+ Write to hello@spellanalytics.com . A person reads it. What you ask us may go on our own to-do list, without your name or address.
+ Only the person who runs the site can open it, and they work on it with the AI tools we use. We'll say here, with the date
+ above, when anything in this page changes.
+ spell analytics 
+ About 
+ Contact 
+ What's new 
+ How we test 
+ Calibration 
+ Creators 
+ Commander rules 
+ Your data 
+ Privacy 
+ Terms 
+ Feedback 
+ Support the site 
+ Spellanalytics on Discord , Instagram , TikTok and Facebook .
+ Spellanalytics is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. Card data by Scryfall. Combos data from Commander Spellbook, commanderspellbook.com. Bot plays are checked against XMage's card implementations (MIT).
+ Card data and images from Scryfall, scryfall.com: nothing of theirs is behind a paywall here. Suggestions data from EDHREC, edhrec.com. Found a problem or a card the bots play wrong? hello@spellanalytics.com 
