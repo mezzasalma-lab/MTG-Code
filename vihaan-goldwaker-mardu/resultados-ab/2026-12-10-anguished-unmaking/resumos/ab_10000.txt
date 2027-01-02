@@ -1,0 +1,58 @@
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo padrao (goldfish)
+base: win<=T8 15.5% | comandante <=T3 92.8% <=T4 96.4% | Treasures criados 12.82 (estoque no fim 3.37) | dano mesa 22.90 combate 54.68 drain 10.10 | mortes 3.62 | vida final 39.68 | remocoes conjuradas 0.915
+
+Diferenca (variante - base), pareada por semente, IC95%:
+variante (base)                    win<=8 pp     cmd<=3 pp     cmd<=4 pp     Treasures     estoque fim   dano mesa     combate       drain         mortes        mana bonus    vida final    remocoes     
+base_raid2 (base)                   -0.27±0.18    -0.05±0.06    -0.02±0.04    +0.00±0.05    +0.00±0.03    -0.09±0.62    -0.35±0.26    -0.04±0.24    -0.00±0.02    -0.01±0.02    -0.01±0.07    -0.01±0.00  
+    ^ so' a Raid custando 2 (correcao de custo; nenhuma carta nova)
+unm_main (base)                     -0.31±0.21    +0.05±0.04    +0.03±0.03    -0.03±0.05    -0.03±0.03    -0.24±0.28    -0.37±0.15    -0.08±0.12    -0.01±0.02    -0.04±0.03    -0.48±0.05    -0.06±0.01  
+    ^ Unmaking no lugar da Raid, conjurada na main (convencao), Raid custando 1 como hoje
+unm_main (base_raid2)               -0.04±0.19    +0.10±0.06    +0.05±0.04    -0.03±0.07    -0.03±0.03    -0.14±0.73    -0.02±0.30    -0.04±0.30    -0.00±0.02    -0.03±0.03    -0.46±0.08    -0.05±0.01  
+    ^ idem, contra a Raid com o custo real (2)
+unm_held (base)                     +0.04±0.18    +0.05±0.04    +0.03±0.03    +0.00±0.05    +0.01±0.02    +0.04±0.37    +0.20±0.13    +0.03±0.15    +0.02±0.02    +0.00±0.03    -0.19±0.05    -0.14±0.01  
+    ^ Unmaking como instantanea (so' mana de terreno/rocha que sobra no fim do turno), Raid custando 1
+unm_held (base_raid2)               +0.31±0.18    +0.10±0.06    +0.05±0.04    +0.00±0.07    +0.01±0.03    +0.14±0.78    +0.55±0.31    +0.07±0.32    +0.03±0.02    +0.01±0.03    -0.17±0.08    -0.13±0.01  
+    ^ idem, contra a Raid com o custo real (2)
+unm_main_cor (base_cor)             -0.34±0.21    +0.05±0.04    +0.04±0.04    -0.04±0.05    -0.03±0.03    -0.25±0.28    -0.35±0.14    -0.09±0.12    -0.01±0.02    -0.04±0.03    -0.47±0.05    -0.05±0.01  
+    ^ Unmaking main com {1}{W}{B} conferido x Raid {W} conferido (custo 1)
+unm_main_cor (base_raid2_cor)       -0.02±0.19    +0.05±0.04    +0.04±0.04    -0.03±0.07    -0.03±0.03    -0.15±0.73    -0.01±0.30    -0.04±0.30    -0.00±0.02    -0.03±0.03    -0.46±0.08    -0.04±0.01  
+    ^ idem, Raid com o custo real (2)  <== linha de convencao
+unm_held_cor (base_cor)             +0.01±0.19    +0.05±0.04    +0.04±0.04    -0.01±0.05    +0.01±0.02    +0.03±0.37    +0.21±0.12    +0.03±0.15    +0.02±0.02    -0.00±0.02    -0.18±0.05    -0.14±0.01  
+    ^ Unmaking instantanea com cor x Raid {W} com cor (custo 1)
+unm_held_cor (base_raid2_cor)       +0.33±0.19    +0.05±0.04    +0.04±0.04    +0.00±0.07    +0.01±0.03    +0.13±0.78    +0.55±0.31    +0.07±0.32    +0.03±0.02    +0.01±0.03    -0.16±0.08    -0.13±0.01  
+    ^ idem, Raid com o custo real (2)  <== linha principal (tudo corrigido)
+blank_raid (base)                   +0.24±0.18    +0.05±0.04    +0.03±0.03    +0.04±0.06    +0.02±0.03    +0.33±0.62    +0.38±0.15    +0.16±0.24    +0.03±0.02    +0.02±0.03    +0.05±0.06    -0.21±0.01  
+    ^ referencia: a Raid sai e entra carta morta (o que a Raid vale pro simulador)
+ctrl_sol_ring (base)                -4.28±0.43    -1.01±0.20    -0.68±0.16    -1.22±0.17    -0.34±0.07    -5.23±1.10    -6.11±0.81    -2.34±0.44    -0.41±0.05    -0.42±0.08    -0.53±0.12    -0.04±0.01  
+    ^ CONTROLE: cortar Sol Ring (tem que doer)
+ctrl_signet (base)                  -0.41±0.27    -0.33±0.20    -0.50±0.15    -0.15±0.14    -0.04±0.06    +0.30±1.68    -0.58±0.28    +0.05±0.66    -0.04±0.04    -0.08±0.04    +0.04±0.19    -0.00±0.01  
+    ^ CONTROLE: cortar Arcane Signet (tem que atrasar o comandante)
+
+Leituras por variante (medias sobre as 10000 partidas):
+variante         jogos iguais Unm na mao  Unm conj.    1o cast Unm  Raid na mao  Raid conj.   1o cast Raid cor travou  Magda crime
+base             100.0%      0.0000      0.0000      -            0.2044       0.2031       4.57         0.0000      0.1641     
+base_raid2        85.9%      0.0000      0.0000      -            0.1965       0.1937       4.97         0.0000      0.1658     
+base_cor          97.3%      0.0000      0.0000      -            0.2024       0.1992       4.98         0.0873      0.1653     
+base_raid2_cor    84.5%      0.0000      0.0000      -            0.1940       0.1888       5.26         0.0570      0.1656     
+unm_main          78.0%      0.1781      0.1550      6.45         0.0000       0.0000       -            0.0000      0.1647     
+unm_held          78.0%      0.1715      0.0664      7.09         0.0000       0.0000       -            0.0000      0.1504     
+unm_main_cor      78.0%      0.1780      0.1541      6.47         0.0000       0.0000       -            0.0377      0.1647     
+unm_held_cor      78.0%      0.1714      0.0661      7.11         0.0000       0.0000       -            0.0012      0.1504     
+blank_raid        78.0%      0.0000      0.0000      -            0.0000       0.0000       -            0.0000      0.1474     
+ctrl_sol_ring      0.5%      0.0000      0.0000      -            0.1979       0.1969       4.55         0.0000      0.1524     
+ctrl_signet        0.5%      0.0000      0.0000      -            0.2024       0.2017       4.58         0.0000      0.1646     
+
+Disponibilidade por turno (fracao das 10000 partidas em que a carta JA' foi conjurada ate' o fim do turno; o goldfish so' conjura com mana sobrando, entao isto mede QUANDO ha' espaco, nao quando ha' alvo):
+variante         <=T3     <=T4     <=T5     <=T6     <=T7     <=T8    
+base_raid2_cor   3.9%     6.9%     10.0%    12.3%    15.3%    18.9%   
+base_cor         5.3%     8.7%     11.0%    13.2%    16.2%    19.9%   
+unm_main_cor     0.1%     0.9%     3.7%     7.4%     11.4%    15.4%   
+unm_held_cor     0.0%     0.1%     0.5%     1.7%     3.6%     6.6%    
+
+Teto do modo 3 da Raid (+1/+1 em cada criatura minha; so' leitura): por partida, soma de (criaturas que recebem o contador x turnos restantes ate' o T8), TODAS sobrevivendo e atacando:
+  base             media por partida 0.773 pontos de combate (de 54.68 de combate no total: 1.41%) | quando a Raid e' conjurada: 3.74 criaturas, 3.81 pontos
+  base_raid2       media por partida 0.824 pontos de combate (de 54.34 de combate no total: 1.52%) | quando a Raid e' conjurada: 3.94 criaturas, 4.25 pontos
+  base_raid2_cor   media por partida 0.930 pontos de combate (de 54.34 de combate no total: 1.71%) | quando a Raid e' conjurada: 4.24 criaturas, 4.93 pontos
+
+Magda: Treasures por crime no turno do oponente (so' a janela da instantanea): unm_held 0.0057, unm_held_cor 0.0057
+(jogos iguais = impressao digital do estado final identica a da base, com 'Anguished Unmaking'/'Blank Card' lidos como 'Requisition Raid'; mede em quantas partidas a troca mudou ALGUMA coisa)

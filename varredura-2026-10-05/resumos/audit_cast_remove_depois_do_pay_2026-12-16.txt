@@ -1,0 +1,133 @@
+# audit_cast_remove_depois_do_pay.py - saida de 2026-12-16 (arquivo vivo, apos a correcao do Toph)
+# comando: python3 -I varredura-2026-10-05/scripts/audit_cast_remove_depois_do_pay.py
+# TRIAGEM ESTATICA por regex; nao prova defeito; leitura a mao nao feita (exceto o Toph)
+azula-grixis/azula_goldfish_v1.py                              L746   def cast_single_target_spell(state: GameState, REMOVE DEPOIS DO PAY
+azula-grixis/azula_goldfish_v1.py                              L894   def cast_free_instant_sorcery(state: GameState sem pay/remove na funcao
+azula-grixis/azula_goldfish_v1.py                              L1103  def cast_via_flashback(state: GameState, name: sem pay/remove na funcao
+azula-grixis/azula_goldfish_v1.py                              L1158  def cast_permanent(state: GameState, name: str REMOVE DEPOIS DO PAY
+azula-grixis/azula_goldfish_v1.py                              L1172  def cast_card(state: GameState, name: str, log REMOVE DEPOIS DO PAY
+azula-grixis/azula_goldfish_v1.py                              L1407  def try_cast_permanents(state: GameState, log: sem pay/remove na funcao
+azula-grixis/azula_goldfish_v1.py                              L1430  def try_cast_nontarget_value(state: GameState, sem pay/remove na funcao
+azula-grixis/azula_goldfish_v1.py                              L1455  def try_cast_mdfc_instant_side(state: GameStat REMOVE DEPOIS DO PAY
+azula-grixis/azula_goldfish_v1.py                              L1474  def try_cast_single_target_tricks(state: GameS sem pay/remove na funcao
+azula-grixis/azula_goldfish_v1.py                              L1572  def try_cast_remaining_value(state: GameState, sem pay/remove na funcao
+azula-grixis/azula_goldfish_v1.py                              L1612  def try_cast_commander(state: GameState, log:  sem pay/remove na funcao
+beorn-fierce/beorn_goldfish_v1.py                              L1150  def commander_can_be_cast(state: GameState) -> sem pay/remove na funcao
+beorn-fierce/beorn_goldfish_v1.py                              L1270  def cast_landfall_payoffs_first(state: GameSta sem pay/remove na funcao
+beorn-fierce/beorn_goldfish_v1.py                              L1418  def try_cast_beorn_host_from_exile(state: Game sem pay/remove na funcao
+beorn-fierce/beorn_goldfish_v1.py                              L1704  def on_spell_cast_effects(state: GameState, ca sem pay/remove na funcao
+beorn-fierce/beorn_goldfish_v1.py                              L1945  def cast_spell(state: GameState, card: str, lo remove antes do pay
+captain-storm-izzet/captainstorm_goldfish_v1.py                L815   def cast_permanent(state: GameState, name: str REMOVE DEPOIS DO PAY
+captain-storm-izzet/captainstorm_goldfish_v1.py                L835   def try_cast_commander(state: GameState, log:  sem pay/remove na funcao
+captain-storm-izzet/captainstorm_goldfish_v1.py                L915   def cast_instant_sorcery(state: GameState, nam REMOVE DEPOIS DO PAY
+captain-storm-izzet/captainstorm_goldfish_v1.py                L1014  def try_cast_embercleave(state: GameState, att REMOVE DEPOIS DO PAY
+captain-storm-izzet/captainstorm_goldfish_v1.py                L1059  def cast_instant_sorcery_free(state: GameState sem pay/remove na funcao
+captain-storm-izzet/captainstorm_goldfish_v1.py                L1242  def try_cast_loop(state: GameState, log: list) sem pay/remove na funcao
+edgar-markov-mardu/edgar_markov_goldfish_v1.py                 L2439  def _cast_combo_piece(state: GameState, card:  sem pay/remove na funcao
+edgar-markov-mardu/edgar_markov_goldfish_v1.py                 L2497  def cast_available_spells(state: GameState, lo sem pay/remove na funcao
+edgar-markov-mardu/edgar_markov_goldfish_v1.py                 NAO VARRIDO: nenhuma funcao de conjuracao com pay E remove reconhecidos pelo regex (2 funcoes de nome 'cast' lidas)
+hei-bai-wurbg/heibai_goldfish_v1.py                            L1178  def cast_card(state: GameState, name: str, pay REMOVE DEPOIS DO PAY
+kutzil-selesnya/kutzil_goldfish_v1.py                          L980   def cast_card(state: GameState, name: str, log REMOVE DEPOIS DO PAY
+kutzil-selesnya/kutzil_goldfish_v1.py                          L1057  def cast_free(state: GameState, name: str, log sem pay/remove na funcao
+kutzil-selesnya/kutzil_goldfish_v1.py                          L2041  def try_recast_warp_exile(state: GameState, lo sem pay/remove na funcao
+kutzil-selesnya/kutzil_goldfish_v1.py                          L2060  def cast_priority(state: GameState, name: str) sem pay/remove na funcao
+kutzil-selesnya/kutzil_goldfish_v1.py                          L2070  def should_cast_damning_verdict(state: GameSta sem pay/remove na funcao
+maralen-sultai/maralen_goldfish_v1.py                          L581   def maralen_try_free_cast(state: GameState):   sem pay/remove na funcao
+maralen-sultai/maralen_goldfish_v1.py                          L1179  def resolve_cast(state: GameState, name: str,  sem pay/remove na funcao
+maralen-sultai/maralen_goldfish_v1.py                          L1204  def cast_green_sun_zenith(state: GameState):   REMOVE DEPOIS DO PAY
+maralen-sultai/maralen_goldfish_v1.py                          L1224  def cast_fauna_shaman_activation(state: GameSt remove antes do pay
+maralen-sultai/maralen_goldfish_v1.py                          L1248  def cast_card(state: GameState, name: str):    sem pay/remove na funcao
+maralen-sultai/maralen_goldfish_v1.py                          L1487  def cast_landfall_payoffs_first(state: GameSta sem pay/remove na funcao
+maralen-sultai/maralen_goldfish_v1.py                          L1691  def can_cast_from_top(state: GameState) -> Opt sem pay/remove na funcao
+maralen-sultai/maralen_goldfish_v1.py                          L1720  def do_cast_from_top(state: GameState, name: s sem pay/remove na funcao
+megatron-tyrant-mardu/megatron_goldfish_v1.py                  L2063  def cast_megatron(state: GameState):           sem pay/remove na funcao
+megatron-tyrant-mardu/megatron_goldfish_v1.py                  L2487  def try_cast_flashback(state: GameState, name: sem pay/remove na funcao
+megatron-tyrant-mardu/megatron_goldfish_v1.py                  L2498  def cast_card(state: GameState, name: str):    REMOVE DEPOIS DO PAY
+ms-bumbleflower-bant/bumbleflower_goldfish_v1.py               L859   def cast_permanent(state: GameState, name: str REMOVE DEPOIS DO PAY
+ms-bumbleflower-bant/bumbleflower_goldfish_v1.py               L872   def try_cast_commander(state: GameState, log:  remove antes do pay
+ms-bumbleflower-bant/bumbleflower_goldfish_v1.py               L925   def cast_instant_sorcery(state: GameState, nam REMOVE DEPOIS DO PAY
+ms-bumbleflower-bant/bumbleflower_goldfish_v1.py               L1544  def try_cast_loop(state: GameState, log: list) remove antes do pay
+nekusar-grixis/nekusar_goldfish_v1.py                          L845   def work_breach_or_flames_recast(state: GameSt sem pay/remove na funcao
+nekusar-grixis/nekusar_goldfish_v1.py                          L969   def cast_card(state: GameState, name: str, fro REMOVE DEPOIS DO PAY
+prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py         L2017  def cast_bridge(state: GameState, log: List[Di sem pay/remove na funcao
+prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py         L4092  def _cast_hand_spell(state: GameState, choice: sem pay/remove na funcao
+prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py         L4185  def cast_landfall_payoffs_first(state: GameSta sem pay/remove na funcao
+prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py         L5163  def _cast_response(state: GameState, name: str sem pay/remove na funcao
+prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py         L6044  def _cast_our_spell(state: GameState, name: st sem pay/remove na funcao
+prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py         L6125  def _cast_defensive_spells(state: GameState, l sem pay/remove na funcao
+prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py         NAO VARRIDO: nenhuma funcao de conjuracao com pay E remove reconhecidos pelo regex (6 funcoes de nome 'cast' lidas)
+rat-king-verminister/ratking_goldfish_v1.py                    L945   def creature_cast_trigger(state: GameState, na sem pay/remove na funcao
+rat-king-verminister/ratking_goldfish_v1.py                    L1099  def resolve_cast(state: GameState, name: str,  sem pay/remove na funcao
+rat-king-verminister/ratking_goldfish_v1.py                    L1482  def cast_rituals(state: GameState):            sem pay/remove na funcao
+rat-king-verminister/ratking_goldfish_v1.py                    L1617  def castle_locthwain_activation(state: GameSta sem pay/remove na funcao
+rat-king-verminister/ratking_goldfish_v1.py                    L1837  def cast_card(state: GameState, name: str):    sem pay/remove na funcao
+rat-king-verminister/ratking_goldfish_v1.py                    NAO VARRIDO: nenhuma funcao de conjuracao com pay E remove reconhecidos pelo regex (5 funcoes de nome 'cast' lidas)
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L1693  def count_castable(state: GameState) -> int:   sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L1978  def cast_cost_option(state: GameState, name: s sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L2013  def can_cast_name(state: GameState, name: str, sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L2070  def gauntlet_cast_trigger(state: GameState):   sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L2117  def cast_card(state: GameState, name: str, zon REMOVE DEPOIS DO PAY
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L2173  def resolve_spell(state: GameState, name: str, sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L4245  def cast_gate(state: GameState, name: str) ->  sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L4613  def act_cast_impulse(state: GameState) -> bool sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L4717  def cast_candidates(state: GameState) -> list: sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L4752  def cast_score(state: GameState, name: str, zo sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L4767  def cast_loop(state: GameState):               sem pay/remove na funcao
+tam-the-possibility-wubrg/tam_goldfish_v1.py                   L4826  def opp_spell_cast(state: GameState, o: Opp, n sem pay/remove na funcao
+thranduil-sultai/thranduil_goldfish_v1.py                      L944   def commander_can_be_cast(state: GameState) -> sem pay/remove na funcao
+thranduil-sultai/thranduil_goldfish_v1.py                      L1230  def cast_landfall_payoffs_first(state: GameSta sem pay/remove na funcao
+thranduil-sultai/thranduil_goldfish_v1.py                      L1528  def _creature_cast_engines_trigger(state: Game sem pay/remove na funcao
+thranduil-sultai/thranduil_goldfish_v1.py                      L1617  def _resolve_cast(state: GameState, card: str, sem pay/remove na funcao
+thranduil-sultai/thranduil_goldfish_v1.py                      L1643  def cast_spell(state: GameState, card: str, lo sem pay/remove na funcao
+thranduil-sultai/thranduil_goldfish_v1.py                      NAO VARRIDO: nenhuma funcao de conjuracao com pay E remove reconhecidos pelo regex (5 funcoes de nome 'cast' lidas)
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2112  def resolve_permanent_spell(state: GameState,  sem pay/remove na funcao
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2122  def cast_permanent(state: GameState, name: str REMOVE DEPOIS DO PAY
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2131  def try_cast_commander(state: GameState, log:  sem pay/remove na funcao
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2150  def cast_instant(state: GameState, name: str,  REMOVE DEPOIS DO PAY
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2184  def resolve_spell(state: GameState, item: dict sem pay/remove na funcao
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2315  def castable_now(state: GameState, c: str) ->  sem pay/remove na funcao
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2332  def cast_priority(state: GameState, c: str) -> sem pay/remove na funcao
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2350  def try_cast_loop(state: GameState, log: list) sem pay/remove na funcao
+tom-bombadil-wubrg/tom_goldfish_v1.py                          L2389  def cast_ready_suspended(state: GameState, log sem pay/remove na funcao
+toph-naya/toph_goldfish_v1.py                                  L1464  def cast_cost(state: GameState, name: str, mod sem pay/remove na funcao
+toph-naya/toph_goldfish_v1.py                                  L2252  def _cast_payoff(state: GameState, n: str, log sem pay/remove na funcao
+toph-naya/toph_goldfish_v1.py                                  L2285  def cast_landfall_payoffs_first(state: GameSta sem pay/remove na funcao
+toph-naya/toph_goldfish_v1.py                                  L2350  def cast_spell(state: GameState, name: str, lo remove antes do pay
+toph-naya/toph_goldfish_v1.py                                  L2494  def castable_names(state: GameState, held: Opt sem pay/remove na funcao
+toph-naya/toph_goldfish_v1.py                                  L2515  def cast_loop(state: GameState, log: list, hel sem pay/remove na funcao
+ulalek-wurbg/ulalek_goldfish_v1.py                             L823   def cast_trigger_fn_for(name: str):            sem pay/remove na funcao
+ulalek-wurbg/ulalek_goldfish_v1.py                             L834   def on_any_spell_cast_hooks(state: GameState,  sem pay/remove na funcao
+ulalek-wurbg/ulalek_goldfish_v1.py                             L1253  def resolve_cast(state: GameState, name: str,  REMOVE DEPOIS DO PAY
+ulalek-wurbg/ulalek_goldfish_v1.py                             L1386  def cast_card(state: GameState, name: str):    sem pay/remove na funcao
+ulalek-wurbg/ulalek_goldfish_v1.py                             L1774  def mystic_forge_top_castable(state: GameState sem pay/remove na funcao
+ur-dragon-wurbg/urdragon_goldfish_physical_v1.py               L1394  def cast_card(state: GameState, name: str):    REMOVE DEPOIS DO PAY
+ur-dragon-wurbg/urdragon_goldfish_v1.py                        L2531  def cast_card(state: GameState, name: str):    REMOVE DEPOIS DO PAY
+vihaan-goldwaker-mardu/vihaan_goldfish_v1.py                   L1997  def _register_nonhand_cast(state: GameState, f sem pay/remove na funcao
+vihaan-goldwaker-mardu/vihaan_goldfish_v1.py                   L2012  def cast_card(state: GameState, name: str, fro REMOVE DEPOIS DO PAY
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2155  def free_cast_possible(state: GameState, name: sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2161  def can_cast_name(state: GameState, name: str, sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2207  def cast_commander(state: GameState) -> bool:  sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2230  def cast_card(state: GameState, name: str, x:  REMOVE DEPOIS DO PAY
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2254  def resolve_spell(state: GameState, name: str, sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2546  def count_castable(state: GameState) -> int:   sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2757  def graveyard_cast_options(state: GameState) - sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2787  def castable_candidates(state: GameState, phas sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2834  def cast_blocked(state: GameState, name: str,  sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2851  def cast_score(state: GameState, name: str, zo sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2873  def cast_loop(state: GameState, phase: str = " sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2897  def execute_cast(state: GameState, best: tuple sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L2986  def cast_landfall_payoffs_first(state: GameSta sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L3675  def on_my_spell_cast(state: GameState, name: s sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L4326  def graveyard_cast_options_if_muldrotha(state: sem pay/remove na funcao
+wise-mothman-sultai/mothman_goldfish_v1.py                     L4921  def cast_custom(state: GameState, name: str, g REMOVE DEPOIS DO PAY
+
+arquivos lidos: 21 | funcoes 'REMOVE DEPOIS DO PAY': 23 | arquivos NAO VARRIDOS: 4
+  nao varrido: edgar-markov-mardu/edgar_markov_goldfish_v1.py
+  nao varrido: prismatic-bridge-wurbg/prismatic_bridge_goldfish_v1.py
+  nao varrido: rat-king-verminister/ratking_goldfish_v1.py
+  nao varrido: thranduil-sultai/thranduil_goldfish_v1.py
+
+# CONTROLE POSITIVO: o mesmo script contra o Toph ANTES da correcao (git show HEAD:toph-naya/toph_goldfish_v1.py, copiado para um diretorio temporario)
+toph-naya/toph_goldfish_v1.py                                  L2297  def cast_spell(state: GameState, name: str, lo REMOVE DEPOIS DO PAY
+arquivos lidos: 1 | funcoes 'REMOVE DEPOIS DO PAY': 1 | arquivos NAO VARRIDOS: 0
+# (o Toph corrigido sai 'remove antes do pay' acima; o antes sai 'REMOVE DEPOIS DO PAY': o script distingue)

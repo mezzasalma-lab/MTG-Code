@@ -1,0 +1,26 @@
+Game Changers entre as 24 candidatas citadas na rodada (flag `game_changer` do scryfall-cache/oracle-cache.json, que segue a lista oficial da Wizards de 2026-12-14; Regra 24):
+  Way of the Mentor              game_changer=False  categoria=None mv=3.0 cor=W
+  Protege's Awakening            game_changer=False  categoria=None mv=4.0 cor=U
+  Jace's Machinations            game_changer=False  categoria=None mv=3.0 cor=U
+  Jace, Reality Sculptor         game_changer=False  categoria=None mv=5.0 cor=U
+  Avatar of Burgeoning Echoes    game_changer=False  categoria=None mv=2.0 cor=GU
+  Way of the Cryomancer          game_changer=False  categoria=None mv=3.0 cor=U
+  Countersculpt                  game_changer=False  categoria=None mv=2.0 cor=U
+  Mindseeker Oculus              game_changer=False  categoria=None mv=3.0 cor=U
+  Theorist's Proxy               game_changer=False  categoria=None mv=2.0 cor=U
+  Tam's Resistance               game_changer=False  categoria=None mv=2.0 cor=GU
+  Vraska's Final Mercy           game_changer=False  categoria=None mv=2.0 cor=B
+  Rewrite Regrets                game_changer=False  categoria=None mv=4.0 cor=B
+  Fatehold Charm                 game_changer=False  categoria=None mv=2.0 cor=UW
+  Arcane Amphisbaena             game_changer=False  categoria=None mv=2.0 cor=G
+  Keeper of the Quiet Hour       game_changer=False  categoria=None mv=3.0 cor=C
+  Academic Ascent                game_changer=False  categoria=None mv=2.0 cor=W
+  Campus Crier                   game_changer=False  categoria=None mv=2.0 cor=W
+  Hexhaven Battalion             game_changer=False  categoria=None mv=6.0 cor=W
+  Inspired Tethermage            game_changer=False  categoria=None mv=3.0 cor=G
+  No Admittance                  game_changer=False  categoria=None mv=2.0 cor=R
+  Plan for All Outcomes          game_changer=False  categoria=None mv=4.0 cor=U
+  Repurposed Enforcer            game_changer=False  categoria=None mv=2.0 cor=W
+  Solve for Disappointment       game_changer=False  categoria=None mv=2.0 cor=B
+  Violent Echoes                 game_changer=False  categoria=None mv=4.0 cor=R
+TOTAL Game Changers entre as 24: 0 []

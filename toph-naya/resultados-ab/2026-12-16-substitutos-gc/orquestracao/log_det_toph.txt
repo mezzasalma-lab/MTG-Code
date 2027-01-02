@@ -1,0 +1,28 @@
+### lista atual (Mox Opal)
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Fellwar Stone
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Birds of Paradise
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Lotus Petal
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Talisman of Conviction
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Bender's Waterskin
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Mind Stone
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: Commander's Sphere
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### candidata: All-Fates Scroll
+toph-naya padrao       N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+toph-naya resiliencia  N=1500 campos/partida=119 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+FIM

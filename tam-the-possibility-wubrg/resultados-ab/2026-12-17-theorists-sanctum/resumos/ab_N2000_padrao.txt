@@ -1,0 +1,1035 @@
+A/B Sanctum: N=2000 sementes 1000000..1001999, 12 turnos, modo padrao; variante - base (mesma semente, troca na mesma posicao); IC95% = 1,96*dp(dif)/raiz(N). So' os indicadores listados (limitados); `*` = |dif| > IC.
+
+[baxter - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0022  
+   commander_cast_turn__ate_T3                  0.9070       0.9075      +0.0005 ±0.0035  
+   commander_cast_turn__ate_T4                  0.9620       0.9640      +0.0020 ±0.0024  
+   commander_cast_turn__ate_T5                  0.9770       0.9785      +0.0015 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9875       0.9885      +0.0010 ±0.0014  
+   first_pw_by_T3                               0.1130       0.1125      -0.0005 ±0.0029  
+   first_pw_by_T4                               0.6370       0.6380      +0.0010 ±0.0046  
+   pws_T3                                       0.2260       0.2235      -0.0025 ±0.0035  
+   pws_T4                                       1.0615       1.0585      -0.0030 ±0.0066  
+   pws_T6                                       3.2270       3.2360      +0.0090 ±0.0134  
+   pws_T8                                       5.4370       5.4400      +0.0030 ±0.0343  
+   pw_types_T6                                  3.0930       3.1045      +0.0115 ±0.0135  
+   pw_types_T8                                  5.0770       5.0845      +0.0075 ±0.0309  
+   first_tam_activation_by_T6                   0.0495       0.0495      +0.0000 ±0.0028  
+   first_tam_activation_by_T8                   0.3075       0.3115      +0.0040 ±0.0060  
+   first_ultimate_by_T8                         0.7180       0.7200      +0.0020 ±0.0054  
+   first_ultimate_by_T10                        0.8825       0.8830      +0.0005 ±0.0038  
+  *mana_T3                                      2.7925       2.7845      -0.0080 ±0.0044  
+  *mana_T4                                      4.0780       4.0675      -0.0105 ±0.0058  
+  *mana_T5                                      5.6415       5.6235      -0.0180 ±0.0112  
+   mana_T6                                      7.1525       7.1525      +0.0000 ±0.0187  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0010  
+   lands_T4                                     3.7360       3.7335      -0.0025 ±0.0026  
+   lands_T6                                     5.3250       5.3170      -0.0080 ±0.0104  
+   hand_T3                                      6.0585       6.0635      +0.0050 ±0.0052  
+   hand_T4                                      5.3085       5.3115      +0.0030 ±0.0089  
+   hand_T6                                      4.3715       4.3705      -0.0010 ±0.0173  
+   gens_T2                                      0.5460       0.5450      -0.0010 ±0.0024  
+   gens_T3                                      0.6455       0.6430      -0.0025 ±0.0029  
+   spells_T2                                    0.8935       0.8905      -0.0030 ±0.0037  
+   spells_T3                                    1.9345       1.9295      -0.0050 ±0.0055  
+   spells_T4                                    3.2800       3.2765      -0.0035 ±0.0078  
+   cleared_T8                                   0.1815       0.1805      -0.0010 ±0.0048  
+   cleared_T10                                  0.7090       0.7105      +0.0015 ±0.0060  
+   first_elim_T6                                0.0505       0.0505      +0.0000 ±0.0020  
+   first_elim_T8                                0.6795       0.6830      +0.0035 ±0.0056  
+   self_lost                                    0.0095       0.0105      +0.0010 ±0.0024  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 523 (26.1%); Sanctum entrou em campo em 512 (25.6%)
+[baxter - base] CONDICIONAL (so' as 512 sementes em que a Sanctum entrou em campo; 512 delas (100.0%) diferem em campo de JOGO) N=512 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1426       0.1406      -0.0020 ±0.0086  
+   commander_cast_turn__ate_T3                  0.9043       0.9062      +0.0020 ±0.0138  
+   commander_cast_turn__ate_T4                  0.9648       0.9727      +0.0078 ±0.0094  
+   commander_cast_turn__ate_T5                  0.9805       0.9863      +0.0059 ±0.0066  
+   commander_cast_turn__ate_T6                  0.9902       0.9941      +0.0039 ±0.0054  
+   first_pw_by_T3                               0.0898       0.0879      -0.0020 ±0.0115  
+   first_pw_by_T4                               0.6152       0.6191      +0.0039 ±0.0180  
+   pws_T3                                       0.1953       0.1855      -0.0098 ±0.0138  
+   pws_T4                                       1.0020       0.9902      -0.0117 ±0.0260  
+   pws_T6                                       3.0312       3.0664      +0.0352 ±0.0522  
+   pws_T8                                       5.4824       5.4961      +0.0137 ±0.1338  
+   pw_types_T6                                  2.9219       2.9668      +0.0449 ±0.0525  
+   pw_types_T8                                  5.1152       5.1445      +0.0293 ±0.1205  
+   first_tam_activation_by_T6                   0.0430       0.0430      +0.0000 ±0.0108  
+   first_tam_activation_by_T8                   0.3027       0.3184      +0.0156 ±0.0236  
+   first_ultimate_by_T8                         0.7227       0.7305      +0.0078 ±0.0210  
+   first_ultimate_by_T10                        0.9004       0.9043      +0.0039 ±0.0143  
+  *mana_T3                                      2.7441       2.7129      -0.0312 ±0.0169  
+  *mana_T4                                      3.9961       3.9551      -0.0410 ±0.0224  
+  *mana_T5                                      5.5742       5.5039      -0.0703 ±0.0436  
+   mana_T6                                      6.9629       6.9629      +0.0000 ±0.0729  
+   lands_T3                                     2.9316       2.9297      -0.0020 ±0.0038  
+   lands_T4                                     3.7520       3.7422      -0.0098 ±0.0101  
+   lands_T6                                     5.4082       5.3770      -0.0312 ±0.0405  
+   hand_T3                                      6.1074       6.1270      +0.0195 ±0.0202  
+   hand_T4                                      5.3633       5.3750      +0.0117 ±0.0347  
+   hand_T6                                      4.5391       4.5352      -0.0039 ±0.0677  
+   gens_T2                                      0.5371       0.5332      -0.0039 ±0.0094  
+   gens_T3                                      0.6211       0.6113      -0.0098 ±0.0115  
+   spells_T2                                    0.8477       0.8359      -0.0117 ±0.0143  
+   spells_T3                                    1.8691       1.8496      -0.0195 ±0.0216  
+   spells_T4                                    3.1973       3.1836      -0.0137 ±0.0304  
+   cleared_T8                                   0.1270       0.1230      -0.0039 ±0.0188  
+   cleared_T10                                  0.6621       0.6699      +0.0078 ±0.0230  
+   first_elim_T6                                0.0312       0.0312      +0.0000 ±0.0077  
+   first_elim_T8                                0.6172       0.6328      +0.0156 ±0.0216  
+   self_lost                                    0.0078       0.0117      +0.0039 ±0.0077  
+
+[great_hall - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1790       0.1735      -0.0055 ±0.0035  
+  *commander_cast_turn__ate_T3                  0.9070       0.9020      -0.0050 ±0.0031  
+   commander_cast_turn__ate_T4                  0.9620       0.9605      -0.0015 ±0.0017  
+   commander_cast_turn__ate_T5                  0.9770       0.9760      -0.0010 ±0.0014  
+   commander_cast_turn__ate_T6                  0.9875       0.9870      -0.0005 ±0.0010  
+  *first_pw_by_T3                               0.1130       0.1085      -0.0045 ±0.0032  
+  *first_pw_by_T4                               0.6370       0.6240      -0.0130 ±0.0050  
+  *pws_T3                                       0.2260       0.2190      -0.0070 ±0.0039  
+  *pws_T4                                       1.0615       1.0380      -0.0235 ±0.0082  
+  *pws_T6                                       3.2270       3.2035      -0.0235 ±0.0144  
+   pws_T8                                       5.4370       5.4185      -0.0185 ±0.0261  
+  *pw_types_T6                                  3.0930       3.0695      -0.0235 ±0.0144  
+   pw_types_T8                                  5.0770       5.0595      -0.0175 ±0.0237  
+   first_tam_activation_by_T6                   0.0495       0.0505      +0.0010 ±0.0024  
+   first_tam_activation_by_T8                   0.3075       0.3135      +0.0060 ±0.0068  
+  *first_ultimate_by_T8                         0.7180       0.7120      -0.0060 ±0.0057  
+   first_ultimate_by_T10                        0.8825       0.8810      -0.0015 ±0.0045  
+   mana_T3                                      2.7925       2.7900      -0.0025 ±0.0051  
+   mana_T4                                      4.0780       4.0725      -0.0055 ±0.0058  
+  *mana_T5                                      5.6415       5.6250      -0.0165 ±0.0102  
+   mana_T6                                      7.1525       7.1565      +0.0040 ±0.0188  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0010  
+  *lands_T4                                     3.7360       3.7335      -0.0025 ±0.0022  
+   lands_T6                                     5.3250       5.3250      +0.0000 ±0.0083  
+  *hand_T3                                      6.0585       6.0645      +0.0060 ±0.0055  
+  *hand_T4                                      5.3085       5.3200      +0.0115 ±0.0088  
+   hand_T6                                      4.3715       4.3585      -0.0130 ±0.0195  
+   gens_T2                                      0.5460       0.5465      +0.0005 ±0.0035  
+   gens_T3                                      0.6455       0.6435      -0.0020 ±0.0034  
+  *spells_T2                                    0.8935       0.8860      -0.0075 ±0.0045  
+  *spells_T3                                    1.9345       1.9205      -0.0140 ±0.0065  
+  *spells_T4                                    3.2800       3.2560      -0.0240 ±0.0098  
+   cleared_T8                                   0.1815       0.1765      -0.0050 ±0.0054  
+  *cleared_T10                                  0.7090       0.7010      -0.0080 ±0.0063  
+   first_elim_T6                                0.0505       0.0490      -0.0015 ±0.0017  
+   first_elim_T8                                0.6795       0.6730      -0.0065 ±0.0066  
+   self_lost                                    0.0095       0.0090      -0.0005 ±0.0017  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 493 (24.6%); Sanctum entrou em campo em 490 (24.5%)
+[great_hall - base] CONDICIONAL (so' as 490 sementes em que a Sanctum entrou em campo; 490 delas (100.0%) diferem em campo de JOGO) N=490 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1551       0.1327      -0.0224 ±0.0143  
+  *commander_cast_turn__ate_T3                  0.9224       0.9020      -0.0204 ±0.0125  
+   commander_cast_turn__ate_T4                  0.9673       0.9612      -0.0061 ±0.0069  
+   commander_cast_turn__ate_T5                  0.9776       0.9735      -0.0041 ±0.0057  
+   commander_cast_turn__ate_T6                  0.9898       0.9878      -0.0020 ±0.0040  
+  *first_pw_by_T3                               0.0980       0.0796      -0.0184 ±0.0132  
+  *first_pw_by_T4                               0.6449       0.5918      -0.0531 ±0.0199  
+  *pws_T3                                       0.2163       0.1878      -0.0286 ±0.0158  
+  *pws_T4                                       1.0878       0.9918      -0.0959 ±0.0327  
+  *pws_T6                                       3.2857       3.1898      -0.0959 ±0.0584  
+   pws_T8                                       5.6061       5.5306      -0.0755 ±0.1064  
+  *pw_types_T6                                  3.1592       3.0633      -0.0959 ±0.0584  
+   pw_types_T8                                  5.1939       5.1224      -0.0714 ±0.0966  
+   first_tam_activation_by_T6                   0.0429       0.0469      +0.0041 ±0.0098  
+   first_tam_activation_by_T8                   0.3204       0.3449      +0.0245 ±0.0277  
+  *first_ultimate_by_T8                         0.7327       0.7082      -0.0245 ±0.0232  
+   first_ultimate_by_T10                        0.9224       0.9163      -0.0061 ±0.0183  
+   mana_T3                                      2.7571       2.7469      -0.0102 ±0.0208  
+   mana_T4                                      3.9939       3.9714      -0.0224 ±0.0236  
+  *mana_T5                                      5.6020       5.5347      -0.0673 ±0.0414  
+   mana_T6                                      7.0857       7.1020      +0.0163 ±0.0766  
+   lands_T3                                     2.9429       2.9408      -0.0020 ±0.0040  
+  *lands_T4                                     3.8143       3.8041      -0.0102 ±0.0089  
+   lands_T6                                     5.5612       5.5612      +0.0000 ±0.0340  
+  *hand_T3                                      6.1224       6.1469      +0.0245 ±0.0225  
+  *hand_T4                                      5.3388       5.3857      +0.0469 ±0.0358  
+   hand_T6                                      4.4959       4.4429      -0.0531 ±0.0795  
+   gens_T2                                      0.5367       0.5388      +0.0020 ±0.0144  
+   gens_T3                                      0.6184       0.6102      -0.0082 ±0.0139  
+  *spells_T2                                    0.8510       0.8204      -0.0306 ±0.0181  
+  *spells_T3                                    1.8837       1.8265      -0.0571 ±0.0261  
+  *spells_T4                                    3.2449       3.1469      -0.0980 ±0.0395  
+   cleared_T8                                   0.1347       0.1143      -0.0204 ±0.0219  
+  *cleared_T10                                  0.6898       0.6571      -0.0327 ±0.0258  
+   first_elim_T6                                0.0367       0.0306      -0.0061 ±0.0069  
+   first_elim_T8                                0.6388       0.6122      -0.0265 ±0.0268  
+   self_lost                                    0.0102       0.0082      -0.0020 ±0.0069  
+
+[starting_town - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1790       0.1640      -0.0150 ±0.0053  
+  *commander_cast_turn__ate_T3                  0.9070       0.9040      -0.0030 ±0.0024  
+   commander_cast_turn__ate_T4                  0.9620       0.9615      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T5                  0.9770       0.9765      -0.0005 ±0.0010  
+   commander_cast_turn__ate_T6                  0.9875       0.9880      +0.0005 ±0.0010  
+  *first_pw_by_T3                               0.1130       0.1080      -0.0050 ±0.0039  
+   first_pw_by_T4                               0.6370       0.6335      -0.0035 ±0.0047  
+  *pws_T3                                       0.2260       0.2180      -0.0080 ±0.0048  
+  *pws_T4                                       1.0615       1.0395      -0.0220 ±0.0081  
+  *pws_T6                                       3.2270       3.2035      -0.0235 ±0.0180  
+   pws_T8                                       5.4370       5.4295      -0.0075 ±0.0284  
+  *pw_types_T6                                  3.0930       3.0740      -0.0190 ±0.0177  
+   pw_types_T8                                  5.0770       5.0710      -0.0060 ±0.0256  
+   first_tam_activation_by_T6                   0.0495       0.0490      -0.0005 ±0.0029  
+   first_tam_activation_by_T8                   0.3075       0.3025      -0.0050 ±0.0071  
+   first_ultimate_by_T8                         0.7180       0.7130      -0.0050 ±0.0063  
+   first_ultimate_by_T10                        0.8825       0.8825      +0.0000 ±0.0050  
+  *mana_T3                                      2.7925       2.7970      +0.0045 ±0.0045  
+   mana_T4                                      4.0780       4.0740      -0.0040 ±0.0090  
+  *mana_T5                                      5.6415       5.6215      -0.0200 ±0.0156  
+   mana_T6                                      7.1525       7.1350      -0.0175 ±0.0217  
+   lands_T3                                     2.9240       2.9245      +0.0005 ±0.0010  
+   lands_T4                                     3.7360       3.7340      -0.0020 ±0.0028  
+   lands_T6                                     5.3250       5.3205      -0.0045 ±0.0088  
+  *hand_T3                                      6.0585       6.0800      +0.0215 ±0.0075  
+  *hand_T4                                      5.3085       5.3290      +0.0205 ±0.0114  
+   hand_T6                                      4.3715       4.3870      +0.0155 ±0.0212  
+   gens_T2                                      0.5460       0.5460      +0.0000 ±0.0028  
+  *gens_T3                                      0.6455       0.6375      -0.0080 ±0.0044  
+  *spells_T2                                    0.8935       0.8750      -0.0185 ±0.0061  
+  *spells_T3                                    1.9345       1.9085      -0.0260 ±0.0079  
+  *spells_T4                                    3.2800       3.2475      -0.0325 ±0.0100  
+   cleared_T8                                   0.1815       0.1800      -0.0015 ±0.0053  
+   cleared_T10                                  0.7090       0.7105      +0.0015 ±0.0064  
+  *first_elim_T6                                0.0505       0.0455      -0.0050 ±0.0034  
+   first_elim_T8                                0.6795       0.6765      -0.0030 ±0.0062  
+   self_lost                                    0.0095       0.0085      -0.0010 ±0.0020  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 582 (29.1%); Sanctum entrou em campo em 486 (24.3%)
+[starting_town - base] CONDICIONAL (so' as 486 sementes em que a Sanctum entrou em campo; 486 delas (100.0%) diferem em campo de JOGO) N=486 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.2037       0.1461      -0.0576 ±0.0207  
+  *commander_cast_turn__ate_T3                  0.9342       0.9218      -0.0123 ±0.0098  
+   commander_cast_turn__ate_T4                  0.9794       0.9774      -0.0021 ±0.0040  
+   commander_cast_turn__ate_T5                  0.9897       0.9877      -0.0021 ±0.0040  
+   commander_cast_turn__ate_T6                  0.9959       0.9979      +0.0021 ±0.0040  
+  *first_pw_by_T3                               0.1296       0.1091      -0.0206 ±0.0160  
+   first_pw_by_T4                               0.6440       0.6276      -0.0165 ±0.0189  
+  *pws_T3                                       0.2428       0.2140      -0.0288 ±0.0188  
+  *pws_T4                                       1.1070       1.0165      -0.0905 ±0.0323  
+  *pws_T6                                       3.3004       3.2119      -0.0885 ±0.0705  
+   pws_T8                                       5.6975       5.6523      -0.0453 ±0.1137  
+  *pw_types_T6                                  3.1584       3.0844      -0.0741 ±0.0698  
+   pw_types_T8                                  5.2840       5.2428      -0.0412 ±0.1019  
+   first_tam_activation_by_T6                   0.0391       0.0370      -0.0021 ±0.0121  
+   first_tam_activation_by_T8                   0.3128       0.2984      -0.0144 ±0.0282  
+   first_ultimate_by_T8                         0.7366       0.7181      -0.0185 ±0.0252  
+   first_ultimate_by_T10                        0.9218       0.9239      +0.0021 ±0.0194  
+   mana_T3                                      2.7572       2.7737      +0.0165 ±0.0180  
+   mana_T4                                      4.0823       4.0638      -0.0185 ±0.0367  
+  *mana_T5                                      5.6646       5.5761      -0.0885 ±0.0632  
+   mana_T6                                      7.2551       7.1914      -0.0638 ±0.0867  
+   lands_T3                                     2.9444       2.9465      +0.0021 ±0.0040  
+   lands_T4                                     3.7963       3.7901      -0.0062 ±0.0107  
+   lands_T6                                     5.5123       5.4959      -0.0165 ±0.0361  
+  *hand_T3                                      6.0453       6.1296      +0.0844 ±0.0295  
+  *hand_T4                                      5.3230       5.4177      +0.0947 ±0.0427  
+   hand_T6                                      4.3765       4.4300      +0.0535 ±0.0857  
+   gens_T2                                      0.5267       0.5247      -0.0021 ±0.0107  
+  *gens_T3                                      0.6420       0.6091      -0.0329 ±0.0178  
+  *spells_T2                                    0.9095       0.8354      -0.0741 ±0.0240  
+  *spells_T3                                    1.9856       1.8807      -0.1049 ±0.0312  
+  *spells_T4                                    3.3292       3.1975      -0.1317 ±0.0391  
+   cleared_T8                                   0.1440       0.1379      -0.0062 ±0.0210  
+   cleared_T10                                  0.6872       0.6934      +0.0062 ±0.0252  
+  *first_elim_T6                                0.0535       0.0329      -0.0206 ±0.0139  
+   first_elim_T8                                0.6584       0.6440      -0.0144 ±0.0252  
+   self_lost                                    0.0123       0.0082      -0.0041 ±0.0081  
+
+[exotic_orchard - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1770      -0.0020 ±0.0031  
+   commander_cast_turn__ate_T3                  0.9070       0.9070      +0.0000 ±0.0037  
+   commander_cast_turn__ate_T4                  0.9620       0.9630      +0.0010 ±0.0020  
+   commander_cast_turn__ate_T5                  0.9770       0.9775      +0.0005 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9875       0.9870      -0.0005 ±0.0010  
+   first_pw_by_T3                               0.1130       0.1095      -0.0035 ±0.0038  
+   first_pw_by_T4                               0.6370       0.6350      -0.0020 ±0.0055  
+   pws_T3                                       0.2260       0.2225      -0.0035 ±0.0051  
+  *pws_T4                                       1.0615       1.0520      -0.0095 ±0.0085  
+  *pws_T6                                       3.2270       3.2035      -0.0235 ±0.0167  
+   pws_T8                                       5.4370       5.4305      -0.0065 ±0.0393  
+  *pw_types_T6                                  3.0930       3.0745      -0.0185 ±0.0165  
+   pw_types_T8                                  5.0770       5.0720      -0.0050 ±0.0353  
+   first_tam_activation_by_T6                   0.0495       0.0500      +0.0005 ±0.0026  
+   first_tam_activation_by_T8                   0.3075       0.3015      -0.0060 ±0.0072  
+  *first_ultimate_by_T8                         0.7180       0.7100      -0.0080 ±0.0072  
+   first_ultimate_by_T10                        0.8825       0.8795      -0.0030 ±0.0052  
+   mana_T3                                      2.7925       2.7940      +0.0015 ±0.0047  
+   mana_T4                                      4.0780       4.0785      +0.0005 ±0.0066  
+   mana_T5                                      5.6415       5.6320      -0.0095 ±0.0113  
+   mana_T6                                      7.1525       7.1485      -0.0040 ±0.0207  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0017  
+   lands_T4                                     3.7360       3.7345      -0.0015 ±0.0026  
+   lands_T6                                     5.3250       5.3240      -0.0010 ±0.0075  
+   hand_T3                                      6.0585       6.0615      +0.0030 ±0.0068  
+   hand_T4                                      5.3085       5.3105      +0.0020 ±0.0100  
+   hand_T6                                      4.3715       4.3730      +0.0015 ±0.0212  
+   gens_T2                                      0.5460       0.5455      -0.0005 ±0.0035  
+   gens_T3                                      0.6455       0.6435      -0.0020 ±0.0031  
+   spells_T2                                    0.8935       0.8930      -0.0005 ±0.0051  
+   spells_T3                                    1.9345       1.9295      -0.0050 ±0.0071  
+   spells_T4                                    3.2800       3.2700      -0.0100 ±0.0106  
+  *cleared_T8                                   0.1815       0.1740      -0.0075 ±0.0058  
+   cleared_T10                                  0.7090       0.7080      -0.0010 ±0.0076  
+   first_elim_T6                                0.0505       0.0510      +0.0005 ±0.0022  
+  *first_elim_T8                                0.6795       0.6710      -0.0085 ±0.0069  
+   self_lost                                    0.0095       0.0075      -0.0020 ±0.0024  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 557 (27.9%); Sanctum entrou em campo em 487 (24.4%)
+[exotic_orchard - base] CONDICIONAL (so' as 487 sementes em que a Sanctum entrou em campo; 487 delas (100.0%) diferem em campo de JOGO) N=487 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1376       0.1294      -0.0082 ±0.0127  
+   commander_cast_turn__ate_T3                  0.9302       0.9302      +0.0000 ±0.0151  
+   commander_cast_turn__ate_T4                  0.9774       0.9815      +0.0041 ±0.0080  
+   commander_cast_turn__ate_T5                  0.9877       0.9897      +0.0021 ±0.0070  
+   commander_cast_turn__ate_T6                  0.9979       0.9959      -0.0021 ±0.0040  
+   first_pw_by_T3                               0.0945       0.0801      -0.0144 ±0.0156  
+   first_pw_by_T4                               0.6324       0.6242      -0.0082 ±0.0228  
+   pws_T3                                       0.1848       0.1725      -0.0123 ±0.0205  
+  *pws_T4                                       1.0267       0.9897      -0.0370 ±0.0345  
+  *pws_T6                                       3.2320       3.1355      -0.0965 ±0.0650  
+   pws_T8                                       5.7290       5.6920      -0.0370 ±0.1576  
+  *pw_types_T6                                  3.0883       3.0123      -0.0760 ±0.0645  
+   pw_types_T8                                  5.3203       5.2936      -0.0267 ±0.1408  
+   first_tam_activation_by_T6                   0.0287       0.0308      +0.0021 ±0.0107  
+   first_tam_activation_by_T8                   0.3039       0.2875      -0.0164 ±0.0279  
+  *first_ultimate_by_T8                         0.7413       0.7084      -0.0329 ±0.0289  
+   first_ultimate_by_T10                        0.9343       0.9220      -0.0123 ±0.0205  
+   mana_T3                                      2.7372       2.7454      +0.0082 ±0.0189  
+   mana_T4                                      3.9671       3.9651      -0.0021 ±0.0264  
+   mana_T5                                      5.4784       5.4415      -0.0370 ±0.0458  
+   mana_T6                                      7.1027       7.0945      -0.0082 ±0.0800  
+   lands_T3                                     2.9363       2.9343      -0.0021 ±0.0070  
+   lands_T4                                     3.7680       3.7618      -0.0062 ±0.0106  
+   lands_T6                                     5.4600       5.4579      -0.0021 ±0.0304  
+   hand_T3                                      6.1499       6.1602      +0.0103 ±0.0276  
+   hand_T4                                      5.4333       5.4415      +0.0082 ±0.0407  
+   hand_T6                                      4.4846       4.4682      -0.0164 ±0.0814  
+   gens_T2                                      0.5441       0.5421      -0.0021 ±0.0145  
+   gens_T3                                      0.6078       0.5996      -0.0082 ±0.0127  
+   spells_T2                                    0.8501       0.8480      -0.0021 ±0.0209  
+   spells_T3                                    1.8891       1.8706      -0.0185 ±0.0287  
+   spells_T4                                    3.2136       3.1766      -0.0370 ±0.0433  
+  *cleared_T8                                   0.1437       0.1109      -0.0329 ±0.0226  
+   cleared_T10                                  0.6899       0.6899      +0.0000 ±0.0301  
+   first_elim_T6                                0.0246       0.0246      +0.0000 ±0.0081  
+  *first_elim_T8                                0.6632       0.6263      -0.0370 ±0.0271  
+   self_lost                                    0.0164       0.0082      -0.0082 ±0.0098  
+
+[plaza - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1790       0.1750      -0.0040 ±0.0028  
+  *commander_cast_turn__ate_T3                  0.9070       0.9015      -0.0055 ±0.0032  
+  *first_pw_by_T3                               0.1130       0.1085      -0.0045 ±0.0029  
+  *first_pw_by_T4                               0.6370       0.6290      -0.0080 ±0.0050  
+  *pws_T3                                       0.2260       0.2175      -0.0085 ±0.0040  
+  *pws_T4                                       1.0615       1.0460      -0.0155 ±0.0071  
+  *pws_T6                                       3.2270       3.2020      -0.0250 ±0.0148  
+   pws_T8                                       5.4370       5.4030      -0.0340 ±0.0345  
+  *pw_types_T6                                  3.0930       3.0715      -0.0215 ±0.0143  
+  *pw_types_T8                                  5.0770       5.0445      -0.0325 ±0.0308  
+   first_tam_activation_by_T6                   0.0495       0.0475      -0.0020 ±0.0028  
+  *first_tam_activation_by_T8                   0.3075       0.3005      -0.0070 ±0.0059  
+   first_ultimate_by_T8                         0.7180       0.7135      -0.0045 ±0.0056  
+   first_ultimate_by_T10                        0.8825       0.8830      +0.0005 ±0.0045  
+  *mana_T3                                      2.7925       2.7830      -0.0095 ±0.0047  
+  *mana_T4                                      4.0780       4.0705      -0.0075 ±0.0060  
+  *mana_T5                                      5.6415       5.6190      -0.0225 ±0.0121  
+  *mana_T6                                      7.1525       7.1270      -0.0255 ±0.0199  
+   lands_T3                                     2.9240       2.9230      -0.0010 ±0.0014  
+   lands_T4                                     3.7360       3.7350      -0.0010 ±0.0031  
+  *lands_T6                                     5.3250       5.3160      -0.0090 ±0.0080  
+  *hand_T3                                      6.0585       6.0690      +0.0105 ±0.0058  
+  *hand_T4                                      5.3085       5.3210      +0.0125 ±0.0097  
+   hand_T6                                      4.3715       4.3855      +0.0140 ±0.0201  
+   gens_T2                                      0.5460       0.5440      -0.0020 ±0.0024  
+   gens_T3                                      0.6455       0.6440      -0.0015 ±0.0029  
+  *spells_T2                                    0.8935       0.8830      -0.0105 ±0.0047  
+  *spells_T3                                    1.9345       1.9165      -0.0180 ±0.0066  
+  *spells_T4                                    3.2800       3.2570      -0.0230 ±0.0092  
+  *cleared_T8                                   0.1815       0.1730      -0.0085 ±0.0056  
+   cleared_T10                                  0.7090       0.7065      -0.0025 ±0.0058  
+  *first_elim_T6                                0.0505       0.0485      -0.0020 ±0.0020  
+  *first_elim_T8                                0.6795       0.6720      -0.0075 ±0.0051  
+   self_lost                                    0.0095       0.0095      +0.0000 ±0.0014  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 500 (25.0%); Sanctum entrou em campo em 498 (24.9%)
+[plaza - base] CONDICIONAL (so' as 498 sementes em que a Sanctum entrou em campo; 498 delas (100.0%) diferem em campo de JOGO) N=498 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1566       0.1406      -0.0161 ±0.0111  
+  *commander_cast_turn__ate_T3                  0.9357       0.9137      -0.0221 ±0.0129  
+  *first_pw_by_T3                               0.1044       0.0884      -0.0161 ±0.0111  
+  *first_pw_by_T4                               0.6145       0.5823      -0.0321 ±0.0199  
+  *pws_T3                                       0.2229       0.1908      -0.0321 ±0.0155  
+  *pws_T4                                       1.0321       0.9719      -0.0602 ±0.0279  
+  *pws_T6                                       3.1807       3.0783      -0.1024 ±0.0587  
+  *pws_T8                                       5.6145       5.4699      -0.1446 ±0.1375  
+  *pw_types_T6                                  3.0582       2.9699      -0.0884 ±0.0571  
+  *pw_types_T8                                  5.2410       5.1024      -0.1386 ±0.1222  
+   first_tam_activation_by_T6                   0.0522       0.0442      -0.0080 ±0.0111  
+  *first_tam_activation_by_T8                   0.3173       0.2892      -0.0281 ±0.0235  
+   first_ultimate_by_T8                         0.7349       0.7169      -0.0181 ±0.0226  
+   first_ultimate_by_T10                        0.9197       0.9217      +0.0020 ±0.0181  
+  *mana_T3                                      2.8012       2.7631      -0.0382 ±0.0186  
+  *mana_T4                                      4.0462       4.0161      -0.0301 ±0.0238  
+  *mana_T5                                      5.5984       5.5080      -0.0904 ±0.0481  
+  *mana_T6                                      7.1787       7.0763      -0.1024 ±0.0798  
+   lands_T3                                     2.9277       2.9237      -0.0040 ±0.0056  
+   lands_T4                                     3.7369       3.7329      -0.0040 ±0.0125  
+  *lands_T6                                     5.4378       5.4016      -0.0361 ±0.0318  
+  *hand_T3                                      6.1265       6.1667      +0.0402 ±0.0227  
+  *hand_T4                                      5.3755       5.4277      +0.0522 ±0.0387  
+   hand_T6                                      4.4679       4.5201      +0.0522 ±0.0804  
+   gens_T2                                      0.5402       0.5321      -0.0080 ±0.0096  
+   gens_T3                                      0.6084       0.6024      -0.0060 ±0.0118  
+  *spells_T2                                    0.8614       0.8193      -0.0422 ±0.0185  
+  *spells_T3                                    1.8996       1.8293      -0.0703 ±0.0257  
+  *spells_T4                                    3.2249       3.1345      -0.0904 ±0.0363  
+  *cleared_T8                                   0.1667       0.1325      -0.0341 ±0.0224  
+   cleared_T10                                  0.6807       0.6727      -0.0080 ±0.0230  
+  *first_elim_T6                                0.0382       0.0301      -0.0080 ±0.0078  
+  *first_elim_T8                                0.6787       0.6486      -0.0301 ±0.0203  
+   self_lost                                    0.0120       0.0120      +0.0000 ±0.0056  
+
+[flooded_grove - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1790       0.1705      -0.0085 ±0.0047  
+  *commander_cast_turn__ate_T3                  0.9070       0.9035      -0.0035 ±0.0026  
+   commander_cast_turn__ate_T4                  0.9620       0.9605      -0.0015 ±0.0017  
+   commander_cast_turn__ate_T5                  0.9770       0.9755      -0.0015 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9875       0.9865      -0.0010 ±0.0014  
+   first_pw_by_T3                               0.1130       0.1105      -0.0025 ±0.0035  
+   first_pw_by_T4                               0.6370       0.6340      -0.0030 ±0.0039  
+   pws_T3                                       0.2260       0.2225      -0.0035 ±0.0038  
+  *pws_T4                                       1.0615       1.0535      -0.0080 ±0.0062  
+   pws_T6                                       3.2270       3.2270      +0.0000 ±0.0105  
+   pws_T8                                       5.4370       5.4475      +0.0105 ±0.0261  
+   pw_types_T6                                  3.0930       3.0935      +0.0005 ±0.0100  
+   pw_types_T8                                  5.0770       5.0880      +0.0110 ±0.0240  
+   first_tam_activation_by_T6                   0.0495       0.0485      -0.0010 ±0.0028  
+   first_tam_activation_by_T8                   0.3075       0.3045      -0.0030 ±0.0052  
+   first_ultimate_by_T8                         0.7180       0.7165      -0.0015 ±0.0045  
+   first_ultimate_by_T10                        0.8825       0.8810      -0.0015 ±0.0038  
+  *mana_T3                                      2.7925       2.7580      -0.0345 ±0.0087  
+  *mana_T4                                      4.0780       4.0055      -0.0725 ±0.0133  
+  *mana_T5                                      5.6415       5.5465      -0.0950 ±0.0156  
+  *mana_T6                                      7.1525       7.0300      -0.1225 ±0.0201  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0010  
+   lands_T4                                     3.7360       3.7355      -0.0005 ±0.0010  
+   lands_T6                                     5.3250       5.3220      -0.0030 ±0.0046  
+   hand_T3                                      6.0585       6.0635      +0.0050 ±0.0057  
+   hand_T4                                      5.3085       5.3120      +0.0035 ±0.0081  
+   hand_T6                                      4.3715       4.3775      +0.0060 ±0.0143  
+   gens_T2                                      0.5460       0.5485      +0.0025 ±0.0032  
+   gens_T3                                      0.6455       0.6440      -0.0015 ±0.0035  
+   spells_T2                                    0.8935       0.8885      -0.0050 ±0.0052  
+  *spells_T3                                    1.9345       1.9250      -0.0095 ±0.0063  
+  *spells_T4                                    3.2800       3.2675      -0.0125 ±0.0079  
+   cleared_T8                                   0.1815       0.1815      +0.0000 ±0.0042  
+   cleared_T10                                  0.7090       0.7075      -0.0015 ±0.0056  
+   first_elim_T6                                0.0505       0.0500      -0.0005 ±0.0022  
+   first_elim_T8                                0.6795       0.6760      -0.0035 ±0.0051  
+   self_lost                                    0.0095       0.0090      -0.0005 ±0.0022  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 530 (26.5%); Sanctum entrou em campo em 487 (24.4%)
+[flooded_grove - base] CONDICIONAL (so' as 487 sementes em que a Sanctum entrou em campo; 487 delas (100.0%) diferem em campo de JOGO) N=487 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1807       0.1437      -0.0370 ±0.0186  
+  *commander_cast_turn__ate_T3                  0.9343       0.9199      -0.0144 ±0.0106  
+   commander_cast_turn__ate_T4                  0.9713       0.9651      -0.0062 ±0.0070  
+   commander_cast_turn__ate_T5                  0.9897       0.9836      -0.0062 ±0.0070  
+   commander_cast_turn__ate_T6                  0.9938       0.9897      -0.0041 ±0.0057  
+   first_pw_by_T3                               0.0842       0.0739      -0.0103 ±0.0145  
+   first_pw_by_T4                               0.6222       0.6099      -0.0123 ±0.0161  
+   pws_T3                                       0.2012       0.1869      -0.0144 ±0.0156  
+  *pws_T4                                       1.0308       0.9959      -0.0349 ±0.0250  
+   pws_T6                                       3.2094       3.2053      -0.0041 ±0.0426  
+   pws_T8                                       5.4538       5.4969      +0.0431 ±0.1060  
+   pw_types_T6                                  3.0842       3.0821      -0.0021 ±0.0409  
+   pw_types_T8                                  5.1047       5.1520      +0.0472 ±0.0974  
+   first_tam_activation_by_T6                   0.0431       0.0370      -0.0062 ±0.0106  
+   first_tam_activation_by_T8                   0.3080       0.2936      -0.0144 ±0.0201  
+   first_ultimate_by_T8                         0.7228       0.7166      -0.0062 ±0.0185  
+   first_ultimate_by_T10                        0.9240       0.9158      -0.0082 ±0.0151  
+  *mana_T3                                      2.8665       2.7269      -0.1396 ±0.0338  
+  *mana_T4                                      4.2012       3.9097      -0.2916 ±0.0494  
+  *mana_T5                                      5.7906       5.4066      -0.3840 ±0.0560  
+  *mana_T6                                      7.3778       6.8830      -0.4949 ±0.0720  
+   lands_T3                                     2.9343       2.9322      -0.0021 ±0.0040  
+   lands_T4                                     3.7721       3.7700      -0.0021 ±0.0040  
+   lands_T6                                     5.4867       5.4784      -0.0082 ±0.0171  
+   hand_T3                                      6.1027       6.1253      +0.0226 ±0.0231  
+   hand_T4                                      5.3491       5.3655      +0.0164 ±0.0332  
+   hand_T6                                      4.4456       4.4743      +0.0287 ±0.0580  
+   gens_T2                                      0.5154       0.5257      +0.0103 ±0.0133  
+   gens_T3                                      0.5955       0.5893      -0.0062 ±0.0145  
+  *spells_T2                                    0.8747       0.8522      -0.0226 ±0.0208  
+  *spells_T3                                    1.9035       1.8624      -0.0411 ±0.0252  
+  *spells_T4                                    3.2423       3.1848      -0.0575 ±0.0308  
+   cleared_T8                                   0.1602       0.1561      -0.0041 ±0.0161  
+   cleared_T10                                  0.6838       0.6817      -0.0021 ±0.0224  
+   first_elim_T6                                0.0431       0.0390      -0.0041 ±0.0080  
+   first_elim_T8                                0.6550       0.6407      -0.0144 ±0.0209  
+   self_lost                                    0.0123       0.0103      -0.0021 ±0.0090  
+
+[leyline_immersion_37 - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0043  
+   commander_cast_turn__ate_T3                  0.9070       0.9110      +0.0040 ±0.0052  
+   commander_cast_turn__ate_T4                  0.9620       0.9635      +0.0015 ±0.0043  
+   commander_cast_turn__ate_T5                  0.9770       0.9795      +0.0025 ±0.0035  
+   commander_cast_turn__ate_T6                  0.9875       0.9895      +0.0020 ±0.0024  
+   first_pw_by_T3                               0.1130       0.1135      +0.0005 ±0.0033  
+   first_pw_by_T4                               0.6370       0.6430      +0.0060 ±0.0078  
+   pws_T3                                       0.2260       0.2220      -0.0040 ±0.0054  
+   pws_T4                                       1.0615       1.0695      +0.0080 ±0.0116  
+   pws_T6                                       3.2270       3.2345      +0.0075 ±0.0245  
+   pws_T8                                       5.4370       5.4455      +0.0085 ±0.0491  
+   pw_types_T6                                  3.0930       3.1015      +0.0085 ±0.0233  
+   pw_types_T8                                  5.0770       5.0790      +0.0020 ±0.0444  
+   first_tam_activation_by_T6                   0.0495       0.0510      +0.0015 ±0.0043  
+   first_tam_activation_by_T8                   0.3075       0.3065      -0.0010 ±0.0094  
+   first_ultimate_by_T8                         0.7180       0.7250      +0.0070 ±0.0082  
+   first_ultimate_by_T10                        0.8825       0.8880      +0.0055 ±0.0066  
+   mana_T3                                      2.7925       2.7915      -0.0010 ±0.0095  
+   mana_T4                                      4.0780       4.0785      +0.0005 ±0.0139  
+   mana_T5                                      5.6415       5.6220      -0.0195 ±0.0299  
+  *mana_T6                                      7.1525       7.0715      -0.0810 ±0.0467  
+  *lands_T3                                     2.9240       2.9315      +0.0075 ±0.0058  
+  *lands_T4                                     3.7360       3.7625      +0.0265 ±0.0109  
+  *lands_T6                                     5.3250       5.3785      +0.0535 ±0.0181  
+   hand_T3                                      6.0585       6.0635      +0.0050 ±0.0134  
+   hand_T4                                      5.3085       5.2985      -0.0100 ±0.0197  
+   hand_T6                                      4.3715       4.3550      -0.0165 ±0.0335  
+   gens_T2                                      0.5460       0.5500      +0.0040 ±0.0064  
+   gens_T3                                      0.6455       0.6490      +0.0035 ±0.0078  
+   spells_T2                                    0.8935       0.9015      +0.0080 ±0.0091  
+   spells_T3                                    1.9345       1.9435      +0.0090 ±0.0112  
+   spells_T4                                    3.2800       3.2905      +0.0105 ±0.0171  
+   cleared_T8                                   0.1815       0.1745      -0.0070 ±0.0073  
+   cleared_T10                                  0.7090       0.7075      -0.0015 ±0.0098  
+   first_elim_T6                                0.0505       0.0520      +0.0015 ±0.0038  
+   first_elim_T8                                0.6795       0.6805      +0.0010 ±0.0090  
+   self_lost                                    0.0095       0.0075      -0.0020 ±0.0028  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 624 (31.2%); Sanctum entrou em campo em 472 (23.6%)
+[leyline_immersion_37 - base] CONDICIONAL (so' as 472 sementes em que a Sanctum entrou em campo; 472 delas (100.0%) diferem em campo de JOGO) N=472 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1631       0.1525      -0.0106 ±0.0150  
+   commander_cast_turn__ate_T3                  0.8983       0.9153      +0.0169 ±0.0211  
+   commander_cast_turn__ate_T4                  0.9492       0.9576      +0.0085 ±0.0176  
+   commander_cast_turn__ate_T5                  0.9703       0.9831      +0.0127 ±0.0144  
+   commander_cast_turn__ate_T6                  0.9873       0.9958      +0.0085 ±0.0102  
+   first_pw_by_T3                               0.0996       0.0953      -0.0042 ±0.0118  
+   first_pw_by_T4                               0.6186       0.6419      +0.0233 ±0.0313  
+  *pws_T3                                       0.2309       0.2055      -0.0254 ±0.0202  
+   pws_T4                                       1.0551       1.0699      +0.0148 ±0.0453  
+   pws_T6                                       3.1335       3.1886      +0.0551 ±0.0963  
+   pws_T8                                       5.5381       5.6123      +0.0742 ±0.1813  
+   pw_types_T6                                  3.0254       3.0784      +0.0530 ±0.0927  
+   pw_types_T8                                  5.1674       5.2203      +0.0530 ±0.1616  
+   first_tam_activation_by_T6                   0.0508       0.0551      +0.0042 ±0.0166  
+   first_tam_activation_by_T8                   0.3284       0.3242      -0.0042 ±0.0362  
+   first_ultimate_by_T8                         0.6992       0.7246      +0.0254 ±0.0316  
+   first_ultimate_by_T10                        0.8877       0.8983      +0.0106 ±0.0253  
+   mana_T3                                      2.7415       2.7288      -0.0127 ±0.0367  
+   mana_T4                                      4.0000       4.0064      +0.0064 ±0.0514  
+   mana_T5                                      5.5445       5.5191      -0.0254 ±0.1118  
+  *mana_T6                                      7.2055       7.0106      -0.1949 ±0.1749  
+  *lands_T3                                     2.9068       2.9428      +0.0360 ±0.0237  
+  *lands_T4                                     3.7055       3.8326      +0.1271 ±0.0421  
+  *lands_T6                                     5.3136       5.5657      +0.2521 ±0.0672  
+   hand_T3                                      6.0657       6.1165      +0.0508 ±0.0510  
+   hand_T4                                      5.3877       5.3538      -0.0339 ±0.0773  
+   hand_T6                                      4.5106       4.3941      -0.1165 ±0.1292  
+   gens_T2                                      0.5021       0.5127      +0.0106 ±0.0246  
+   gens_T3                                      0.5932       0.5953      +0.0021 ±0.0285  
+   spells_T2                                    0.8347       0.8475      +0.0127 ±0.0338  
+   spells_T3                                    1.8771       1.8898      +0.0127 ±0.0428  
+   spells_T4                                    3.2013       3.2267      +0.0254 ±0.0675  
+   cleared_T8                                   0.1610       0.1398      -0.0212 ±0.0275  
+   cleared_T10                                  0.6970       0.6843      -0.0127 ±0.0372  
+   first_elim_T6                                0.0424       0.0445      +0.0021 ±0.0138  
+   first_elim_T8                                0.6335       0.6356      +0.0021 ±0.0355  
+   self_lost                                    0.0064       0.0042      -0.0021 ±0.0093  
+
+[controle_command_tower - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1790       0.1630      -0.0160 ±0.0055  
+  *commander_cast_turn__ate_T3                  0.9070       0.8990      -0.0080 ±0.0041  
+  *commander_cast_turn__ate_T4                  0.9620       0.9590      -0.0030 ±0.0024  
+   commander_cast_turn__ate_T5                  0.9770       0.9755      -0.0015 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9875       0.9860      -0.0015 ±0.0017  
+  *first_pw_by_T3                               0.1130       0.1035      -0.0095 ±0.0045  
+  *first_pw_by_T4                               0.6370       0.6265      -0.0105 ±0.0064  
+  *pws_T3                                       0.2260       0.2100      -0.0160 ±0.0062  
+  *pws_T4                                       1.0615       1.0330      -0.0285 ±0.0100  
+  *pws_T6                                       3.2270       3.1925      -0.0345 ±0.0201  
+   pws_T8                                       5.4370       5.4305      -0.0065 ±0.0304  
+  *pw_types_T6                                  3.0930       3.0645      -0.0285 ±0.0184  
+   pw_types_T8                                  5.0770       5.0720      -0.0050 ±0.0276  
+   first_tam_activation_by_T6                   0.0495       0.0495      +0.0000 ±0.0039  
+   first_tam_activation_by_T8                   0.3075       0.3070      -0.0005 ±0.0071  
+   first_ultimate_by_T8                         0.7180       0.7130      -0.0050 ±0.0065  
+   first_ultimate_by_T10                        0.8825       0.8810      -0.0015 ±0.0060  
+   mana_T3                                      2.7925       2.7955      +0.0030 ±0.0046  
+  *mana_T4                                      4.0780       4.0640      -0.0140 ±0.0103  
+  *mana_T5                                      5.6415       5.6180      -0.0235 ±0.0154  
+   mana_T6                                      7.1525       7.1365      -0.0160 ±0.0231  
+  *lands_T3                                     2.9240       2.9220      -0.0020 ±0.0020  
+   lands_T4                                     3.7360       3.7370      +0.0010 ±0.0031  
+   lands_T6                                     5.3250       5.3145      -0.0105 ±0.0106  
+  *hand_T3                                      6.0585       6.0795      +0.0210 ±0.0079  
+  *hand_T4                                      5.3085       5.3325      +0.0240 ±0.0104  
+  *hand_T6                                      4.3715       4.3950      +0.0235 ±0.0225  
+   gens_T2                                      0.5460       0.5435      -0.0025 ±0.0032  
+  *gens_T3                                      0.6455       0.6380      -0.0075 ±0.0045  
+  *spells_T2                                    0.8935       0.8695      -0.0240 ±0.0075  
+  *spells_T3                                    1.9345       1.8990      -0.0355 ±0.0094  
+  *spells_T4                                    3.2800       3.2330      -0.0470 ±0.0121  
+  *cleared_T8                                   0.1815       0.1750      -0.0065 ±0.0061  
+   cleared_T10                                  0.7090       0.7030      -0.0060 ±0.0073  
+   first_elim_T6                                0.0505       0.0490      -0.0015 ±0.0029  
+  *first_elim_T8                                0.6795       0.6705      -0.0090 ±0.0063  
+   self_lost                                    0.0095       0.0090      -0.0005 ±0.0026  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 578 (28.9%); Sanctum entrou em campo em 486 (24.3%)
+[controle_command_tower - base] CONDICIONAL (so' as 486 sementes em que a Sanctum entrou em campo; 486 delas (100.0%) diferem em campo de JOGO) N=486 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.1914       0.1276      -0.0638 ±0.0217  
+  *commander_cast_turn__ate_T3                  0.9362       0.9033      -0.0329 ±0.0169  
+  *commander_cast_turn__ate_T4                  0.9733       0.9609      -0.0123 ±0.0098  
+   commander_cast_turn__ate_T5                  0.9918       0.9856      -0.0062 ±0.0070  
+   commander_cast_turn__ate_T6                  0.9938       0.9877      -0.0062 ±0.0070  
+  *first_pw_by_T3                               0.1214       0.0823      -0.0391 ±0.0182  
+  *first_pw_by_T4                               0.6276       0.5844      -0.0432 ±0.0256  
+  *pws_T3                                       0.2551       0.1893      -0.0658 ±0.0249  
+  *pws_T4                                       1.1132       1.0021      -0.1111 ±0.0387  
+  *pws_T6                                       3.2243       3.0947      -0.1296 ±0.0784  
+   pws_T8                                       5.5041       5.4897      -0.0144 ±0.1209  
+  *pw_types_T6                                  3.1111       3.0021      -0.1091 ±0.0739  
+   pw_types_T8                                  5.1420       5.1379      -0.0041 ±0.1114  
+   first_tam_activation_by_T6                   0.0576       0.0556      -0.0021 ±0.0156  
+   first_tam_activation_by_T8                   0.3189       0.3230      +0.0041 ±0.0280  
+   first_ultimate_by_T8                         0.7202       0.6975      -0.0226 ±0.0251  
+   first_ultimate_by_T10                        0.9012       0.8909      -0.0103 ±0.0225  
+   mana_T3                                      2.7346       2.7428      +0.0082 ±0.0180  
+  *mana_T4                                      4.0432       3.9815      -0.0617 ±0.0416  
+  *mana_T5                                      5.6461       5.5514      -0.0947 ±0.0614  
+   mana_T6                                      7.1831       7.1296      -0.0535 ±0.0930  
+  *lands_T3                                     2.9444       2.9362      -0.0082 ±0.0080  
+   lands_T4                                     3.8086       3.8128      +0.0041 ±0.0128  
+   lands_T6                                     5.5267       5.4877      -0.0391 ±0.0428  
+  *hand_T3                                      6.0453       6.1296      +0.0844 ±0.0317  
+  *hand_T4                                      5.2366       5.3292      +0.0926 ±0.0417  
+   hand_T6                                      4.3951       4.4815      +0.0864 ±0.0894  
+   gens_T2                                      0.5309       0.5206      -0.0103 ±0.0134  
+  *gens_T3                                      0.6276       0.5967      -0.0309 ±0.0183  
+  *spells_T2                                    0.8992       0.8025      -0.0967 ±0.0298  
+  *spells_T3                                    1.9671       1.8230      -0.1440 ±0.0370  
+  *spells_T4                                    3.3457       3.1584      -0.1872 ±0.0467  
+  *cleared_T8                                   0.1605       0.1296      -0.0309 ±0.0244  
+  *cleared_T10                                  0.6872       0.6543      -0.0329 ±0.0284  
+   first_elim_T6                                0.0412       0.0329      -0.0082 ±0.0114  
+  *first_elim_T8                                0.6564       0.6173      -0.0391 ±0.0256  
+   self_lost                                    0.0123       0.0144      +0.0021 ±0.0090  
+
+[baxter__sem_behold - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0022  
+   commander_cast_turn__ate_T3                  0.9070       0.9070      +0.0000 ±0.0037  
+   commander_cast_turn__ate_T4                  0.9620       0.9640      +0.0020 ±0.0024  
+   commander_cast_turn__ate_T5                  0.9770       0.9780      +0.0010 ±0.0014  
+   commander_cast_turn__ate_T6                  0.9875       0.9880      +0.0005 ±0.0017  
+   first_pw_by_T3                               0.1130       0.1125      -0.0005 ±0.0029  
+   first_pw_by_T4                               0.6370       0.6370      +0.0000 ±0.0044  
+   pws_T3                                       0.2260       0.2235      -0.0025 ±0.0035  
+   pws_T4                                       1.0615       1.0575      -0.0040 ±0.0065  
+   pws_T6                                       3.2270       3.2315      +0.0045 ±0.0133  
+   pws_T8                                       5.4370       5.4230      -0.0140 ±0.0332  
+   pw_types_T6                                  3.0930       3.1000      +0.0070 ±0.0134  
+   pw_types_T8                                  5.0770       5.0705      -0.0065 ±0.0295  
+   first_tam_activation_by_T6                   0.0495       0.0495      +0.0000 ±0.0031  
+   first_tam_activation_by_T8                   0.3075       0.3100      +0.0025 ±0.0063  
+   first_ultimate_by_T8                         0.7180       0.7210      +0.0030 ±0.0055  
+   first_ultimate_by_T10                        0.8825       0.8840      +0.0015 ±0.0040  
+  *mana_T3                                      2.7925       2.7845      -0.0080 ±0.0044  
+  *mana_T4                                      4.0780       4.0675      -0.0105 ±0.0058  
+  *mana_T5                                      5.6415       5.6235      -0.0180 ±0.0112  
+   mana_T6                                      7.1525       7.1530      +0.0005 ±0.0150  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0010  
+   lands_T4                                     3.7360       3.7335      -0.0025 ±0.0026  
+  *lands_T6                                     5.3250       5.3150      -0.0100 ±0.0099  
+  *hand_T3                                      6.0585       6.0640      +0.0055 ±0.0051  
+   hand_T4                                      5.3085       5.3100      +0.0015 ±0.0089  
+   hand_T6                                      4.3715       4.3725      +0.0010 ±0.0169  
+   gens_T2                                      0.5460       0.5450      -0.0010 ±0.0024  
+   gens_T3                                      0.6455       0.6430      -0.0025 ±0.0029  
+   spells_T2                                    0.8935       0.8905      -0.0030 ±0.0037  
+  *spells_T3                                    1.9345       1.9285      -0.0060 ±0.0055  
+   spells_T4                                    3.2800       3.2750      -0.0050 ±0.0076  
+   cleared_T8                                   0.1815       0.1800      -0.0015 ±0.0047  
+   cleared_T10                                  0.7090       0.7085      -0.0005 ±0.0066  
+   first_elim_T6                                0.0505       0.0500      -0.0005 ±0.0017  
+   first_elim_T8                                0.6795       0.6820      +0.0025 ±0.0056  
+   self_lost                                    0.0095       0.0100      +0.0005 ±0.0026  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 523 (26.1%); Sanctum entrou em campo em 511 (25.6%)
+[baxter__sem_behold - base] CONDICIONAL (so' as 511 sementes em que a Sanctum entrou em campo; 511 delas (100.0%) diferem em campo de JOGO) N=511 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1429       0.1409      -0.0020 ±0.0086  
+   commander_cast_turn__ate_T3                  0.9041       0.9041      +0.0000 ±0.0144  
+   commander_cast_turn__ate_T4                  0.9648       0.9726      +0.0078 ±0.0094  
+   commander_cast_turn__ate_T5                  0.9804       0.9843      +0.0039 ±0.0054  
+   commander_cast_turn__ate_T6                  0.9902       0.9922      +0.0020 ±0.0066  
+   first_pw_by_T3                               0.0900       0.0881      -0.0020 ±0.0115  
+   first_pw_by_T4                               0.6164       0.6164      +0.0000 ±0.0172  
+   pws_T3                                       0.1937       0.1840      -0.0098 ±0.0138  
+   pws_T4                                       1.0020       0.9863      -0.0157 ±0.0254  
+   pws_T6                                       3.0333       3.0509      +0.0176 ±0.0519  
+   pws_T8                                       5.4892       5.4364      -0.0528 ±0.1297  
+   pw_types_T6                                  2.9237       2.9511      +0.0274 ±0.0523  
+   pw_types_T8                                  5.1213       5.0959      -0.0254 ±0.1152  
+   first_tam_activation_by_T6                   0.0431       0.0431      +0.0000 ±0.0121  
+   first_tam_activation_by_T8                   0.3033       0.3131      +0.0098 ±0.0246  
+   first_ultimate_by_T8                         0.7241       0.7358      +0.0117 ±0.0217  
+   first_ultimate_by_T10                        0.9022       0.9100      +0.0078 ±0.0153  
+  *mana_T3                                      2.7456       2.7143      -0.0313 ±0.0170  
+  *mana_T4                                      3.9980       3.9569      -0.0411 ±0.0224  
+  *mana_T5                                      5.5773       5.5068      -0.0705 ±0.0437  
+   mana_T6                                      6.9648       6.9667      +0.0020 ±0.0586  
+   lands_T3                                     2.9315       2.9295      -0.0020 ±0.0038  
+   lands_T4                                     3.7515       3.7417      -0.0098 ±0.0101  
+  *lands_T6                                     5.4070       5.3679      -0.0391 ±0.0386  
+  *hand_T3                                      6.1076       6.1292      +0.0215 ±0.0199  
+   hand_T4                                      5.3640       5.3699      +0.0059 ±0.0350  
+   hand_T6                                      4.5382       4.5421      +0.0039 ±0.0663  
+   gens_T2                                      0.5382       0.5342      -0.0039 ±0.0094  
+   gens_T3                                      0.6223       0.6125      -0.0098 ±0.0115  
+   spells_T2                                    0.8474       0.8356      -0.0117 ±0.0143  
+  *spells_T3                                    1.8689       1.8454      -0.0235 ±0.0216  
+   spells_T4                                    3.1977       3.1781      -0.0196 ±0.0297  
+   cleared_T8                                   0.1272       0.1213      -0.0059 ±0.0184  
+   cleared_T10                                  0.6634       0.6634      +0.0000 ±0.0255  
+   first_elim_T6                                0.0313       0.0294      -0.0020 ±0.0066  
+   first_elim_T8                                0.6184       0.6301      +0.0117 ±0.0217  
+   self_lost                                    0.0078       0.0098      +0.0020 ±0.0086  
+
+[baxter__sem_empower - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0022  
+   commander_cast_turn__ate_T3                  0.9070       0.9075      +0.0005 ±0.0035  
+   commander_cast_turn__ate_T4                  0.9620       0.9640      +0.0020 ±0.0024  
+   commander_cast_turn__ate_T5                  0.9770       0.9785      +0.0015 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9875       0.9885      +0.0010 ±0.0014  
+   first_pw_by_T3                               0.1130       0.1125      -0.0005 ±0.0029  
+   first_pw_by_T4                               0.6370       0.6380      +0.0010 ±0.0046  
+   pws_T3                                       0.2260       0.2235      -0.0025 ±0.0035  
+   pws_T4                                       1.0615       1.0585      -0.0030 ±0.0066  
+   pws_T6                                       3.2270       3.2335      +0.0065 ±0.0130  
+   pws_T8                                       5.4370       5.4310      -0.0060 ±0.0320  
+   pw_types_T6                                  3.0930       3.1020      +0.0090 ±0.0130  
+   pw_types_T8                                  5.0770       5.0745      -0.0025 ±0.0291  
+   first_tam_activation_by_T6                   0.0495       0.0510      +0.0015 ±0.0026  
+   first_tam_activation_by_T8                   0.3075       0.3095      +0.0020 ±0.0057  
+   first_ultimate_by_T8                         0.7180       0.7180      +0.0000 ±0.0055  
+   first_ultimate_by_T10                        0.8825       0.8825      +0.0000 ±0.0039  
+  *mana_T3                                      2.7925       2.7845      -0.0080 ±0.0044  
+  *mana_T4                                      4.0780       4.0675      -0.0105 ±0.0058  
+  *mana_T5                                      5.6415       5.6260      -0.0155 ±0.0101  
+   mana_T6                                      7.1525       7.1575      +0.0050 ±0.0165  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0010  
+   lands_T4                                     3.7360       3.7335      -0.0025 ±0.0026  
+   lands_T6                                     5.3250       5.3170      -0.0080 ±0.0101  
+   hand_T3                                      6.0585       6.0635      +0.0050 ±0.0052  
+   hand_T4                                      5.3085       5.3110      +0.0025 ±0.0088  
+   hand_T6                                      4.3715       4.3660      -0.0055 ±0.0167  
+   gens_T2                                      0.5460       0.5450      -0.0010 ±0.0024  
+   gens_T3                                      0.6455       0.6430      -0.0025 ±0.0029  
+   spells_T2                                    0.8935       0.8905      -0.0030 ±0.0037  
+   spells_T3                                    1.9345       1.9295      -0.0050 ±0.0055  
+   spells_T4                                    3.2800       3.2770      -0.0030 ±0.0077  
+   cleared_T8                                   0.1815       0.1805      -0.0010 ±0.0046  
+   cleared_T10                                  0.7090       0.7080      -0.0010 ±0.0060  
+   first_elim_T6                                0.0505       0.0505      +0.0000 ±0.0020  
+   first_elim_T8                                0.6795       0.6815      +0.0020 ±0.0055  
+   self_lost                                    0.0095       0.0110      +0.0015 ±0.0022  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 523 (26.1%); Sanctum entrou em campo em 512 (25.6%)
+[baxter__sem_empower - base] CONDICIONAL (so' as 512 sementes em que a Sanctum entrou em campo; 512 delas (100.0%) diferem em campo de JOGO) N=512 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1426       0.1406      -0.0020 ±0.0086  
+   commander_cast_turn__ate_T3                  0.9043       0.9062      +0.0020 ±0.0138  
+   commander_cast_turn__ate_T4                  0.9648       0.9727      +0.0078 ±0.0094  
+   commander_cast_turn__ate_T5                  0.9805       0.9863      +0.0059 ±0.0066  
+   commander_cast_turn__ate_T6                  0.9902       0.9941      +0.0039 ±0.0054  
+   first_pw_by_T3                               0.0898       0.0879      -0.0020 ±0.0115  
+   first_pw_by_T4                               0.6152       0.6191      +0.0039 ±0.0180  
+   pws_T3                                       0.1953       0.1855      -0.0098 ±0.0138  
+   pws_T4                                       1.0020       0.9902      -0.0117 ±0.0260  
+   pws_T6                                       3.0312       3.0566      +0.0254 ±0.0506  
+   pws_T8                                       5.4824       5.4609      -0.0215 ±0.1248  
+   pw_types_T6                                  2.9219       2.9570      +0.0352 ±0.0507  
+   pw_types_T8                                  5.1152       5.1055      -0.0098 ±0.1136  
+   first_tam_activation_by_T6                   0.0430       0.0488      +0.0059 ±0.0101  
+   first_tam_activation_by_T8                   0.3027       0.3105      +0.0078 ±0.0223  
+   first_ultimate_by_T8                         0.7227       0.7227      +0.0000 ±0.0217  
+   first_ultimate_by_T10                        0.9004       0.9023      +0.0020 ±0.0148  
+  *mana_T3                                      2.7441       2.7129      -0.0312 ±0.0169  
+  *mana_T4                                      3.9961       3.9551      -0.0410 ±0.0224  
+  *mana_T5                                      5.5742       5.5137      -0.0605 ±0.0393  
+   mana_T6                                      6.9629       6.9824      +0.0195 ±0.0643  
+   lands_T3                                     2.9316       2.9297      -0.0020 ±0.0038  
+   lands_T4                                     3.7520       3.7422      -0.0098 ±0.0101  
+   lands_T6                                     5.4082       5.3770      -0.0312 ±0.0394  
+   hand_T3                                      6.1074       6.1270      +0.0195 ±0.0202  
+   hand_T4                                      5.3633       5.3730      +0.0098 ±0.0345  
+   hand_T6                                      4.5391       4.5176      -0.0215 ±0.0651  
+   gens_T2                                      0.5371       0.5332      -0.0039 ±0.0094  
+   gens_T3                                      0.6211       0.6113      -0.0098 ±0.0115  
+   spells_T2                                    0.8477       0.8359      -0.0117 ±0.0143  
+   spells_T3                                    1.8691       1.8496      -0.0195 ±0.0216  
+   spells_T4                                    3.1973       3.1855      -0.0117 ±0.0302  
+   cleared_T8                                   0.1270       0.1230      -0.0039 ±0.0180  
+   cleared_T10                                  0.6621       0.6602      -0.0020 ±0.0233  
+   first_elim_T6                                0.0312       0.0312      +0.0000 ±0.0077  
+   first_elim_T8                                0.6172       0.6270      +0.0098 ±0.0213  
+   self_lost                                    0.0078       0.0137      +0.0059 ±0.0066  
+
+[baxter__ilha_virada_sem_texto - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0022  
+   commander_cast_turn__ate_T3                  0.9070       0.9070      +0.0000 ±0.0037  
+   commander_cast_turn__ate_T4                  0.9620       0.9640      +0.0020 ±0.0024  
+   commander_cast_turn__ate_T5                  0.9770       0.9780      +0.0010 ±0.0014  
+   commander_cast_turn__ate_T6                  0.9875       0.9880      +0.0005 ±0.0017  
+   first_pw_by_T3                               0.1130       0.1125      -0.0005 ±0.0029  
+   first_pw_by_T4                               0.6370       0.6370      +0.0000 ±0.0044  
+   pws_T3                                       0.2260       0.2235      -0.0025 ±0.0035  
+   pws_T4                                       1.0615       1.0575      -0.0040 ±0.0065  
+   pws_T6                                       3.2270       3.2300      +0.0030 ±0.0132  
+   pws_T8                                       5.4370       5.4180      -0.0190 ±0.0319  
+   pw_types_T6                                  3.0930       3.0985      +0.0055 ±0.0132  
+   pw_types_T8                                  5.0770       5.0645      -0.0125 ±0.0285  
+   first_tam_activation_by_T6                   0.0495       0.0505      +0.0010 ±0.0028  
+   first_tam_activation_by_T8                   0.3075       0.3075      +0.0000 ±0.0060  
+   first_ultimate_by_T8                         0.7180       0.7190      +0.0010 ±0.0057  
+   first_ultimate_by_T10                        0.8825       0.8835      +0.0010 ±0.0042  
+  *mana_T3                                      2.7925       2.7845      -0.0080 ±0.0044  
+  *mana_T4                                      4.0780       4.0675      -0.0105 ±0.0058  
+  *mana_T5                                      5.6415       5.6235      -0.0180 ±0.0112  
+   mana_T6                                      7.1525       7.1530      +0.0005 ±0.0150  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0010  
+   lands_T4                                     3.7360       3.7335      -0.0025 ±0.0026  
+  *lands_T6                                     5.3250       5.3150      -0.0100 ±0.0099  
+  *hand_T3                                      6.0585       6.0640      +0.0055 ±0.0051  
+   hand_T4                                      5.3085       5.3100      +0.0015 ±0.0089  
+   hand_T6                                      4.3715       4.3705      -0.0010 ±0.0168  
+   gens_T2                                      0.5460       0.5450      -0.0010 ±0.0024  
+   gens_T3                                      0.6455       0.6430      -0.0025 ±0.0029  
+   spells_T2                                    0.8935       0.8905      -0.0030 ±0.0037  
+  *spells_T3                                    1.9345       1.9285      -0.0060 ±0.0055  
+   spells_T4                                    3.2800       3.2750      -0.0050 ±0.0076  
+   cleared_T8                                   0.1815       0.1800      -0.0015 ±0.0045  
+   cleared_T10                                  0.7090       0.7065      -0.0025 ±0.0067  
+   first_elim_T6                                0.0505       0.0500      -0.0005 ±0.0017  
+   first_elim_T8                                0.6795       0.6810      +0.0015 ±0.0056  
+   self_lost                                    0.0095       0.0105      +0.0010 ±0.0024  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 523 (26.1%); Sanctum entrou em campo em 511 (25.6%)
+[baxter__ilha_virada_sem_texto - base] CONDICIONAL (so' as 511 sementes em que a Sanctum entrou em campo; 511 delas (100.0%) diferem em campo de JOGO) N=511 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1429       0.1409      -0.0020 ±0.0086  
+   commander_cast_turn__ate_T3                  0.9041       0.9041      +0.0000 ±0.0144  
+   commander_cast_turn__ate_T4                  0.9648       0.9726      +0.0078 ±0.0094  
+   commander_cast_turn__ate_T5                  0.9804       0.9843      +0.0039 ±0.0054  
+   commander_cast_turn__ate_T6                  0.9902       0.9922      +0.0020 ±0.0066  
+   first_pw_by_T3                               0.0900       0.0881      -0.0020 ±0.0115  
+   first_pw_by_T4                               0.6164       0.6164      +0.0000 ±0.0172  
+   pws_T3                                       0.1937       0.1840      -0.0098 ±0.0138  
+   pws_T4                                       1.0020       0.9863      -0.0157 ±0.0254  
+   pws_T6                                       3.0333       3.0450      +0.0117 ±0.0515  
+   pws_T8                                       5.4892       5.4168      -0.0724 ±0.1245  
+   pw_types_T6                                  2.9237       2.9452      +0.0215 ±0.0516  
+   pw_types_T8                                  5.1213       5.0724      -0.0489 ±0.1114  
+   first_tam_activation_by_T6                   0.0431       0.0470      +0.0039 ±0.0109  
+   first_tam_activation_by_T8                   0.3033       0.3033      +0.0000 ±0.0237  
+   first_ultimate_by_T8                         0.7241       0.7280      +0.0039 ±0.0224  
+   first_ultimate_by_T10                        0.9022       0.9080      +0.0059 ±0.0158  
+  *mana_T3                                      2.7456       2.7143      -0.0313 ±0.0170  
+  *mana_T4                                      3.9980       3.9569      -0.0411 ±0.0224  
+  *mana_T5                                      5.5773       5.5068      -0.0705 ±0.0437  
+   mana_T6                                      6.9648       6.9667      +0.0020 ±0.0586  
+   lands_T3                                     2.9315       2.9295      -0.0020 ±0.0038  
+   lands_T4                                     3.7515       3.7417      -0.0098 ±0.0101  
+  *lands_T6                                     5.4070       5.3679      -0.0391 ±0.0386  
+  *hand_T3                                      6.1076       6.1292      +0.0215 ±0.0199  
+   hand_T4                                      5.3640       5.3699      +0.0059 ±0.0350  
+   hand_T6                                      4.5382       4.5342      -0.0039 ±0.0656  
+   gens_T2                                      0.5382       0.5342      -0.0039 ±0.0094  
+   gens_T3                                      0.6223       0.6125      -0.0098 ±0.0115  
+   spells_T2                                    0.8474       0.8356      -0.0117 ±0.0143  
+  *spells_T3                                    1.8689       1.8454      -0.0235 ±0.0216  
+   spells_T4                                    3.1977       3.1781      -0.0196 ±0.0297  
+   cleared_T8                                   0.1272       0.1213      -0.0059 ±0.0176  
+   cleared_T10                                  0.6634       0.6556      -0.0078 ±0.0260  
+   first_elim_T6                                0.0313       0.0294      -0.0020 ±0.0066  
+   first_elim_T8                                0.6184       0.6262      +0.0078 ±0.0217  
+   self_lost                                    0.0078       0.0117      +0.0039 ±0.0077  
+
+[baxter__so_main2 - base] N=2000 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1790       0.1785      -0.0005 ±0.0022  
+   commander_cast_turn__ate_T3                  0.9070       0.9075      +0.0005 ±0.0035  
+   commander_cast_turn__ate_T4                  0.9620       0.9640      +0.0020 ±0.0024  
+   commander_cast_turn__ate_T5                  0.9770       0.9785      +0.0015 ±0.0017  
+   commander_cast_turn__ate_T6                  0.9875       0.9885      +0.0010 ±0.0014  
+   first_pw_by_T3                               0.1130       0.1125      -0.0005 ±0.0029  
+   first_pw_by_T4                               0.6370       0.6380      +0.0010 ±0.0046  
+   pws_T3                                       0.2260       0.2235      -0.0025 ±0.0035  
+   pws_T4                                       1.0615       1.0585      -0.0030 ±0.0066  
+   pws_T6                                       3.2270       3.2355      +0.0085 ±0.0130  
+   pws_T8                                       5.4370       5.4420      +0.0050 ±0.0319  
+   pw_types_T6                                  3.0930       3.1040      +0.0110 ±0.0131  
+   pw_types_T8                                  5.0770       5.0855      +0.0085 ±0.0291  
+   first_tam_activation_by_T6                   0.0495       0.0510      +0.0015 ±0.0026  
+   first_tam_activation_by_T8                   0.3075       0.3110      +0.0035 ±0.0058  
+   first_ultimate_by_T8                         0.7180       0.7195      +0.0015 ±0.0055  
+   first_ultimate_by_T10                        0.8825       0.8835      +0.0010 ±0.0037  
+  *mana_T3                                      2.7925       2.7845      -0.0080 ±0.0044  
+  *mana_T4                                      4.0780       4.0675      -0.0105 ±0.0058  
+  *mana_T5                                      5.6415       5.6260      -0.0155 ±0.0101  
+   mana_T6                                      7.1525       7.1575      +0.0050 ±0.0165  
+   lands_T3                                     2.9240       2.9235      -0.0005 ±0.0010  
+   lands_T4                                     3.7360       3.7335      -0.0025 ±0.0026  
+   lands_T6                                     5.3250       5.3175      -0.0075 ±0.0101  
+   hand_T3                                      6.0585       6.0635      +0.0050 ±0.0052  
+   hand_T4                                      5.3085       5.3110      +0.0025 ±0.0088  
+   hand_T6                                      4.3715       4.3665      -0.0050 ±0.0167  
+   gens_T2                                      0.5460       0.5450      -0.0010 ±0.0024  
+   gens_T3                                      0.6455       0.6430      -0.0025 ±0.0029  
+   spells_T2                                    0.8935       0.8905      -0.0030 ±0.0037  
+   spells_T3                                    1.9345       1.9295      -0.0050 ±0.0055  
+   spells_T4                                    3.2800       3.2770      -0.0030 ±0.0077  
+   cleared_T8                                   0.1815       0.1805      -0.0010 ±0.0046  
+   cleared_T10                                  0.7090       0.7100      +0.0010 ±0.0059  
+   first_elim_T6                                0.0505       0.0505      +0.0000 ±0.0020  
+   first_elim_T8                                0.6795       0.6825      +0.0030 ±0.0055  
+   self_lost                                    0.0095       0.0110      +0.0015 ±0.0022  
+  partidas que diferem em campo de JOGO (numericos comuns, sem m_*, sem len_m, sem colunas sanctum): 523 (26.1%); Sanctum entrou em campo em 512 (25.6%)
+[baxter__so_main2 - base] CONDICIONAL (so' as 512 sementes em que a Sanctum entrou em campo; 512 delas (100.0%) diferem em campo de JOGO) N=512 | partidas com resultado IDENTICO ao da base: 0 (0.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T2                  0.1426       0.1406      -0.0020 ±0.0086  
+   commander_cast_turn__ate_T3                  0.9043       0.9062      +0.0020 ±0.0138  
+   commander_cast_turn__ate_T4                  0.9648       0.9727      +0.0078 ±0.0094  
+   commander_cast_turn__ate_T5                  0.9805       0.9863      +0.0059 ±0.0066  
+   commander_cast_turn__ate_T6                  0.9902       0.9941      +0.0039 ±0.0054  
+   first_pw_by_T3                               0.0898       0.0879      -0.0020 ±0.0115  
+   first_pw_by_T4                               0.6152       0.6191      +0.0039 ±0.0180  
+   pws_T3                                       0.1953       0.1855      -0.0098 ±0.0138  
+   pws_T4                                       1.0020       0.9902      -0.0117 ±0.0260  
+   pws_T6                                       3.0312       3.0645      +0.0332 ±0.0506  
+   pws_T8                                       5.4824       5.5039      +0.0215 ±0.1246  
+   pw_types_T6                                  2.9219       2.9648      +0.0430 ±0.0510  
+   pw_types_T8                                  5.1152       5.1484      +0.0332 ±0.1137  
+   first_tam_activation_by_T6                   0.0430       0.0488      +0.0059 ±0.0101  
+   first_tam_activation_by_T8                   0.3027       0.3164      +0.0137 ±0.0226  
+   first_ultimate_by_T8                         0.7227       0.7285      +0.0059 ±0.0213  
+   first_ultimate_by_T10                        0.9004       0.9062      +0.0059 ±0.0138  
+  *mana_T3                                      2.7441       2.7129      -0.0312 ±0.0169  
+  *mana_T4                                      3.9961       3.9551      -0.0410 ±0.0224  
+  *mana_T5                                      5.5742       5.5137      -0.0605 ±0.0393  
+   mana_T6                                      6.9629       6.9824      +0.0195 ±0.0643  
+   lands_T3                                     2.9316       2.9297      -0.0020 ±0.0038  
+   lands_T4                                     3.7520       3.7422      -0.0098 ±0.0101  
+   lands_T6                                     5.4082       5.3789      -0.0293 ±0.0396  
+   hand_T3                                      6.1074       6.1270      +0.0195 ±0.0202  
+   hand_T4                                      5.3633       5.3730      +0.0098 ±0.0345  
+   hand_T6                                      4.5391       4.5195      -0.0195 ±0.0652  
+   gens_T2                                      0.5371       0.5332      -0.0039 ±0.0094  
+   gens_T3                                      0.6211       0.6113      -0.0098 ±0.0115  
+   spells_T2                                    0.8477       0.8359      -0.0117 ±0.0143  
+   spells_T3                                    1.8691       1.8496      -0.0195 ±0.0216  
+   spells_T4                                    3.1973       3.1855      -0.0117 ±0.0302  
+   cleared_T8                                   0.1270       0.1230      -0.0039 ±0.0180  
+   cleared_T10                                  0.6621       0.6680      +0.0059 ±0.0227  
+   first_elim_T6                                0.0312       0.0312      +0.0000 ±0.0077  
+   first_elim_T8                                0.6172       0.6309      +0.0137 ±0.0213  
+   self_lost                                    0.0078       0.0137      +0.0059 ±0.0066  
+
+Variantes diferem entre si? (fracao de partidas com impressao digital IDENTICA, par a par; < 100% em todo par = nao e' vacuo)
+  baxter x great_hall: 0.0%
+  baxter x starting_town: 0.0%
+  baxter x exotic_orchard: 0.0%
+  baxter x plaza: 0.0%
+  baxter x flooded_grove: 0.0%
+  baxter x leyline_immersion_37: 0.0%
+  baxter x controle_command_tower: 0.0%
+  baxter x baxter__sem_behold: 89.5%
+  baxter x baxter__sem_empower: 92.0%
+  baxter x baxter__ilha_virada_sem_texto: 85.0%
+  baxter x baxter__so_main2: 93.0%
+  great_hall x starting_town: 0.0%
+  great_hall x exotic_orchard: 0.0%
+  great_hall x plaza: 0.0%
+  great_hall x flooded_grove: 0.0%
+  great_hall x leyline_immersion_37: 0.0%
+  great_hall x controle_command_tower: 0.0%
+  great_hall x baxter__sem_behold: 0.0%
+  great_hall x baxter__sem_empower: 0.0%
+  great_hall x baxter__ilha_virada_sem_texto: 0.0%
+  great_hall x baxter__so_main2: 0.0%
+  starting_town x exotic_orchard: 0.0%
+  starting_town x plaza: 0.0%
+  starting_town x flooded_grove: 0.0%
+  starting_town x leyline_immersion_37: 0.0%
+  starting_town x controle_command_tower: 0.0%
+  starting_town x baxter__sem_behold: 0.0%
+  starting_town x baxter__sem_empower: 0.0%
+  starting_town x baxter__ilha_virada_sem_texto: 0.0%
+  starting_town x baxter__so_main2: 0.0%
+  exotic_orchard x plaza: 0.0%
+  exotic_orchard x flooded_grove: 0.0%
+  exotic_orchard x leyline_immersion_37: 0.0%
+  exotic_orchard x controle_command_tower: 0.0%
+  exotic_orchard x baxter__sem_behold: 0.0%
+  exotic_orchard x baxter__sem_empower: 0.0%
+  exotic_orchard x baxter__ilha_virada_sem_texto: 0.0%
+  exotic_orchard x baxter__so_main2: 0.0%
+  plaza x flooded_grove: 0.0%
+  plaza x leyline_immersion_37: 0.0%
+  plaza x controle_command_tower: 0.0%
+  plaza x baxter__sem_behold: 0.0%
+  plaza x baxter__sem_empower: 0.0%
+  plaza x baxter__ilha_virada_sem_texto: 0.0%
+  plaza x baxter__so_main2: 0.0%
+  flooded_grove x leyline_immersion_37: 0.0%
+  flooded_grove x controle_command_tower: 0.0%
+  flooded_grove x baxter__sem_behold: 0.0%
+  flooded_grove x baxter__sem_empower: 0.0%
+  flooded_grove x baxter__ilha_virada_sem_texto: 0.0%
+  flooded_grove x baxter__so_main2: 0.0%
+  leyline_immersion_37 x controle_command_tower: 0.0%
+  leyline_immersion_37 x baxter__sem_behold: 0.0%
+  leyline_immersion_37 x baxter__sem_empower: 0.0%
+  leyline_immersion_37 x baxter__ilha_virada_sem_texto: 0.0%
+  leyline_immersion_37 x baxter__so_main2: 0.0%
+  controle_command_tower x baxter__sem_behold: 0.0%
+  controle_command_tower x baxter__sem_empower: 0.0%
+  controle_command_tower x baxter__ilha_virada_sem_texto: 0.0%
+  controle_command_tower x baxter__so_main2: 0.0%
+  baxter__sem_behold x baxter__sem_empower: 85.0%
+  baxter__sem_behold x baxter__ilha_virada_sem_texto: 93.7%
+  baxter__sem_behold x baxter__so_main2: 85.5%
+  baxter__sem_empower x baxter__ilha_virada_sem_texto: 89.5%
+  baxter__sem_empower x baxter__so_main2: 96.0%
+  baxter__ilha_virada_sem_texto x baxter__so_main2: 86.9%
+  base x baxter: 0.0%
+  base x great_hall: 0.0%
+  base x starting_town: 0.0%
+  base x exotic_orchard: 0.0%
+  base x plaza: 0.0%
+  base x flooded_grove: 0.0%
+  base x leyline_immersion_37: 0.0%
+  base x controle_command_tower: 0.0%
+  base x baxter__sem_behold: 0.0%
+  base x baxter__sem_empower: 0.0%
+  base x baxter__ilha_virada_sem_texto: 0.0%
+  base x baxter__so_main2: 0.0%

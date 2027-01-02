@@ -1,0 +1,80 @@
+LOTE N=2000 sementes 1000000..1001999, 10 turnos, modo padrao
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1737 (86.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T3                  0.1555       0.1620      +0.0065 ±0.0040  
+   commander_cast_turn__ate_T4                  0.6500       0.6545      +0.0045 ±0.0070  
+   commander_cast_turn__ate_T5                  0.8300       0.8270      -0.0030 ±0.0050  
+   commander_cast_turn__ate_T6                  0.9025       0.9005      -0.0020 ±0.0042  
+   commander_cast_turn__nunca                   0.0205       0.0215      +0.0010 ±0.0020  
+  *tapped_land_first_plays_total                0.4445       0.5220      +0.0775 ±0.0141  
+  *tapped_land_skipped_for_play_total           0.1310       0.1035      -0.0275 ±0.0126  
+   len_battlefield                             15.1630      15.1350      -0.0280 ±0.0434  
+   len_hand                                     1.7320       1.7455      +0.0135 ±0.0303  
+  *lava_tubes_depleted                          0.0265       0.0300      +0.0035 ±0.0029  
+   library_emptied                              0.1830       0.1800      -0.0030 ±0.0042  
+   reiterate_used_this_turn                     0.0025       0.0035      +0.0010 ±0.0014  
+   treasures                                   18.3895      18.7765      +0.3870 ±0.6701  
+   treasures_created_total                     18.3895      18.7765      +0.3870 ±0.6701  
+   commander_cast_count                         0.9795       0.9785      -0.0010 ±0.0020  
+   commander_in_play                            0.9795       0.9785      -0.0010 ±0.0020  
+   firesinger_prepared                          0.0040       0.0035      -0.0005 ±0.0010  
+   narset_used_this_turn                        0.0025       0.0030      +0.0005 ±0.0010  
+   proxy_damage_total                        3731.9765    4466.8040    +734.8275 ±1442.1686
+   spells_cast_this_turn                        2.5440       2.5945      +0.0505 ±0.1076  
+   mana_spent_this_turn                         8.3920       8.5420      +0.1500 ±0.3257  
+   interaction_plays                            2.3750       2.3680      -0.0070 ±0.0160  
+   recursion_events_total                       0.0935       0.0915      -0.0020 ±0.0046  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1689 (84.5%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0145       0.0105      -0.0040 ±0.0028  
+   commander_cast_turn__ate_T3                  0.1555       0.1580      +0.0025 ±0.0049  
+   commander_cast_turn__ate_T4                  0.6500       0.6540      +0.0040 ±0.0073  
+   commander_cast_turn__ate_T5                  0.8300       0.8275      -0.0025 ±0.0051  
+   commander_cast_turn__ate_T6                  0.9025       0.9010      -0.0015 ±0.0040  
+   commander_cast_turn__nunca                   0.0205       0.0215      +0.0010 ±0.0020  
+  *tapped_land_first_plays_total                0.4445       0.5480      +0.1035 ±0.0157  
+  *tapped_land_skipped_for_play_total           0.1310       0.0720      -0.0590 ±0.0140  
+   len_battlefield                             15.1630      15.1340      -0.0290 ±0.0454  
+   len_hand                                     1.7320       1.7430      +0.0110 ±0.0326  
+  *lava_tubes_depleted                          0.0265       0.0305      +0.0040 ±0.0034  
+   reiterate_used_this_turn                     0.0025       0.0035      +0.0010 ±0.0014  
+   spells_cast_this_turn                        2.5440       2.6080      +0.0640 ±0.1106  
+   veyran_doubles_total                        12.8155      13.0625      +0.2470 ±0.4337  
+   ascension_copies_total                       0.4070       0.4035      -0.0035 ±0.0063  
+   proxy_damage_total                        3731.9765    4533.7335    +801.7570 ±1446.6574
+   recursion_events_total                       0.0935       0.0910      -0.0025 ±0.0047  
+   treasures                                   18.3895      18.7810      +0.3915 ±0.7613  
+   treasures_created_total                     18.3895      18.7810      +0.3915 ±0.7613  
+   commander_cast_count                         0.9795       0.9785      -0.0010 ±0.0020  
+   commander_in_play                            0.9795       0.9785      -0.0010 ±0.0020  
+   firesinger_prepared                          0.0040       0.0035      -0.0005 ±0.0010  
+   narset_used_this_turn                        0.0025       0.0030      +0.0005 ±0.0010  
+   len_haste_grants_this_turn                   0.3215       0.3345      +0.0130 ±0.0274  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1805 (90.2%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T3                  0.1555       0.1615      +0.0060 ±0.0039  
+   commander_cast_turn__ate_T4                  0.6500       0.6520      +0.0020 ±0.0060  
+   commander_cast_turn__ate_T5                  0.8300       0.8275      -0.0025 ±0.0045  
+   commander_cast_turn__ate_T6                  0.9025       0.8995      -0.0030 ±0.0037  
+   commander_cast_turn__nunca                   0.0205       0.0220      +0.0015 ±0.0017  
+  *tapped_land_first_plays_total                0.4445       0.4810      +0.0365 ±0.0117  
+  *tapped_land_skipped_for_play_total           0.1310       0.1665      +0.0355 ±0.0090  
+   len_battlefield                             15.1630      15.1565      -0.0065 ±0.0345  
+   len_hand                                     1.7320       1.7375      +0.0055 ±0.0245  
+  *lava_tubes_depleted                          0.0265       0.0305      +0.0040 ±0.0028  
+   commander_cast_count                         0.9795       0.9780      -0.0015 ±0.0017  
+   commander_in_play                            0.9795       0.9780      -0.0015 ±0.0017  
+   azula_copy_events_total                      1.8995       1.9150      +0.0155 ±0.0214  
+   reiterate_used_this_turn                     0.0025       0.0035      +0.0010 ±0.0014  
+   ascension_quest_counters                     0.4935       0.5005      +0.0070 ±0.0098  
+   veyran_doubles_total                        12.8155      13.0375      +0.2220 ±0.3876  
+   mana_spent_this_turn                         8.3920       8.5170      +0.1250 ±0.2264  
+   zada_extra_draws_total                       3.0585       3.1170      +0.0585 ±0.1072  
+   spells_cast_this_turn                        2.5440       2.5900      +0.0460 ±0.0883  
+   proxy_damage_total                        3731.9765    4471.5865    +739.6100 ±1442.1673
+   recursion_events_total                       0.0935       0.0915      -0.0020 ±0.0039  
+   bonus_mana_pool                              3.5945       3.6060      +0.0115 ±0.0238  
+   library_emptied                              0.1830       0.1815      -0.0015 ±0.0035  

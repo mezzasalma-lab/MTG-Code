@@ -1,0 +1,10 @@
+N 2000 resiliencia {'turnos_com_terreno_jogado': 3995, 'perdidos': 48, 'perdidos_T1': 48}
+partidas com ao menos 1 ocasiao perdida (T1-T2): 48 de 2000 (2.4%)
+(1, 'Indatha Triome', ['City of Brass'])
+(1, 'Zagoth Triome', ['Starting Town', 'Command Tower'])
+(1, 'Ketria Triome', ['Rejuvenating Springs', 'Yavimaya, Cradle of Growth'])
+(1, 'Indatha Triome', ['Overgrown Tomb', 'Yavimaya, Cradle of Growth'])
+(1, "Jetmir's Garden", ['Undergrowth Stadium', 'Rejuvenating Springs'])
+(1, "Spara's Headquarters", ['Undergrowth Stadium', 'Spire Garden'])
+(1, 'Indatha Triome', ['Undergrowth Stadium', 'Spire Garden'])
+(1, "Spara's Headquarters", ['Boseiju, Who Endures', 'Spire Garden'])

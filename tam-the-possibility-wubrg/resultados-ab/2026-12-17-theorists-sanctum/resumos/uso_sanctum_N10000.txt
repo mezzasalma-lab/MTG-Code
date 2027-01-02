@@ -1,0 +1,34 @@
+Uso da Theorist's Sanctum (N=10000, sementes 3000000..3009999): partidas em que ela entrou em campo; entrada virada x desvirada (behold com a ficha de Jace); partidas com >= 1 `Empower Jace 2` e total de ativacoes.
+
+== modo padrao
+variante                           entrou     virada  desvirada   c/ empower   empowers
+baxter                           2589 (25.9%)       1468       1124          890       1560
+great_hall                       2524 (25.2%)       1434       1090          823       1410
+starting_town                    2574 (25.7%)       1497       1077          867       1452
+exotic_orchard                   2484 (24.8%)       1379       1106          798       1371
+plaza                            2499 (25.0%)       1391       1109          861       1484
+flooded_grove                    2530 (25.3%)       1469       1062          814       1382
+leyline_immersion_37             2465 (24.6%)       1409       1058          797       1352
+controle_command_tower           2561 (25.6%)       1469       1092          833       1396
+baxter__sem_behold               2583 (25.8%)       2583          0          714       1318
+baxter__sem_empower              2589 (25.9%)       1468       1124            0          0
+baxter__ilha_virada_sem_texto    2583 (25.8%)       2583          0            0          0
+baxter__so_main2                 2589 (25.9%)       1468       1124          419        727
+
+== modo resiliencia
+variante                           entrou     virada  desvirada   c/ empower   empowers
+baxter                           2497 (25.0%)       1789        711         1094       1992
+great_hall                       2437 (24.4%)       1783        657         1047       1868
+starting_town                    2528 (25.3%)       1827        703         1069       1932
+exotic_orchard                   2429 (24.3%)       1688        747         1023       1843
+plaza                            2464 (24.6%)       1744        722         1050       1857
+flooded_grove                    2490 (24.9%)       1784        710         1018       1807
+leyline_immersion_37             2420 (24.2%)       1744        678         1016       1833
+controle_command_tower           2473 (24.7%)       1762        714         1067       1844
+baxter__sem_behold               2487 (24.9%)       2487          0         1012       1859
+baxter__sem_empower              2497 (25.0%)       1789        710            0          0
+baxter__ilha_virada_sem_texto    2487 (24.9%)       2487          0            0          0
+baxter__so_main2                 2497 (25.0%)       1789        711          902       1587
+
+== modo playtester
+variante                           entrou     virada  desvirada   c/ empower   empowers

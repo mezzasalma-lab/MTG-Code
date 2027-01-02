@@ -1,0 +1,52 @@
+Lista atual: 91 linhas (comandante incluso se listado); cache: 7239 cartas
+
+Cartas sem oraculo no cache: nenhuma 
+
+Criaturas na lista (type_line contem Creature): 22
+  Hei Bai, Forest Guardian           {3}{G}           Legendary Creature — Bear Spirit       ETB
+  Argothian Enchantress              {1}{G}           Creature — Human Druid                 
+  Birds of Paradise                  {G}              Creature — Bird                        
+  Bloom Tender                       {1}{G}           Creature — Elf Druid                   
+  Deadeye Navigator                  {4}{U}{U}        Creature — Spirit                      
+  Displacer Kitten                   {3}{U}           Creature — Cat Beast                   
+  Dryad of the Ilysian Grove         {2}{G}           Enchantment Creature — Nymph Dryad     
+  Elesh Norn, Mother of Machines     {4}{W}           Legendary Creature — Phyrexian Praetor 
+  Enduring Vitality                  {1}{G}{G}        Enchantment Creature — Elk Glimmer     
+  Go-Shintai of Ancient Wars         {2}{R}           Legendary Enchantment Creature — Shrine 
+  Go-Shintai of Hidden Cruelty       {3}{B}           Legendary Enchantment Creature — Shrine 
+  Go-Shintai of Life's Origin        {3}{G}           Legendary Enchantment Creature — Shrine ETB
+  Go-Shintai of Lost Wisdom          {1}{U}           Legendary Enchantment Creature — Shrine 
+  Go-Shintai of Shared Purpose       {3}{W}           Legendary Enchantment Creature — Shrine 
+  Herald of the Pantheon             {1}{G}           Creature — Centaur Shaman              
+  Purphoros, God of the Forge        {3}{R}           Legendary Enchantment Creature — God   ETB,payoff-de-entrada-de-criatura
+  Sanctum Weaver                     {1}{G}           Enchantment Creature — Dryad           
+  Seedborn Muse                      {3}{G}{G}        Creature — Spirit                      
+  Sythis, Harvest's Hand             {G}{W}           Legendary Enchantment Creature — Nymph 
+  Thassa, Deep-Dwelling              {3}{U}           Legendary Enchantment Creature — God   
+  Weaver of Harmony                  {1}{G}           Enchantment Creature — Snake Druid     
+  Destiny Spinner                    {1}{G}           Enchantment Creature — Human           
+
+Criaturas com gatilho de entrada (regex sobre o oraculo; triagem, leitura a mao abaixo): 3
+--- Hei Bai, Forest Guardian
+When Hei Bai enters, reveal cards from the top of your library until you reveal a Shrine card. You may put that card onto the battlefield. Then shuffle.
+{W}{U}{B}{R}{G}, {T}: For each legendary enchantment you control, create a 1/1 colorless Spirit creature token with "This token can't block or be blocked by non-Spirit creatures."
+
+--- Go-Shintai of Life's Origin
+{W}{U}{B}{R}{G}, {T}: Return target enchantment card from your graveyard to the battlefield.
+Whenever Go-Shintai of Life's Origin or another nontoken Shrine you control enters, create a 1/1 colorless Shrine enchantment creature token.
+
+--- Purphoros, God of the Forge
+Indestructible
+As long as your devotion to red is less than five, Purphoros isn't a creature.
+Whenever another creature you control enters, Purphoros deals 2 damage to each opponent.
+{2}{R}: Creatures you control get +1/+0 until end of turn.
+
+Cartas NAO-criatura com 'whenever a creature ... enters' ou 'whenever ... enchantment ... enters' (premiam a REENTRADA por blink):
+  Crescent Island Temple: When Crescent Island Temple enters, for each Shrine you control, create a 1/1 red Monk creature token with prowess. (Whenever you cast a noncreature spell, it gets +1/+1 
+  Kyoshi Island Plaza: When Kyoshi Island Plaza enters, search your library for up to X basic land cards, where X is the number of Shrines you control. Put those cards onto the battlefield tapp
+  Northern Air Temple: When Northern Air Temple enters, each opponent loses X life and you gain X life, where X is the number of Shrines you control.
+  Southern Air Temple: When Southern Air Temple enters, put X +1/+1 counters on each creature you control, where X is the number of Shrines you control.
+  The Spirit Oasis: When The Spirit Oasis enters, draw a card for each Shrine you control.
+  Skybind: Constellation — Whenever this enchantment or another enchantment you control enters, exile target nonenchantment permanent. Return that card to the battlefield under its 
+  Aura Shards: Whenever a creature you control enters, you may destroy target artifact or enchantment.
+  Touch the Spirit Realm: When this enchantment enters, exile up to one target artifact or creature until this enchantment leaves the battlefield.

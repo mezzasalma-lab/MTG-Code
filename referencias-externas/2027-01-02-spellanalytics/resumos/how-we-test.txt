@@ -1,0 +1,216 @@
+ 
+ Skip to the content (site.css) -->
+ spell analytics 
+ beta 
+ My decks 
+ Card search 
+ My collection 
+ Precons 
+ How we test 
+ Strategy guides 
+ Calibration 
+ Commander rules 
+ What's new 
+ About 
+ Mode
+ Auto Light or dark, as your device is set 
+ Light Bone pages, ink text 
+ Dark Ink pages, bone text 
+ Purple Lavender pages, violet text 
+ Beta. The bots don't play every card yet ( what they skip ). Something wrong? Tell us . 
+ × 
+ How we test 
+ Every number on a deck card comes from games the site's bots play with the deck. This page says how they play, what they
+ leave out on purpose, and how we check that they play the cards right. Updated with every engine merge. 
+ 500 four-player games a test (2,000 for a surer number) 
+ 3 opponents in every game, drawn from 25 precons 
+ 999 of the 1,000 most played Commander cards fully played 
+ 92.6% of 30,668 card lines read as XMage reads them 
+ 1,887 cards read line by line in the rules tests 
+ 9,913 infinite combos the bots know 
+ Numbers from Oct 24, 2026 (engine 3.0.0, main 736cea0). Updated with every engine merge.
+ Questions The table The games The two bots What the bots do 
+ The shortcuts Loops Caps What the bots don't do yet How we check Reading a card How we measure Card impact 
+Questions people ask
+Can I play Commander against bots?
+ Yes. Play against the bots seats you at a table of four with your own deck, against three precons: you decide, and the bots' engine keeps the rules. It is free and needs no account. The bots can also play your deck for you: 500 games a test, so you see how often it wins, how fast, and what holds it back.
+Is Spellanalytics safe and free? Who makes it?
+ It is free, and no account is needed. Without an account, your decks, collection and test results are kept in your browser, on your device; Privacy says what leaves it, when, and which services see what, and About says what the site is. Spellanalytics is an independent fan project made by Commander players; Wizards of the Coast does not make or endorse it. You can write to the people behind it at hello@spellanalytics.com .
+The table
+ In every game the three opponents are drawn from 25 preconstructed decks. The draw comes from the game's seed: two tests of the same seed face the same tables, so results still compare across decks and over time, and a deck never plays itself. Each game's log names its table.
+ Giada Calling All Angels 
+ Picard Federation Fleet 
+ Sai Keen Engineering 
+ Worf Klingon Fury 
+ Lathliss Reign of Dragons 
+ Ghalta Tramplesaurus Rex 
+ Borg Queen We Are the Borg 
+ Gisa Wretched Ranks 
+ 25% is a fair share at a table of four: the mark every deck card measures your games won against.
+ Your deck card says who it played: "vs 3 of the 25 precons, a new table each game".
+The games
+ 4 players at 40 life, each with a commander 
+ 21 commander damage from one commander knocks a player out (or 10 poison) 
+ 40 turns at most: a game still going is a draw for everyone still in 
+ ± the band: how far the number could move by chance (more games, smaller band) 
+ Test the deck now plays 500 games (about 10 seconds on a desktop, under a minute on a laptop); Test again plays 2,000 for a surer number. The seat order and who goes
+ first change with every game. Two versions of a list are compared on the very same games: the same opponents, seats and shuffles.
+The two bots
+ Four-player bots play every test by default: your deck against three of the precons, a new table each game, with attacks, blocks, removal,
+ counterspells, protection and creatures coming back from the graveyard.
+ Solo bots are an extra, a speed test: your deck alone against three opponents at 40 life who never block, attack or answer.
+ A solo game stops at turn 15.
+Both read the cards through one rules core, so a card means the same in both.
+What the bots do
+ Attack one opponent each combat: the one that looks most dangerous, or one the attack can put out. Creatures that would die
+ for nothing stay home.
+ Block to stay alive first, then to trade well.
+ Remove the biggest threat: a commander, an engine, a big attacker.
+ Answer removal and wipes aimed at their key pieces with the protection or counterspell they hold.
+ Bring creatures back : creatures that die go to the graveyard, so recursion has something to return.
+ Mulligan by a score of the hand, never below five cards.
+The shortcuts
+ What the bots leave out on purpose, so you know what the numbers don't include:
+ No stack: each removal spell, wipe or big threat gets one answer from the player it hurts; nobody answers the answer.
+ Counterspells only for what matters: big permanents, removal aimed at a key piece, wipes. Card draw, ramp and tutors go through.
+ Removal at set moments: in the player's own main phases, at the end of the turn before theirs, and before blocks; one pump
+ spell after blocks; one fog. Flash creatures come down at the end of the turn before their owner's.
+ One opponent per attack (myriad, goad and "attacks each combat" are the exceptions). One blocker per attacker, two only
+ when together they kill it.
+ X spells use the mana left. The commander always goes back to the command zone.
+ No politics, deals or bluffing. The bots never look at hidden cards.
+ Cards the bots can't play yet are drawn and held; the Card check lists them for each deck.
+ Turn 40 ends a game; a slow deck's late wins count.
+Loops
+ Infinite loops aren't played out: with Combos: allow , a loop the bots assemble becomes a state: infinite mana, tokens, damage
+ or life. A loop that would end the game first gives each opponent its one answer (a counterspell on a piece cast that turn, a fog).
+ The bots know 9,913 loops: the common cEDH wins and Commander Spellbook's table of popular combos.
+Caps, like MTG Arena
+ 10,000 mana at most 
+ 1,000,000 power, toughness and +1/+1 counters at most 
+ 300 tokens of each kind a player 
+ A capped number reads "10,000 (cap)". A game that gets there was won long before; the caps keep a runaway loop from freezing the page.
+What the bots don't do yet
+ A card the bots cannot play counts for nothing, so every result is a floor. Here is what they leave out or only
+ approximate, so a result can be weighed for what it is ( measured 2027-01-02 on the engine of commit d649df247, with the card data of 2027-01-01 ).
+What "fully played" means
+ A card is fully played when the bots play every line of its text. In four-player games that is
+ 999 of the top 1,000 fully, 1 in part and 0 not at all , and 27,982 of all 32,654 cards (85.7%) ;
+ in solo games 833 fully, 44 in part and 123 not at all of the top 1,000. A line played in part does
+ nothing; a card not played at all stays in hand. Fully played isn't played well, and some are estimates (Fact or Fiction, Rhystic Study).
+The table
+ No politics, deals or bluffing, and the bots never look at hidden cards or guess them. Votes aren't read
+ ( Top 1,000: none; all cards: 40 (28 fully played) ), nor the initiative and dungeons
+ ( Top 1,000: none; all cards: 66 (59 fully played) ). Another player's choice is a fixed rule
+ ( Top 1,000: 5 (5 fully played); all cards: 141 (88 fully played) ),
+ and the opponents are three of the 25 precons, drawn again every game.
+Solo-only effects and the caps
+ In the solo speed test the other players are dummies: a line that needs an opponent does nothing
+ ( 255 of the top 1,000 cards have one; 255 of them are
+ played in four-player games), and the answers are never cast ( 123 of the top 1,000 ). A solo game
+ stops at turn 15; a four-player game still going after turn 40 is a draw for the players still in.
+Mulligans
+ By a fixed hand score, the same for every deck: 2 to 5 lands, 3 mana counting cheap ramp, and something to cast early. The first
+ mulligan is free and a hand never goes below five cards. The bots don't mulligan for a combo piece or for the matchup.
+How attackers pick a target
+ One player each combat: everything at a player the attack can put out, else the opponent with the best score (power on the board,
+ a commander out, life lost, who hit this bot last, the damage past its blockers, the monarch, minus attack taxes). Only creatures
+ that survive the likely blocks attack, and a combo deck keeps its creatures home through round 8.
+Blocks and removal
+ One blocker per attacker, two when together they kill it, more only to chump a lethal attack. No stack: a removal spell, a wipe or
+ a big threat gets one answer from the player it hurts. Counterspells only for what matters; removal at set moments, on the biggest
+ threat.
+Loops and caps
+ Loops aren't played out: they become a state. The bots know 9,913 loops from Commander Spellbook; one outside
+ that table isn't recognized. Amounts are capped like MTG Arena: 10,000 mana; 1,000,000 power, toughness and counters; 300 tokens of
+ each kind; 100 casts or returns of one card a turn.
+The lines the reader doesn't read yet
+ Keywords and ability words (engine C's lane): 0 of the top 1,000 cards; over all cards the ones that
+ hold back the most are threshold (19), converge (11) and banding (10) . Other lines (engine B's lane):
+ 0 of the top 1,000 ; by kind, a spell's effect (965), activated ability (897) and static ability (560) .
+Every card, by how the bots play it
+ Four-player games, the most played cards first. Each opens the card.
+ 27,982 Fully played 
+ 0 New, not tested yet 
+ 3,109 Played in part 
+ 1,563 Not played 
+ Opened through the site, the cards show here.
+ Show more See all in Card search 
+The top 1,000 cards the bots don't fully play
+ Card by card, by the line the bots don't read; a dashed card isn't played at all, the others in part. Each opens the card.
+ Opened through the local server (Start MTG Site.cmd), the cards show here, read from docs/not-modelled.md.
+ From docs/not-modelled.md, updated with every engine merge.
+How we check the bots
+ The Card check says, for every card, whether the bots play it fully, in part or not at all. Fully played in four-player games:
+ 999 of the 1,000 most played Commander cards, 85.7% of all
+ 32,654 Commander-legal cards, and 673 of 682 cards in the owner's decks.
+ The XMage agreement. XMage is an open-source Magic rules engine (MIT license). We use it only as an answer key: for every card
+ line the bots play, what our reader thinks it does (when, what, how many, under which condition) against what XMage's code says.
+ 92.6% of 30,668 lines agree. No XMage code runs on this site.
+ The rules tests read every card of the test decks line by line ( 1,887 cards,
+ 1,886 fully played in four-player games) and keep each line's verdict: a change that reads a card
+ differently fails until it is meant. XMage's own card tests run against our bots too, and the rules were checked against the
+ Comprehensive Rules.
+ The referee is a separate check that plays sample games with the owner's decks and the precons and checks every action against
+ the rulebook: summoning sickness, mana paid, legal attacks and blocks, damage, state-based actions, timing, triggers and zones. What it
+ finds goes to the engine work that fixes it.
+ Every change to the bots passes the full test suite in a clean copy before it reaches the site, and the numbers on this page
+ come with it.
+Reading a deck card
+ Games won : your share of the games, its ± band, and the table's shares next to it. 25% is a fair share.
+ Violet numbers and marks: "with this change", where a change the bots tested takes the numbers.
+ Power : about 100 is a precon (bracket 2); 300 and more plays like bracket 5. It comes from the games against the precons.
+ Mana by turn : lands and ramp each turn against what the deck's curve asks for; a colored dot marks a turn stuck on that color.
+ How it plays : five bars from the games, each with its word. Hover over a bar, focus it or tap it for its reason, from your test's own
+ numbers; How we measure says what each one counts.
+How we measure
+ Each bar on a deck card counts something in your test's own games, and its word says where that number falls on a fixed scale. A bar's
+ reason says what was counted, your number, a detail from the same games, what the precons we test against get and the scale, then
+ where it comes from: the last test, the games it counted and its seed. The precons' numbers come from 300 games each in seat 0 against
+ a table drawn every game from the other precons (November 4, 2026). Mana base,
+ consistency, efficiency and interaction have fixed cut-offs; win conditions' words sit a step either side of the precons' number.
+Mana base
+ The games where turns 1 to 5 went by without a spell waiting for a color or a tapped land holding one back.
+ The precons we test against reach 62%. Shaky is under 70%, Workable from 70%, Consistent from 85%, Rock solid from 95%.
+Consistency
+ The games that kept a hand with at most one mulligan (the first is free) and had neither a land screw (no land to play on 2 or more of the first 5 turns) nor a flood (a turn from 5 to 8 that ended with 2 or more lands in hand and 3 or more mana unused).
+ The precons we test against reach 71%. Streaky is under 70%, Steady from 70%, Consistent from 80%, Clockwork from 90%.
+Efficiency
+ Of the mana you had on turns 2 to 6, the share you spent.
+ The precons we test against reach 85%. Loose is under 80%, Even from 80%, Smooth from 90%, Sharp from 95%.
+Interaction
+ The answers you cast a game: removal, wipes, counterspells and protection. Counted in answers a game: 0.3 a game is Light whatever other decks do.
+ The precons we test against cast 1.13 a game. Light is under 0.5 a game, Enough from 0.5, Ready from 1, Loaded from 1.5; the bar is full at 2.
+Win conditions
+ The games where you put at least one opponent out.
+ The precons we test against reach 43%. Rarely is under 33.2%, Sometimes from 33.2%, Often from 53.2%, Most games from 63.2%.
+Games won
+ Your share of the games. 25% is a fair share at a table of four; with your own target win rate in Your plan, the same steps around it.
+ Room to grow is under 20%, A fair table from 20%, Ahead from 30%, Dominating from 40%.
+Card impact
+ Card impact sits under a deck card's "What the games say about themselves": Most impact, Least impact and the table of every card. It is
+ not a bar. Each card gets one number, in points:
+ impact = win % in the games where the card was seen by turn 6, minus win % in the games where it was not.
+ The same turn on both sides. Seen means seen by turn 6: in the opening hand, drawn, or put in the hand any other way (your commander counts as seen in every game). A game that goes long shows you more cards, and for many decks a long game is a lost one. Counting a card as seen whenever it turned up would favor the cards that show early in short games and blame the ones that arrive late, and that is where a card that draws cards gets hurt. Cutting both sides at turn 6 gives every card the same chance to be seen: a card that arrives on turn 9 counts as not seen. On a fast table, where fewer than three games in four are still going at turn 6, the turn comes down (to 3 at the earliest); the card says which turn it used.
+ Only games you were still in. A player who is put out early sees fewer cards, so those games would make every card look good. The games where you were out by that turn are left out of both sides.
+ A band for luck. Each number has a 95% band: the real number could be anywhere inside it. For a deck that wins about 15% of its games, a card seen in 100 of them has a band of about 8 points; a rarer card, a wider one. A card is listed in Most impact or Least impact only when its number is beyond its band, and a card seen in fewer than 30 games, or missed in fewer than 30, has no number.
+ What it does not say. It says where a card turns up in wins, not that the card won them. A card whose work comes later (one that draws cards, a mana sink) is measured by when it arrives, not by what it does after turn 6, so the table also shows the win % when the card was cast and when it was seen and not cast.
+ An example. In 600 games of one of our test decks, Sylvan Library scored -2 ±7 counting it whenever it turned up and -8 ±7 by turn 6, while the ramp spell Rampant Growth went from -2 ±7 to -7 ±7 the same way. A card that draws cards falls with the cards that do not, so the table's luck, not a penalty for drawing, explains it; Esper Sentinel stayed at 0 and Garruk's Uprising went from +13 ±9 to +9 ±10.
+ XMage (MIT License) as the answer key: CREDITS.md. Combos data from Commander Spellbook, commanderspellbook.com. Card data
+ and images from Scryfall.
+ spell analytics 
+ About 
+ Contact 
+ What's new 
+ How we test 
+ Calibration 
+ Creators 
+ Commander rules 
+ Your data 
+ Privacy 
+ Terms 
+ Feedback 
+ Support the site 
+ Spellanalytics on Discord , Instagram , TikTok and Facebook .
+ Spellanalytics is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. Card data by Scryfall. Combos data from Commander Spellbook, commanderspellbook.com. Bot plays are checked against XMage's card implementations (MIT).
+ Card data and images from Scryfall, scryfall.com: nothing of theirs is behind a paywall here. Suggestions data from EDHREC, edhrec.com. Found a problem or a card the bots play wrong? hello@spellanalytics.com 

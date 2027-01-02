@@ -1,0 +1,2 @@
+== modo padrao: 26 variantes; escrito resumos/tabela_candidatas_N10000_padrao.md
+== modo resiliencia: 26 variantes; escrito resumos/tabela_candidatas_N10000_resiliencia.md

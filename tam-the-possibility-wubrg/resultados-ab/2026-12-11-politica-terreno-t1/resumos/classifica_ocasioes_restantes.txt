@@ -1,0 +1,12 @@
+simulador: /home/user/MTG-Code/tam-the-possibility-wubrg/tam_goldfish_v1.py
+('T1', 'fetch_para_virado', 'nao_importante') 19
+('T1', 'terreno_virado_da_mao', 'nao_importante') 29
+total 48
+('T1', 'fetch_para_virado', 'nao_importante')
+    (76, 'Zagoth Triome', ['Starting Town', 'Command Tower'], ['Starting Town', 'Saheeli, Sublime Artificer', 'Way of the Wildspeaker', 'Command Tower', 'Sanctum Lurker', 'Oath of Nissa', 'Wooded Foothills', 'Mossfire Valley'])
+    (212, "Spara's Headquarters", ['Undergrowth Stadium', 'Spire Garden'], ['Dreamtide Whale', 'Oath of Nissa', 'Chromatic Orrery', 'Undergrowth Stadium', 'Teferi, Hero of Dominaria', 'Verdant Catacombs', 'Tezzeret the Seeker', 'Spire Garden'])
+    (218, "Spara's Headquarters", ['Boseiju, Who Endures', 'Spire Garden'], ['Boseiju, Who Endures', 'Oath of Nissa', 'Wooded Foothills', 'Spire Garden', 'Arcane Signet', 'Leyline Immersion', 'The Eternal Wanderer', 'Way of the Pyromancer'])
+('T1', 'terreno_virado_da_mao', 'nao_importante')
+    (3, 'Indatha Triome', ['City of Brass'], ['City of Brass', 'Oath of Nissa', 'Indatha Triome', 'Mossfire Valley', 'Teferi, Temporal Archmage', 'Baxter Building', 'Chandra, Legacy of Fire', 'Tezzeret the Seeker'])
+    (78, 'Ketria Triome', ['Rejuvenating Springs', 'Yavimaya, Cradle of Growth'], ['Ketria Triome', 'Oath of Nissa', 'Way of the Deathbringer', 'Rejuvenating Springs', 'Chandra, Legacy of Fire', 'Yavimaya, Cradle of Growth', 'All Will Be One', "Teferi's Talent"])
+    (100, 'Indatha Triome', ['Overgrown Tomb', 'Yavimaya, Cradle of Growth'], ['Oath of Nissa', 'Staff of Compleation', 'Twilight Mire', 'Indatha Triome', 'Overgrown Tomb', 'Yavimaya, Cradle of Growth', 'Kasmina, Enigma Sage', "Liliana's Talent"])

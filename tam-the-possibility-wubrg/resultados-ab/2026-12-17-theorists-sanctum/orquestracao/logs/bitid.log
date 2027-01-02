@@ -1,0 +1,5 @@
+Bit-identidade com a LISTA ATUAL (Sanctum fora da biblioteca): N=20000 por modo, sementes 5_000_000+i; impressao digital do resultado INTEIRO. ANTES = snapshot (3910548); OFF = arquivo vivo com {'SANCTUM_BEHOLD': False, 'SANCTUM_EMPOWER': False, 'SANCTUM_EMPOWER_MAIN1': False}; ON = arquivo vivo com {'SANCTUM_BEHOLD': True, 'SANCTUM_EMPOWER': True, 'SANCTUM_EMPOWER_MAIN1': True}.
+padrao: OFF x ANTES: N=20000 partidas diferentes=0 -> BIT-IDENTICO
+padrao: ON x ANTES: N=20000 partidas diferentes=0 -> BIT-IDENTICO
+resiliencia: OFF x ANTES: N=20000 partidas diferentes=0 -> BIT-IDENTICO
+resiliencia: ON x ANTES: N=20000 partidas diferentes=0 -> BIT-IDENTICO

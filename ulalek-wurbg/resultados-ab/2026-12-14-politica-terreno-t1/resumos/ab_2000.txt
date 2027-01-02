@@ -1,0 +1,66 @@
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo padrao
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1929 (96.5%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.2375       0.2385      +0.0010 ±0.0020  
+  *tapped_land_first_plays_total                0.0800       0.0960      +0.0160 ±0.0055  
+  *tapped_land_skipped_for_play_total           0.0625       0.0120      -0.0505 ±0.0122  
+   len_battlefield                             14.9635      14.9645      +0.0010 ±0.0065  
+   len_hand                                     3.0120       3.0095      -0.0025 ±0.0064  
+   ramp_pieces_resolved_total                   2.1435       2.1420      -0.0015 ±0.0017  
+   ruins_oran_rief_counters_total               0.4975       0.5010      +0.0035 ±0.0040  
+   ulalek_cc_payments_safe                      1.6315       1.6350      +0.0035 ±0.0049  
+   echoes_spell_copies_total                    0.2180       0.2195      +0.0015 ±0.0022  
+   ulalek_cc_payments_risky                     0.0455       0.0440      -0.0015 ±0.0022  
+   ulalek_cc_declined_but_had_true_c            0.7620       0.7595      -0.0025 ±0.0038  
+   roaming_throne_doubles_total                 0.3100       0.3150      +0.0050 ±0.0098  
+   conduit_used_this_turn                       0.6215       0.6205      -0.0010 ±0.0020  
+   flash_online_turns                           1.4755       1.4750      -0.0005 ±0.0010  
+   len_graveyard                                3.1455       3.1450      -0.0005 ±0.0010  
+   proxy_life_gained_total                      0.7760       0.7780      +0.0020 ±0.0039  
+   restricted_bonus_used_this_turn              0.2180       0.2175      -0.0005 ±0.0010  
+   restricted_land_bonus_total                  0.7270       0.7265      -0.0005 ±0.0010  
+   spawn_tokens_available                       0.2440       0.2430      -0.0010 ±0.0020  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1921 (96.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.2375       0.2390      +0.0015 ±0.0022  
+  *tapped_land_first_plays_total                0.0800       0.0970      +0.0170 ±0.0057  
+  *tapped_land_skipped_for_play_total           0.0625       0.0070      -0.0555 ±0.0127  
+   len_battlefield                             14.9635      14.9580      -0.0055 ±0.0128  
+   len_hand                                     3.0120       3.0110      -0.0010 ±0.0068  
+   ramp_pieces_resolved_total                   2.1435       2.1420      -0.0015 ±0.0017  
+   ulalek_cc_declined_but_had_true_c            0.7620       0.7575      -0.0045 ±0.0053  
+   flash_online_turns                           1.4755       1.4735      -0.0020 ±0.0024  
+   len_graveyard                                3.1455       3.1445      -0.0010 ±0.0014  
+   restricted_bonus_used_this_turn              0.2180       0.2170      -0.0010 ±0.0014  
+   restricted_land_bonus_total                  0.7270       0.7260      -0.0010 ±0.0014  
+   spawn_tokens_available                       0.2440       0.2420      -0.0020 ±0.0028  
+   proxy_removal_total                          0.3150       0.3115      -0.0035 ±0.0049  
+   conduit_used_this_turn                       0.6215       0.6200      -0.0015 ±0.0022  
+   echoes_spell_copies_total                    0.2180       0.2195      +0.0015 ±0.0022  
+   ruins_oran_rief_counters_total               0.4975       0.5005      +0.0030 ±0.0044  
+   ulalek_cc_payments_risky                     0.0455       0.0440      -0.0015 ±0.0022  
+   len_library                                 79.8715      79.8790      +0.0075 ±0.0125  
+   mana_spent_this_turn                         7.3875       7.3755      -0.0120 ±0.0213  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1995 (99.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+   tapped_land_first_plays_total                0.0800       0.0790      -0.0010 ±0.0014  
+  *tapped_land_skipped_for_play_total           0.0625       0.0660      +0.0035 ±0.0032  
+   len_battlefield                             14.9635      14.9640      +0.0005 ±0.0022  
+   len_hand                                     3.0120       3.0115      -0.0005 ±0.0010  
+   ruins_oran_rief_counters_total               0.4975       0.4965      -0.0010 ±0.0014  
+   spawn_tokens_created_total                   2.2090       2.2125      +0.0035 ±0.0060  
+   glaring_fleshraker_damage_total              2.1135       2.1225      +0.0090 ±0.0158  
+   bonus_mana_pool                              0.7320       0.7340      +0.0020 ±0.0039  
+   conduit_used_this_turn                       0.6215       0.6210      -0.0005 ±0.0010  
+   flash_online_turns                           1.4755       1.4760      +0.0005 ±0.0010  
+   len_library                                 79.8715      79.8710      -0.0005 ±0.0010  
+   len_loyalty                                  0.0985       0.0990      +0.0005 ±0.0010  
+   mana_spent_this_turn                         7.3875       7.3885      +0.0010 ±0.0020  
+   roaming_throne_doubles_total                 0.3100       0.3175      +0.0075 ±0.0147  
+   ugin_activations_total                       0.2045       0.2050      +0.0005 ±0.0010  
+   ugin_cards_exiled_stuck_total                0.2045       0.2050      +0.0005 ±0.0010  
+   ugin_minus3_skipped_no_target_total          0.2045       0.2050      +0.0005 ±0.0010  
+   ugin_plus1_total                             0.2045       0.2050      +0.0005 ±0.0010  

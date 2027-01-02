@@ -1,0 +1,24 @@
+Efeito do bug 'Shrine Token contada como lendaria' na base do Hei Bai (v1 = simulador antes da correcao; v2 = depois), N=2.000 pareado, sementes 6.000.000+; modo padrao e resiliencia.
+
+## modo padrao
+fichas criadas (sem teto)                  v1     74.974  v2     61.265  v2-v1   -13.709 ±3.370*
+fichas ate o T8 (teto 60)                  v1     16.313  v2     15.765  v2-v1    -0.547 ±0.105*
+P(fichas>=10 no T7) (pp)                   v1     28.500  v2     27.800  v2-v1    -0.700 ±0.365*
+P(fichas>=20 no T8) (pp)                   v1     28.500  v2     27.050  v2-v1    -1.450 ±0.524*
+P(dano mesa>=40 no T8) (pp)                v1     35.050  v2     35.000  v2-v1    -0.050 ±0.098
+P(dano mesa>=120 no T8) (pp)               v1     15.850  v2     15.700  v2-v1    -0.150 ±0.170
+dano mesa ate o T8 (teto 300)              v1     58.377  v2     58.171  v2-v1    -0.206 ±0.191*
+Shrines no T8 (teto 12)                    v1      5.064  v2      5.064  v2-v1    +0.000 ±0.000
+partidas com fichas criadas identicas entre v1 e v2: 1690 de 2000
+
+## modo resiliencia
+fichas criadas (sem teto)                  v1     12.033  v2     10.623  v2-v1    -1.409 ±0.761*
+fichas ate o T8 (teto 60)                  v1      7.060  v2      6.809  v2-v1    -0.251 ±0.087*
+P(fichas>=10 no T7) (pp)                   v1     10.650  v2     10.100  v2-v1    -0.550 ±0.324*
+P(fichas>=20 no T8) (pp)                   v1      8.050  v2      7.750  v2-v1    -0.300 ±0.310
+P(dano mesa>=40 no T8) (pp)                v1     13.950  v2     13.900  v2-v1    -0.050 ±0.219
+P(dano mesa>=120 no T8) (pp)               v1      3.200  v2      3.200  v2-v1    +0.000 ±0.000
+dano mesa ate o T8 (teto 300)              v1     21.163  v2     21.028  v2-v1    -0.135 ±0.171
+Shrines no T8 (teto 12)                    v1      2.957  v2      2.962  v2-v1    +0.005 ±0.013
+partidas com fichas criadas identicas entre v1 e v2: 1848 de 2000
+

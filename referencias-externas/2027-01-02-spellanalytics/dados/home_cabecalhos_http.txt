@@ -1,0 +1,22 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Sat, 02 Jan 2027 04:30:44 GMT
+content-type: text/html
+alt-svc: h3=":443"; ma=86400
+cache-control: no-cache
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3ABR8Y0DylAcZf7GW4GSSntVPkjEXXX8s%2BPsI%2FFDHer%2BWo35z9cDwded3l2oTC8GN1UuR%2FCpm6tJyBzZFD6BbekdUdF2RMzhzjksAYofzfRZxk%2FlTyski9qyco6CiSSEOwjA8b1Ns%3D"}]}
+content-security-policy: default-src 'self'; script-src 'self' 'sha256-Loil95fucJRHn4AyKyRrehImaac9fChjpYQjoUgwV2I=' 'sha256-vMhBUKayMazsW8fd+XeIzlMqAtYImSVuejO/wmx8YAI=' 'sha256-uK3yxKHqfVi6POWg5jWBxnq+VpTj+5T1jad97svIlJk=' https://www.googletagmanager.com https://tagmanager.google.com; style-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://tagmanager.google.com https://fonts.googleapis.com; img-src 'self' data: blob: https://cards.scryfall.io https://svgs.scryfall.io https://*.google-analytics.com https://*.googletagmanager.com https://ssl.gstatic.com https://www.gstatic.com; connect-src 'self' https://api.scryfall.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; font-src 'self' https://fonts.gstatic.com data:; worker-src 'self'; frame-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+last-modified: Sat, 02 Jan 2027 04:23:23 GMT
+link: <https://cards.scryfall.io>; rel=preconnect
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+referrer-policy: strict-origin-when-cross-origin
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a73707b20c9561f8-ORD
+

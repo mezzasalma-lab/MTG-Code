@@ -1,0 +1,2 @@
+inicio ab_t2 00:33:25
+ab_t2 fim rc=0 00:53:00

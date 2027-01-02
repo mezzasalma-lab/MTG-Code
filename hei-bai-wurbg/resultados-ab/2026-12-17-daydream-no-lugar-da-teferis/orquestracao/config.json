@@ -1,0 +1,47 @@
+{
+ "_comentario": "Rodada 2026-12-17 (Daydream no lugar da Teferi's Protection). flags_off = as 7 chaves NOVAS desligadas (as 7 de 2026-12-16 ficam no padrao ligado, igual ao snapshot = HEAD a44b5d9). O A/B usa ab_hei_bai.py, nao o `ab` deste driver.",
+ "flags_off": {
+  "COMMANDER_ETB_ON_BLINK": false,
+  "BLINK_NEW_OBJECT_SICK": false,
+  "BLINK_PREFERS_COMMANDER": "off",
+  "BLINK_PASS2": false,
+  "BLINK_TARGET_AT_CAST": false,
+  "BLINK_X_NO_TOKENS": false,
+  "REBOUND_TRIGGERS_KITTEN": false
+ },
+ "flags_depois": {
+  "COMMANDER_ETB_ON_BLINK": true,
+  "BLINK_NEW_OBJECT_SICK": true,
+  "BLINK_PREFERS_COMMANDER": "safe",
+  "BLINK_PASS2": true,
+  "BLINK_TARGET_AT_CAST": true,
+  "BLINK_X_NO_TOKENS": true,
+  "REBOUND_TRIGGERS_KITTEN": true
+ },
+ "ignora_campos": [
+  "commander_entered_turn",
+  "commander_tapped",
+  "commander_blinks_total",
+  "commander_etb_shrines_total",
+  "commander_blink_etb_shrines_total",
+  "daydream_casts_total",
+  "daydream_flashbacks_total",
+  "daydream_counters_total"
+ ],
+ "ignora_se_ligada": [],
+ "sensibilidade": {},
+ "turns": 8,
+ "extra": null,
+ "destaque": [
+  "commander_cast_turn__ate_T3",
+  "commander_cast_turn__ate_T5",
+  "blinks_total",
+  "tokens_created_total",
+  "cards_drawn_extra",
+  "commander_blinks_total",
+  "commander_etb_shrines_total"
+ ],
+ "deck": "hei-bai-wurbg",
+ "sim": "heibai_goldfish_v1.py",
+ "snapshot": "codigo/heibai_goldfish_v1_antes.py"
+}

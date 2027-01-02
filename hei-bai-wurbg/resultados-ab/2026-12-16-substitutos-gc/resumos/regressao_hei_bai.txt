@@ -1,0 +1,159 @@
+Regressao Hei Bai (substitutos de Game Changer): sementes 5000000+i, 8 turnos; atual N=20000, matriz N=1000 por variante e modo
+(0 excecoes e 0 'carta acima do baralho'/'campos negativos' esperados; diferente de 0 tem de ser lido a mao)
+lista atual, chaves LIGADAS (padrao do arquivo)                padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, chaves LIGADAS (padrao do arquivo)                resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, chaves DESLIGADAS (comportamento do snapshot)     padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, chaves DESLIGADAS (comportamento do snapshot)     resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Honden of Infinite Rage                         padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Honden of Infinite Rage                         resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Honden of Cleansing Fire                        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Honden of Cleansing Fire                        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Honden of Night's Reach                         padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Honden of Night's Reach                         resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Go-Shintai of Boundless Vigor                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Go-Shintai of Boundless Vigor                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Sanctum of Tranquil Light                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Sanctum of Tranquil Light                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Cloudshift                                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Cloudshift                                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Flicker of Fate                                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Flicker of Fate                                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Soulherder                                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Soulherder                                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Eidolon of Blossoms                             padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Eidolon of Blossoms                             resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Setessan Champion                               padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Setessan Champion                               resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Jukai Naturalist                                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Jukai Naturalist                                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Chromatic Lantern                               padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Chromatic Lantern                               resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Fellwar Stone                                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Fellwar Stone                                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Rampant Growth                                  padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Rampant Growth                                  resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Artifact                          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Artifact                          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Enchantment                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Enchantment                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Creature 4                        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Creature 4                        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Creature 5                        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Creature 5                        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Instant                           padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Instant                           resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Honden of Infinite Rage                    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Honden of Infinite Rage                    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Honden of Cleansing Fire                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Honden of Cleansing Fire                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Honden of Night's Reach                    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Honden of Night's Reach                    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Go-Shintai of Boundless Vigor              padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Go-Shintai of Boundless Vigor              resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Sanctum of Tranquil Light                  padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Sanctum of Tranquil Light                  resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Cloudshift                                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Cloudshift                                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Flicker of Fate                            padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Flicker of Fate                            resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Soulherder                                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Soulherder                                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Eidolon of Blossoms                        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Eidolon of Blossoms                        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Setessan Champion                          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Setessan Champion                          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Jukai Naturalist                           padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Jukai Naturalist                           resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Chromatic Lantern                          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Chromatic Lantern                          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Fellwar Stone                              padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Fellwar Stone                              resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Rampant Growth                             padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Rampant Growth                             resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Artifact                     padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Artifact                     resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Enchantment                  padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Enchantment                  resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Creature 4                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Creature 4                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Creature 5                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Creature 5                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Instant                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Instant                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Honden of Infinite Rage                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Honden of Infinite Rage                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Honden of Cleansing Fire                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Honden of Cleansing Fire                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Honden of Night's Reach                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Honden of Night's Reach                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Go-Shintai of Boundless Vigor                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Go-Shintai of Boundless Vigor                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Sanctum of Tranquil Light                     padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Sanctum of Tranquil Light                     resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Cloudshift                                    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Cloudshift                                    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Flicker of Fate                               padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Flicker of Fate                               resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Soulherder                                    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Soulherder                                    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Eidolon of Blossoms                           padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Eidolon of Blossoms                           resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Setessan Champion                             padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Setessan Champion                             resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Jukai Naturalist                              padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Jukai Naturalist                              resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Chromatic Lantern                             padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Chromatic Lantern                             resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Fellwar Stone                                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Fellwar Stone                                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Rampant Growth                                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Rampant Growth                                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Artifact                        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Artifact                        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Enchantment                     padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Enchantment                     resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Creature 4                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Creature 4                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Creature 5                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Creature 5                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Instant                         padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Instant                         resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Infinite Rage                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Infinite Rage                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Cleansing Fire                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Cleansing Fire                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Night's Reach                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Night's Reach                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Go-Shintai of Boundless Vigor           padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Go-Shintai of Boundless Vigor           resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Sanctum of Tranquil Light               padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Sanctum of Tranquil Light               resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Cloudshift                              padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Cloudshift                              resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Flicker of Fate                         padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Flicker of Fate                         resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Soulherder                              padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Soulherder                              resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Eidolon of Blossoms                     padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Eidolon of Blossoms                     resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Setessan Champion                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Setessan Champion                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Jukai Naturalist                        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Jukai Naturalist                        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Chromatic Lantern                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Chromatic Lantern                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Fellwar Stone                           padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Fellwar Stone                           resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Rampant Growth                          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Rampant Growth                          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Artifact                  padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Artifact                  resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Enchantment               padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Enchantment               resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Creature 4                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Creature 4                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Creature 5                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Creature 5                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Instant                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Instant                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Linhas com excecoes != 0: 0 de 156; linhas com 'carta acima do baralho' != 0: 0 de 156

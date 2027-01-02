@@ -1,0 +1,4 @@
+Bit-identidade do simulador do Toph: lista atual, simulador NOVO (arquivo vivo, com as candidatas registradas e CAST_LEAVES_ZONE_BEFORE_PAY = True) x snapshot ANTERIOR (codigo/toph_goldfish_v1_antes.py, sha256 5f86dac1445ffd34584132e82492824c39ed030d968b60ebe542f237b6514ff1).
+Comando: python3 -I orquestracao/bitid_toph.py 20000 0   (sementes 0..19999 nos dois modos, 8 turnos; compara o estado final inteiro, incluindo o estado do RNG, e o log)
+Resultado (bruto da execucao, 2026-12-16): checked 40000 diverge 0 {}
+Leitura: checked 40000 = 20000 x 2 modos; diverge 0 = nenhuma partida da lista atual mudou com o codigo novo (inclusive com o conserto de zona do cast ligado).

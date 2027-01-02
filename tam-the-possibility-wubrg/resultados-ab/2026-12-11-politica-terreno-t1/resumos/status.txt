@@ -1,0 +1,7 @@
+23:39:45 inicio
+23:40:06 smoke fim
+00:06:42 ab fim
+00:16:12 regressao fim
+00:31:51 bitident fim
+00:33:25 determinismo fim
+00:33:25 tudo fim

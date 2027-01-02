@@ -1,0 +1,371 @@
+{
+ "busca": [
+  {
+   "url": "https://archidekt.com/api/decks/v3/?commanderName=Toph%2C%20the%20First%20Metalbender&orderBy=-viewCount&pageSize=50&page=1",
+   "n": 60,
+   "count": 1000
+  }
+ ],
+ "escolhidos": [
+  {
+   "id": 16258887,
+   "name": "The Earth Bending Machine",
+   "updatedAt": "2026-06-27T19:45:05.584375Z",
+   "createdAt": "2025-09-25T19:48:54.736109Z",
+   "viewCount": 34956,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 5996567,
+   "name": "Toph, the First Metalbender",
+   "updatedAt": "2026-12-14T17:38:39.449216Z",
+   "createdAt": "2023-11-28T07:44:00.605956Z",
+   "viewCount": 25010,
+   "edhBracket": 5,
+   "size": 100
+  },
+  {
+   "id": 17368282,
+   "name": "ATLA Book 2: Earth aka Toph Finally Gets Her Lifechanging Field Trip with Zuko",
+   "updatedAt": "2025-11-11T22:58:05.235399Z",
+   "createdAt": "2025-11-11T20:58:49.796912Z",
+   "viewCount": 21377,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17888732,
+   "name": "Toph the First Metalbender",
+   "updatedAt": "2025-12-04T06:20:39.298981Z",
+   "createdAt": "2025-12-02T22:48:17.053430Z",
+   "viewCount": 19469,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17824522,
+   "name": "Upping the Average: Toph, the First Metalbender",
+   "updatedAt": "2025-12-08T18:39:11.726668Z",
+   "createdAt": "2025-11-30T08:16:34.152552Z",
+   "viewCount": 16362,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 15283301,
+   "name": "Toph, the First Metalbender 1.0",
+   "updatedAt": "2025-08-15T16:54:03.715624Z",
+   "createdAt": "2025-08-14T20:46:23.627924Z",
+   "viewCount": 15365,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 15231919,
+   "name": "Toph, the first metal bender",
+   "updatedAt": "2025-08-28T15:58:47.727042Z",
+   "createdAt": "2025-08-12T19:32:22.299346Z",
+   "viewCount": 13285,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 15296372,
+   "name": "Heavy Metal Toph",
+   "updatedAt": "2026-12-14T22:34:36.966178Z",
+   "createdAt": "2025-08-15T10:29:59.572315Z",
+   "viewCount": 11663,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17154005,
+   "name": "Toph, the First Metalbender - Pillow Fort-Teen/Full EDHREC Deck Tech",
+   "updatedAt": "2025-12-09T02:01:55.802830Z",
+   "createdAt": "2025-11-02T21:30:08.177684Z",
+   "viewCount": 9351,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 15232815,
+   "name": "Toph, the First Metalbender - \"Earthbend, Landfall, Artifacts\"",
+   "updatedAt": "2025-12-27T08:04:04.200978Z",
+   "createdAt": "2025-08-12T20:13:22.122601Z",
+   "viewCount": 8442,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 15796774,
+   "name": "Toph, the Metalbender Commander Deck Tech - Going Universes Beyond-Toph",
+   "updatedAt": "2025-09-05T10:33:58.921475Z",
+   "createdAt": "2025-09-05T10:33:57.471899Z",
+   "viewCount": 6880,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17735802,
+   "name": "Toph, the First Metalbender - I am Melonlord",
+   "updatedAt": "2025-11-30T18:32:13.490958Z",
+   "createdAt": "2025-11-26T14:49:07.529394Z",
+   "viewCount": 6845,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 16428901,
+   "name": "Toph Gearhulks*",
+   "updatedAt": "2026-12-10T07:46:09.679713Z",
+   "createdAt": "2025-10-02T22:25:16.456588Z",
+   "viewCount": 6460,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 15464527,
+   "name": "Toph, Artifacts-Landfall",
+   "updatedAt": "2026-01-01T19:29:15.039813Z",
+   "createdAt": "2025-08-22T08:43:09.588209Z",
+   "viewCount": 6120,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17331422,
+   "name": "Toph the First Metalbender",
+   "updatedAt": "2025-11-13T11:22:14.344426Z",
+   "createdAt": "2025-11-10T08:19:09.676585Z",
+   "viewCount": 5956,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 15774343,
+   "name": "[150\u20ac Budget] Metal Fall (Toph, Landfall/Artifacts)",
+   "updatedAt": "2026-11-03T12:17:33.871699Z",
+   "createdAt": "2025-09-04T10:10:49.301835Z",
+   "viewCount": 5533,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 20746055,
+   "name": "ATLA Commanders",
+   "updatedAt": "2026-05-01T23:08:31.129786Z",
+   "createdAt": "2026-03-12T02:08:36.960728Z",
+   "viewCount": 5083,
+   "edhBracket": null,
+   "size": 117
+  },
+  {
+   "id": 17419439,
+   "name": "Toph, the First Metalbender",
+   "updatedAt": "2025-11-17T21:19:50.328607Z",
+   "createdAt": "2025-11-14T01:05:34.518423Z",
+   "viewCount": 5035,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 19177057,
+   "name": "Power Metal",
+   "updatedAt": "2026-12-14T11:02:37.552165Z",
+   "createdAt": "2026-01-20T21:31:22.262072Z",
+   "viewCount": 4771,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 15441785,
+   "name": "\u201cI am not Toph, I am Melon Lord!\u201d - Toph, the First Metalbender",
+   "updatedAt": "2026-12-15T18:21:35.699751Z",
+   "createdAt": "2025-08-21T11:18:20.809270Z",
+   "viewCount": 4255,
+   "edhBracket": 5,
+   "size": 101
+  },
+  {
+   "id": 17444823,
+   "name": "melon hooligan",
+   "updatedAt": "2026-12-14T03:57:16.429178Z",
+   "createdAt": "2025-11-15T03:59:27.923294Z",
+   "viewCount": 4148,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17456305,
+   "name": "Toph, the First Metalbender (Bracket 3)",
+   "updatedAt": "2025-12-13T01:03:11.648977Z",
+   "createdAt": "2025-11-15T17:32:56.916730Z",
+   "viewCount": 3988,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 15252828,
+   "name": "Surface Pressure",
+   "updatedAt": "2025-08-19T23:45:38.636688Z",
+   "createdAt": "2025-08-13T15:39:42.115795Z",
+   "viewCount": 3781,
+   "edhBracket": 5,
+   "size": 100
+  },
+  {
+   "id": 15632072,
+   "name": "Top 10 Landfall Cards for Toph, the First Metalbender in cEDH - Surface Pressure",
+   "updatedAt": "2025-08-29T10:35:05.386670Z",
+   "createdAt": "2025-08-29T10:35:03.755542Z",
+   "viewCount": 3702,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17762088,
+   "name": "Toph the First A Hole",
+   "updatedAt": "2026-11-16T19:21:51.744045Z",
+   "createdAt": "2025-11-27T16:57:13.959786Z",
+   "viewCount": 3513,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 15627368,
+   "name": "Tophin' It Up!",
+   "updatedAt": "2025-10-09T23:12:36.180847Z",
+   "createdAt": "2025-08-29T03:44:16.758519Z",
+   "viewCount": 3362,
+   "edhBracket": null,
+   "size": 104
+  },
+  {
+   "id": 14862051,
+   "name": "Bending Heaven and Earth",
+   "updatedAt": "2026-12-02T06:20:42.904978Z",
+   "createdAt": "2025-07-28T20:31:40.353051Z",
+   "viewCount": 3350,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17517625,
+   "name": "Toph the first metal bender [4]",
+   "updatedAt": "2026-02-20T00:27:53.908462Z",
+   "createdAt": "2025-11-17T22:32:16.247892Z",
+   "viewCount": 3228,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 17620801,
+   "name": "Toph, Artifact Sacrifice Combo",
+   "updatedAt": "2026-08-15T04:01:03.718952Z",
+   "createdAt": "2025-11-22T02:27:04.715008Z",
+   "viewCount": 3199,
+   "edhBracket": 3,
+   "size": 101
+  },
+  {
+   "id": 24856833,
+   "name": "Toph, the First Metalbender | Fire and Ice - Toffee",
+   "updatedAt": "2026-07-31T10:50:43.477238Z",
+   "createdAt": "2026-07-31T10:50:41.990759Z",
+   "viewCount": 3171,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17086262,
+   "name": "Toph, Metal Manipulation",
+   "updatedAt": "2026-12-15T05:27:29.220623Z",
+   "createdAt": "2025-10-30T18:20:20.975143Z",
+   "viewCount": 3132,
+   "edhBracket": 5,
+   "size": 100
+  },
+  {
+   "id": 17344723,
+   "name": "Toph lands and metal CEDH",
+   "updatedAt": "2026-12-02T09:24:47.406766Z",
+   "createdAt": "2025-11-10T21:54:22.765056Z",
+   "viewCount": 3084,
+   "edhBracket": 5,
+   "size": 100
+  },
+  {
+   "id": 22336997,
+   "name": "Toph the Spoonbender",
+   "updatedAt": "2026-05-12T04:01:19.051522Z",
+   "createdAt": "2026-05-06T03:54:09.805548Z",
+   "viewCount": 2857,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 8008579,
+   "name": "Piezoelectric",
+   "updatedAt": "2026-10-16T11:55:44.081615Z",
+   "createdAt": "2024-06-11T16:55:44.374286Z",
+   "viewCount": 2743,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 18076183,
+   "name": "Toph (Avatar Only)",
+   "updatedAt": "2025-12-10T20:30:17.377553Z",
+   "createdAt": "2025-12-10T20:28:03.320418Z",
+   "viewCount": 2655,
+   "edhBracket": null,
+   "size": 99
+  },
+  {
+   "id": 15578022,
+   "name": "Toph, the Modular Metalbender",
+   "updatedAt": "2025-12-01T12:14:26.069769Z",
+   "createdAt": "2025-08-27T00:40:01.138499Z",
+   "viewCount": 2612,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 15327131,
+   "name": "The Earth Kingdom's Space Program",
+   "updatedAt": "2026-11-15T20:54:12.921652Z",
+   "createdAt": "2025-08-16T18:59:28.649415Z",
+   "viewCount": 2582,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 17799135,
+   "name": "Toph",
+   "updatedAt": "2026-08-13T09:48:11.599421Z",
+   "createdAt": "2025-11-29T07:02:50.207163Z",
+   "viewCount": 2457,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 17535543,
+   "name": "Avatar: The Last of the Meheecans",
+   "updatedAt": "2026-01-04T17:18:24.285893Z",
+   "createdAt": "2025-11-18T16:28:52.591110Z",
+   "viewCount": 2456,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 18424921,
+   "name": "Toph Hella ETB/LTB",
+   "updatedAt": "2026-12-15T02:39:03.430110Z",
+   "createdAt": "2025-12-25T17:52:27.130373Z",
+   "viewCount": 2416,
+   "edhBracket": 3,
+   "size": 100
+  }
+ ]
+}

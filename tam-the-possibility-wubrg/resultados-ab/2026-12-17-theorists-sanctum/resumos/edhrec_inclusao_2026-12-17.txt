@@ -1,0 +1,12 @@
+EDHREC, pagina do comandante Tam, the Possibility (json.edhrec.com/pages/commanders/tam-the-possibility.json), baixada em 2026-12-17: 11413 decks; 274 cartas listadas na pagina (as de baixa inclusao nao aparecem).
+  Theorist's Sanctum             2376 decks =  20.8% | sinergia +0.19
+  Command Tower                 10415 decks =  91.3% | sinergia +0.03
+  Exotic Orchard                 8119 decks =  71.1% | sinergia +0.07
+  Plaza of Heroes                3058 decks =  26.8% | sinergia +0.18
+  Great Hall of the Citadel      1889 decks =  16.6% | sinergia +0.12
+  Karn's Bastion                 5101 decks =  44.7% | sinergia +0.41
+  Sanctum Lurker                 8495 decks =  74.4% | sinergia +0.68
+  Baxter Building              NAO LISTADA na pagina (abaixo do corte de exibicao)
+  Starting Town                NAO LISTADA na pagina (abaixo do corte de exibicao)
+  Flooded Grove                NAO LISTADA na pagina (abaixo do corte de exibicao)
+  Leyline Immersion            NAO LISTADA na pagina (abaixo do corte de exibicao)

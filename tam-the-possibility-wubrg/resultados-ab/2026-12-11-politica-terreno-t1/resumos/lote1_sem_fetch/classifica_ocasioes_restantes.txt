@@ -1,0 +1,27 @@
+simulador: /home/user/MTG-Code/tam-the-possibility-wubrg/resultados-ab/2026-12-11-politica-terreno-t1/codigo/tam_goldfish_v1_LOTE1_sem_fetch.py
+('T1', 'fetch_para_virado', 'importante') 38
+('T1', 'fetch_para_virado', 'nao_importante') 5
+('T1', 'terreno_virado_da_mao', 'nao_importante') 30
+('T2', 'fetch_para_virado', 'importante') 37
+('T2', 'fetch_para_virado', 'nao_importante') 28
+total 138
+('T1', 'fetch_para_virado', 'importante')
+    (130, 'Ketria Triome', ['Bountiful Promenade'], ['Exotic Orchard', 'Bountiful Promenade', 'Noble Hierarch', 'Dihada, Binder of Wills', 'Garruk, Curse Breaker', 'Nissa, Ascended Animist', 'Blasphemous Act', 'Windswept Heath'])
+    (147, 'Ketria Triome', ['Baxter Building', 'Hallowed Fountain'], ['Baxter Building', 'Ichormoon Gauntlet', 'Wooded Foothills', 'Hallowed Fountain', 'Way of the Pyromancer', 'Entrust the Spark', 'Sol Ring', 'Ajani Unrelenting'])
+    (230, 'Ketria Triome', ['Watery Grave'], ['Sol Ring', 'Windswept Heath', 'Watery Grave', 'Way of the Pyromancer', 'Promise of Loyalty', 'Noble Hierarch', 'Nissa, Ascended Animist', 'Way of the Warlord'])
+('T1', 'fetch_para_virado', 'nao_importante')
+    (212, "Spara's Headquarters", ['Undergrowth Stadium', 'Spire Garden'], ['Dreamtide Whale', 'Oath of Nissa', 'Chromatic Orrery', 'Undergrowth Stadium', 'Teferi, Hero of Dominaria', 'Verdant Catacombs', 'Tezzeret the Seeker', 'Spire Garden'])
+    (218, "Spara's Headquarters", ['Boseiju, Who Endures', 'Spire Garden'], ['Boseiju, Who Endures', 'Oath of Nissa', 'Wooded Foothills', 'Spire Garden', 'Arcane Signet', 'Leyline Immersion', 'The Eternal Wanderer', 'Way of the Pyromancer'])
+    (448, "Spara's Headquarters", ['Breeding Pool'], ['Oath of Nissa', 'Verdant Catacombs', 'Breeding Pool', 'Misty Rainforest', 'Flooded Grove', 'Faeburrow Elder', 'Aminatou, the Fateshifter', 'Displacer Kitten'])
+('T1', 'terreno_virado_da_mao', 'nao_importante')
+    (3, 'Indatha Triome', ['City of Brass'], ['City of Brass', 'Oath of Nissa', 'Indatha Triome', 'Mossfire Valley', 'Teferi, Temporal Archmage', 'Baxter Building', 'Chandra, Legacy of Fire', 'Tezzeret the Seeker'])
+    (78, 'Ketria Triome', ['Rejuvenating Springs', 'Yavimaya, Cradle of Growth'], ['Ketria Triome', 'Oath of Nissa', 'Way of the Deathbringer', 'Rejuvenating Springs', 'Chandra, Legacy of Fire', 'Yavimaya, Cradle of Growth', 'All Will Be One', "Teferi's Talent"])
+    (100, 'Indatha Triome', ['Overgrown Tomb', 'Yavimaya, Cradle of Growth'], ['Oath of Nissa', 'Staff of Compleation', 'Twilight Mire', 'Indatha Triome', 'Overgrown Tomb', 'Yavimaya, Cradle of Growth', 'Kasmina, Enigma Sage', "Liliana's Talent"])
+('T2', 'fetch_para_virado', 'importante')
+    (84, "Jetmir's Garden", ['Breeding Pool', 'Stomping Ground', 'Watery Grave'], ['Fellwar Stone', 'Breeding Pool', 'Windswept Heath', 'Stomping Ground', 'Way of the Paradox', 'Tezzeret the Seeker', 'Garruk Wildspeaker', 'Watery Grave'])
+    (252, 'Indatha Triome', ['Bountiful Promenade'], ['Garruk, Curse Breaker', 'Windswept Heath', 'Dihada, Binder of Wills', 'Tezzeret the Seeker', 'Garruk Wildspeaker', 'Bloom Tender', 'Dack Fayden', 'Bountiful Promenade'])
+    (255, 'Zagoth Triome', ['Bountiful Promenade', 'Breeding Pool', 'Great Hall of the Citadel', 'Baxter Building'], ['Staff of Compleation', 'Bountiful Promenade', 'Garruk, Veiled Butcher', 'Wooded Foothills', 'Bloom Tender', 'Breeding Pool', 'Great Hall of the Citadel', 'Baxter Building'])
+('T2', 'fetch_para_virado', 'nao_importante')
+    (5, "Jetmir's Garden", ['Bountiful Promenade', 'Fire-Lit Thicket'], ['Ripples of Potential', 'Bountiful Promenade', 'Wooded Foothills', 'Professor Dellian Fel', 'Overwrite the Multiverse', 'Saheeli, Sublime Artificer', 'Fire-Lit Thicket', 'Ichormoon Gauntlet'])
+    (43, "Jetmir's Garden", ['Twilight Mire', 'Steam Vents'], ['Way of the Wildspeaker', 'Overwrite the Multiverse', 'Twilight Mire', 'Windswept Heath', 'Nissa, Ascended Animist', 'Way of the Necromancer', 'Oko, Thief of Crowns', 'Steam Vents'])
+    (50, "Spara's Headquarters", ['Exotic Orchard', 'Bountiful Promenade', 'Boseiju, Who Endures'], ['Exotic Orchard', 'Tezzeret the Seeker', 'Bountiful Promenade', 'Misty Rainforest', 'Boseiju, Who Endures', 'Narset Transcendent'])

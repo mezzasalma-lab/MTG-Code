@@ -1,0 +1,265 @@
+{
+ "data": "2026-12-17",
+ "nomes_resolvidos": {
+  "Aang's Journey": "Aang's Journey",
+  "Abandoned Air Temple": "Abandoned Air Temple",
+  "An Offer You Can't Refuse": "An Offer You Can't Refuse",
+  "Annie Joins Up": "Annie Joins Up",
+  "Arcane Denial": "Arcane Denial",
+  "Arcane Signet": "Arcane Signet",
+  "Argothian Enchantress": "Argothian Enchantress",
+  "Arid Mesa": "Arid Mesa",
+  "Aura Shards": "Aura Shards",
+  "Badlands": "Badlands",
+  "Basalt Monolith": "Basalt Monolith",
+  "Bayou": "Bayou",
+  "Birds of Paradise": "Birds of Paradise",
+  "Bloodstained Mire": "Bloodstained Mire",
+  "Bloom Tender": "Bloom Tender",
+  "City of Brass": "City of Brass",
+  "Cloudshift": "Cloudshift",
+  "Command Tower": "Command Tower",
+  "Crescent Island Temple": "Crescent Island Temple",
+  "Cultivate": "Cultivate",
+  "Daydream": "Daydream",
+  "Deadeye Navigator": "Deadeye Navigator",
+  "Destiny Spinner": "Destiny Spinner",
+  "Displacer Kitten": "Displacer Kitten",
+  "Dovin's Veto": "Dovin's Veto",
+  "Dryad of the Ilysian Grove": "Dryad of the Ilysian Grove",
+  "Eidolon of Blossoms": "Eidolon of Blossoms",
+  "Elesh Norn, Mother of Machines": "Elesh Norn, Mother of Machines",
+  "Enchantress's Presence": "Enchantress's Presence",
+  "Enduring Vitality": "Enduring Vitality",
+  "Ephemerate": "Ephemerate",
+  "Farseek": "Farseek",
+  "Fellwar Stone": "Fellwar Stone",
+  "Flicker of Fate": "Flicker of Fate",
+  "Flooded Strand": "Flooded Strand",
+  "Forest": "Forest",
+  "Ghostly Prison": "Ghostly Prison",
+  "Go-Shintai of Ancient Wars": "Go-Shintai of Ancient Wars",
+  "Go-Shintai of Boundless Vigor": "Go-Shintai of Boundless Vigor",
+  "Go-Shintai of Hidden Cruelty": "Go-Shintai of Hidden Cruelty",
+  "Go-Shintai of Life's Origin": "Go-Shintai of Life's Origin",
+  "Go-Shintai of Lost Wisdom": "Go-Shintai of Lost Wisdom",
+  "Go-Shintai of Shared Purpose": "Go-Shintai of Shared Purpose",
+  "Greater Auramancy": "Greater Auramancy",
+  "Hall of Heliod's Generosity": "Hall of Heliod's Generosity",
+  "Hallowed Haunting": "Hallowed Haunting",
+  "Hei Bai, Forest Guardian": "Hei Bai, Forest Guardian",
+  "Herald of the Pantheon": "Herald of the Pantheon",
+  "Heroic Intervention": "Heroic Intervention",
+  "Honden of Infinite Rage": "Honden of Infinite Rage",
+  "Honden of Life's Web": "Honden of Life's Web",
+  "Honden of Seeing Winds": "Honden of Seeing Winds",
+  "Idyllic Tutor": "Idyllic Tutor",
+  "In Search of Greatness": "In Search of Greatness",
+  "Indatha Triome": "Indatha Triome",
+  "Island": "Island",
+  "Jukai Naturalist": "Jukai Naturalist",
+  "Ketria Triome": "Ketria Triome",
+  "Kyoshi Island Plaza": "Kyoshi Island Plaza",
+  "Marsh Flats": "Marsh Flats",
+  "Misty Rainforest": "Misty Rainforest",
+  "Mountain": "Mountain",
+  "Nature's Lore": "Nature's Lore",
+  "Northern Air Temple": "Northern Air Temple",
+  "Path to Exile": "Path to Exile",
+  "Plains": "Plains",
+  "Plateau": "Plateau",
+  "Propaganda": "Propaganda",
+  "Purphoros, God of the Forge": "Purphoros, God of the Forge",
+  "Rampant Growth": "Rampant Growth",
+  "Replenish": "Replenish",
+  "Rings of Brighthearth": "Rings of Brighthearth",
+  "Sanctum Weaver": "Sanctum Weaver",
+  "Sanctum of All": "Sanctum of All",
+  "Sanctum of Calm Waters": "Sanctum of Calm Waters",
+  "Sanctum of Fruitful Harvest": "Sanctum of Fruitful Harvest",
+  "Sanctum of Shattered Heights": "Sanctum of Shattered Heights",
+  "Sanctum of Stone Fangs": "Sanctum of Stone Fangs",
+  "Sanctum of Tranquil Light": "Sanctum of Tranquil Light",
+  "Savannah": "Savannah",
+  "Scalding Tarn": "Scalding Tarn",
+  "Scrubland": "Scrubland",
+  "Seedborn Muse": "Seedborn Muse",
+  "Setessan Champion": "Setessan Champion",
+  "Skybind": "Skybind",
+  "Sol Ring": "Sol Ring",
+  "Southern Air Temple": "Southern Air Temple",
+  "Sphere of Safety": "Sphere of Safety",
+  "Sterling Grove": "Sterling Grove",
+  "Swamp": "Swamp",
+  "Swan Song": "Swan Song",
+  "Swords to Plowshares": "Swords to Plowshares",
+  "Sythis, Harvest's Hand": "Sythis, Harvest's Hand",
+  "Taiga": "Taiga",
+  "Teferi's Protection": "Teferi's Protection",
+  "Teleportation Circle": "Teleportation Circle",
+  "Thassa, Deep-Dwelling": "Thassa, Deep-Dwelling",
+  "The Mind Stone": "The Mind Stone",
+  "The Spirit Oasis": "The Spirit Oasis",
+  "Three Visits": "Three Visits",
+  "Touch the Spirit Realm": "Touch the Spirit Realm",
+  "Tropical Island": "Tropical Island",
+  "Tundra": "Tundra",
+  "Underground Sea": "Underground Sea",
+  "Verdant Catacombs": "Verdant Catacombs",
+  "Waterbender's Restoration": "Waterbender's Restoration",
+  "Weaver of Harmony": "Weaver of Harmony",
+  "Windswept Heath": "Windswept Heath",
+  "Yavimaya, Cradle of Growth": "Yavimaya, Cradle of Growth"
+ },
+ "nao_reconhecidos": [],
+ "base": {},
+ "base_quase_n": 94,
+ "controle_positivo_ok": true,
+ "controle_corte_ok": true,
+ "controle_generico_ok": true,
+ "so_corte": {
+  "sumiram": [],
+  "sumiram_quase": [
+   "Ad Nauseam + Teferi's Protection",
+   "Apocalypse + Teferi's Protection",
+   "Balancing Act + Teferi's Protection",
+   "Obliterate + Teferi's Protection",
+   "Spellbinder + Teferi's Protection",
+   "Teferi's Protection + Worldfire",
+   "Teferi's Protection + Zethi, Arcane Blademaster"
+  ],
+  "novos": []
+ },
+ "trocas": {
+  "Daydream": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {
+    "Daydream + Dualcaster Mage": {
+     "id": "147-7431",
+     "bracketTag": "E",
+     "falta": [
+      "Dualcaster Mage"
+     ],
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    "Daydream + Naru Meha, Master Wizard": {
+     "id": "141-7431",
+     "bracketTag": "E",
+     "falta": [
+      "Naru Meha, Master Wizard"
+     ],
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    }
+   }
+  },
+  "Cloudshift": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {
+    "Cloudshift + Dualcaster Mage": {
+     "id": "147-3603",
+     "bracketTag": "E",
+     "falta": [
+      "Dualcaster Mage"
+     ],
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    "Cloudshift + Naru Meha, Master Wizard": {
+     "id": "141-3603",
+     "bracketTag": "E",
+     "falta": [
+      "Naru Meha, Master Wizard"
+     ],
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    }
+   }
+  },
+  "Flicker of Fate": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {
+    "Dualcaster Mage + Flicker of Fate": {
+     "id": "147-3563",
+     "bracketTag": "E",
+     "falta": [
+      "Dualcaster Mage"
+     ],
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    },
+    "Flicker of Fate + Naru Meha, Master Wizard": {
+     "id": "141-3563",
+     "bracketTag": "E",
+     "falta": [
+      "Naru Meha, Master Wizard"
+     ],
+     "produz": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite magecraft triggers"
+     ]
+    }
+   }
+  },
+  "Jukai Naturalist": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  },
+  "Fellwar Stone": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  },
+  "Rampant Growth": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  },
+  "Eidolon of Blossoms": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  },
+  "Sanctum of Tranquil Light": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  },
+  "Honden of Infinite Rage": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  },
+  "Setessan Champion": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  },
+  "Go-Shintai of Boundless Vigor": {
+   "novos": {},
+   "sumiram": [],
+   "quase_novos": {}
+  }
+ }
+}

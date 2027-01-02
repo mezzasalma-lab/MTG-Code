@@ -1,0 +1,13 @@
+Lista atual (base), N=2000, sementes 1000000..1001999, 12 turnos. Fracao das partidas com ficha de Jace em campo ate o turno T (first_empower_turn__ate_T*), e uso por partida.
+modo padrao       ficha de Jace ate  T2:  6.70% (+-1.10)  T3: 11.10% (+-1.38)  T4: 26.95% (+-1.94)  T5: 46.45% (+-2.19)  T6: 63.35% (+-2.11)
+             empowers por partida                       media   3.753  mediana    3.0  P(>=1)  93.6%
+             contadores de lealdade postos por empower  media  17.753  mediana   12.0  P(>=1)  93.6%
+             fichas de Jace criadas                     media   1.425  mediana    1.0  P(>=1)  93.6%
+modo resiliencia  ficha de Jace ate  T2:  6.70% (+-1.10)  T3: 11.00% (+-1.37)  T4: 24.60% (+-1.89)  T5: 38.75% (+-2.14)  T6: 50.60% (+-2.19)
+             empowers por partida                       media   2.640  mediana    2.0  P(>=1)  87.2%
+             contadores de lealdade postos por empower  media  11.851  mediana    8.0  P(>=1)  87.2%
+             fichas de Jace criadas                     media   1.462  mediana    1.0  P(>=1)  87.2%
+modo playtester   ficha de Jace ate  T2:  6.70% (+-1.10)  T3: 11.10% (+-1.38)  T4: 25.85% (+-1.92)  T5: 43.20% (+-2.17)  T6: 58.80% (+-2.16)
+             empowers por partida                       media   3.900  mediana    3.0  P(>=1)  92.5%
+             contadores de lealdade postos por empower  media  18.175  mediana   12.0  P(>=1)  92.5%
+             fichas de Jace criadas                     media   1.492  mediana    1.0  P(>=1)  92.5%

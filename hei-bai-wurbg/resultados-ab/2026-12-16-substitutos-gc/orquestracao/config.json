@@ -1,0 +1,224 @@
+{
+ "flags_off": {
+  "TOKEN_BLINK_FIX": false,
+  "MUSE_UNTAP_WINDOWS": false,
+  "PROTECTION_POLICY": "off",
+  "CONSTELLATION_ALL_ENTRIES": false,
+  "ENCH_REDUCTION_GENERIC_ONLY": false,
+  "SHRINE_TOKEN_NOT_LEGENDARY": false,
+  "TOKEN_CEASES_TO_EXIST": false
+ },
+ "flags_depois": {
+  "TOKEN_BLINK_FIX": true,
+  "MUSE_UNTAP_WINDOWS": true,
+  "MUSE_WINDOW_TIMING": "end",
+  "PROTECTION_POLICY": "reserve",
+  "CONSTELLATION_ALL_ENTRIES": true,
+  "ENCH_REDUCTION_GENERIC_ONLY": true,
+  "SHRINE_TOKEN_NOT_LEGENDARY": true,
+  "TOKEN_CEASES_TO_EXIST": true
+ },
+ "ignora_campos": [
+  "muse_windows_total",
+  "muse_window_mana_spent_total",
+  "hold_reserve",
+  "phased_out_this_round",
+  "protection_cards_cast_total",
+  "protection_events_nullified_total",
+  "phase_nullified_events_total",
+  "protection_log",
+  "shrine_counters_total",
+  "opp_discard_total",
+  "tranquil_taps_total",
+  "constellation_draws_total",
+  "tokens_ceased_total"
+ ],
+ "ignora_se_ligada": [],
+ "sensibilidade": {
+  "so_token_blink": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": false,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "off",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "so_muse": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "off",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "so_protecao_leftover": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": false,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "leftover",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "so_protecao_reserve": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": false,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "reserve",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "so_protecao_free": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": false,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "free",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "depois_muse_inicio": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "start",
+   "PROTECTION_POLICY": "reserve",
+   "CONSTELLATION_ALL_ENTRIES": true,
+   "ENCH_REDUCTION_GENERIC_ONLY": true,
+   "SHRINE_TOKEN_NOT_LEGENDARY": true,
+   "TOKEN_CEASES_TO_EXIST": true
+  },
+  "depois_protecao_leftover": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "leftover",
+   "CONSTELLATION_ALL_ENTRIES": true,
+   "ENCH_REDUCTION_GENERIC_ONLY": true,
+   "SHRINE_TOKEN_NOT_LEGENDARY": true,
+   "TOKEN_CEASES_TO_EXIST": true
+  },
+  "depois_protecao_free": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "free",
+   "CONSTELLATION_ALL_ENTRIES": true,
+   "ENCH_REDUCTION_GENERIC_ONLY": true,
+   "SHRINE_TOKEN_NOT_LEGENDARY": true,
+   "TOKEN_CEASES_TO_EXIST": true
+  },
+  "depois_sem_constelacao_skybind": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "reserve",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": true,
+   "SHRINE_TOKEN_NOT_LEGENDARY": true,
+   "TOKEN_CEASES_TO_EXIST": true
+  },
+  "depois_sem_reducao_so_generico": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "reserve",
+   "CONSTELLATION_ALL_ENTRIES": true,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": true,
+   "TOKEN_CEASES_TO_EXIST": true
+  },
+  "so_constelacao_skybind": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": false,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "off",
+   "CONSTELLATION_ALL_ENTRIES": true,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "so_reducao_so_generico": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": false,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "off",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": true,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "so_shrine_token": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": false,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "off",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": true,
+   "TOKEN_CEASES_TO_EXIST": false
+  },
+  "depois_sem_shrine_token": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "reserve",
+   "CONSTELLATION_ALL_ENTRIES": true,
+   "ENCH_REDUCTION_GENERIC_ONLY": true,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": true
+  },
+  "so_token_cemiterio": {
+   "TOKEN_BLINK_FIX": false,
+   "MUSE_UNTAP_WINDOWS": false,
+   "PROTECTION_POLICY": "off",
+   "CONSTELLATION_ALL_ENTRIES": false,
+   "ENCH_REDUCTION_GENERIC_ONLY": false,
+   "SHRINE_TOKEN_NOT_LEGENDARY": false,
+   "TOKEN_CEASES_TO_EXIST": true,
+   "MUSE_WINDOW_TIMING": "end"
+  },
+  "depois_sem_token_cemiterio": {
+   "TOKEN_BLINK_FIX": true,
+   "MUSE_UNTAP_WINDOWS": true,
+   "MUSE_WINDOW_TIMING": "end",
+   "PROTECTION_POLICY": "reserve",
+   "CONSTELLATION_ALL_ENTRIES": true,
+   "ENCH_REDUCTION_GENERIC_ONLY": true,
+   "SHRINE_TOKEN_NOT_LEGENDARY": true,
+   "TOKEN_CEASES_TO_EXIST": false
+  }
+ },
+ "turns": 8,
+ "extra": null,
+ "destaque": [
+  "commander_cast_turn__ate_T3",
+  "commander_cast_turn__ate_T4",
+  "commander_cast_turn__ate_T5",
+  "blinks_total",
+  "tokens_created_total",
+  "proxy_damage_total",
+  "proxy_drain_total",
+  "cards_drawn_extra",
+  "interaction_spells_cast_total",
+  "aura_shards_destroys_total",
+  "muse_windows_total",
+  "muse_window_mana_spent_total",
+  "protection_cards_cast_total",
+  "protection_events_nullified_total",
+  "phase_nullified_events_total",
+  "smart_wipes_total",
+  "smart_removals_total",
+  "len_battlefield"
+ ],
+ "deck": "hei-bai-wurbg",
+ "sim": "heibai_goldfish_v1.py",
+ "snapshot": "codigo/heibai_goldfish_v1_antes.py"
+}

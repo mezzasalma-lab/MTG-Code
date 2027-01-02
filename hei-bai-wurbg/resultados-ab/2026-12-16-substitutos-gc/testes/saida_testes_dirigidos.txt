@@ -1,0 +1,84 @@
+OK     TOKEN_BLINK_FIX: alvo de blink nunca e' ficha (com Purphoros em campo e uma Spirit Token na frente)
+         ligada -> Purphoros, God of the Forge; CONTROLE desligada -> Spirit Token
+OK     TOKEN_BLINK_FIX: Skybind nunca exila ficha criatura pura (Monk/Spirit Token)
+         ligada -> None; CONTROLE desligada -> Monk Token
+OK     Seedborn Muse: janela de untap re-ativa a Hei Bai no turno do oponente (8 terrenos gastos no meu turno -> ativa de novo); fichas criadas = lendarios em campo
+         fichas na janela=1 (esperado 1); estado do meu turno restaurado=True; CONTROLE chave desligada: janela=None, fichas=0
+OK     Seedborn Muse: sem o Muse em campo nao ha' janela (controle de corte); Hei Bai com doenca de invocacao nao ativa
+         sem Muse: janela=None; Hei Bai conjurada no mesmo turno: fichas=0
+OK     PROTECTION_POLICY: sem peca de protecao na mao o wipe de criaturas acontece (controle)
+         alvos=['Hei Bai, Forest Guardian', 'Weaver of Harmony']; campo=['Forest', 'Forest', 'The Spirit Oasis']
+OK     PROTECTION_POLICY=free + Teferi's Protection na mao: o wipe e' anulado, a carta e' EXILADA (nao vai ao cemiterio), `phased_out_this_round` liga e o evento seguinte da rodada tambem fica sem efeito
+         wipe=None; Teferi's no cemiterio=False; fase=True; anulados=1; 2o evento anulado por fase=1
+OK     PROTECTION_POLICY=free + Heroic Intervention: o wipe RESOLVE mas os meus permanentes sobrevivem (indestrutiveis)? NAO: o modelo trata como 'anulado para mim' e marca o wipe para os oponentes (`wiped_this_round`)
+         retorno=None; Hei Bai em campo=True; Heroic no cemiterio=True; wiped_this_round=True
+OK     PROTECTION_POLICY=free + contramagica (Swan Song): o wipe nem resolve e `wiped_this_round` NAO liga (as criaturas dos oponentes ficam)
+         retorno=None; wiped_this_round=False
+OK     PROTECTION_POLICY=off: a mesma mao com Teferi's Protection NAO responde (carta morta, comportamento antigo)
+         alvos=['Hei Bai, Forest Guardian', 'Weaver of Harmony']; Teferi's ainda na mao=True
+OK     PROTECTION_POLICY=leftover: sem mana sobrando a peca nao e' usada; com mana sobrando e' (o piso)
+         tudo gasto -> wipe=True; sobram 3 -> wipe=False, fase=True
+OK     PROTECTION_POLICY=reserve: `protection_reserve` segura o custo da peca mais barata so' no modo de resiliencia, apos T2 e com o comandante em campo
+         completo=2 (esperado 2); sem comandante=0; T2=0; goldfish padrao=0
+OK     `library_with_swap`: troca NA MESMA POSICAO, mantem 99 cartas e rejeita carta repetida / fora do CARD_DB / que nao esta na lista
+         tamanho=99; posicao 79 = Cloudshift; rejeicoes=3/3
+OK     Honden of Infinite Rage: upkeep = dano proxy igual ao numero de Shrines (3 Shrines + a Honden = 4); sem a Honden o dano e' 0 (controle)
+         com a Honden: dano=4 (Shrines=4); sem: 0
+OK     Honden of Infinite Rage: Sanctum of All com 6+ Shrines dobra o gatilho (dano 2x)
+         Shrines=7; dano=14 (esperado 14; os outros upkeep da lista nao dao dano)
+OK     Honden of Cleansing Fire: upkeep = 2 de vida por Shrine; Honden of Night's Reach: upkeep = 1 descarte do oponente por Shrine (contador)
+         Shrines=4: vida=8 (esperado 8); descartes=4 (esperado 4); controle sem as Honden: 0/0
+OK     Go-Shintai of Boundless Vigor: fim de turno paga {1} e poe 1 contador por Shrine; sem mana nao paga; Annie Joins Up dobra o gatilho e cada disparo paga o seu {1}
+         normal: contadores=2 (Shrines=2), mana=1; sem mana: 0; com Annie: 4, mana=2
+OK     Go-Shintai of Boundless Vigor: e' Shrine, criatura lendaria (Annie) e conta para a Hei Bai (fichas por legendary enchantment)
+         shrine=True; legendaria=True; legendary_enchantment_count=1
+OK     Sanctum of Tranquil Light: custo = max(1, 6 - Shrines) (so' o generico cai; {W} fica); com 2 Shrines e 8 de mana: 2 ativacoes; com 6+ Shrines: custo 1
+         2 Shrines/8 mana: ativacoes=2, gasto=8; 8 Shrines/3 mana: ativacoes=3
+OK     Cloudshift: so' e' conjurada com alvo de valor (Go-Shintai of Life's Origin em campo); blink de criatura reentra e dispara o ETB; sem alvo fica na mao (controle)
+         com alvo: blinks=1, fichas novas=1, Cloudshift no cemiterio=True; sem alvo: na mao=True
+OK     Flicker of Fate: alcanca ENCANTAMENTO (Shrine The Spirit Oasis reentra e compra); Cloudshift (so' criatura) nao alcanca a mesma Shrine (controle)
+         Flicker: blinks=1, compras=1; Cloudshift com so' Shrine: na mao=True
+OK     Soulherder: fim de turno exila OUTRA criatura e devolve (nao ela mesma); sem outra criatura de valor nao faz nada
+         com outra: blinks=1, fichas=1; so' ela: blinks=0
+OK     Eidolon of Blossoms: constellation compra 1 quando ela mesma entra, quando outro encantamento (carta) entra, quando uma Shrine Token entra e quando um encantamento reentra por blink; Elesh Norn dobra
+         propria=1, carta=1, ficha=1, blink=1, com Elesh Norn=2 (esperado 2), controle sem a carta=0
+OK     Setessan Champion: constellation compra 1 quando um encantamento entra (NAO quando ela mesma entra: e' criatura nao-encantamento); controle sem a carta nao compra
+         ao entrar ela: 0 (esperado 0); ao entrar encantamento: 1 (esperado 1); controle sem a carta: 0
+OK     Skybind (carta da lista) dispara com Shrine Token e com Shrine reentrada por blink SO' com CONSTELLATION_ALL_ENTRIES (controle de corte: desligada nao dispara)
+         ligada: exilios pendentes por ficha=1 (esperado 1); CONTROLE desligada=0 (esperado 0)
+OK     Jukai Naturalist: reduz so' o generico (Shrine de MV4 com generico 3 cai 1; In Search of Greatness {G}{G} nao cai); com Herald + Naturalist cai 2; chave desligada = antigo max(0, mv-n)
+         so Naturalist: Honden of Seeing Winds 4 (5-1=4), ISoG 2 (2), Sanctum of All 5 (5); Naturalist+Herald: (3, 2, 2) (esperado 3,2,2); so Herald: Sterling Grove 2 (2, antes da correcao era 1), Skybind 4 (4: {3}{W}{W} perde 1 so' do generico); sem reducao: 5
+OK     Jukai Naturalist e' encantamento-criatura: a propria carta e' magia de encantamento (dispara o Argothian Enchantress ao ser conjurada)
+         compras do Enchantress=1
+OK     Chromatic Lantern e Fellwar Stone: cada um soma +1 de mana (rochas); o controle (artefato em branco) soma 0
+         com as duas rochas: 4 (esperado 4); controle: 2 (esperado 2)
+OK     Rampant Growth: 1 terreno BASICO da biblioteca entra virado em campo; nada vai para a mao (controle: Cultivate poe 1 na mao)
+         campo=['Forest', 'Forest', 'Forest'], virados=1, mao=[], biblioteca=['Plateau', 'Island', 'Forest']; controle Cultivate: mao=['Island']
+OK     Controles sinteticos: o artefato em branco nao tem efeito nenhum; o encantamento em branco dispara o pacote Enchantress (e Kitten blink) como qualquer encantamento
+         artefato: compras=0 (0); encantamento: compras=1 (1); mana=6
+OK     Tabela `GENERIC_COST_ENCHANTMENTS` bate com o `mana_cost` do cache de oraculo de TODAS as magias de encantamento do CARD_DB (e cobre todas)
+         faltam=[]; diferem=[]; entradas=44
+OK     CARD_DB das candidatas: MV, tipo e cor batem com o cache de oraculo (Scryfall)
+         erros=[]; candidatas conferidas=14
+OK     Nenhuma candidata esta na lista.md e toda candidata e' alcancavel por `swap` (CARD_DB) sem alterar a lista
+         candidatas na lista=[]; alcancaveis=19/19
+OK     Blanks de criatura (MV4 e MV5): entram em campo, disparam o Purphoros ('another creature enters': 2 de dano proxy) e NADA mais; a Control Blank Instant fica na mao (nunca conjurada) como a Teferi's em goldfish
+         dano Purphoros=4 (esperado 4); sem outro efeito=True; instantanea em branco ainda na mao=True
+OK     Cada Game Changer da lista tem o controle do seu tipo e custo acessivel por `swap` (Aura Shards->enchantment MV3, Kitten->criatura MV4, Muse->criatura MV5, Teferi's->instantanea MV3)
+         erros=[]
+OK     SHRINE_TOKEN_NOT_LEGENDARY: a Shrine Token (nao lendaria) nao conta como 'legendary enchantment' do Hei Bai; Shrine impressa, Go-Shintai, Sythis e Annie Joins Up contam; chave desligada conta a ficha
+         ligada -> 4 (esperado 4 = 2 Shrines impressas + Sythis + Annie); CONTROLE desligada -> 6 (esperado 6: as 2 fichas contavam)
+OK     SHRINE_TOKEN_NOT_LEGENDARY: a Shrine Token CONTINUA contando como Shrine (shrine_count) e como encantamento (constelacao); so' a contagem de lendarios muda
+         shrine_count=3 (esperado 3); Shrine Token e' encantamento=True; e' criatura lendaria=False (esperado False)
+OK     SHRINE_TOKEN_NOT_LEGENDARY: a habilidade ativada do Hei Bai cria 1 Spirit por encantamento lendario (so' impressos) e com a chave desligada cria 1 por ficha tambem
+         ligada -> 2 Spirits (esperado 2 = Honden of Life's Web + Sanctum of All); CONTROLE desligada -> 5 (esperado 5: contava as 3 fichas)
+OK     TOKEN_CEASES_TO_EXIST: put_into_graveyard NAO empilha ficha no cemiterio (conta em tokens_ceased_total); carta de verdade continua indo; chave desligada empilha a ficha
+         ligada -> (["Sythis, Harvest's Hand"], 3); CONTROLE desligada -> (['Shrine Token', 'Spirit Token', 'Monk Token', "Sythis, Harvest's Hand"], 0)
+OK     TOKEN_CEASES_TO_EXIST: Shrine Token morta num wipe NAO volta ao campo pelo Go-Shintai of Life's Origin; com a chave desligada ela volta (controle) e o pool do Go-Shintai fica vazio
+         ligada -> (fichas antes, depois, reanimacoes) (0, 0, 0); CONTROLE desligada -> (0, 2, 1) (a ficha 'voltava' do cemiterio)
+OK     TOKEN_CEASES_TO_EXIST: Hall of Heliod's Generosity nao poe Shrine Token no topo da biblioteca (a ficha nao chega a ser comprada); chave desligada poe (controle)
+         ligada -> topo/tamanho ('Forest', 2); CONTROLE desligada -> ('Shrine Token', 3)
+OK     TOKEN_CEASES_TO_EXIST: a outra ficha que continua em CAMPO nao e' tocada e so' a ficha removida some (a chave so' impede a entrada no cemiterio; nao testa gatilho de morte, que nao muda)
+         campo=['Shrine Token']; cemiterio=[]; tokens_ceased_total=1
+
+41/41 testes passaram; falhas=0

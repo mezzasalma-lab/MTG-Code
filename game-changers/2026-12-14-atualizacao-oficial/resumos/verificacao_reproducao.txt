@@ -1,0 +1,17 @@
+Verificacao de reproducao (rodada 2026-12-14): 62 conferencias ok, 0 divergencias
+ok      resumos/lista_atual.json
+ok      resumos/lista_anterior_derivada.json
+ok      resumos/parse_conferencias.txt
+ok      resumos/scryfall_vs_oficial.txt
+ok      resumos/revisao_decks.json
+ok      resumos/revisao_decks.md
+ok      resumos/banlist_commander_2026-12-14.txt
+ok      resumos/banlist_antiga_vs_vigente.txt
+ok      resumos/bancos_de_dados.txt
+ok      resumos/texto_vs_html.txt
+ok      game-changers/LISTA-VIGENTE.md
+ok      game-changers/lista-vigente.json
+ok      47 LEIAMEs por deck (resultados-ab/2026-12-14-bracket/LEIAME.md)
+ok      controle negativo: arquivo adulterado difere (cmp detecta)
+ok      skills-backup/mtg-commander/references/game-changers-brackets.md == LISTA-VIGENTE.md
+ok      aplica_no_cache.py --dry: 0 entradas a mudar (idempotente)

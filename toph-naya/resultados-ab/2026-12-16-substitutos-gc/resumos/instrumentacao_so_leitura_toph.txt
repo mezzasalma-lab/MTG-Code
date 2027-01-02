@@ -1,0 +1,6 @@
+instrumentacao so' leitura: padrao      base               N=600: 600/600 identicas
+instrumentacao so' leitura: padrao      mind_stone         N=600: 600/600 identicas
+instrumentacao so' leitura: padrao      chromatic_lantern  N=600: 600/600 identicas
+instrumentacao so' leitura: resiliencia base               N=600: 600/600 identicas
+instrumentacao so' leitura: resiliencia mind_stone         N=600: 600/600 identicas
+instrumentacao so' leitura: resiliencia chromatic_lantern  N=600: 600/600 identicas

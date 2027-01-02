@@ -1,0 +1,1168 @@
+{
+ "pedidas": [
+  "Strength of the Harvest",
+  "Boseiju Reaches Skyward",
+  "Michiko's Reign of Truth",
+  "The Restoration of Eiganjo",
+  "The Legend of Kuruk",
+  "Azusa's Many Journeys"
+ ],
+ "achadas": [
+  "Azusa's Many Journeys // Likeness of the Seeker",
+  "Boseiju Reaches Skyward // Branch of Boseiju",
+  "Michiko's Reign of Truth // Portrait of Michiko",
+  "Strength of the Harvest // Haven of the Harvest",
+  "The Legend of Kuruk // Avatar Kuruk",
+  "The Restoration of Eiganjo // Architect of Restoration"
+ ],
+ "nao_encontradas": [],
+ "resposta_bruta": [
+  {
+   "object": "list",
+   "not_found": [],
+   "data": [
+    {
+     "object": "card",
+     "id": "a7143aa7-b16d-4e63-910c-6ceec55483f3",
+     "oracle_id": "1a8c996d-ca93-4c17-ace5-66ecd6b99317",
+     "multiverse_ids": [
+      661795
+     ],
+     "mtgo_id": 126577,
+     "arena_id": 90842,
+     "tcgplayer_id": 552647,
+     "cardmarket_id": 771547,
+     "name": "Strength of the Harvest // Haven of the Harvest",
+     "lang": "en",
+     "released_at": "2024-06-14",
+     "uri": "https://api.scryfall.com/cards/a7143aa7-b16d-4e63-910c-6ceec55483f3",
+     "scryfall_uri": "https://scryfall.com/card/mh3/258/strength-of-the-harvest-haven-of-the-harvest?utm_source=api",
+     "layout": "modal_dfc",
+     "highres_image": true,
+     "image_status": "highres_scan",
+     "image_updated_at": "2026-07-13T02:53:44Z",
+     "cmc": 3.0,
+     "type_line": "Enchantment — Aura // Land",
+     "color_identity": [
+      "G",
+      "W"
+     ],
+     "keywords": [
+      "Enchant"
+     ],
+     "produced_mana": [
+      "G",
+      "W"
+     ],
+     "card_faces": [
+      {
+       "object": "card_face",
+       "name": "Strength of the Harvest",
+       "mana_cost": "{2}{G/W}",
+       "type_line": "Enchantment — Aura",
+       "oracle_text": "Enchant creature\nEnchanted creature gets +1/+1 for each creature and/or enchantment you control.",
+       "colors": [
+        "G",
+        "W"
+       ],
+       "flavor_text": "The Kelema Veil flows through Setessa, allowing Karametra's faithful followers direct access to her wisdom and power.",
+       "artist": "Paolo Parente",
+       "artist_id": "d48dd097-720d-476a-8722-6a02854ae28b",
+       "illustration_id": "599f4b1e-1d67-4f60-95c7-6ebb808d7119",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "normal": "https://cards.scryfall.io/normal/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "large": "https://cards.scryfall.io/large/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "png": "https://cards.scryfall.io/png/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.png?1783911224",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "thumb": "https://cards.scryfall.io/thumb/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "grid": "https://cards.scryfall.io/grid/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "display": "https://cards.scryfall.io/display/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "art": "https://cards.scryfall.io/art/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "crop": "https://cards.scryfall.io/crop/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "jpeg": "https://cards.scryfall.io/normal/front/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224"
+       }
+      },
+      {
+       "object": "card_face",
+       "name": "Haven of the Harvest",
+       "mana_cost": "",
+       "type_line": "Land",
+       "oracle_text": "This land enters tapped.\n{T}: Add {G} or {W}.",
+       "colors": [],
+       "flavor_text": "\"For us, a temple is a part of nature, not something we impose upon it.\"\n—Sythis, Harvest's Hand",
+       "artist": "Paolo Parente",
+       "artist_id": "d48dd097-720d-476a-8722-6a02854ae28b",
+       "illustration_id": "ebd551a2-e3bc-42cb-998e-65333dea37b4",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "normal": "https://cards.scryfall.io/normal/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "large": "https://cards.scryfall.io/large/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "png": "https://cards.scryfall.io/png/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.png?1783911224",
+        "art_crop": "https://cards.scryfall.io/art_crop/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "border_crop": "https://cards.scryfall.io/border_crop/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224",
+        "thumb": "https://cards.scryfall.io/thumb/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "grid": "https://cards.scryfall.io/grid/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "display": "https://cards.scryfall.io/display/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "art": "https://cards.scryfall.io/art/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "crop": "https://cards.scryfall.io/crop/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.webp?1783911224",
+        "jpeg": "https://cards.scryfall.io/normal/back/a/7/a7143aa7-b16d-4e63-910c-6ceec55483f3.jpg?1783911224"
+       }
+      }
+     ],
+     "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "not_legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+     },
+     "games": [
+      "paper",
+      "mtgo",
+      "arena"
+     ],
+     "reserved": false,
+     "game_changer": false,
+     "foil": true,
+     "nonfoil": true,
+     "finishes": [
+      "nonfoil",
+      "foil"
+     ],
+     "oversized": false,
+     "promo": false,
+     "reprint": false,
+     "variation": false,
+     "set_id": "3ed80bb6-77e8-4aa7-8262-95377a38aba1",
+     "set": "mh3",
+     "set_name": "Modern Horizons 3",
+     "set_type": "draft_innovation",
+     "set_uri": "https://api.scryfall.com/sets/3ed80bb6-77e8-4aa7-8262-95377a38aba1",
+     "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Amh3&unique=prints",
+     "scryfall_set_uri": "https://scryfall.com/sets/mh3?utm_source=api",
+     "rulings_uri": "https://api.scryfall.com/cards/a7143aa7-b16d-4e63-910c-6ceec55483f3/rulings",
+     "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A1a8c996d-ca93-4c17-ace5-66ecd6b99317&unique=prints",
+     "collector_number": "258",
+     "digital": false,
+     "rarity": "uncommon",
+     "artist": "Paolo Parente",
+     "artist_ids": [
+      "d48dd097-720d-476a-8722-6a02854ae28b"
+     ],
+     "border_color": "black",
+     "frame": "2015",
+     "full_art": false,
+     "textless": false,
+     "booster": true,
+     "story_spotlight": false,
+     "edhrec_rank": 2048,
+     "preview": {
+      "source": "IGN",
+      "source_uri": "https://www.ign.com/articles/magic-the-gathering-modern-horizons-3-spoilers-mdfc-dual-land",
+      "previewed_at": "2024-05-22"
+     },
+     "prices": {
+      "usd": "0.31",
+      "usd_foil": "1.31",
+      "usd_etched": null,
+      "eur": "0.26",
+      "eur_foil": "0.50",
+      "tix": "0.03"
+     },
+     "related_uris": {
+      "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=661795&printed=false",
+      "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DStrength%2Bof%2Bthe%2BHarvest%2B%252F%252F%2BHaven%2Bof%2Bthe%2BHarvest",
+      "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DStrength%2Bof%2Bthe%2BHarvest%2B%252F%252F%2BHaven%2Bof%2Bthe%2BHarvest",
+      "edhrec": "https://edhrec.com/route/?cc=Strength+of+the+Harvest"
+     },
+     "purchase_uris": {
+      "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F552647%3Fpage%3D1",
+      "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=771547&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+      "cardhoarder": "https://www.cardhoarder.com/cards/126577?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+     }
+    },
+    {
+     "object": "card",
+     "id": "1144014b-f13b-4397-97ed-a8de46371a2c",
+     "oracle_id": "ec08aeb3-bba7-4982-9160-68d25bd411d6",
+     "multiverse_ids": [
+      548483,
+      548484
+     ],
+     "mtgo_id": 97290,
+     "arena_id": 79610,
+     "tcgplayer_id": 262007,
+     "cardmarket_id": 607013,
+     "name": "Boseiju Reaches Skyward // Branch of Boseiju",
+     "lang": "en",
+     "released_at": "2022-02-18",
+     "uri": "https://api.scryfall.com/cards/1144014b-f13b-4397-97ed-a8de46371a2c",
+     "scryfall_uri": "https://scryfall.com/card/neo/177/boseiju-reaches-skyward-branch-of-boseiju?utm_source=api",
+     "layout": "transform",
+     "highres_image": true,
+     "image_status": "highres_scan",
+     "image_updated_at": "2026-07-13T06:24:18Z",
+     "cmc": 4.0,
+     "type_line": "Enchantment — Saga // Enchantment Creature — Plant",
+     "color_identity": [
+      "G"
+     ],
+     "keywords": [
+      "Reach",
+      "Transform"
+     ],
+     "card_faces": [
+      {
+       "object": "card_face",
+       "name": "Boseiju Reaches Skyward",
+       "mana_cost": "{3}{G}",
+       "type_line": "Enchantment — Saga",
+       "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI — Search your library for up to two basic Forest cards, reveal them, put them into your hand, then shuffle.\nII — Put up to one target land card from your graveyard on top of your library.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+       "colors": [
+        "G"
+       ],
+       "artist": "Zezhou Chen",
+       "artist_id": "810677e5-a502-4c03-b726-78cd808a75d4",
+       "illustration_id": "f2a7914d-a42f-46ae-9bda-e3b82c293eab",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "normal": "https://cards.scryfall.io/normal/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "large": "https://cards.scryfall.io/large/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "png": "https://cards.scryfall.io/png/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.png?1783923858",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "thumb": "https://cards.scryfall.io/thumb/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "grid": "https://cards.scryfall.io/grid/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "display": "https://cards.scryfall.io/display/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "art": "https://cards.scryfall.io/art/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "crop": "https://cards.scryfall.io/crop/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "jpeg": "https://cards.scryfall.io/normal/front/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858"
+       }
+      },
+      {
+       "object": "card_face",
+       "name": "Branch of Boseiju",
+       "mana_cost": "",
+       "type_line": "Enchantment Creature — Plant",
+       "oracle_text": "Reach\nThis creature gets +1/+1 for each land you control.",
+       "colors": [
+        "G"
+       ],
+       "color_indicator": [
+        "G"
+       ],
+       "power": "0",
+       "toughness": "0",
+       "flavor_text": "Though they razed the surrounding forest, the builders of Towashi left Boseiju unscathed, shaping the city around the ancient tree.",
+       "artist": "Zezhou Chen",
+       "artist_id": "810677e5-a502-4c03-b726-78cd808a75d4",
+       "illustration_id": "fc65ba73-c7d7-4490-ad56-f04e4474e527",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "normal": "https://cards.scryfall.io/normal/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "large": "https://cards.scryfall.io/large/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "png": "https://cards.scryfall.io/png/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.png?1783923858",
+        "art_crop": "https://cards.scryfall.io/art_crop/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "border_crop": "https://cards.scryfall.io/border_crop/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858",
+        "thumb": "https://cards.scryfall.io/thumb/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "grid": "https://cards.scryfall.io/grid/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "display": "https://cards.scryfall.io/display/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "art": "https://cards.scryfall.io/art/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "crop": "https://cards.scryfall.io/crop/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.webp?1783923858",
+        "jpeg": "https://cards.scryfall.io/normal/back/1/1/1144014b-f13b-4397-97ed-a8de46371a2c.jpg?1783923858"
+       }
+      }
+     ],
+     "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+     },
+     "games": [
+      "paper",
+      "mtgo",
+      "arena"
+     ],
+     "reserved": false,
+     "game_changer": false,
+     "foil": true,
+     "nonfoil": true,
+     "finishes": [
+      "nonfoil",
+      "foil"
+     ],
+     "oversized": false,
+     "promo": false,
+     "reprint": false,
+     "variation": false,
+     "set_id": "59a2059f-5482-433f-8761-eb2e17859b71",
+     "set": "neo",
+     "set_name": "Kamigawa: Neon Dynasty",
+     "set_type": "expansion",
+     "set_uri": "https://api.scryfall.com/sets/59a2059f-5482-433f-8761-eb2e17859b71",
+     "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Aneo&unique=prints",
+     "scryfall_set_uri": "https://scryfall.com/sets/neo?utm_source=api",
+     "rulings_uri": "https://api.scryfall.com/cards/1144014b-f13b-4397-97ed-a8de46371a2c/rulings",
+     "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Aec08aeb3-bba7-4982-9160-68d25bd411d6&unique=prints",
+     "collector_number": "177",
+     "digital": false,
+     "rarity": "uncommon",
+     "artist": "Zezhou Chen",
+     "artist_ids": [
+      "810677e5-a502-4c03-b726-78cd808a75d4"
+     ],
+     "border_color": "black",
+     "frame": "2015",
+     "frame_effects": [
+      "fandfc",
+      "enchantment"
+     ],
+     "full_art": false,
+     "textless": false,
+     "booster": true,
+     "story_spotlight": false,
+     "edhrec_rank": 6398,
+     "penny_rank": 11198,
+     "preview": {
+      "source": "Wizards of the Coast",
+      "source_uri": "https://www.twitch.tv/videos/1277767538",
+      "previewed_at": "2022-01-27"
+     },
+     "prices": {
+      "usd": "0.32",
+      "usd_foil": "0.34",
+      "usd_etched": null,
+      "eur": "0.14",
+      "eur_foil": "0.08",
+      "tix": "0.03"
+     },
+     "related_uris": {
+      "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=548483&printed=false",
+      "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DBoseiju%2BReaches%2BSkyward%2B%252F%252F%2BBranch%2Bof%2BBoseiju",
+      "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DBoseiju%2BReaches%2BSkyward%2B%252F%252F%2BBranch%2Bof%2BBoseiju",
+      "edhrec": "https://edhrec.com/route/?cc=Boseiju+Reaches+Skyward"
+     },
+     "purchase_uris": {
+      "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F262007%3Fpage%3D1",
+      "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=607013&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+      "cardhoarder": "https://www.cardhoarder.com/cards/97290?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+     }
+    },
+    {
+     "object": "card",
+     "id": "74f12c23-5c15-4ae6-8f4d-c5e6c1878817",
+     "oracle_id": "94794f7c-62e7-43c8-ba7f-ac5c0bc9a712",
+     "multiverse_ids": [
+      548322,
+      548323
+     ],
+     "mtgo_id": 96968,
+     "arena_id": 79449,
+     "tcgplayer_id": 261980,
+     "cardmarket_id": 607003,
+     "name": "Michiko's Reign of Truth // Portrait of Michiko",
+     "lang": "en",
+     "released_at": "2022-02-18",
+     "uri": "https://api.scryfall.com/cards/74f12c23-5c15-4ae6-8f4d-c5e6c1878817",
+     "scryfall_uri": "https://scryfall.com/card/neo/29/michikos-reign-of-truth-portrait-of-michiko?utm_source=api",
+     "layout": "transform",
+     "highres_image": true,
+     "image_status": "highres_scan",
+     "image_updated_at": "2026-07-13T06:25:21Z",
+     "cmc": 2.0,
+     "type_line": "Enchantment — Saga // Enchantment Creature — Human Noble",
+     "color_identity": [
+      "W"
+     ],
+     "keywords": [
+      "Transform"
+     ],
+     "card_faces": [
+      {
+       "object": "card_face",
+       "name": "Michiko's Reign of Truth",
+       "mana_cost": "{1}{W}",
+       "type_line": "Enchantment — Saga",
+       "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI, II — Target creature gets +1/+1 until end of turn for each artifact and/or enchantment you control.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+       "colors": [
+        "W"
+       ],
+       "artist": "Volkan Baǵa",
+       "artist_id": "93bec3c0-0260-4d31-8064-5d01efb4153f",
+       "illustration_id": "453ed3b6-6824-4a8a-b49e-e9f0c0ce1ee6",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "normal": "https://cards.scryfall.io/normal/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "large": "https://cards.scryfall.io/large/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "png": "https://cards.scryfall.io/png/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.png?1783923921",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "thumb": "https://cards.scryfall.io/thumb/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "grid": "https://cards.scryfall.io/grid/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "display": "https://cards.scryfall.io/display/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "art": "https://cards.scryfall.io/art/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "crop": "https://cards.scryfall.io/crop/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "jpeg": "https://cards.scryfall.io/normal/front/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921"
+       }
+      },
+      {
+       "object": "card_face",
+       "name": "Portrait of Michiko",
+       "mana_cost": "",
+       "type_line": "Enchantment Creature — Human Noble",
+       "oracle_text": "This creature gets +1/+1 for each artifact and/or enchantment you control.",
+       "colors": [
+        "W"
+       ],
+       "color_indicator": [
+        "W"
+       ],
+       "power": "0",
+       "toughness": "0",
+       "flavor_text": "Long ago, as the first mortal to bond with Kyodai, Michiko Konda brought an end to the Kami War and guided Kamigawa into an age of truth and harmony.",
+       "artist": "Volkan Baǵa",
+       "artist_id": "93bec3c0-0260-4d31-8064-5d01efb4153f",
+       "illustration_id": "c81a1285-ae4c-45ca-ba90-9afd993f0a4e",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "normal": "https://cards.scryfall.io/normal/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "large": "https://cards.scryfall.io/large/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "png": "https://cards.scryfall.io/png/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.png?1783923921",
+        "art_crop": "https://cards.scryfall.io/art_crop/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "border_crop": "https://cards.scryfall.io/border_crop/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
+        "thumb": "https://cards.scryfall.io/thumb/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "grid": "https://cards.scryfall.io/grid/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "display": "https://cards.scryfall.io/display/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "art": "https://cards.scryfall.io/art/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "crop": "https://cards.scryfall.io/crop/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.webp?1783923921",
+        "jpeg": "https://cards.scryfall.io/normal/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921"
+       }
+      }
+     ],
+     "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+     },
+     "games": [
+      "paper",
+      "mtgo",
+      "arena"
+     ],
+     "reserved": false,
+     "game_changer": false,
+     "foil": true,
+     "nonfoil": true,
+     "finishes": [
+      "nonfoil",
+      "foil"
+     ],
+     "oversized": false,
+     "promo": false,
+     "reprint": false,
+     "variation": false,
+     "set_id": "59a2059f-5482-433f-8761-eb2e17859b71",
+     "set": "neo",
+     "set_name": "Kamigawa: Neon Dynasty",
+     "set_type": "expansion",
+     "set_uri": "https://api.scryfall.com/sets/59a2059f-5482-433f-8761-eb2e17859b71",
+     "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Aneo&unique=prints",
+     "scryfall_set_uri": "https://scryfall.com/sets/neo?utm_source=api",
+     "rulings_uri": "https://api.scryfall.com/cards/74f12c23-5c15-4ae6-8f4d-c5e6c1878817/rulings",
+     "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A94794f7c-62e7-43c8-ba7f-ac5c0bc9a712&unique=prints",
+     "collector_number": "29",
+     "digital": false,
+     "rarity": "uncommon",
+     "artist": "Volkan Baǵa",
+     "artist_ids": [
+      "93bec3c0-0260-4d31-8064-5d01efb4153f"
+     ],
+     "border_color": "black",
+     "frame": "2015",
+     "frame_effects": [
+      "fandfc",
+      "enchantment"
+     ],
+     "full_art": false,
+     "textless": false,
+     "booster": true,
+     "story_spotlight": false,
+     "edhrec_rank": 5987,
+     "penny_rank": 1113,
+     "preview": {
+      "source": "Wizards of the Coast",
+      "source_uri": "https://www.twitch.tv/videos/1277767538",
+      "previewed_at": "2022-01-27"
+     },
+     "prices": {
+      "usd": "0.34",
+      "usd_foil": "0.33",
+      "usd_etched": null,
+      "eur": "0.19",
+      "eur_foil": "0.36",
+      "tix": "0.03"
+     },
+     "related_uris": {
+      "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=548322&printed=false",
+      "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DMichiko%2527s%2BReign%2Bof%2BTruth%2B%252F%252F%2BPortrait%2Bof%2BMichiko",
+      "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DMichiko%2527s%2BReign%2Bof%2BTruth%2B%252F%252F%2BPortrait%2Bof%2BMichiko",
+      "edhrec": "https://edhrec.com/route/?cc=Michiko%27s+Reign+of+Truth"
+     },
+     "purchase_uris": {
+      "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F261980%3Fpage%3D1",
+      "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=607003&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+      "cardhoarder": "https://www.cardhoarder.com/cards/96968?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+     }
+    },
+    {
+     "object": "card",
+     "id": "a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc",
+     "oracle_id": "9d9b52b2-2edc-4f7f-a8d9-e024b1398847",
+     "multiverse_ids": [
+      548328,
+      548329
+     ],
+     "mtgo_id": 96980,
+     "arena_id": 79455,
+     "tcgplayer_id": 262322,
+     "cardmarket_id": 607398,
+     "name": "The Restoration of Eiganjo // Architect of Restoration",
+     "lang": "en",
+     "released_at": "2022-02-18",
+     "uri": "https://api.scryfall.com/cards/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc",
+     "scryfall_uri": "https://scryfall.com/card/neo/34/the-restoration-of-eiganjo-architect-of-restoration?utm_source=api",
+     "layout": "transform",
+     "highres_image": true,
+     "image_status": "highres_scan",
+     "image_updated_at": "2026-07-13T06:25:20Z",
+     "cmc": 3.0,
+     "type_line": "Enchantment — Saga // Enchantment Creature — Fox Monk",
+     "color_identity": [
+      "W"
+     ],
+     "keywords": [
+      "Vigilance",
+      "Transform"
+     ],
+     "card_faces": [
+      {
+       "object": "card_face",
+       "name": "The Restoration of Eiganjo",
+       "mana_cost": "{2}{W}",
+       "type_line": "Enchantment — Saga",
+       "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI — Search your library for a basic Plains card, reveal it, put it into your hand, then shuffle.\nII — You may discard a card. When you do, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+       "colors": [
+        "W"
+       ],
+       "artist": "Titus Lunter",
+       "artist_id": "b11e6b3a-f4ca-4cf1-8fd7-475696de5f5c",
+       "illustration_id": "45d88f8a-a44e-485c-ba23-001b9b901ad1",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "normal": "https://cards.scryfall.io/normal/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "large": "https://cards.scryfall.io/large/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "png": "https://cards.scryfall.io/png/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.png?1783923920",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "thumb": "https://cards.scryfall.io/thumb/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "grid": "https://cards.scryfall.io/grid/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "display": "https://cards.scryfall.io/display/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "art": "https://cards.scryfall.io/art/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "crop": "https://cards.scryfall.io/crop/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "jpeg": "https://cards.scryfall.io/normal/front/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920"
+       }
+      },
+      {
+       "object": "card_face",
+       "name": "Architect of Restoration",
+       "mana_cost": "",
+       "type_line": "Enchantment Creature — Fox Monk",
+       "oracle_text": "Vigilance\nWhenever this creature attacks or blocks, create a 1/1 colorless Spirit creature token.",
+       "colors": [
+        "W"
+       ],
+       "color_indicator": [
+        "W"
+       ],
+       "power": "3",
+       "toughness": "4",
+       "flavor_text": "\"A visionary looks at rubble and sees not only what was, but also what could be.\"\n—Onyx-Eye, architect of Eiganjo",
+       "artist": "Titus Lunter",
+       "artist_id": "b11e6b3a-f4ca-4cf1-8fd7-475696de5f5c",
+       "illustration_id": "f589def6-2dc2-40b5-a5bd-d6cd4d0674a4",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "normal": "https://cards.scryfall.io/normal/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "large": "https://cards.scryfall.io/large/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "png": "https://cards.scryfall.io/png/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.png?1783923920",
+        "art_crop": "https://cards.scryfall.io/art_crop/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "border_crop": "https://cards.scryfall.io/border_crop/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920",
+        "thumb": "https://cards.scryfall.io/thumb/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "grid": "https://cards.scryfall.io/grid/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "display": "https://cards.scryfall.io/display/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "art": "https://cards.scryfall.io/art/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "crop": "https://cards.scryfall.io/crop/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.webp?1783923920",
+        "jpeg": "https://cards.scryfall.io/normal/back/a/1/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc.jpg?1783923920"
+       }
+      }
+     ],
+     "all_parts": [
+      {
+       "object": "related_card",
+       "id": "ca20548f-6324-4858-adbe-87303ff1ca52",
+       "component": "token",
+       "name": "Spirit",
+       "type_line": "Token Creature — Spirit",
+       "uri": "https://api.scryfall.com/cards/ca20548f-6324-4858-adbe-87303ff1ca52"
+      },
+      {
+       "object": "related_card",
+       "id": "070d6344-ee01-4e27-a513-467d8775a853",
+       "component": "combo_piece",
+       "name": "The Restoration of Eiganjo // Architect of Restoration",
+       "type_line": "Enchantment — Saga // Enchantment Creature — Fox Monk",
+       "uri": "https://api.scryfall.com/cards/070d6344-ee01-4e27-a513-467d8775a853"
+      }
+     ],
+     "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+     },
+     "games": [
+      "paper",
+      "mtgo",
+      "arena"
+     ],
+     "reserved": false,
+     "game_changer": false,
+     "foil": true,
+     "nonfoil": true,
+     "finishes": [
+      "nonfoil",
+      "foil"
+     ],
+     "oversized": false,
+     "promo": false,
+     "reprint": false,
+     "variation": false,
+     "set_id": "59a2059f-5482-433f-8761-eb2e17859b71",
+     "set": "neo",
+     "set_name": "Kamigawa: Neon Dynasty",
+     "set_type": "expansion",
+     "set_uri": "https://api.scryfall.com/sets/59a2059f-5482-433f-8761-eb2e17859b71",
+     "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Aneo&unique=prints",
+     "scryfall_set_uri": "https://scryfall.com/sets/neo?utm_source=api",
+     "rulings_uri": "https://api.scryfall.com/cards/a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc/rulings",
+     "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A9d9b52b2-2edc-4f7f-a8d9-e024b1398847&unique=prints",
+     "collector_number": "34",
+     "digital": false,
+     "rarity": "rare",
+     "artist": "Titus Lunter",
+     "artist_ids": [
+      "b11e6b3a-f4ca-4cf1-8fd7-475696de5f5c"
+     ],
+     "border_color": "black",
+     "frame": "2015",
+     "frame_effects": [
+      "fandfc",
+      "enchantment"
+     ],
+     "security_stamp": "oval",
+     "full_art": false,
+     "textless": false,
+     "booster": true,
+     "story_spotlight": false,
+     "edhrec_rank": 4482,
+     "penny_rank": 1125,
+     "preview": {
+      "source": "Numot The Nummy",
+      "source_uri": "https://twitter.com/NumotTheNummy/status/1488242516772093952",
+      "previewed_at": "2022-01-31"
+     },
+     "prices": {
+      "usd": "0.36",
+      "usd_foil": "0.90",
+      "usd_etched": null,
+      "eur": "0.75",
+      "eur_foil": "1.25",
+      "tix": "0.02"
+     },
+     "related_uris": {
+      "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=548328&printed=false",
+      "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DThe%2BRestoration%2Bof%2BEiganjo%2B%252F%252F%2BArchitect%2Bof%2BRestoration",
+      "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DThe%2BRestoration%2Bof%2BEiganjo%2B%252F%252F%2BArchitect%2Bof%2BRestoration",
+      "edhrec": "https://edhrec.com/route/?cc=The+Restoration+of+Eiganjo"
+     },
+     "purchase_uris": {
+      "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F262322%3Fpage%3D1",
+      "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=607398&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+      "cardhoarder": "https://www.cardhoarder.com/cards/96980?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+     }
+    },
+    {
+     "object": "card",
+     "id": "5e9a53d3-7f2f-4a9c-9516-0713da740478",
+     "oracle_id": "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "multiverse_ids": [],
+     "resource_id": "755E8ABC225F2B7697C8AAAB138202C754CCA3E29A68BD802AFF02554CA4CC3A",
+     "mtgo_id": 144602,
+     "arena_id": 97335,
+     "tcgplayer_id": 660506,
+     "cardmarket_id": 855703,
+     "name": "The Legend of Kuruk // Avatar Kuruk",
+     "lang": "en",
+     "released_at": "2025-11-21",
+     "uri": "https://api.scryfall.com/cards/5e9a53d3-7f2f-4a9c-9516-0713da740478",
+     "scryfall_uri": "https://scryfall.com/card/tla/61/the-legend-of-kuruk-avatar-kuruk?utm_source=api",
+     "layout": "transform",
+     "highres_image": true,
+     "image_status": "highres_scan",
+     "image_updated_at": "2026-07-13T01:09:50Z",
+     "cmc": 4.0,
+     "type_line": "Enchantment — Saga // Legendary Creature — Avatar",
+     "color_identity": [
+      "U"
+     ],
+     "keywords": [
+      "Transform",
+      "Exhaust",
+      "Waterbend",
+      "Scry"
+     ],
+     "card_faces": [
+      {
+       "object": "card_face",
+       "name": "The Legend of Kuruk",
+       "mana_cost": "{2}{U}{U}",
+       "type_line": "Enchantment — Saga",
+       "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI, II — Scry 2, then draw a card.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+       "colors": [
+        "U"
+       ],
+       "artist": "Takayama Toshiaki",
+       "artist_id": "a4879110-33bc-4261-8e00-30b897df509b",
+       "illustration_id": "ba5872b9-708e-4501-a2dd-92d6915c7fbf",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "normal": "https://cards.scryfall.io/normal/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "large": "https://cards.scryfall.io/large/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "png": "https://cards.scryfall.io/png/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.png?1783904990",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "thumb": "https://cards.scryfall.io/thumb/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "grid": "https://cards.scryfall.io/grid/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "display": "https://cards.scryfall.io/display/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "art": "https://cards.scryfall.io/art/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "crop": "https://cards.scryfall.io/crop/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "jpeg": "https://cards.scryfall.io/normal/front/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990"
+       }
+      },
+      {
+       "object": "card_face",
+       "name": "Avatar Kuruk",
+       "mana_cost": "",
+       "type_line": "Legendary Creature — Avatar",
+       "oracle_text": "Whenever you cast a spell, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\"\nExhaust — Waterbend {20}: Take an extra turn after this one. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}. Activate each exhaust ability only once.)",
+       "colors": [],
+       "power": "4",
+       "toughness": "3",
+       "artist": "Takayama Toshiaki",
+       "artist_id": "a4879110-33bc-4261-8e00-30b897df509b",
+       "illustration_id": "f05aaa94-f4c4-4e35-9ffc-a5ed6dadadb8",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "normal": "https://cards.scryfall.io/normal/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "large": "https://cards.scryfall.io/large/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "png": "https://cards.scryfall.io/png/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.png?1783904990",
+        "art_crop": "https://cards.scryfall.io/art_crop/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "border_crop": "https://cards.scryfall.io/border_crop/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990",
+        "thumb": "https://cards.scryfall.io/thumb/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "grid": "https://cards.scryfall.io/grid/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "display": "https://cards.scryfall.io/display/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "art": "https://cards.scryfall.io/art/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "crop": "https://cards.scryfall.io/crop/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.webp?1783904990",
+        "jpeg": "https://cards.scryfall.io/normal/back/5/e/5e9a53d3-7f2f-4a9c-9516-0713da740478.jpg?1783904990"
+       }
+      }
+     ],
+     "all_parts": [
+      {
+       "object": "related_card",
+       "id": "f487686d-2b8a-440f-b2f3-8a07dd95ad93",
+       "component": "combo_piece",
+       "name": "The Legend of Kuruk // Avatar Kuruk",
+       "type_line": "Enchantment — Saga // Legendary Creature — Avatar",
+       "uri": "https://api.scryfall.com/cards/f487686d-2b8a-440f-b2f3-8a07dd95ad93"
+      },
+      {
+       "object": "related_card",
+       "id": "f59eba51-458a-40e0-b754-999f91d5d839",
+       "component": "token",
+       "name": "Spirit",
+       "type_line": "Token Creature — Spirit",
+       "uri": "https://api.scryfall.com/cards/f59eba51-458a-40e0-b754-999f91d5d839"
+      }
+     ],
+     "legalities": {
+      "standard": "legal",
+      "future": "legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "not_legal"
+     },
+     "games": [
+      "paper",
+      "arena",
+      "mtgo"
+     ],
+     "reserved": false,
+     "game_changer": false,
+     "foil": true,
+     "nonfoil": true,
+     "finishes": [
+      "nonfoil",
+      "foil"
+     ],
+     "oversized": false,
+     "promo": false,
+     "reprint": false,
+     "variation": false,
+     "set_id": "118f7e64-5caa-4cb7-99a8-184f4d3a7422",
+     "set": "tla",
+     "set_name": "Avatar: The Last Airbender",
+     "set_type": "expansion",
+     "set_uri": "https://api.scryfall.com/sets/118f7e64-5caa-4cb7-99a8-184f4d3a7422",
+     "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Atla&unique=prints",
+     "scryfall_set_uri": "https://scryfall.com/sets/tla?utm_source=api",
+     "rulings_uri": "https://api.scryfall.com/cards/5e9a53d3-7f2f-4a9c-9516-0713da740478/rulings",
+     "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A201b8936-18f4-4881-a1d4-c308cf3832bf&unique=prints",
+     "collector_number": "61",
+     "digital": false,
+     "rarity": "mythic",
+     "artist": "Takayama Toshiaki",
+     "artist_ids": [
+      "a4879110-33bc-4261-8e00-30b897df509b"
+     ],
+     "border_color": "black",
+     "frame": "2015",
+     "frame_effects": [
+      "enchantment",
+      "legendary"
+     ],
+     "security_stamp": "oval",
+     "full_art": false,
+     "textless": false,
+     "booster": true,
+     "story_spotlight": false,
+     "promo_types": [
+      "universesbeyond"
+     ],
+     "edhrec_rank": 5748,
+     "prices": {
+      "usd": "2.72",
+      "usd_foil": "2.59",
+      "usd_etched": null,
+      "eur": "3.01",
+      "eur_foil": "4.06",
+      "tix": "1.00"
+     },
+     "related_uris": {
+      "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DThe%2BLegend%2Bof%2BKuruk%2B%252F%252F%2BAvatar%2BKuruk",
+      "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DThe%2BLegend%2Bof%2BKuruk%2B%252F%252F%2BAvatar%2BKuruk",
+      "edhrec": "https://edhrec.com/route/?cc=The+Legend+of+Kuruk"
+     },
+     "purchase_uris": {
+      "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F660506%3Fpage%3D1",
+      "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=855703&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+      "cardhoarder": "https://www.cardhoarder.com/cards/144602?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+     }
+    },
+    {
+     "object": "card",
+     "id": "e8a51d2a-1582-4bad-995c-e7fe9f810149",
+     "oracle_id": "02c60b8b-f665-4279-a00f-ae03991df4a6",
+     "multiverse_ids": [
+      548477,
+      548478
+     ],
+     "mtgo_id": 97278,
+     "arena_id": 79604,
+     "tcgplayer_id": 262000,
+     "cardmarket_id": 607004,
+     "name": "Azusa's Many Journeys // Likeness of the Seeker",
+     "lang": "en",
+     "released_at": "2022-02-18",
+     "uri": "https://api.scryfall.com/cards/e8a51d2a-1582-4bad-995c-e7fe9f810149",
+     "scryfall_uri": "https://scryfall.com/card/neo/172/azusas-many-journeys-likeness-of-the-seeker?utm_source=api",
+     "layout": "transform",
+     "highres_image": true,
+     "image_status": "highres_scan",
+     "image_updated_at": "2026-07-13T06:24:21Z",
+     "cmc": 2.0,
+     "type_line": "Enchantment — Saga // Enchantment Creature — Human Monk",
+     "color_identity": [
+      "G"
+     ],
+     "keywords": [
+      "Transform"
+     ],
+     "card_faces": [
+      {
+       "object": "card_face",
+       "name": "Azusa's Many Journeys",
+       "mana_cost": "{1}{G}",
+       "type_line": "Enchantment — Saga",
+       "oracle_text": "(As this Saga enters and after your draw step, add a lore counter.)\nI — You may play an additional land this turn.\nII — You gain 3 life.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+       "colors": [
+        "G"
+       ],
+       "artist": "Lindsey Look",
+       "artist_id": "95bc132d-37aa-4063-8ed8-04d489e826cd",
+       "illustration_id": "fbf9a675-17b6-4b3e-bef1-68969bff8b18",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "normal": "https://cards.scryfall.io/normal/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "large": "https://cards.scryfall.io/large/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "png": "https://cards.scryfall.io/png/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.png?1783923861",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "thumb": "https://cards.scryfall.io/thumb/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "grid": "https://cards.scryfall.io/grid/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "display": "https://cards.scryfall.io/display/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "art": "https://cards.scryfall.io/art/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "crop": "https://cards.scryfall.io/crop/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "jpeg": "https://cards.scryfall.io/normal/front/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861"
+       }
+      },
+      {
+       "object": "card_face",
+       "name": "Likeness of the Seeker",
+       "mana_cost": "",
+       "type_line": "Enchantment Creature — Human Monk",
+       "oracle_text": "Whenever this creature becomes blocked, untap up to three lands you control.",
+       "colors": [
+        "G"
+       ],
+       "color_indicator": [
+        "G"
+       ],
+       "power": "3",
+       "toughness": "3",
+       "flavor_text": "\"I ask for nothing more than a new journey and a fresh path to greet my feet when I wake each morning.\"\n—Azusa",
+       "artist": "Lindsey Look",
+       "artist_id": "95bc132d-37aa-4063-8ed8-04d489e826cd",
+       "illustration_id": "12269015-7eed-4c5f-a10e-fbcaeb4b74b9",
+       "image_uris": {
+        "small": "https://cards.scryfall.io/small/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "normal": "https://cards.scryfall.io/normal/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "large": "https://cards.scryfall.io/large/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "png": "https://cards.scryfall.io/png/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.png?1783923861",
+        "art_crop": "https://cards.scryfall.io/art_crop/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "border_crop": "https://cards.scryfall.io/border_crop/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861",
+        "thumb": "https://cards.scryfall.io/thumb/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "grid": "https://cards.scryfall.io/grid/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "display": "https://cards.scryfall.io/display/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "art": "https://cards.scryfall.io/art/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "crop": "https://cards.scryfall.io/crop/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.webp?1783923861",
+        "jpeg": "https://cards.scryfall.io/normal/back/e/8/e8a51d2a-1582-4bad-995c-e7fe9f810149.jpg?1783923861"
+       }
+      }
+     ],
+     "legalities": {
+      "standard": "not_legal",
+      "future": "not_legal",
+      "historic": "legal",
+      "timeless": "legal",
+      "gladiator": "legal",
+      "pioneer": "legal",
+      "modern": "legal",
+      "legacy": "legal",
+      "pauper": "not_legal",
+      "vintage": "legal",
+      "penny": "not_legal",
+      "commander": "legal",
+      "oathbreaker": "legal",
+      "standardbrawl": "not_legal",
+      "brawl": "legal",
+      "competitivebrawl": "legal",
+      "alchemy": "not_legal",
+      "paupercommander": "not_legal",
+      "duel": "legal",
+      "oldschool": "not_legal",
+      "premodern": "not_legal",
+      "predh": "not_legal",
+      "tlr": "legal"
+     },
+     "games": [
+      "paper",
+      "mtgo",
+      "arena"
+     ],
+     "reserved": false,
+     "game_changer": false,
+     "foil": true,
+     "nonfoil": true,
+     "finishes": [
+      "nonfoil",
+      "foil"
+     ],
+     "oversized": false,
+     "promo": false,
+     "reprint": false,
+     "variation": false,
+     "set_id": "59a2059f-5482-433f-8761-eb2e17859b71",
+     "set": "neo",
+     "set_name": "Kamigawa: Neon Dynasty",
+     "set_type": "expansion",
+     "set_uri": "https://api.scryfall.com/sets/59a2059f-5482-433f-8761-eb2e17859b71",
+     "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Aneo&unique=prints",
+     "scryfall_set_uri": "https://scryfall.com/sets/neo?utm_source=api",
+     "rulings_uri": "https://api.scryfall.com/cards/e8a51d2a-1582-4bad-995c-e7fe9f810149/rulings",
+     "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A02c60b8b-f665-4279-a00f-ae03991df4a6&unique=prints",
+     "collector_number": "172",
+     "digital": false,
+     "rarity": "uncommon",
+     "artist": "Lindsey Look",
+     "artist_ids": [
+      "95bc132d-37aa-4063-8ed8-04d489e826cd"
+     ],
+     "border_color": "black",
+     "frame": "2015",
+     "frame_effects": [
+      "fandfc",
+      "enchantment"
+     ],
+     "full_art": false,
+     "textless": false,
+     "booster": true,
+     "story_spotlight": false,
+     "edhrec_rank": 4854,
+     "penny_rank": 3842,
+     "preview": {
+      "source": "Wizards of the Coast",
+      "source_uri": "https://www.twitch.tv/videos/1277767538",
+      "previewed_at": "2022-01-27"
+     },
+     "prices": {
+      "usd": "0.32",
+      "usd_foil": "0.37",
+      "usd_etched": null,
+      "eur": "0.14",
+      "eur_foil": "0.29",
+      "tix": "0.03"
+     },
+     "related_uris": {
+      "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=548477&printed=false",
+      "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DAzusa%2527s%2BMany%2BJourneys%2B%252F%252F%2BLikeness%2Bof%2Bthe%2BSeeker",
+      "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DAzusa%2527s%2BMany%2BJourneys%2B%252F%252F%2BLikeness%2Bof%2Bthe%2BSeeker",
+      "edhrec": "https://edhrec.com/route/?cc=Azusa%27s+Many+Journeys"
+     },
+     "purchase_uris": {
+      "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F262000%3Fpage%3D1",
+      "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=607004&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+      "cardhoarder": "https://www.cardhoarder.com/cards/97278?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+     }
+    }
+   ]
+  }
+ ]
+}

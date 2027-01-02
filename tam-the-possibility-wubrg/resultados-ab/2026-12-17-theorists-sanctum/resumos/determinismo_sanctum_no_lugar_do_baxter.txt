@@ -1,0 +1,3 @@
+Determinismo, SANCTUM NO LUGAR DO BAXTER, 2026-12-17 22:53:49 UTC, simulador ef836d2da7ad
+tam-the-possibility-wubrg  padrao       N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+tam-the-possibility-wubrg  resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []

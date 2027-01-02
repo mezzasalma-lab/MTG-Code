@@ -1,0 +1,31 @@
+### lista atual (14 chaves ligadas)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Daydream (blink + flashback + Kitten)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Cloudshift (blink instantaneo)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Jukai Naturalist (reducao de custo)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Control Blank Sorcery (feitico morto)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Daydream, BLINK_PREFERS_COMMANDER=always (politica alternativa)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Daydream, BLINK_PREFERS_COMMANDER=off, BLINK_PASS2=False
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### lista atual, PROTECTION_POLICY=leftover
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Aura Shards -> Eidolon of Blossoms (constelacao)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Displacer Kitten -> Soulherder (blink no fim do turno)
+hei-bai-wurbg padrao       N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=84 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+FIM

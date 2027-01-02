@@ -1,0 +1,14 @@
+Anotacoes em auditoria.md (adendo 2026-12-14):
+  azula-grixis: anotado
+  edgar-markov-mardu: anotado
+  hei-bai-wurbg: anotado
+  nekusar-grixis: anotado
+  prismatic-bridge-wurbg: anotado
+  rat-king-verminister: anotado
+  tam-the-possibility-wubrg: anotado
+  thranduil-sultai: anotado
+  toph-naya: anotado
+  ulalek-wurbg: anotado
+  ur-dragon-wurbg: anotado
+  wise-mothman-sultai: anotado
+Sem auditoria.md (so LEIAME em resultados-ab/2026-12-14-bracket/): megatron-tyrant-mardu, tom-bombadil-wubrg

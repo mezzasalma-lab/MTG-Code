@@ -1,0 +1,8 @@
+instrumentacao so' leitura: padrao      base                                          N=300: 300/300 identicas
+instrumentacao so' leitura: padrao      aura_shards__eidolon_of_blossoms              N=300: 300/300 identicas
+instrumentacao so' leitura: padrao      seedborn_muse__honden_of_infinite_rage        N=300: 300/300 identicas
+instrumentacao so' leitura: padrao      teferi_s_protection__cloudshift               N=300: 300/300 identicas
+instrumentacao so' leitura: resiliencia base                                          N=300: 300/300 identicas
+instrumentacao so' leitura: resiliencia aura_shards__eidolon_of_blossoms              N=300: 300/300 identicas
+instrumentacao so' leitura: resiliencia seedborn_muse__honden_of_infinite_rage        N=300: 300/300 identicas
+instrumentacao so' leitura: resiliencia teferi_s_protection__cloudshift               N=300: 300/300 identicas

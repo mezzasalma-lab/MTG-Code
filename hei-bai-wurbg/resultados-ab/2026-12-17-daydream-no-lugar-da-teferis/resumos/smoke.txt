@@ -1,0 +1,7 @@
+DEPOIS (arquivo vivo): cartas na biblioteca=99 | distintas=93 | desconhecidas (fora do CARD_DB)=[] | duplicadas nao-basicas=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+ANTES (snapshot): cartas na biblioteca=99 | distintas=93 | desconhecidas (fora do CARD_DB)=[] | duplicadas nao-basicas=[]
+   200 partidas modo padrao: excecoes=0
+   200 partidas modo resiliencia: excecoes=0
+chaves da correcao no arquivo vivo: COMMANDER_ETB_ON_BLINK=True, BLINK_NEW_OBJECT_SICK=True, BLINK_PREFERS_COMMANDER=safe, BLINK_PASS2=True, BLINK_TARGET_AT_CAST=True, BLINK_X_NO_TOKENS=True, REBOUND_TRIGGERS_KITTEN=True

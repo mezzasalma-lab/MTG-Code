@@ -1,0 +1,1664 @@
+{
+ "padrao": {
+  "Amphisbaena": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.5881307175028654
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.42713835415096285
+   ],
+   "PWs no T6": [
+    0.0435,
+    0.012368793786374841
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2205,
+    0.04672140054016165
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.1115,
+    0.1299929752756298
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2395,
+    0.11064305389172537
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.75,
+    0.9324573386188625
+   ],
+   "mesa limpa ate T8": [
+    0.45,
+    0.40368368589668013
+   ],
+   "soma": [
+    0.55,
+    0.6715895131976961
+   ]
+  },
+  "Cryo": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.6352563004674899
+   ],
+   "1o PW ate T4": [
+    0.1,
+    0.1385582592110546
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.45,
+    0.48972538577935526
+   ],
+   "PWs no T6": [
+    0.0385,
+    0.011004773815184101
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.173,
+    0.04511409111806093
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.1055,
+    0.1329406770992754
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2695,
+    0.04634952378371852
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.25,
+    0.487049647037486
+   ],
+   "mesa limpa ate T8": [
+    0.35,
+    0.4038740634524143
+   ],
+   "soma": [
+    0.55,
+    0.8371746464713005
+   ]
+  },
+  "Fatehold": {
+   "1a ativacao da Tam ate T8": [
+    -0.1,
+    0.5544930326538204
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.5,
+    0.3661185892722539
+   ],
+   "PWs no T6": [
+    0.0445,
+    0.01155856115474517
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.21,
+    0.052108117870193565
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.074,
+    0.1533043404786857
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.3985,
+    0.04886888501041414
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    2.15,
+    0.6358421577913912
+   ],
+   "mesa limpa ate T8": [
+    0.45,
+    0.5089681348386562
+   ],
+   "soma": [
+    0.35,
+    0.7654421289858648
+   ]
+  },
+  "Keeper": {
+   "1a ativacao da Tam ate T8": [
+    0.35,
+    0.48988232704106977
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.15,
+    0.32504401056534205
+   ],
+   "PWs no T6": [
+    0.0225,
+    0.008875820248999316
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.1635,
+    0.040220347243232285
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.057,
+    0.10057669091881125
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.171,
+    0.09833533243958145
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.85,
+    0.40244403660794953
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.2940653587514327
+   ],
+   "soma": [
+    0.4,
+    0.6040091767041055
+   ]
+  },
+  "Machinations": {
+   "1a ativacao da Tam ate T8": [
+    -0.1,
+    0.7068511945987309
+   ],
+   "1o PW ate T4": [
+    0.05,
+    0.09799999999999999
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.85,
+    0.46862994890905896
+   ],
+   "PWs no T6": [
+    0.048,
+    0.011738081959333986
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.189,
+    0.05746408760157896
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.0885,
+    0.17812791862000732
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.3235,
+    0.07019332097396928
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.9,
+    0.41400706869142123
+   ],
+   "mesa limpa ate T8": [
+    0.75,
+    0.5268532406359329
+   ],
+   "soma": [
+    0.7,
+    0.9190392399469574
+   ]
+  },
+  "Mentor": {
+   "1a ativacao da Tam ate T8": [
+    0.15,
+    0.627628664793471
+   ],
+   "1o PW ate T4": [
+    -0.05,
+    0.16976928109761846
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.5,
+    0.4592529331733376
+   ],
+   "PWs no T6": [
+    0.046,
+    0.012155355343706159
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.1895,
+    0.050719319953132794
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    -0.072,
+    0.1504528757010093
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.199,
+    0.11553924812862972
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.5,
+    0.5328603664047857
+   ],
+   "mesa limpa ate T8": [
+    0.45,
+    0.48972538577935526
+   ],
+   "soma": [
+    0.55,
+    0.8371746464713005
+   ]
+  },
+  "Oculus": {
+   "1a ativacao da Tam ate T8": [
+    0.0,
+    0.6352714261577064
+   ],
+   "1o PW ate T4": [
+    0.05,
+    0.16976928109761846
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.35,
+    0.48988232704106977
+   ],
+   "PWs no T6": [
+    0.048,
+    0.012061078376571593
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.1915,
+    0.04416170592646039
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.1675,
+    0.14858681561931375
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2875,
+    0.05040106753635683
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.7,
+    0.5666969743437538
+   ],
+   "mesa limpa ate T8": [
+    0.4,
+    0.47989980611785615
+   ],
+   "soma": [
+    0.45,
+    0.9035259916620022
+   ]
+  },
+  "Protege": {
+   "1a ativacao da Tam ate T8": [
+    -0.1,
+    0.6352563004674899
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.5,
+    0.4153047543906881
+   ],
+   "PWs no T6": [
+    0.033,
+    0.009988019276339641
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2385,
+    0.052580217894726604
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.171,
+    0.17992643120876864
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.413,
+    0.05652251641807108
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.45,
+    0.2934111160837652
+   ],
+   "mesa limpa ate T8": [
+    0.15,
+    0.49007843294233794
+   ],
+   "soma": [
+    0.05,
+    0.8259662875408881
+   ]
+  },
+  "Proxy": {
+   "1a ativacao da Tam ate T8": [
+    0.4,
+    0.6350293718809987
+   ],
+   "1o PW ate T4": [
+    0.35,
+    0.32474826052861033
+   ],
+   "1o ultimate ate T8 (pp)": [
+    -0.1,
+    0.5368844516813917
+   ],
+   "PWs no T6": [
+    0.0235,
+    0.011085679245863607
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.1635,
+    0.04561601368546221
+   ],
+   "comandante ate T3": [
+    0.25,
+    0.21891530772419268
+   ],
+   "compra extra (uso)": [
+    0.138,
+    0.15382013978182846
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.291,
+    0.05859076697046296
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.9,
+    0.9463198997571265
+   ],
+   "mesa limpa ate T8": [
+    0.25,
+    0.46998126685602876
+   ],
+   "soma": [
+    1.25,
+    0.8695359661326258
+   ]
+  },
+  "Rewrite": {
+   "1a ativacao da Tam ate T8": [
+    0.15,
+    0.21909080855023472
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.05,
+    0.09799999999999999
+   ],
+   "PWs no T6": [
+    0.003,
+    0.004381816171004693
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.065,
+    0.022170665059817154
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    -0.0005,
+    0.07194624695580383
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.125,
+    0.033454229818460524
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.0,
+    0.0
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.16976928109761846
+   ],
+   "soma": [
+    0.2,
+    0.2771165184221092
+   ]
+  },
+  "TamRes": {
+   "1a ativacao da Tam ate T8": [
+    -0.1,
+    0.7963428111915548
+   ],
+   "1o PW ate T4": [
+    0.3,
+    0.36653826969577924
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.7,
+    0.7196761597325868
+   ],
+   "PWs no T6": [
+    0.0755,
+    0.016390902679392694
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.308,
+    0.06654320722668848
+   ],
+   "comandante ate T3": [
+    0.2,
+    0.19585287124162054
+   ],
+   "compra extra (uso)": [
+    0.1395,
+    0.2056882159310213
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.39,
+    0.08195341421228601
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    5.8,
+    1.0246820358712836
+   ],
+   "mesa limpa ate T8": [
+    0.9,
+    0.6490229328642338
+   ],
+   "soma": [
+    1.3,
+    1.1584406935273854
+   ]
+  },
+  "VFM": {
+   "1a ativacao da Tam ate T8": [
+    -0.15,
+    0.49007843294233794
+   ],
+   "1o PW ate T4": [
+    0.15,
+    0.25926509829824335
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.7,
+    0.536024690881509
+   ],
+   "PWs no T6": [
+    0.0315,
+    0.011305396596143722
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.177,
+    0.04402754216436022
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.16965604494621875
+   ],
+   "compra extra (uso)": [
+    0.1865,
+    0.14453026794888565
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.274,
+    0.04822016809910302
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.8,
+    0.5828296948737369
+   ],
+   "mesa limpa ate T8": [
+    0.3,
+    0.41567477763316374
+   ],
+   "soma": [
+    0.45,
+    0.7653416962089403
+   ]
+  }
+ },
+ "playtester": {
+  "Amphisbaena": {
+   "1a ativacao da Tam ate T8": [
+    0.75,
+    0.6112792988402235
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.8,
+    0.49859701913844895
+   ],
+   "PWs no T6": [
+    0.04,
+    0.012274610096720517
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2485,
+    0.05630648886713032
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.137,
+    0.18635091369864049
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.461,
+    0.24890690586460942
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.8,
+    0.9371061049454128
+   ],
+   "mesa limpa ate T8": [
+    0.2,
+    0.3394536527881172
+   ],
+   "soma": [
+    0.95,
+    0.6987951311490792
+   ]
+  },
+  "Cryo": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.4597548033893934
+   ],
+   "1o PW ate T4": [
+    0.15,
+    0.16965604494621875
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.46998126685602876
+   ],
+   "PWs no T6": [
+    0.0315,
+    0.011305396596143722
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.211,
+    0.05126370691847705
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.201,
+    0.14746482799958935
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.246,
+    0.049451086663349395
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.25,
+    0.487049647037486
+   ],
+   "mesa limpa ate T8": [
+    0.25,
+    0.32492574285393977
+   ],
+   "soma": [
+    0.5,
+    0.6348931757960043
+   ]
+  },
+  "Fatehold": {
+   "1a ativacao da Tam ate T8": [
+    -0.2,
+    0.5368307569717065
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.32492574285393977
+   ],
+   "PWs no T6": [
+    0.038,
+    0.010517075127363943
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2785,
+    0.05735795496440618
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.087,
+    0.2091597307353417
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.3645,
+    0.060005729523002996
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    2.2,
+    0.6430288259755683
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.3796409641105862
+   ],
+   "soma": [
+    -0.15,
+    0.6575355187966955
+   ]
+  },
+  "Keeper": {
+   "1a ativacao da Tam ate T8": [
+    0.5,
+    0.43783061544838536
+   ],
+   "1o PW ate T4": [
+    0.05,
+    0.09799999999999999
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.15,
+    0.294
+   ],
+   "PWs no T6": [
+    0.0215,
+    0.009507644705915705
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.166,
+    0.04307380307629833
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.0855,
+    0.13352355725478177
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.1995,
+    0.05676456630499256
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.85,
+    0.40244403660794953
+   ],
+   "mesa limpa ate T8": [
+    0.15,
+    0.21909080855023472
+   ],
+   "soma": [
+    0.7,
+    0.5177884321131702
+   ]
+  },
+  "Machinations": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.5544930326538204
+   ],
+   "1o PW ate T4": [
+    0.05,
+    0.09799999999999999
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.9,
+    0.4982692927966483
+   ],
+   "PWs no T6": [
+    0.03,
+    0.014346448699770531
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.247,
+    0.05918912728867183
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.331,
+    0.18953711982378424
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.3775,
+    0.062166302122289525
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.85,
+    0.40244403660794953
+   ],
+   "mesa limpa ate T8": [
+    0.25,
+    0.3532624338556066
+   ],
+   "soma": [
+    0.4,
+    0.6929161120721501
+   ]
+  },
+  "Mentor": {
+   "1a ativacao da Tam ate T8": [
+    0.2,
+    0.5186228425613484
+   ],
+   "1o PW ate T4": [
+    0.05,
+    0.16976928109761846
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.5277643580318818
+   ],
+   "PWs no T6": [
+    0.0415,
+    0.012987988532604326
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.265,
+    0.055706475617407866
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.198,
+    0.1779127073103865
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.318,
+    0.056665899206369545
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.65,
+    0.5584429704774139
+   ],
+   "mesa limpa ate T8": [
+    -0.05,
+    0.4272733074270142
+   ],
+   "soma": [
+    0.2,
+    0.7202767296557913
+   ]
+  },
+  "Oculus": {
+   "1a ativacao da Tam ate T8": [
+    0.0,
+    0.5545103613733787
+   ],
+   "1o PW ate T4": [
+    0.15,
+    0.16965604494621875
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.5456673221049677
+   ],
+   "PWs no T6": [
+    0.0365,
+    0.012018920143703024
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2235,
+    0.050471633727328
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.3465,
+    0.18970433705624384
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.301,
+    0.05206197867937796
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.7,
+    0.5666969743437538
+   ],
+   "mesa limpa ate T8": [
+    0.35,
+    0.35309919501573545
+   ],
+   "soma": [
+    0.5,
+    0.7199965260324173
+   ]
+  },
+  "Protege": {
+   "1a ativacao da Tam ate T8": [
+    -0.05,
+    0.5457729675112473
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.3,
+    0.41567477763316374
+   ],
+   "PWs no T6": [
+    0.0235,
+    0.009294021068074188
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.279,
+    0.05624521285571415
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.167,
+    0.22441452481573945
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.351,
+    0.0682211006836539
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.5,
+    0.30920479265674544
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.3099807155647122
+   ],
+   "soma": [
+    -0.05,
+    0.6427859557367803
+   ]
+  },
+  "Proxy": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.5544930326538204
+   ],
+   "1o PW ate T4": [
+    0.25,
+    0.2938692388882892
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.35,
+    0.596062368526639
+   ],
+   "PWs no T6": [
+    0.0125,
+    0.010857624924885956
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.1815,
+    0.05014713445199908
+   ],
+   "comandante ate T3": [
+    0.25,
+    0.21891530772419268
+   ],
+   "compra extra (uso)": [
+    0.0695,
+    0.19977611294509592
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.288,
+    0.05789351081163629
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.95,
+    0.9508857396369567
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.40415946164257693
+   ],
+   "soma": [
+    0.65,
+    0.8018590592962629
+   ]
+  },
+  "Rewrite": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.24007000813179932
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.15,
+    0.16965604494621875
+   ],
+   "PWs no T6": [
+    0.006,
+    0.003385466273786444
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.0995,
+    0.03092357892720106
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.1395,
+    0.09315980101987675
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.184,
+    0.031218736360557182
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.0,
+    0.0
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.13862759034334468
+   ],
+   "soma": [
+    0.1,
+    0.24007000813179932
+   ]
+  },
+  "TamRes": {
+   "1a ativacao da Tam ate T8": [
+    -0.25,
+    0.7268866019304752
+   ],
+   "1o PW ate T4": [
+    0.2,
+    0.36666932131772056
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.65,
+    0.7395200517588935
+   ],
+   "PWs no T6": [
+    0.0615,
+    0.019640048878757404
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.42,
+    0.07049045986845477
+   ],
+   "comandante ate T3": [
+    0.2,
+    0.19585287124162054
+   ],
+   "compra extra (uso)": [
+    0.2295,
+    0.27247227226522824
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.477,
+    0.084817781890724
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    5.8,
+    1.0246820358712836
+   ],
+   "mesa limpa ate T8": [
+    0.1,
+    0.4802000500250099
+   ],
+   "soma": [
+    0.25,
+    1.041957190768266
+   ]
+  },
+  "VFM": {
+   "1a ativacao da Tam ate T8": [
+    -0.1,
+    0.518678422197055
+   ],
+   "1o PW ate T4": [
+    0.15,
+    0.25926509829824335
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.35,
+    0.5455616562409606
+   ],
+   "PWs no T6": [
+    0.023,
+    0.013112660589440533
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.215,
+    0.048948987953898036
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.16965604494621875
+   ],
+   "compra extra (uso)": [
+    0.152,
+    0.18720318253858903
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.3195,
+    0.05516297791876752
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.8,
+    0.5828296948737369
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.2940653587514327
+   ],
+   "soma": [
+    0.25,
+    0.713545039406505
+   ]
+  }
+ },
+ "resiliencia": {
+  "Amphisbaena": {
+   "1a ativacao da Tam ate T8": [
+    0.4,
+    0.4155129330102126
+   ],
+   "1o PW ate T4": [
+    -0.05,
+    0.16976928109761846
+   ],
+   "1o ultimate ate T8 (pp)": [
+    -0.15,
+    0.3795903402527606
+   ],
+   "PWs no T6": [
+    0.0265,
+    0.011827927465708732
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.268,
+    0.046665761618704206
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.176,
+    0.1260217363720208
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2645,
+    0.033257326661780016
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.8,
+    0.9371061049454128
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.35,
+    0.44894262076391145
+   ]
+  },
+  "Cryo": {
+   "1a ativacao da Tam ate T8": [
+    0.15,
+    0.3795903402527606
+   ],
+   "1o PW ate T4": [
+    0.1,
+    0.1385582592110546
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.4,
+    0.3917057424832411
+   ],
+   "PWs no T6": [
+    0.0255,
+    0.008528667474139334
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2115,
+    0.04319240078929361
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.0935,
+    0.12392064254604439
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.212,
+    0.04015551017355712
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.35,
+    0.50590049382742
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.25,
+    0.40401678774822114
+   ]
+  },
+  "Fatehold": {
+   "1a ativacao da Tam ate T8": [
+    0.25,
+    0.40401678774822114
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.25911680910427287
+   ],
+   "PWs no T6": [
+    0.0285,
+    0.008733290638853794
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.256,
+    0.05012617248288454
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.1145,
+    0.13803291772250376
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.283,
+    0.04727406125174372
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    2.05,
+    0.6211962494978499
+   ],
+   "mesa limpa ate T8": [
+    -0.05,
+    0.09799999999999999
+   ],
+   "soma": [
+    0.2,
+    0.4157903423654789
+   ]
+  },
+  "Keeper": {
+   "1a ativacao da Tam ate T8": [
+    0.5,
+    0.30920479265674544
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.21891530772419268
+   ],
+   "PWs no T6": [
+    0.0205,
+    0.007345921663245618
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.154,
+    0.0367633469509989
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.0815,
+    0.08691472056289004
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.139,
+    0.1903023039972279
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.8,
+    0.3905264952237375
+   ],
+   "mesa limpa ate T8": [
+    -0.05,
+    0.09799999999999999
+   ],
+   "soma": [
+    0.45,
+    0.3245114664321169
+   ]
+  },
+  "Machinations": {
+   "1a ativacao da Tam ate T8": [
+    0.1,
+    0.41585966578981354
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.85,
+    0.46862994890905896
+   ],
+   "PWs no T6": [
+    0.0185,
+    0.008674781387219969
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.236,
+    0.04656533569560325
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.2405,
+    0.13915102857031308
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.253,
+    0.054330538525844324
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.8,
+    0.3905264952237375
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.1,
+    0.41585966578981354
+   ]
+  },
+  "Mentor": {
+   "1a ativacao da Tam ate T8": [
+    0.0,
+    0.3667741289006292
+   ],
+   "1o PW ate T4": [
+    -0.05,
+    0.09799999999999999
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.3532624338556066
+   ],
+   "PWs no T6": [
+    0.0235,
+    0.009498544592446116
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.241,
+    0.04859720629243737
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.1995,
+    0.14359636916864998
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.305,
+    0.10224642363218765
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.8,
+    0.5828296948737369
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    -0.05,
+    0.3796409641105862
+   ]
+  },
+  "Oculus": {
+   "1a ativacao da Tam ate T8": [
+    0.05,
+    0.3796409641105862
+   ],
+   "1o PW ate T4": [
+    0.15,
+    0.16965604494621875
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.5,
+    0.391484904198243
+   ],
+   "PWs no T6": [
+    0.0295,
+    0.00946632079610169
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.205,
+    0.04978979304783132
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.2135,
+    0.14809111081611676
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.241,
+    0.08735649256693401
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.85,
+    0.5907186608429887
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.2,
+    0.4157903423654789
+   ]
+  },
+  "Protege": {
+   "1a ativacao da Tam ate T8": [
+    0.15,
+    0.42722832773823766
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.25,
+    0.2938692388882892
+   ],
+   "PWs no T6": [
+    0.021,
+    0.0074083445508758726
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.233,
+    0.04400658562748642
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.292,
+    0.12165892879800536
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2185,
+    0.03349392195016585
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.5,
+    0.30920479265674544
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.15,
+    0.42722832773823766
+   ]
+  },
+  "Proxy": {
+   "1a ativacao da Tam ate T8": [
+    0.15,
+    0.3795903402527606
+   ],
+   "1o PW ate T4": [
+    0.2,
+    0.2771165184221092
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.1,
+    0.4802000500250099
+   ],
+   "PWs no T6": [
+    0.0175,
+    0.01066565671285919
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.2395,
+    0.050406710367023676
+   ],
+   "comandante ate T3": [
+    0.25,
+    0.21891530772419268
+   ],
+   "compra extra (uso)": [
+    0.349,
+    0.15769580914948772
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.295,
+    0.055068054489991344
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    4.95,
+    0.9508857396369567
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.6,
+    0.5362576788718969
+   ]
+  },
+  "Rewrite": {
+   "1a ativacao da Tam ate T8": [
+    0.15,
+    0.21909080855023472
+   ],
+   "1o PW ate T4": [
+    0.0,
+    0.0
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.0,
+    0.1960490183826596
+   ],
+   "PWs no T6": [
+    0.006,
+    0.0043758913849302
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.108,
+    0.02915585740139372
+   ],
+   "comandante ate T3": [
+    0.0,
+    0.0
+   ],
+   "compra extra (uso)": [
+    0.0885,
+    0.06813468853741862
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.146,
+    0.024552507815292713
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    0.0,
+    0.0
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.15,
+    0.21909080855023472
+   ]
+  },
+  "TamRes": {
+   "1a ativacao da Tam ate T8": [
+    0.0,
+    0.5186969474188476
+   ],
+   "1o PW ate T4": [
+    0.2,
+    0.3394536527881172
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.45,
+    0.5275094037887312
+   ],
+   "PWs no T6": [
+    0.0425,
+    0.015292687407518404
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.374,
+    0.06988156191405408
+   ],
+   "comandante ate T3": [
+    0.2,
+    0.19585287124162054
+   ],
+   "compra extra (uso)": [
+    0.355,
+    0.18297253415233408
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.404,
+    0.053309185341936245
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    6.0,
+    1.0410922805247784
+   ],
+   "mesa limpa ate T8": [
+    0.05,
+    0.09799999999999999
+   ],
+   "soma": [
+    0.45,
+    0.657272425650704
+   ]
+  },
+  "VFM": {
+   "1a ativacao da Tam ate T8": [
+    0.15,
+    0.294
+   ],
+   "1o PW ate T4": [
+    0.1,
+    0.24007000813179932
+   ],
+   "1o ultimate ate T8 (pp)": [
+    0.05,
+    0.3796409641105862
+   ],
+   "PWs no T6": [
+    0.013,
+    0.00829810906815845
+   ],
+   "ativacoes da ficha de Jace (uso)": [
+    0.1675,
+    0.04078205417792838
+   ],
+   "comandante ate T3": [
+    0.15,
+    0.16965604494621875
+   ],
+   "compra extra (uso)": [
+    0.292,
+    0.12904833375531244
+   ],
+   "eventos de Empower Jace (uso)": [
+    0.2385,
+    0.09779503724041635
+   ],
+   "ficha de Jace ate T4 (pp)": [
+    1.75,
+    0.5748241134300912
+   ],
+   "mesa limpa ate T8": [
+    0.0,
+    0.0
+   ],
+   "soma": [
+    0.4,
+    0.45944119874860345
+   ]
+  }
+ }
+}

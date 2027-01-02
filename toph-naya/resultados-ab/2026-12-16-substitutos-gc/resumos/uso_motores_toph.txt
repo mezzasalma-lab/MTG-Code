@@ -1,0 +1,29 @@
+Uso medio por partida (N=10.000). Contagem de uso: nao decide nada.
+
+### padrao
+variante                    landfall_trigge    kodama_cheats   tokens_created  cards_drawn_ext  spells_cast_tot  len_battlefield  rock_sac_draws_  pain_damage_tot  cast_pay_hand_m
+base                                15.5317           0.4313          28.6694           5.1482          11.5854          43.5332           0.0000           0.0000           0.0000
+fellwar_stone                       15.4905           0.4247          28.2554           5.0751          11.5217          43.0886           0.0000           0.0000           0.0000
+birds_of_paradise                   15.4252           0.4348          28.0227           5.1089          11.5327          42.8772           0.0000           0.0000           0.0000
+ornithopter_of_paradise             15.5128           0.4382          28.2123           5.1138          11.5291          43.0413           0.0000           0.0000           0.0000
+talisman_of_conviction              15.4477           0.4112          28.2110           5.0586          11.5039          43.0269           0.0000           0.1459           0.0000
+lotus_petal                         15.4684           0.4297          28.3138           5.0985          11.5346          42.9868           0.0000           0.0000           0.0026
+talisman_of_impulse                 15.4517           0.4160          28.2319           5.0410          11.5027          43.0596           0.0000           0.1713           0.0000
+chromatic_lantern                   15.4857           0.4263          28.2650           5.1159          11.5254          43.1111           0.0000           0.0000           0.0000
+commander_s_sphere                  15.8116           0.4412          29.1536           5.5121          11.6807          43.9223           0.3661           0.0000           0.0000
+mind_stone                          15.3994           0.4101          28.1113           5.1166          11.5036          42.8852           0.0889           0.0000           0.0000
+control_blank_artifact              15.1806           0.4019          27.4358           4.9564          11.3862          42.2009           0.0000           0.0000           0.0000
+
+### resiliencia
+variante                    landfall_trigge    kodama_cheats   tokens_created  cards_drawn_ext  spells_cast_tot  len_battlefield  rock_sac_draws_  pain_damage_tot  cast_pay_hand_m
+base                                13.1671           0.1382          18.2243           3.0869          10.1178          23.6643           0.0000           0.0000           0.0000
+fellwar_stone                       13.1784           0.1371          18.2735           3.0779          10.1005          23.4908           0.0000           0.0000           0.0000
+birds_of_paradise                   13.1337           0.1508          18.1304           3.1037          10.0773          23.4669           0.0000           0.0000           0.0000
+ornithopter_of_paradise             13.1519           0.1451          18.1707           3.0937          10.0751          23.5749           0.0000           0.0000           0.0000
+talisman_of_conviction              13.1502           0.1373          18.2082           3.0765          10.0902          23.4763           0.0000           0.1495           0.0000
+lotus_petal                         13.1159           0.1389          17.8005           3.0604          10.0901          23.1699           0.0000           0.0000           0.0013
+talisman_of_impulse                 13.1245           0.1367          18.0996           3.0448          10.0776          23.4132           0.0000           0.1641           0.0000
+chromatic_lantern                   13.1181           0.1351          18.0785           3.0606          10.0581          23.3384           0.0000           0.0000           0.0000
+commander_s_sphere                  13.2653           0.1421          18.5275           3.3284          10.1383          23.5973           0.2594           0.0000           0.0000
+mind_stone                          13.0661           0.1338          17.9831           3.1014          10.0632          23.2789           0.0756           0.0000           0.0000
+control_blank_artifact              12.9264           0.1321          17.6243           2.9874           9.9652          22.9971           0.0000           0.0000           0.0000

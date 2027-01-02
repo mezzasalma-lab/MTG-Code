@@ -1,0 +1,12 @@
+metricas_saida.txt: IDENTICO (cmp)
+categorias_saida.txt: IDENTICO (cmp)
+pips_saida.txt: IDENTICO (cmp)
+spellbook_resumo.txt: IDENTICO (cmp)
+dados/pagina.html.xz: descomprime IDENTICO ao original
+dados/olivia_cartas.json.xz: descomprime IDENTICO ao original
+dados/req.json.xz: descomprime IDENTICO ao original
+dados/resp.json.xz: descomprime IDENTICO ao original
+dados/diff.json.xz: descomprime IDENTICO ao original
+dados/spellbook_comparativo.json.xz: descomprime IDENTICO ao original
+dados/spellbook_comparativo_RAW.json.xz: descomprime IDENTICO ao original
+NAO conferido: re-execucao do parser da pagina (nao arquivado) e re-consulta da API do Spellbook (ao vivo).

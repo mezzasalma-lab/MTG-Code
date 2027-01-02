@@ -1,0 +1,353 @@
+{
+ "consultado_em": "2026-12-11",
+ "cartas": {
+  "Tam, the Possibility": {
+   "oracle_id": "c92c7744-0c92-4a36-9ada-4ffca812009e",
+   "oracle_text": "Planeswalker spells you cast cost {1} less to cast.\n{W}{U}{B}{R}{G}, {T}: Proliferate X times, where X is the number of planeswalker types among planeswalkers you control. (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+   "rulings": [
+    [
+     "2026-08-21",
+     "The value of X is determined only once, as Tam's last ability resolves."
+    ],
+    [
+     "2026-08-21",
+     "If a player or permanent has more than one kind of counter on it, and you choose for it to get additional counters, it must get one of each kind of counter it already has. You can't have it get just one kind of counter it already has and not the others."
+    ],
+    [
+     "2026-08-21",
+     "While proliferating multiple times, players can't respond between proliferating the first time and proliferating the second time, and so on."
+    ],
+    [
+     "2026-08-21",
+     "To proliferate, you can choose any permanent that has a counter, including ones controlled by opponents. You can choose any player who has a counter, including opponents. You can't choose cards in any zone other than the battlefield, even if they have counters on them."
+    ],
+    [
+     "2026-08-21",
+     "You don't have to choose every permanent or player that has a counter, only the ones you want to add another counter to. Since \"any number\" includes zero, you don't have to choose any permanents at all, and you don't have to choose any players at all."
+    ],
+    [
+     "2026-08-21",
+     "Players can respond to a spell or ability whose effect includes proliferating. Once that spell or ability starts to resolve, however, and its controller chooses which permanents and players will get new counters, it's too late for anyone to respond."
+    ],
+    [
+     "2026-08-21",
+     "To determine the total cost of a spell, start with the mana cost or alternative cost you're paying, add any cost increases, then apply any cost reductions. The mana value of the spell remains unchanged, no matter what the total cost to cast it was."
+    ],
+    [
+     "2026-08-21",
+     "An ability that triggers \"Whenever you proliferate\" triggers even if you chose no permanents or players while doing so."
+    ],
+    [
+     "2026-08-21",
+     "If a permanent ever has both +1/+1 counters and -1/-1 counters on it at the same time, they're removed in pairs as a state-based action so that the permanent has only one of those kinds of counters on it."
+    ],
+    [
+     "2026-08-21",
+     "If you proliferate multiple times, you don't have to choose the same set of players and/or permanents to get additional counters each time."
+    ]
+   ]
+  },
+  "Garruk Wildspeaker": {
+   "oracle_id": "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+   "oracle_text": "+1: Untap two target lands.\n−1: Create a 3/3 green Beast creature token.\n−4: Creatures you control get +3/+3 and gain trample until end of turn.",
+   "rulings": [
+    [
+     "2009-10-01",
+     "The third ability affects only creatures you control at the time it resolves. It won’t affect creatures that come under your control later in the turn."
+    ],
+    [
+     "2009-10-01",
+     "The first ability can target any two lands. They don’t have to be tapped."
+    ]
+   ]
+  },
+  "Tamiyo, Field Researcher": {
+   "oracle_id": "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+   "oracle_text": "+1: Choose up to two target creatures. Until your next turn, whenever either of those creatures deals combat damage, you draw a card.\n−2: Tap up to two target nonland permanents. They don't untap during their controller's next untap step.\n−7: Draw three cards. You get an emblem with \"You may cast spells from your hand without paying their mana costs.\"",
+   "rulings": [
+    [
+     "2025-01-24",
+     "Tamiyo’s first ability can target creatures you don’t control. You’ll draw a card, not their controller, if they deal combat damage."
+    ],
+    [
+     "2025-01-24",
+     "Tamiyo’s first ability sets up a delayed triggered ability that triggers even if Tamiyo has left the battlefield before those creatures deal combat damage."
+    ],
+    [
+     "2025-01-24",
+     "If Tamiyo’s first ability targets two creatures, and both deal combat damage at the same time, the delayed triggered ability triggers twice."
+    ],
+    [
+     "2025-01-24",
+     "If you cast a spell “without paying its mana cost,” you can’t choose to cast it for any alternative costs. You can, however, pay additional costs. If the spell has any mandatory additional costs, those must be paid to cast the spell."
+    ],
+    [
+     "2025-01-24",
+     "If a spell has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost."
+    ]
+   ]
+  },
+  "Saheeli, Sublime Artificer": {
+   "oracle_id": "ab655810-f67e-4576-9174-35b16f5e3235",
+   "oracle_text": "Whenever you cast a noncreature spell, create a 1/1 colorless Servo artifact creature token.\n−2: Target artifact you control becomes a copy of another target artifact or creature you control until end of turn, except it's an artifact in addition to its other types.",
+   "rulings": [
+    [
+     "2019-05-03",
+     "Saheeli's first ability resolves before the spell that caused it to trigger. It resolves even if that spell is countered."
+    ],
+    [
+     "2019-05-03",
+     "Saheeli's loyalty ability causes the target artifact to copy the printed values of the target permanent, plus any copy effects that have been applied to it. It won't copy counters on that permanent or effects that have changed its power, toughness, types, color, or so on. Notably, it won't copy effects that made the target permanent become a creature."
+    ],
+    [
+     "2019-05-03",
+     "The target artifact is an artifact in addition to whatever types the second target has, and this exception is copiable. If something else copies the artifact later in the turn, that copy also will be an artifact."
+    ],
+    [
+     "2019-05-03",
+     "If the target artifact copies a permanent that's copying something else, it will become whatever the target is copying."
+    ],
+    [
+     "2019-05-03",
+     "If an effect begins to apply to the target artifact before it becomes a copy of another permanent, that effect will continue to apply."
+    ],
+    [
+     "2019-05-03",
+     "If the target artifact becomes a creature the same turn it enters the battlefield, you can't attack with it or use any of its {T} abilities unless it has haste."
+    ],
+    [
+     "2019-05-03",
+     "If the target artifact isn't an Equipment and becomes a copy of an Equipment, it'll become unattached when it becomes a non-Equipment artifact again."
+    ],
+    [
+     "2019-05-03",
+     "If the target artifact is an Equipment attached to a creature and it becomes a copy of a non-Equipment permanent, it becomes unattached. If it becomes a copy of an Equipment, it remains attached."
+    ]
+   ]
+  },
+  "Chandra, Legacy of Fire": {
+   "oracle_id": "8dfa789d-ae1c-4f18-a55c-f49a363a5e33",
+   "oracle_text": "At the beginning of your end step, Chandra deals X damage to each opponent, where X is the number of planeswalkers you control.\n+1: Add {R} for each planeswalker you control.\n0: Remove a loyalty counter from each of any number of permanents you control. Exile that many cards from the top of your library. You may play them this turn.",
+   "rulings": [
+    [
+     "2023-07-28",
+     "You must pay all costs and follow all normal timing rules for cards played with Chandra, Legacy of Fire's last ability. For example, you may only play a land from exile this way during your main phase while the stack is empty, and only if you haven't played a land yet this turn."
+    ]
+   ]
+  },
+  "Way of the Wildspeaker": {
+   "oracle_id": "501580b9-692c-4804-be34-012a25ba8adf",
+   "oracle_text": "When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")\nPlaneswalkers you control have \"[−4]: Create a 4/4 green Beast creature token with trample.\"",
+   "rulings": [
+    [
+     "2026-08-21",
+     "To empower Jace N, if you don't control a Jace planeswalker token, create a blue Jace planeswalker token with 0 loyalty, \"[−1]: Surveil 1,\" and \"[−3]: Draw a card.\" Choose a Jace planeswalker token you control. Put N loyalty counters on it."
+    ],
+    [
+     "2026-08-21",
+     "Empower Jace won't let you put loyalty counters on nontoken Jace planeswalkers. However, if you control a Jace planeswalker token that you got another way (such as an effect that creates a token that's a copy of a permanent), empower Jace will put loyalty counters on that."
+    ],
+    [
+     "2026-08-21",
+     "Only one loyalty ability of each planeswalker may be activated per turn, no matter how many it has gained."
+    ],
+    [
+     "2026-08-21",
+     "Some spells and abilities that empower Jace may require targets. If each target chosen is an illegal target as that spell or ability tries to resolve, it won't resolve. You won't empower Jace."
+    ],
+    [
+     "2026-08-21",
+     "If you control a Jace planeswalker token, you can't choose to create a new one when you empower Jace. You have to put the loyalty counters on your existing Jace planeswalker token. In the rare case that you control multiple Jace planeswalker tokens, you'll choose one of those tokens to put the loyalty counters on."
+    ]
+   ]
+  },
+  "Way of the Pyromancer": {
+   "oracle_id": "68d3f547-674a-4d8a-b02f-01bc2f161916",
+   "oracle_text": "When Way of the Pyromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[−1]: Surveil 1\" and \"[−3]: Draw a card.\")\nPlaneswalkers you control have \"[+1]: Add {R}.\"",
+   "rulings": [
+    [
+     "2026-08-21",
+     "Only one loyalty ability of each planeswalker may be activated per turn, no matter how many it has gained."
+    ],
+    [
+     "2026-08-21",
+     "Empower Jace won't let you put loyalty counters on nontoken Jace planeswalkers. However, if you control a Jace planeswalker token that you got another way (such as an effect that creates a token that's a copy of a permanent), empower Jace will put loyalty counters on that."
+    ],
+    [
+     "2026-08-21",
+     "To empower Jace N, if you don't control a Jace planeswalker token, create a blue Jace planeswalker token with 0 loyalty, \"[−1]: Surveil 1,\" and \"[−3]: Draw a card.\" Choose a Jace planeswalker token you control. Put N loyalty counters on it."
+    ],
+    [
+     "2026-08-21",
+     "Loyalty abilities can't be mana abilities. The ability granted by Way of the Pyromancer uses the stack and can be countered or otherwise responded to. Like all loyalty abilities, it can be activated only once per turn, during your main phase, when the stack is empty, and only if no other loyalty abilities of this permanent have been activated this turn."
+    ],
+    [
+     "2026-08-21",
+     "Some spells and abilities that empower Jace may require targets. If each target chosen is an illegal target as that spell or ability tries to resolve, it won't resolve. You won't empower Jace."
+    ],
+    [
+     "2026-08-21",
+     "If you control a Jace planeswalker token, you can't choose to create a new one when you empower Jace. You have to put the loyalty counters on your existing Jace planeswalker token. In the rare case that you control multiple Jace planeswalker tokens, you'll choose one of those tokens to put the loyalty counters on."
+    ]
+   ]
+  },
+  "Oath of Teferi": {
+   "oracle_id": "ee00a42d-6ee4-4e46-92d6-62e8e5910880",
+   "oracle_text": "When Oath of Teferi enters, exile another target permanent you control. Return it to the battlefield under its owner's control at the beginning of the next end step.\nYou may activate the loyalty abilities of planeswalkers you control twice each turn rather than only once.",
+   "rulings": [
+    [
+     "2018-04-27",
+     "If a token is exiled this way, it ceases to exist and won’t return to the battlefield."
+    ],
+    [
+     "2018-04-27",
+     "The exiled card will return to the battlefield at the beginning of the next end step even if Oath of Teferi is no longer on the battlefield at that time."
+    ],
+    [
+     "2018-04-27",
+     "If the exiled card is an Aura, that card’s owner chooses what it will enchant as it returns to the battlefield. An Aura put onto the battlefield this way doesn’t target anything (so it could be attached to an opponent’s permanent with hexproof, for example), but the Aura’s enchant ability restricts what it can be attached to. If the Aura can’t legally be attached to anything, it remains exiled."
+    ],
+    [
+     "2018-04-27",
+     "For Oath of Teferi’s second ability, you may activate the same ability of a planeswalker twice, or you may activate two different abilities of that planeswalker."
+    ],
+    [
+     "2018-04-27",
+     "If you somehow control more than one Oath of Teferi, you won’t be able to activate abilities of planeswalkers you control more than twice in one turn."
+    ]
+   ]
+  },
+  "Chromatic Orrery": {
+   "oracle_id": "95c3976c-33f3-490b-bfd3-7f1af2fe0416",
+   "oracle_text": "You may spend mana as though it were mana of any color.\n{T}: Add {C}{C}{C}{C}{C}.\n{5}, {T}: Draw a card for each color among permanents you control.",
+   "rulings": [
+    [
+     "2020-06-23",
+     "Chromatic Orrery's last ability can have you draw at most five cards. \"Colorless,\" \"artifact,\" and \"gold\" are not colors."
+    ]
+   ]
+  },
+  "Bloom Tender": {
+   "oracle_id": "0c23fefe-9891-4dd8-9bb1-eebdb3274e31",
+   "oracle_text": "Vivid — {T}: For each color among permanents you control, add one mana of that color.",
+   "rulings": [
+    [
+     "2025-11-17",
+     "Lands are normally colorless permanents, even if they tap for mana of a certain color."
+    ],
+    [
+     "2025-11-17",
+     "Bloom Tender can't produce colorless mana, even if you control a colorless permanent."
+    ],
+    [
+     "2025-11-17",
+     "For each color (white, blue, black, red, and green), check to see if you control a permanent of that color. You can count the same permanent for multiple colors. For example, if you control a green enchantment and a white-black creature, Bloom Tender's ability produces {W}{B}{G}."
+    ],
+    [
+     "2025-11-17",
+     "Bloom Tender won't produce more than one mana of any particular color. At most, it will produce {W}{U}{B}{R}{G}."
+    ],
+    [
+     "2025-11-17",
+     "The colors are white, blue, black, red, and green. Colorless is not a color."
+    ]
+   ]
+  },
+  "Mossfire Valley": {
+   "oracle_id": "23bbd091-f6ff-4514-97aa-42c08164b4eb",
+   "oracle_text": "{1}, {T}: Add {R}{G}.",
+   "rulings": []
+  },
+  "Fellwar Stone": {
+   "oracle_id": "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+   "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+   "rulings": [
+    [
+     "2009-10-01",
+     "When determining what colors of mana your opponents' lands could produce, take into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there is more than one, consider them in any possible order."
+    ],
+    [
+     "2009-10-01",
+     "Fellwar Stone checks the effects of all mana-producing abilities of lands your opponents control, but it doesn't check their costs. For example, Vivid Crag has the ability \"{T}, Remove a charge counter from Vivid Crag: Add one mana of any color.\" If an opponent controls Vivid Crag and you control Fellwar Stone, you can tap Fellwar Stone for any color of mana. It doesn't matter whether Vivid Crag has a charge counter on it, and it doesn't matter whether it's untapped."
+    ],
+    [
+     "2009-10-01",
+     "The colors of mana are white, blue, black, red, and green. Fellwar Stone can't be tapped for colorless mana, even if a land an opponent controls could produce colorless mana."
+    ],
+    [
+     "2009-10-01",
+     "Fellwar Stone doesn't care about any restrictions or riders your opponents' lands (such as Ancient Ziggurat or Hall of the Bandit Lord) put on the mana they produce. It just cares about colors of mana."
+    ],
+    [
+     "2004-10-04",
+     "It only produces one mana even if the land can produce more than one."
+    ],
+    [
+     "2004-10-04",
+     "The ability can be activated if the opponent has no lands that produce mana, but the effect will not be able to generate any mana."
+    ],
+    [
+     "2004-10-04",
+     "This works even if the opponent's lands are tapped. It only checks what kinds of mana can be produced, not if the abilities that produce them are usable right now."
+    ]
+   ]
+  },
+  "Undergrowth Stadium": {
+   "oracle_id": "7c69f718-acc8-4851-8e5d-0cbaaa86192c",
+   "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {G}.",
+   "rulings": [
+    [
+     "2020-11-10",
+     "Count the number of opponents you currently have, not how many you started with. If your four-player game is down to you and a single opponent, the land enters the battlefield tapped."
+    ],
+    [
+     "2020-11-10",
+     "If an effect puts the land onto the battlefield tapped, having two or more opponents won't untap it."
+    ]
+   ]
+  },
+  "Boseiju, Who Endures": {
+   "oracle_id": "bf1341dd-41a3-49f6-87ec-63170dde4324",
+   "oracle_text": "{T}: Add {G}.\nChannel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control.",
+   "rulings": [
+    [
+     "2022-02-18",
+     "Discarding the card is part of the cost to activate a channel ability."
+    ],
+    [
+     "2022-02-18",
+     "If a channel ability requires a target, you may not activate it without a target just to discard the card."
+    ]
+   ]
+  },
+  "Staff of Compleation": {
+   "oracle_id": "11c7662f-e688-40a6-98fd-6ae89d231b44",
+   "oracle_text": "{T}, Pay 1 life: Destroy target permanent you own.\n{T}, Pay 2 life: Add one mana of any color.\n{T}, Pay 3 life: Proliferate.\n{T}, Pay 4 life: Draw a card.\n{5}: Untap this artifact.",
+   "rulings": []
+  },
+  "Archivist of Oghma": {
+   "oracle_id": "08b13e1f-27ca-40a8-b5ed-88ac933d24bf",
+   "oracle_text": "Flash\nWhenever an opponent searches their library, you gain 1 life and draw a card.",
+   "rulings": [
+    [
+     "2022-06-10",
+     "Archivist of Oghma's triggered ability won't be put onto the stack until after the spell or ability causing the opponent to search their library finishes resolving. Notably, if that spell or ability causes any other abilities to trigger (for example, if the opponent searched for a card and put it onto the battlefield), those abilities and Archivist of Oghma's triggered ability will go on the stack at the same time. The active player puts all their abilities on the stack in any order, then each other player in turn order does the same. The last ability put onto the stack this way resolves first, and so on."
+    ],
+    [
+     "2022-06-10",
+     "Archivist of Oghma's triggered ability won't trigger if you search an opponent's library or an opponent searches another player's library."
+    ]
+   ]
+  },
+  "Spara's Headquarters": {
+   "oracle_id": "3123ec89-8e95-4761-ba17-747ec667509f",
+   "oracle_text": "({T}: Add {G}, {W}, or {U}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+   "rulings": []
+  },
+  "Zagoth Triome": {
+   "oracle_id": "fdd46004-eaba-4024-8687-39b23dc6a58c",
+   "oracle_text": "({T}: Add {B}, {G}, or {U}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+   "rulings": []
+  }
+ }
+}

@@ -1,0 +1,393 @@
+      3s  padrao      depois base
+      7s  padrao      depois aura_shards__honden_of_infinite_rage
+     11s  padrao      depois aura_shards__honden_of_cleansing_fire
+     15s  padrao      depois aura_shards__honden_of_night_s_reach
+     19s  padrao      depois aura_shards__go_shintai_of_boundless_vigor
+     23s  padrao      depois aura_shards__sanctum_of_tranquil_light
+     27s  padrao      depois aura_shards__cloudshift
+     32s  padrao      depois aura_shards__flicker_of_fate
+     36s  padrao      depois aura_shards__soulherder
+     40s  padrao      depois aura_shards__eidolon_of_blossoms
+     45s  padrao      depois aura_shards__setessan_champion
+     50s  padrao      depois aura_shards__jukai_naturalist
+     54s  padrao      depois aura_shards__chromatic_lantern
+     58s  padrao      depois aura_shards__fellwar_stone
+     62s  padrao      depois aura_shards__rampant_growth
+     66s  padrao      depois aura_shards__control_blank_artifact
+     70s  padrao      depois aura_shards__control_blank_enchantment
+     74s  padrao      depois aura_shards__control_blank_creature_4
+     78s  padrao      depois aura_shards__control_blank_creature_5
+     82s  padrao      depois aura_shards__control_blank_instant
+     86s  padrao      depois displacer_kitten__honden_of_infinite_rage
+     89s  padrao      depois displacer_kitten__honden_of_cleansing_fire
+     92s  padrao      depois displacer_kitten__honden_of_night_s_reach
+     95s  padrao      depois displacer_kitten__go_shintai_of_boundless_vigor
+     99s  padrao      depois displacer_kitten__sanctum_of_tranquil_light
+    102s  padrao      depois displacer_kitten__cloudshift
+    106s  padrao      depois displacer_kitten__flicker_of_fate
+    109s  padrao      depois displacer_kitten__soulherder
+    112s  padrao      depois displacer_kitten__eidolon_of_blossoms
+    116s  padrao      depois displacer_kitten__setessan_champion
+    119s  padrao      depois displacer_kitten__jukai_naturalist
+    123s  padrao      depois displacer_kitten__chromatic_lantern
+    126s  padrao      depois displacer_kitten__fellwar_stone
+    129s  padrao      depois displacer_kitten__rampant_growth
+    133s  padrao      depois displacer_kitten__control_blank_artifact
+    137s  padrao      depois displacer_kitten__control_blank_enchantment
+    140s  padrao      depois displacer_kitten__control_blank_creature_4
+    144s  padrao      depois displacer_kitten__control_blank_creature_5
+    148s  padrao      depois displacer_kitten__control_blank_instant
+    151s  padrao      depois seedborn_muse__honden_of_infinite_rage
+    154s  padrao      depois seedborn_muse__honden_of_cleansing_fire
+    156s  padrao      depois seedborn_muse__honden_of_night_s_reach
+    158s  padrao      depois seedborn_muse__go_shintai_of_boundless_vigor
+    161s  padrao      depois seedborn_muse__sanctum_of_tranquil_light
+    163s  padrao      depois seedborn_muse__cloudshift
+    165s  padrao      depois seedborn_muse__flicker_of_fate
+    168s  padrao      depois seedborn_muse__soulherder
+    170s  padrao      depois seedborn_muse__eidolon_of_blossoms
+    173s  padrao      depois seedborn_muse__setessan_champion
+    175s  padrao      depois seedborn_muse__jukai_naturalist
+    177s  padrao      depois seedborn_muse__chromatic_lantern
+    179s  padrao      depois seedborn_muse__fellwar_stone
+    181s  padrao      depois seedborn_muse__rampant_growth
+    183s  padrao      depois seedborn_muse__control_blank_artifact
+    185s  padrao      depois seedborn_muse__control_blank_enchantment
+    187s  padrao      depois seedborn_muse__control_blank_creature_4
+    190s  padrao      depois seedborn_muse__control_blank_creature_5
+    192s  padrao      depois seedborn_muse__control_blank_instant
+    197s  padrao      depois teferi_s_protection__honden_of_infinite_rage
+    200s  padrao      depois teferi_s_protection__honden_of_cleansing_fire
+    204s  padrao      depois teferi_s_protection__honden_of_night_s_reach
+    208s  padrao      depois teferi_s_protection__go_shintai_of_boundless_vigor
+    213s  padrao      depois teferi_s_protection__sanctum_of_tranquil_light
+    217s  padrao      depois teferi_s_protection__cloudshift
+    221s  padrao      depois teferi_s_protection__flicker_of_fate
+    225s  padrao      depois teferi_s_protection__soulherder
+    229s  padrao      depois teferi_s_protection__eidolon_of_blossoms
+    234s  padrao      depois teferi_s_protection__setessan_champion
+    239s  padrao      depois teferi_s_protection__jukai_naturalist
+    244s  padrao      depois teferi_s_protection__chromatic_lantern
+    248s  padrao      depois teferi_s_protection__fellwar_stone
+    252s  padrao      depois teferi_s_protection__rampant_growth
+    257s  padrao      depois teferi_s_protection__control_blank_artifact
+    261s  padrao      depois teferi_s_protection__control_blank_enchantment
+    265s  padrao      depois teferi_s_protection__control_blank_creature_4
+    269s  padrao      depois teferi_s_protection__control_blank_creature_5
+    273s  padrao      depois teferi_s_protection__control_blank_instant
+    274s  resiliencia depois base
+    276s  resiliencia depois aura_shards__honden_of_infinite_rage
+    279s  resiliencia depois aura_shards__honden_of_cleansing_fire
+    281s  resiliencia depois aura_shards__honden_of_night_s_reach
+    283s  resiliencia depois aura_shards__go_shintai_of_boundless_vigor
+    285s  resiliencia depois aura_shards__sanctum_of_tranquil_light
+    288s  resiliencia depois aura_shards__cloudshift
+    289s  resiliencia depois aura_shards__flicker_of_fate
+    292s  resiliencia depois aura_shards__soulherder
+    294s  resiliencia depois aura_shards__eidolon_of_blossoms
+    295s  resiliencia depois aura_shards__setessan_champion
+    297s  resiliencia depois aura_shards__jukai_naturalist
+    299s  resiliencia depois aura_shards__chromatic_lantern
+    300s  resiliencia depois aura_shards__fellwar_stone
+    302s  resiliencia depois aura_shards__rampant_growth
+    303s  resiliencia depois aura_shards__control_blank_artifact
+    305s  resiliencia depois aura_shards__control_blank_enchantment
+    307s  resiliencia depois aura_shards__control_blank_creature_4
+    309s  resiliencia depois aura_shards__control_blank_creature_5
+    310s  resiliencia depois aura_shards__control_blank_instant
+    312s  resiliencia depois displacer_kitten__honden_of_infinite_rage
+    313s  resiliencia depois displacer_kitten__honden_of_cleansing_fire
+    314s  resiliencia depois displacer_kitten__honden_of_night_s_reach
+    316s  resiliencia depois displacer_kitten__go_shintai_of_boundless_vigor
+    317s  resiliencia depois displacer_kitten__sanctum_of_tranquil_light
+    318s  resiliencia depois displacer_kitten__cloudshift
+    319s  resiliencia depois displacer_kitten__flicker_of_fate
+    321s  resiliencia depois displacer_kitten__soulherder
+    322s  resiliencia depois displacer_kitten__eidolon_of_blossoms
+    323s  resiliencia depois displacer_kitten__setessan_champion
+    324s  resiliencia depois displacer_kitten__jukai_naturalist
+    326s  resiliencia depois displacer_kitten__chromatic_lantern
+    327s  resiliencia depois displacer_kitten__fellwar_stone
+    328s  resiliencia depois displacer_kitten__rampant_growth
+    330s  resiliencia depois displacer_kitten__control_blank_artifact
+    331s  resiliencia depois displacer_kitten__control_blank_enchantment
+    333s  resiliencia depois displacer_kitten__control_blank_creature_4
+    334s  resiliencia depois displacer_kitten__control_blank_creature_5
+    336s  resiliencia depois displacer_kitten__control_blank_instant
+    337s  resiliencia depois seedborn_muse__honden_of_infinite_rage
+    338s  resiliencia depois seedborn_muse__honden_of_cleansing_fire
+    340s  resiliencia depois seedborn_muse__honden_of_night_s_reach
+    341s  resiliencia depois seedborn_muse__go_shintai_of_boundless_vigor
+    343s  resiliencia depois seedborn_muse__sanctum_of_tranquil_light
+    344s  resiliencia depois seedborn_muse__cloudshift
+    345s  resiliencia depois seedborn_muse__flicker_of_fate
+    347s  resiliencia depois seedborn_muse__soulherder
+    348s  resiliencia depois seedborn_muse__eidolon_of_blossoms
+    349s  resiliencia depois seedborn_muse__setessan_champion
+    350s  resiliencia depois seedborn_muse__jukai_naturalist
+    351s  resiliencia depois seedborn_muse__chromatic_lantern
+    353s  resiliencia depois seedborn_muse__fellwar_stone
+    354s  resiliencia depois seedborn_muse__rampant_growth
+    356s  resiliencia depois seedborn_muse__control_blank_artifact
+    357s  resiliencia depois seedborn_muse__control_blank_enchantment
+    358s  resiliencia depois seedborn_muse__control_blank_creature_4
+    360s  resiliencia depois seedborn_muse__control_blank_creature_5
+    361s  resiliencia depois seedborn_muse__control_blank_instant
+    362s  resiliencia depois teferi_s_protection__honden_of_infinite_rage
+    364s  resiliencia depois teferi_s_protection__honden_of_cleansing_fire
+    365s  resiliencia depois teferi_s_protection__honden_of_night_s_reach
+    366s  resiliencia depois teferi_s_protection__go_shintai_of_boundless_vigor
+    368s  resiliencia depois teferi_s_protection__sanctum_of_tranquil_light
+    369s  resiliencia depois teferi_s_protection__cloudshift
+    371s  resiliencia depois teferi_s_protection__flicker_of_fate
+    372s  resiliencia depois teferi_s_protection__soulherder
+    374s  resiliencia depois teferi_s_protection__eidolon_of_blossoms
+    375s  resiliencia depois teferi_s_protection__setessan_champion
+    376s  resiliencia depois teferi_s_protection__jukai_naturalist
+    378s  resiliencia depois teferi_s_protection__chromatic_lantern
+    379s  resiliencia depois teferi_s_protection__fellwar_stone
+    380s  resiliencia depois teferi_s_protection__rampant_growth
+    382s  resiliencia depois teferi_s_protection__control_blank_artifact
+    383s  resiliencia depois teferi_s_protection__control_blank_enchantment
+    384s  resiliencia depois teferi_s_protection__control_blank_creature_4
+    385s  resiliencia depois teferi_s_protection__control_blank_creature_5
+    387s  resiliencia depois teferi_s_protection__control_blank_instant
+      2s  padrao      antigo base
+      6s  padrao      antigo aura_shards__control_blank_enchantment
+      8s  padrao      antigo displacer_kitten__control_blank_creature_4
+     11s  padrao      antigo seedborn_muse__control_blank_creature_5
+     14s  padrao      antigo teferi_s_protection__control_blank_instant
+     16s  resiliencia antigo base
+     17s  resiliencia antigo aura_shards__control_blank_enchantment
+     19s  resiliencia antigo displacer_kitten__control_blank_creature_4
+     20s  resiliencia antigo seedborn_muse__control_blank_creature_5
+     21s  resiliencia antigo teferi_s_protection__control_blank_instant
+      3s  padrao      muse_inicio base
+      8s  padrao      muse_inicio aura_shards__control_blank_enchantment
+     11s  padrao      muse_inicio displacer_kitten__control_blank_creature_4
+     13s  padrao      muse_inicio seedborn_muse__control_blank_creature_5
+     18s  padrao      muse_inicio teferi_s_protection__control_blank_instant
+     20s  resiliencia muse_inicio base
+     21s  resiliencia muse_inicio aura_shards__control_blank_enchantment
+     23s  resiliencia muse_inicio displacer_kitten__control_blank_creature_4
+     25s  resiliencia muse_inicio seedborn_muse__control_blank_creature_5
+     26s  resiliencia muse_inicio teferi_s_protection__control_blank_instant
+      2s  padrao      sem_muse base
+      5s  padrao      sem_muse aura_shards__control_blank_enchantment
+      7s  padrao      sem_muse displacer_kitten__control_blank_creature_4
+      9s  padrao      sem_muse seedborn_muse__control_blank_creature_5
+     12s  padrao      sem_muse teferi_s_protection__control_blank_instant
+     13s  resiliencia sem_muse base
+     14s  resiliencia sem_muse aura_shards__control_blank_enchantment
+     16s  resiliencia sem_muse displacer_kitten__control_blank_creature_4
+     18s  resiliencia sem_muse seedborn_muse__control_blank_creature_5
+     19s  resiliencia sem_muse teferi_s_protection__control_blank_instant
+      4s  padrao      prot_off base
+      8s  padrao      prot_off aura_shards__control_blank_enchantment
+     12s  padrao      prot_off displacer_kitten__control_blank_creature_4
+     15s  padrao      prot_off seedborn_muse__control_blank_creature_5
+     19s  padrao      prot_off teferi_s_protection__control_blank_instant
+     20s  resiliencia prot_off base
+     22s  resiliencia prot_off aura_shards__control_blank_enchantment
+     23s  resiliencia prot_off displacer_kitten__control_blank_creature_4
+     25s  resiliencia prot_off seedborn_muse__control_blank_creature_5
+     26s  resiliencia prot_off teferi_s_protection__control_blank_instant
+      4s  padrao      prot_leftover base
+      8s  padrao      prot_leftover aura_shards__control_blank_enchantment
+     12s  padrao      prot_leftover displacer_kitten__control_blank_creature_4
+     14s  padrao      prot_leftover seedborn_muse__control_blank_creature_5
+     18s  padrao      prot_leftover teferi_s_protection__control_blank_instant
+     19s  resiliencia prot_leftover base
+     21s  resiliencia prot_leftover aura_shards__control_blank_enchantment
+     22s  resiliencia prot_leftover displacer_kitten__control_blank_creature_4
+     24s  resiliencia prot_leftover seedborn_muse__control_blank_creature_5
+     25s  resiliencia prot_leftover teferi_s_protection__control_blank_instant
+      5s  padrao      prot_free base
+      9s  padrao      prot_free aura_shards__control_blank_enchantment
+     14s  padrao      prot_free displacer_kitten__control_blank_creature_4
+     17s  padrao      prot_free seedborn_muse__control_blank_creature_5
+     21s  padrao      prot_free teferi_s_protection__control_blank_instant
+     23s  resiliencia prot_free base
+     25s  resiliencia prot_free aura_shards__control_blank_enchantment
+     26s  resiliencia prot_free displacer_kitten__control_blank_creature_4
+     28s  resiliencia prot_free seedborn_muse__control_blank_creature_5
+     30s  resiliencia prot_free teferi_s_protection__control_blank_instant
+     12s  padrao      sem_token_fix base
+     30s  padrao      sem_token_fix aura_shards__control_blank_enchantment
+     37s  padrao      sem_token_fix displacer_kitten__control_blank_creature_4
+     39s  padrao      sem_token_fix seedborn_muse__control_blank_creature_5
+     51s  padrao      sem_token_fix teferi_s_protection__control_blank_instant
+     53s  resiliencia sem_token_fix base
+     55s  resiliencia sem_token_fix aura_shards__control_blank_enchantment
+     56s  resiliencia sem_token_fix displacer_kitten__control_blank_creature_4
+     58s  resiliencia sem_token_fix seedborn_muse__control_blank_creature_5
+     59s  resiliencia sem_token_fix teferi_s_protection__control_blank_instant
+     20s  padrao      sem_constelacao base
+Process ForkPoolWorker-8:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkPoolWorker-6:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkPoolWorker-5:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkPoolWorker-7:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 425, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe

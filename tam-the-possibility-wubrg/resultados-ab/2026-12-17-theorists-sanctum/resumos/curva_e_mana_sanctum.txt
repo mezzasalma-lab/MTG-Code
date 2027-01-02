@@ -1,0 +1,11 @@
+terrenos 36 | nao terrenos 63
+curva dos nao terrenos (MV: quantidade): {1: 5, 2: 8, 3: 17, 4: 11, 5: 13, 6: 6, 7: 2, 9: 1} | MV medio 3.81
+categorias do usuario (secoes do lista.md): {'terrenos': 36, 'ramp': 16, 'compra / valor': 11, 'remoção': 9, 'proliferate': 9, 'fichas': 8, 'proteção': 5, 'blink': 3, 'tutor': 2}
+terrenos que mencionam 'enters tapped' no oraculo: 18 ['Bountiful Promenade', 'Breeding Pool', 'Hallowed Fountain', 'Indatha Triome', "Jetmir's Garden", 'Ketria Triome', 'Overgrown Tomb', 'Rejuvenating Springs', "Spara's Headquarters", 'Spire Garden', 'Starting Town', 'Steam Vents', 'Stomping Ground', 'Temple Garden', 'The World Tree', 'Undergrowth Stadium', 'Watery Grave', 'Zagoth Triome']
+Theorist's Sanctum: MV 0.0 | Misty Rainforest alcanca a Sanctum (Island)
+  P(ver a Sanctum ate o turno  2) com 9 cartas vistas:   9.1% (hipergeometrica, 1 copia em 99; sem mulligan/compra extra)
+  P(ver a Sanctum ate o turno  4) com 11 cartas vistas:  11.1% (hipergeometrica, 1 copia em 99; sem mulligan/compra extra)
+  P(ver a Sanctum ate o turno  6) com 13 cartas vistas:  13.1% (hipergeometrica, 1 copia em 99; sem mulligan/compra extra)
+  P(ver a Sanctum ate o turno  8) com 15 cartas vistas:  15.2% (hipergeometrica, 1 copia em 99; sem mulligan/compra extra)
+  P(ver a Sanctum ate o turno 10) com 17 cartas vistas:  17.2% (hipergeometrica, 1 copia em 99; sem mulligan/compra extra)
+  P(ver a Sanctum ate o turno 12) com 19 cartas vistas:  19.2% (hipergeometrica, 1 copia em 99; sem mulligan/compra extra)

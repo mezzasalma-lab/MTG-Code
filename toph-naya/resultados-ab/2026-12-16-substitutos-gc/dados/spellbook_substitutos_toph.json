@@ -1,0 +1,520 @@
+{
+ "data": "2026-12-16",
+ "nomes_resolvidos": {
+  "All-Fates Scroll": "All-Fates Scroll",
+  "Arcane Signet": "Arcane Signet",
+  "Arid Mesa": "Arid Mesa",
+  "Ashaya, Soul of the Wild": "Ashaya, Soul of the Wild",
+  "Avatar Kyoshi, Earthbender": "Avatar Kyoshi, Earthbender",
+  "Awaken the Woods": "Awaken the Woods",
+  "Ba Sing Se": "Ba Sing Se",
+  "Badgermole Cub": "Badgermole Cub",
+  "Bala Ged Recovery // Bala Ged Sanctuary": "Bala Ged Recovery // Bala Ged Sanctuary",
+  "Basalt Monolith": "Basalt Monolith",
+  "Bender's Waterskin": "Bender's Waterskin",
+  "Birds of Paradise": "Birds of Paradise",
+  "Bountiful Promenade": "Bountiful Promenade",
+  "Bridgeworks Battle // Tanglespan Bridgeworks": "Bridgeworks Battle // Tanglespan Bridgeworks",
+  "Bristly Bill, Spine Sower": "Bristly Bill, Spine Sower",
+  "Bumi, Eclectic Earthbender": "Bumi, Eclectic Earthbender",
+  "Canopy Vista": "Canopy Vista",
+  "Caretaker's Talent": "Caretaker's Talent",
+  "Chromatic Lantern": "Chromatic Lantern",
+  "Cinder Glade": "Cinder Glade",
+  "Command Tower": "Command Tower",
+  "Commander's Sphere": "Commander's Sphere",
+  "Conduit of Worlds": "Conduit of Worlds",
+  "Council's Judgment": "Council's Judgment",
+  "Crucible of Worlds": "Crucible of Worlds",
+  "Dryad of the Ilysian Grove": "Dryad of the Ilysian Grove",
+  "Earth Kingdom General": "Earth Kingdom General",
+  "Earthbender Ascension": "Earthbender Ascension",
+  "Earthbending Student": "Earthbending Student",
+  "Earthshape": "Earthshape",
+  "Enduring Vitality": "Enduring Vitality",
+  "Enlightened Tutor": "Enlightened Tutor",
+  "Erode": "Erode",
+  "Esper Sentinel": "Esper Sentinel",
+  "Felidar Retreat": "Felidar Retreat",
+  "Fellwar Stone": "Fellwar Stone",
+  "Field of the Dead": "Field of the Dead",
+  "Forest": "Forest",
+  "Fountainport": "Fountainport",
+  "Germination Practicum": "Germination Practicum",
+  "Ghostly Prison": "Ghostly Prison",
+  "Great Divide Guide": "Great Divide Guide",
+  "Gruul Turf": "Gruul Turf",
+  "Haywire Mite": "Haywire Mite",
+  "Heroic Intervention": "Heroic Intervention",
+  "Horizon Explorer": "Horizon Explorer",
+  "Ichor Wellspring": "Ichor Wellspring",
+  "Inventors' Fair": "Inventors' Fair",
+  "Iron Spider, Stark Upgrade": "Iron Spider, Stark Upgrade",
+  "Jetmir's Garden": "Jetmir's Garden",
+  "Joiner Adept": "Joiner Adept",
+  "Kodama of the East Tree": "Kodama of the East Tree",
+  "Krang, Utrom Warlord": "Krang, Utrom Warlord",
+  "Krark-Clan Ironworks": "Krark-Clan Ironworks",
+  "Lightning Greaves": "Lightning Greaves",
+  "Liquimetal Coating": "Liquimetal Coating",
+  "Liquimetal Torque": "Liquimetal Torque",
+  "Lotus Cobra": "Lotus Cobra",
+  "Lotus Petal": "Lotus Petal",
+  "Mind Stone": "Mind Stone",
+  "Mishra's Bauble": "Mishra's Bauble",
+  "Mossborn Hydra": "Mossborn Hydra",
+  "Mountain": "Mountain",
+  "Mox Opal": "Mox Opal",
+  "Mycosynth Lattice": "Mycosynth Lattice",
+  "Nissa, Resurgent Animist": "Nissa, Resurgent Animist",
+  "Oblivion Stone": "Oblivion Stone",
+  "Ondu Inversion // Ondu Skyruins": "Ondu Inversion // Ondu Skyruins",
+  "Ornithopter of Paradise": "Ornithopter of Paradise",
+  "Oswald Fiddlebender": "Oswald Fiddlebender",
+  "Overlord of the Hauntwoods": "Overlord of the Hauntwoods",
+  "Plains": "Plains",
+  "Planar Engineering": "Planar Engineering",
+  "Prismatic Omen": "Prismatic Omen",
+  "Rings of Brighthearth": "Rings of Brighthearth",
+  "Sapling Nursery": "Sapling Nursery",
+  "Scute Swarm": "Scute Swarm",
+  "Selesnya Sanctuary": "Selesnya Sanctuary",
+  "Skullclamp": "Skullclamp",
+  "Snow-Covered Forest": "Snow-Covered Forest",
+  "Snow-Covered Mountain": "Snow-Covered Mountain",
+  "Snow-Covered Plains": "Snow-Covered Plains",
+  "Sol Ring": "Sol Ring",
+  "Spelunking": "Spelunking",
+  "Sphere of Safety": "Sphere of Safety",
+  "Spire Garden": "Spire Garden",
+  "Springheart Nantuko": "Springheart Nantuko",
+  "Stomping Ground": "Stomping Ground",
+  "Strionic Resonator": "Strionic Resonator",
+  "Strip Mine": "Strip Mine",
+  "Sword of Feast and Famine": "Sword of Feast and Famine",
+  "Swords to Plowshares": "Swords to Plowshares",
+  "Sylvan Library": "Sylvan Library",
+  "Talisman of Conviction": "Talisman of Conviction",
+  "Talisman of Impulse": "Talisman of Impulse",
+  "Talisman of Unity": "Talisman of Unity",
+  "Talon Gates of Madara": "Talon Gates of Madara",
+  "Tannuk, Memorial Ensign": "Tannuk, Memorial Ensign",
+  "Teferi's Protection": "Teferi's Protection",
+  "Temple Garden": "Temple Garden",
+  "The Great Henge": "The Great Henge",
+  "The Ozolith": "The Ozolith",
+  "The Stasis Coffin": "The Stasis Coffin",
+  "Tireless Provisioner": "Tireless Provisioner",
+  "Toph, Earthbending Master": "Toph, Earthbending Master",
+  "Toph, Greatest Earthbender": "Toph, Greatest Earthbender",
+  "Toph, the First Metalbender": "Toph, the First Metalbender",
+  "Ultron, Artificial Malevolence": "Ultron, Artificial Malevolence",
+  "Unstable Obelisk": "Unstable Obelisk",
+  "Urza's Saga": "Urza's Saga",
+  "Windswept Heath": "Windswept Heath",
+  "Wooded Foothills": "Wooded Foothills",
+  "Wrenn and Realmbreaker": "Wrenn and Realmbreaker",
+  "Yavimaya, Cradle of Growth": "Yavimaya, Cradle of Growth",
+  "Zuran Orb": "Zuran Orb"
+ },
+ "nao_reconhecidos": [],
+ "base": {
+  "Springheart Nantuko + Tireless Provisioner": {
+   "id": "3875-5702--143",
+   "bracketTag": "E",
+   "n_cartas": 2,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite tapped land tokens"
+   ]
+  },
+  "Lotus Cobra + Springheart Nantuko": {
+   "id": "3470-5702--143",
+   "bracketTag": "E",
+   "n_cartas": 2,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite tapped land tokens"
+   ]
+  },
+  "Nissa, Resurgent Animist + Springheart Nantuko": {
+   "id": "2653-5702--143",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite tapped land tokens"
+   ]
+  },
+  "The Stasis Coffin + Toph, the First Metalbender": {
+   "id": "4155-6871",
+   "bracketTag": "S",
+   "n_cartas": 2,
+   "produz": [
+    "Prevent all damage that would be dealt to you",
+    "You have protection from everything during your opponents' turns",
+    "Lock"
+   ]
+  },
+  "Gruul Turf + Kodama of the East Tree + Tireless Provisioner": {
+   "id": "573-1479-3875",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers",
+    "Infinite artifact tokens",
+    "Infinite colored mana",
+    "Infinite Food tokens",
+    "Infinite landfall triggers",
+    "Infinite lifegain",
+    "Infinite lifegain triggers",
+    "Infinite Treasure tokens"
+   ]
+  },
+  "Ashaya, Soul of the Wild + Badgermole Cub + Zuran Orb": {
+   "id": "539-1315-7008",
+   "bracketTag": "S",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers",
+    "Infinite death triggers",
+    "Infinite lifegain triggers",
+    "Infinite lifegain",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Gruul Turf + Kodama of the East Tree + Scute Swarm": {
+   "id": "573-1479-2907",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite creature ETB"
+   ]
+  },
+  "Kodama of the East Tree + Scute Swarm + Selesnya Sanctuary": {
+   "id": "907-1479-2907",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite creature ETB"
+   ]
+  },
+  "Ashaya, Soul of the Wild + Bumi, Eclectic Earthbender + Zuran Orb": {
+   "id": "539-1315-7034",
+   "bracketTag": "S",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers",
+    "Infinite death triggers",
+    "Infinite lifegain triggers",
+    "Infinite lifegain",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Kodama of the East Tree + Selesnya Sanctuary + Tireless Provisioner": {
+   "id": "907-1479-3875",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers",
+    "Infinite artifact tokens",
+    "Infinite colored mana",
+    "Infinite Food tokens",
+    "Infinite landfall triggers",
+    "Infinite lifegain",
+    "Infinite lifegain triggers",
+    "Infinite Treasure tokens"
+   ]
+  },
+  "Felidar Retreat + Kodama of the East Tree + Selesnya Sanctuary": {
+   "id": "907-1479-2692",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite creature ETB",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Ashaya, Soul of the Wild + Earthbending Student + Zuran Orb": {
+   "id": "539-1315-7035",
+   "bracketTag": "S",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers",
+    "Infinite death triggers",
+    "Infinite lifegain triggers",
+    "Infinite lifegain",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Mycosynth Lattice + Toph, the First Metalbender + Zuran Orb": {
+   "id": "1315-3263-6871--183",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite death triggers",
+    "Infinite landfall triggers",
+    "Infinite lifegain",
+    "Infinite lifegain triggers",
+    "Infinite creature sacrifice triggers",
+    "Infinite artifact ETB"
+   ]
+  },
+  "Lotus Cobra + Springheart Nantuko + Toph, the First Metalbender": {
+   "id": "3470-5702-6871",
+   "bracketTag": "S",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite tapped land tokens"
+   ]
+  },
+  "Field of the Dead + Gruul Turf + Kodama of the East Tree": {
+   "id": "573-1479-3534",
+   "bracketTag": "P",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Springheart Nantuko + Tireless Provisioner + Toph, the First Metalbender": {
+   "id": "3875-5702-6871",
+   "bracketTag": "S",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite landfall triggers",
+    "Infinite tapped land tokens"
+   ]
+  },
+  "Gruul Turf + Kodama of the East Tree + Springheart Nantuko": {
+   "id": "573-1479-5702",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Felidar Retreat + Gruul Turf + Kodama of the East Tree": {
+   "id": "573-1479-2692",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite creature ETB",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Field of the Dead + Kodama of the East Tree + Selesnya Sanctuary": {
+   "id": "907-1479-3534",
+   "bracketTag": "P",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Dryad of the Ilysian Grove + Gruul Turf + Spelunking + Springheart Nantuko": {
+   "id": "573-4572-5478-5702",
+   "bracketTag": "E",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite creature ETB",
+    "Infinite green mana",
+    "Infinite red mana"
+   ]
+  },
+  "Kodama of the East Tree + Selesnya Sanctuary + Springheart Nantuko": {
+   "id": "907-1479-5702",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Ashaya, Soul of the Wild + Earth Kingdom General + Zuran Orb": {
+   "id": "539-1315-7085",
+   "bracketTag": "S",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers",
+    "Infinite death triggers",
+    "Infinite lifegain triggers",
+    "Infinite lifegain",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Dryad of the Ilysian Grove + Selesnya Sanctuary + Spelunking + Springheart Nantuko": {
+   "id": "907-4572-5478-5702",
+   "bracketTag": "E",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite creature ETB",
+    "Infinite green mana",
+    "Infinite white mana"
+   ]
+  },
+  "Dryad of the Ilysian Grove + Gruul Turf + Horizon Explorer + Springheart Nantuko": {
+   "id": "573-4572-5702-6763",
+   "bracketTag": "E",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite creature ETB"
+   ]
+  },
+  "Nissa, Resurgent Animist + Springheart Nantuko + Toph, the First Metalbender": {
+   "id": "2653-5702-6871",
+   "bracketTag": "S",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite tapped land tokens"
+   ]
+  },
+  "Krark-Clan Ironworks + Mycosynth Lattice + Toph, the First Metalbender": {
+   "id": "3263-4659-6871--211",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers",
+    "Infinite colored mana",
+    "Infinite colorless mana",
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite creature sacrifice triggers",
+    "Infinite death triggers",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Gruul Turf + Kodama of the East Tree + Sapling Nursery": {
+   "id": "573-1479-7201",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers"
+   ]
+  },
+  "Dryad of the Ilysian Grove + Horizon Explorer + Selesnya Sanctuary + Springheart Nantuko": {
+   "id": "907-4572-5702-6763",
+   "bracketTag": "E",
+   "n_cartas": 4,
+   "produz": [
+    "Infinite creature tokens",
+    "Infinite landfall triggers",
+    "Infinite creature ETB"
+   ]
+  },
+  "Kodama of the East Tree + Sapling Nursery + Selesnya Sanctuary": {
+   "id": "907-1479-7201",
+   "bracketTag": "E",
+   "n_cartas": 3,
+   "produz": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite landfall triggers"
+   ]
+  }
+ },
+ "controle_positivo_ok": true,
+ "controle_corte_ok": true,
+ "controle_generico_ok": true,
+ "trocas": {
+  "All-Fates Scroll": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Bender's Waterskin": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Birds of Paradise": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Chromatic Lantern": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Commander's Sphere": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Fellwar Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Joiner Adept": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Lotus Petal": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Mind Stone": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Ornithopter of Paradise": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Talisman of Conviction": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Talisman of Impulse": {
+   "novos": {},
+   "sumiram": []
+  },
+  "Talisman of Unity": {
+   "novos": {},
+   "sumiram": []
+  }
+ }
+}

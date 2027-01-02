@@ -1,0 +1,6 @@
+motores_saida.txt: IDENTICO (cmp)
+hipergeo_saida.txt: IDENTICO (cmp; Monte Carlo com semente fixa)
+trocas_resumo.txt: IDENTICO (cmp)
+tabela_spellbook.md: IDENTICO (cmp)
+dados/uniao.json.xz: descomprime IDENTICO ao original
+dados/uniao_RAW.json.xz: descomprime IDENTICO ao original

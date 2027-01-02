@@ -1,0 +1,1810 @@
+{
+ "repo": {
+  "cartas": [
+   {
+    "nome": "The Kami War // O-Kagachi Made Manifest",
+    "chave_cache": "The Kami War // O-Kagachi Made Manifest",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Dragon Spirit",
+    "mv": 6.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Binding the Old Gods",
+    "chave_cache": "Binding the Old Gods",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "There and Back Again",
+    "chave_cache": "There and Back Again",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Kiora Bests the Sea God",
+    "chave_cache": "Kiora Bests the Sea God",
+    "type_line": "Enchantment — Saga",
+    "mv": 7.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Bahamut",
+    "chave_cache": "Summon: Bahamut",
+    "type_line": "Enchantment Creature — Saga Dragon",
+    "mv": 9.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Battle at the Helvault",
+    "chave_cache": "Battle at the Helvault",
+    "type_line": "Enchantment — Saga",
+    "mv": 6.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "War of the Last Alliance",
+    "chave_cache": "War of the Last Alliance",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Song of Eärendil",
+    "chave_cache": "Song of Eärendil",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Creation of Avacyn",
+    "chave_cache": "The Creation of Avacyn",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Awaken the Honored Dead",
+    "chave_cache": "Awaken the Honored Dead",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Coming of Galactus",
+    "chave_cache": "The Coming of Galactus",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Jugan Defends the Temple // Remnant of the Rising Star",
+    "chave_cache": "Jugan Defends the Temple // Remnant of the Rising Star",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Dragon Spirit",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Elspeth Conquers Death",
+    "chave_cache": "Elspeth Conquers Death",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Eldest Reborn",
+    "chave_cache": "The Eldest Reborn",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Bath Song",
+    "chave_cache": "The Bath Song",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Cruelty of Gix",
+    "chave_cache": "The Cruelty of Gix",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Birth of the Imperium",
+    "chave_cache": "Birth of the Imperium",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "In the Darkness Bind Them",
+    "chave_cache": "In the Darkness Bind Them",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Knights of Round",
+    "chave_cache": "Summon: Knights of Round",
+    "type_line": "Enchantment Creature — Saga Knight",
+    "mv": 8.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Primal Odin",
+    "chave_cache": "Summon: Primal Odin",
+    "type_line": "Enchantment Creature — Saga Knight",
+    "mv": 6.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Fenrir",
+    "chave_cache": "Summon: Fenrir",
+    "type_line": "Enchantment Creature — Saga Wolf",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "chave_cache": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Goblin Shaman",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The First Iroan Games",
+    "chave_cache": "The First Iroan Games",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Yojimbo",
+    "chave_cache": "Summon: Yojimbo",
+    "type_line": "Enchantment Creature — Saga Samurai",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Resourceful Defense",
+    "chave_cache": "Resourceful Defense",
+    "type_line": "Enchantment",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Goldberry, River-Daughter",
+    "chave_cache": "Goldberry, River-Daughter",
+    "type_line": "Legendary Creature — Nymph",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Nexus Mentality",
+    "chave_cache": "Nexus Mentality",
+    "type_line": "Instant",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Power Conduit",
+    "chave_cache": "Power Conduit",
+    "type_line": "Artifact",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Scholar of New Horizons",
+    "chave_cache": "Scholar of New Horizons",
+    "type_line": "Creature — Human Scout",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "O'aka, Traveling Merchant",
+    "chave_cache": "O'aka, Traveling Merchant",
+    "type_line": "Legendary Creature — Human Citizen",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Hex Parasite",
+    "chave_cache": "Hex Parasite",
+    "type_line": "Artifact Creature — Phyrexian Insect",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Clockspinning",
+    "chave_cache": "Clockspinning",
+    "type_line": "Instant",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Satsuki, the Living Lore",
+    "chave_cache": "Satsuki, the Living Lore",
+    "type_line": "Legendary Creature — Human Druid",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Barbara Wright",
+    "chave_cache": "Barbara Wright",
+    "type_line": "Legendary Creature — Human Advisor",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Flux Channeler",
+    "chave_cache": "Flux Channeler",
+    "type_line": "Creature — Human Wizard",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Ripples of Potential",
+    "chave_cache": "Ripples of Potential",
+    "type_line": "Instant",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Weaver of Harmony",
+    "chave_cache": "Weaver of Harmony",
+    "type_line": "Enchantment Creature — Snake Druid",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Strionic Resonator",
+    "chave_cache": "Strionic Resonator",
+    "type_line": "Artifact",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Estrid's Invocation",
+    "chave_cache": "Estrid's Invocation",
+    "type_line": "Enchantment",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Narci, Fable Singer",
+    "chave_cache": "Narci, Fable Singer",
+    "type_line": "Legendary Creature — Human Bard",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Historian's Boon",
+    "chave_cache": "Historian's Boon",
+    "type_line": "Enchantment",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Femeref Enchantress",
+    "chave_cache": "Femeref Enchantress",
+    "type_line": "Creature — Human Druid",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sythis, Harvest's Hand",
+    "chave_cache": "Sythis, Harvest's Hand",
+    "type_line": "Legendary Enchantment Creature — Nymph",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Enchantress's Presence",
+    "chave_cache": "Enchantress's Presence",
+    "type_line": "Enchantment",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Setessan Champion",
+    "chave_cache": "Setessan Champion",
+    "type_line": "Creature — Human Warrior",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Eidolon of Blossoms",
+    "chave_cache": "Eidolon of Blossoms",
+    "type_line": "Enchantment Creature — Spirit",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sol Ring",
+    "chave_cache": "Sol Ring",
+    "type_line": "Artifact",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Arcane Signet",
+    "chave_cache": "Arcane Signet",
+    "type_line": "Artifact",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Utopia Sprawl",
+    "chave_cache": "Utopia Sprawl",
+    "type_line": "Enchantment — Aura",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Fertile Ground",
+    "chave_cache": "Fertile Ground",
+    "type_line": "Enchantment — Aura",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sanctum Weaver",
+    "chave_cache": "Sanctum Weaver",
+    "type_line": "Enchantment Creature — Dryad",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Bloom Tender",
+    "chave_cache": "Bloom Tender",
+    "type_line": "Creature — Elf Druid",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Faeburrow Elder",
+    "chave_cache": "Faeburrow Elder",
+    "type_line": "Creature — Treefolk Druid",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Enduring Vitality",
+    "chave_cache": "Enduring Vitality",
+    "type_line": "Enchantment Creature — Elk Glimmer",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Farseek",
+    "chave_cache": "Farseek",
+    "type_line": "Sorcery",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Prismatic Omen",
+    "chave_cache": "Prismatic Omen",
+    "type_line": "Enchantment",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Replenish",
+    "chave_cache": "Replenish",
+    "type_line": "Sorcery",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Resurgent Belief",
+    "chave_cache": "Resurgent Belief",
+    "type_line": "Sorcery",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Starfield of Nyx",
+    "chave_cache": "Starfield of Nyx",
+    "type_line": "Enchantment",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Swords to Plowshares",
+    "chave_cache": "Swords to Plowshares",
+    "type_line": "Instant",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Leyline Binding",
+    "chave_cache": "Leyline Binding",
+    "type_line": "Enchantment",
+    "mv": 6.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Teferi's Protection",
+    "chave_cache": "Teferi's Protection",
+    "type_line": "Instant",
+    "mv": 3.0,
+    "gc": "Teferi's Protection",
+    "gc_categoria": "Disruption"
+   },
+   {
+    "nome": "Enlightened Tutor",
+    "chave_cache": "Enlightened Tutor",
+    "type_line": "Instant",
+    "mv": 1.0,
+    "gc": "Enlightened Tutor",
+    "gc_categoria": "Tutors"
+   },
+   {
+    "nome": "Nesting Grounds",
+    "chave_cache": "Nesting Grounds",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Karn's Bastion",
+    "chave_cache": "Karn's Bastion",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Urza's Saga",
+    "chave_cache": "Urza's Saga",
+    "type_line": "Enchantment Land — Urza's Saga",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Serra's Sanctum",
+    "chave_cache": "Serra's Sanctum",
+    "type_line": "Legendary Land",
+    "mv": 0.0,
+    "gc": "Serra's Sanctum",
+    "gc_categoria": "Permanent Fast Mana"
+   },
+   {
+    "nome": "Hall of Heliod's Generosity",
+    "chave_cache": "Hall of Heliod's Generosity",
+    "type_line": "Legendary Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The World Tree",
+    "chave_cache": "The World Tree",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Command Tower",
+    "chave_cache": "Command Tower",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Exotic Orchard",
+    "chave_cache": "Exotic Orchard",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "City of Brass",
+    "chave_cache": "City of Brass",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Mana Confluence",
+    "chave_cache": "Mana Confluence",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Reflecting Pool",
+    "chave_cache": "Reflecting Pool",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Indatha Triome",
+    "chave_cache": "Indatha Triome",
+    "type_line": "Land — Plains Swamp Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Ketria Triome",
+    "chave_cache": "Ketria Triome",
+    "type_line": "Land — Forest Island Mountain",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Raugrin Triome",
+    "chave_cache": "Raugrin Triome",
+    "type_line": "Land — Island Mountain Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Savai Triome",
+    "chave_cache": "Savai Triome",
+    "type_line": "Land — Mountain Plains Swamp",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Zagoth Triome",
+    "chave_cache": "Zagoth Triome",
+    "type_line": "Land — Swamp Forest Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Spara's Headquarters",
+    "chave_cache": "Spara's Headquarters",
+    "type_line": "Land — Forest Plains Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Raffine's Tower",
+    "chave_cache": "Raffine's Tower",
+    "type_line": "Land — Plains Island Swamp",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Ziatora's Proving Ground",
+    "chave_cache": "Ziatora's Proving Ground",
+    "type_line": "Land — Swamp Mountain Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Jetmir's Garden",
+    "chave_cache": "Jetmir's Garden",
+    "type_line": "Land — Mountain Forest Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Temple Garden",
+    "chave_cache": "Temple Garden",
+    "type_line": "Land — Forest Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Breeding Pool",
+    "chave_cache": "Breeding Pool",
+    "type_line": "Land — Forest Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Overgrown Tomb",
+    "chave_cache": "Overgrown Tomb",
+    "type_line": "Land — Swamp Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Hallowed Fountain",
+    "chave_cache": "Hallowed Fountain",
+    "type_line": "Land — Plains Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Godless Shrine",
+    "chave_cache": "Godless Shrine",
+    "type_line": "Land — Plains Swamp",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Stomping Ground",
+    "chave_cache": "Stomping Ground",
+    "type_line": "Land — Mountain Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Windswept Heath",
+    "chave_cache": "Windswept Heath",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Flooded Strand",
+    "chave_cache": "Flooded Strand",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Wooded Foothills",
+    "chave_cache": "Wooded Foothills",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Verdant Catacombs",
+    "chave_cache": "Verdant Catacombs",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Misty Rainforest",
+    "chave_cache": "Misty Rainforest",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Forest",
+    "chave_cache": "Forest",
+    "type_line": "Basic Land — Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Plains",
+    "chave_cache": "Plains",
+    "type_line": "Basic Land — Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Island",
+    "chave_cache": "Island",
+    "type_line": "Basic Land — Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Swamp",
+    "chave_cache": "Swamp",
+    "type_line": "Basic Land — Swamp",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Mountain",
+    "chave_cache": "Mountain",
+    "type_line": "Basic Land — Mountain",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   }
+  ],
+  "tipos": {
+   "Enchantment": 39,
+   "Saga": 25,
+   "Creature": 22,
+   "Instant": 6,
+   "Artifact": 5,
+   "Sorcery": 3,
+   "Land": 36
+  },
+  "n_nao_terreno": 63,
+  "mv_medio_nao_terreno": 3.349,
+  "game_changers": [
+   "Teferi's Protection",
+   "Enlightened Tutor",
+   "Serra's Sanctum"
+  ],
+  "permanent_fast_mana": [
+   "Serra's Sanctum"
+  ],
+  "regex_turno_extra": [],
+  "regex_mass_land_denial_triagem": [
+   "The Kami War // O-Kagachi Made Manifest",
+   "Binding the Old Gods",
+   "Awaken the Honored Dead",
+   "The Coming of Galactus",
+   "Leyline Binding"
+  ]
+ },
+ "template": {
+  "cartas": [
+   {
+    "nome": "Sanctum Weaver",
+    "chave_cache": "Sanctum Weaver",
+    "type_line": "Enchantment Creature — Dryad",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Terra, Magical Adept // Esper Terra",
+    "chave_cache": "Terra, Magical Adept // Esper Terra",
+    "type_line": "Legendary Creature — Human Wizard Warrior // Legendary Enchantment Creature — Saga Wizard",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Ballad of the Black Flag",
+    "chave_cache": "Ballad of the Black Flag",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Jugan Defends the Temple // Remnant of the Rising Star",
+    "chave_cache": "Jugan Defends the Temple // Remnant of the Rising Star",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Dragon Spirit",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "City of Death",
+    "chave_cache": "City of Death",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Clash of the Eikons",
+    "chave_cache": "Clash of the Eikons",
+    "type_line": "Sorcery",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Estrid's Invocation",
+    "chave_cache": "Estrid's Invocation",
+    "type_line": "Enchantment",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Firja's Retribution",
+    "chave_cache": "Firja's Retribution",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Clockspinning",
+    "chave_cache": "Clockspinning",
+    "type_line": "Instant",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Bloom Tender",
+    "chave_cache": "Bloom Tender",
+    "type_line": "Creature — Elf Druid",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Indatha Triome",
+    "chave_cache": "Indatha Triome",
+    "type_line": "Land — Plains Swamp Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Jetmir's Garden",
+    "chave_cache": "Jetmir's Garden",
+    "type_line": "Land — Mountain Forest Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Jukai Naturalist",
+    "chave_cache": "Jukai Naturalist",
+    "type_line": "Enchantment Creature — Human Monk",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Kiora Bests the Sea God",
+    "chave_cache": "Kiora Bests the Sea God",
+    "type_line": "Enchantment — Saga",
+    "mv": 7.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Spara's Headquarters",
+    "chave_cache": "Spara's Headquarters",
+    "type_line": "Land — Forest Plains Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Command Tower",
+    "chave_cache": "Command Tower",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "One Ring to Rule Them All",
+    "chave_cache": "One Ring to Rule Them All",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Exotic Orchard",
+    "chave_cache": "Exotic Orchard",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Scholar of New Horizons",
+    "chave_cache": "Scholar of New Horizons",
+    "type_line": "Creature — Human Scout",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Arid Mesa",
+    "chave_cache": "Arid Mesa",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Flooded Strand",
+    "chave_cache": "Flooded Strand",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sacred Foundry",
+    "chave_cache": "Sacred Foundry",
+    "type_line": "Land — Mountain Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Overgrown Tomb",
+    "chave_cache": "Overgrown Tomb",
+    "type_line": "Land — Swamp Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Marsh Flats",
+    "chave_cache": "Marsh Flats",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Hallowed Fountain",
+    "chave_cache": "Hallowed Fountain",
+    "type_line": "Land — Plains Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Breeding Pool",
+    "chave_cache": "Breeding Pool",
+    "type_line": "Land — Forest Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Misty Rainforest",
+    "chave_cache": "Misty Rainforest",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Flux",
+    "chave_cache": "The Flux",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "War of the Last Alliance",
+    "chave_cache": "War of the Last Alliance",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Kami War // O-Kagachi Made Manifest",
+    "chave_cache": "The Kami War // O-Kagachi Made Manifest",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Dragon Spirit",
+    "mv": 6.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Weaver of Harmony",
+    "chave_cache": "Weaver of Harmony",
+    "type_line": "Enchantment Creature — Snake Druid",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Wooded Foothills",
+    "chave_cache": "Wooded Foothills",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Steam Vents",
+    "chave_cache": "Steam Vents",
+    "type_line": "Land — Island Mountain",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Windswept Heath",
+    "chave_cache": "Windswept Heath",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Bahamut",
+    "chave_cache": "Summon: Bahamut",
+    "type_line": "Enchantment Creature — Saga Dragon",
+    "mv": 9.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Stomping Ground",
+    "chave_cache": "Stomping Ground",
+    "type_line": "Land — Mountain Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Temple Garden",
+    "chave_cache": "Temple Garden",
+    "type_line": "Land — Forest Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Polluted Delta",
+    "chave_cache": "Polluted Delta",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Monumental Henge",
+    "chave_cache": "Monumental Henge",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Boseiju, Who Endures",
+    "chave_cache": "Boseiju, Who Endures",
+    "type_line": "Legendary Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Reflecting Pool",
+    "chave_cache": "Reflecting Pool",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Mountain",
+    "chave_cache": "Mountain",
+    "type_line": "Basic Land — Mountain",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Forest",
+    "chave_cache": "Forest",
+    "type_line": "Basic Land — Forest",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Plains",
+    "chave_cache": "Plains",
+    "type_line": "Basic Land — Plains",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Heroic Intervention",
+    "chave_cache": "Heroic Intervention",
+    "type_line": "Instant",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Swamp",
+    "chave_cache": "Swamp",
+    "type_line": "Basic Land — Swamp",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Island",
+    "chave_cache": "Island",
+    "type_line": "Basic Land — Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Ketria Triome",
+    "chave_cache": "Ketria Triome",
+    "type_line": "Land — Forest Island Mountain",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Bombadil's Song",
+    "chave_cache": "Bombadil's Song",
+    "type_line": "Instant",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Horus Heresy",
+    "chave_cache": "The Horus Heresy",
+    "type_line": "Enchantment — Saga",
+    "mv": 6.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Awaken the Honored Dead",
+    "chave_cache": "Awaken the Honored Dead",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Heaven Sent",
+    "chave_cache": "Heaven Sent",
+    "type_line": "Enchantment — Saga",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Patrolling Peacemaker",
+    "chave_cache": "Patrolling Peacemaker",
+    "type_line": "Artifact Creature — Robot Soldier",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Apprentice's Folly",
+    "chave_cache": "The Apprentice's Folly",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Barbara Wright",
+    "chave_cache": "Barbara Wright",
+    "type_line": "Legendary Creature — Human Advisor",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sterling Grove",
+    "chave_cache": "Sterling Grove",
+    "type_line": "Enchantment",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Legend of Yangchen // Avatar Yangchen",
+    "chave_cache": "The Legend of Yangchen // Avatar Yangchen",
+    "type_line": "Enchantment — Saga // Legendary Creature — Avatar",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Goldberry, River-Daughter",
+    "chave_cache": "Goldberry, River-Daughter",
+    "type_line": "Legendary Creature — Nymph",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Satsuki, the Living Lore",
+    "chave_cache": "Satsuki, the Living Lore",
+    "type_line": "Legendary Creature — Human Druid",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "There and Back Again",
+    "chave_cache": "There and Back Again",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sol Ring",
+    "chave_cache": "Sol Ring",
+    "type_line": "Artifact",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Hall of Heliod's Generosity",
+    "chave_cache": "Hall of Heliod's Generosity",
+    "type_line": "Legendary Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Strength of the Harvest // Haven of the Harvest",
+    "chave_cache": "Strength of the Harvest // Haven of the Harvest",
+    "type_line": "Enchantment — Aura // Land",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Nesting Grounds",
+    "chave_cache": "Nesting Grounds",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Titan",
+    "chave_cache": "Summon: Titan",
+    "type_line": "Enchantment Creature — Saga Giant",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Verdant Catacombs",
+    "chave_cache": "Verdant Catacombs",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Bloodstained Mire",
+    "chave_cache": "Bloodstained Mire",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Three Blind Mice",
+    "chave_cache": "Three Blind Mice",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Lightning Greaves",
+    "chave_cache": "Lightning Greaves",
+    "type_line": "Artifact — Equipment",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Birth of the Imperium",
+    "chave_cache": "Birth of the Imperium",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "O'aka, Traveling Merchant",
+    "chave_cache": "O'aka, Traveling Merchant",
+    "type_line": "Legendary Creature — Human Citizen",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Fenrir",
+    "chave_cache": "Summon: Fenrir",
+    "type_line": "Enchantment Creature — Saga Wolf",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "chave_cache": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "type_line": "Enchantment — Saga // Enchantment Creature — Goblin Shaman",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Yenna, Redtooth Regent",
+    "chave_cache": "Yenna, Redtooth Regent",
+    "type_line": "Legendary Creature — Elf Noble",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Narci, Fable Singer",
+    "chave_cache": "Narci, Fable Singer",
+    "type_line": "Legendary Creature — Human Bard",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Setessan Champion",
+    "chave_cache": "Setessan Champion",
+    "type_line": "Creature — Human Warrior",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Misty Mountains Cold",
+    "chave_cache": "The Misty Mountains Cold",
+    "type_line": "Enchantment — Saga",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "World War Hulk",
+    "chave_cache": "World War Hulk",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Cruelty of Gix",
+    "chave_cache": "The Cruelty of Gix",
+    "type_line": "Enchantment — Saga",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Utopia Sprawl",
+    "chave_cache": "Utopia Sprawl",
+    "type_line": "Enchantment — Aura",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Zagoth Triome",
+    "chave_cache": "Zagoth Triome",
+    "type_line": "Land — Swamp Forest Island",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sigurd, Jarl of Ravensthorpe",
+    "chave_cache": "Sigurd, Jarl of Ravensthorpe",
+    "type_line": "Legendary Creature — Human Warrior",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Search for Glory",
+    "chave_cache": "Search for Glory",
+    "type_line": "Snow Sorcery",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Yuna, Hope of Spira",
+    "chave_cache": "Yuna, Hope of Spira",
+    "type_line": "Legendary Creature — Human Cleric",
+    "mv": 5.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Replenish",
+    "chave_cache": "Replenish",
+    "type_line": "Sorcery",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Esper Valigarmanda",
+    "chave_cache": "Summon: Esper Valigarmanda",
+    "type_line": "Enchantment Creature — Saga Drake",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Sythis, Harvest's Hand",
+    "chave_cache": "Sythis, Harvest's Hand",
+    "type_line": "Legendary Enchantment Creature — Nymph",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Summon: Brynhildr",
+    "chave_cache": "Summon: Brynhildr",
+    "type_line": "Enchantment Creature — Saga Knight",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Kardur's Vicious Return",
+    "chave_cache": "Kardur's Vicious Return",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "The Bath Song",
+    "chave_cache": "The Bath Song",
+    "type_line": "Enchantment — Saga",
+    "mv": 4.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Muddle the Mixture",
+    "chave_cache": "Muddle the Mixture",
+    "type_line": "Instant",
+    "mv": 2.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Strix Serenade",
+    "chave_cache": "Strix Serenade",
+    "type_line": "Instant",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Swan Song",
+    "chave_cache": "Swan Song",
+    "type_line": "Instant",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Abundant Growth",
+    "chave_cache": "Abundant Growth",
+    "type_line": "Enchantment — Aura",
+    "mv": 1.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Karn's Bastion",
+    "chave_cache": "Karn's Bastion",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Scalding Tarn",
+    "chave_cache": "Scalding Tarn",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Path of Ancestry",
+    "chave_cache": "Path of Ancestry",
+    "type_line": "Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Yavimaya, Cradle of Growth",
+    "chave_cache": "Yavimaya, Cradle of Growth",
+    "type_line": "Legendary Land",
+    "mv": 0.0,
+    "gc": null,
+    "gc_categoria": null
+   },
+   {
+    "nome": "Bala Ged Recovery // Bala Ged Sanctuary",
+    "chave_cache": "Bala Ged Recovery // Bala Ged Sanctuary",
+    "type_line": "Sorcery // Land",
+    "mv": 3.0,
+    "gc": null,
+    "gc_categoria": null
+   }
+  ],
+  "tipos": {
+   "Creature": 22,
+   "Enchantment": 37,
+   "Saga": 29,
+   "Sorcery": 4,
+   "Instant": 6,
+   "Land": 38,
+   "Artifact": 3
+  },
+  "n_nao_terreno": 61,
+  "mv_medio_nao_terreno": 3.164,
+  "game_changers": [],
+  "permanent_fast_mana": [],
+  "regex_turno_extra": [],
+  "regex_mass_land_denial_triagem": [
+   "The Kami War // O-Kagachi Made Manifest",
+   "Awaken the Honored Dead"
+  ]
+ },
+ "comum": [
+  "Awaken the Honored Dead",
+  "Barbara Wright",
+  "Birth of the Imperium",
+  "Bloom Tender",
+  "Breeding Pool",
+  "Clockspinning",
+  "Command Tower",
+  "Estrid's Invocation",
+  "Exotic Orchard",
+  "Fable of the Mirror-Breaker",
+  "Flooded Strand",
+  "Forest",
+  "Goldberry, River-Daughter",
+  "Hall of Heliod's Generosity",
+  "Hallowed Fountain",
+  "Indatha Triome",
+  "Island",
+  "Jetmir's Garden",
+  "Jugan Defends the Temple",
+  "Karn's Bastion",
+  "Ketria Triome",
+  "Kiora Bests the Sea God",
+  "Misty Rainforest",
+  "Mountain",
+  "Narci, Fable Singer",
+  "Nesting Grounds",
+  "O'aka, Traveling Merchant",
+  "Overgrown Tomb",
+  "Plains",
+  "Reflecting Pool",
+  "Replenish",
+  "Sanctum Weaver",
+  "Satsuki, the Living Lore",
+  "Scholar of New Horizons",
+  "Setessan Champion",
+  "Sol Ring",
+  "Spara's Headquarters",
+  "Stomping Ground",
+  "Summon: Bahamut",
+  "Summon: Fenrir",
+  "Swamp",
+  "Sythis, Harvest's Hand",
+  "Temple Garden",
+  "The Bath Song",
+  "The Cruelty of Gix",
+  "The Kami War",
+  "There and Back Again",
+  "Utopia Sprawl",
+  "Verdant Catacombs",
+  "War of the Last Alliance",
+  "Weaver of Harmony",
+  "Windswept Heath",
+  "Wooded Foothills",
+  "Zagoth Triome"
+ ],
+ "so_repo": [
+  "Arcane Signet",
+  "Battle at the Helvault",
+  "Binding the Old Gods",
+  "City of Brass",
+  "Eidolon of Blossoms",
+  "Elspeth Conquers Death",
+  "Enchantress's Presence",
+  "Enduring Vitality",
+  "Enlightened Tutor",
+  "Faeburrow Elder",
+  "Farseek",
+  "Femeref Enchantress",
+  "Fertile Ground",
+  "Flux Channeler",
+  "Godless Shrine",
+  "Hex Parasite",
+  "Historian's Boon",
+  "In the Darkness Bind Them",
+  "Leyline Binding",
+  "Mana Confluence",
+  "Nexus Mentality",
+  "Power Conduit",
+  "Prismatic Omen",
+  "Raffine's Tower",
+  "Raugrin Triome",
+  "Resourceful Defense",
+  "Resurgent Belief",
+  "Ripples of Potential",
+  "Savai Triome",
+  "Serra's Sanctum",
+  "Song of Eärendil",
+  "Starfield of Nyx",
+  "Strionic Resonator",
+  "Summon: Knights of Round",
+  "Summon: Primal Odin",
+  "Summon: Yojimbo",
+  "Swords to Plowshares",
+  "Teferi's Protection",
+  "The Coming of Galactus",
+  "The Creation of Avacyn",
+  "The Eldest Reborn",
+  "The First Iroan Games",
+  "The World Tree",
+  "Urza's Saga",
+  "Ziatora's Proving Ground"
+ ],
+ "so_template": [
+  "Abundant Growth",
+  "Arid Mesa",
+  "Bala Ged Recovery",
+  "Ballad of the Black Flag",
+  "Bloodstained Mire",
+  "Bombadil's Song",
+  "Boseiju, Who Endures",
+  "City of Death",
+  "Clash of the Eikons",
+  "Firja's Retribution",
+  "Heaven Sent",
+  "Heroic Intervention",
+  "Jukai Naturalist",
+  "Kardur's Vicious Return",
+  "Lightning Greaves",
+  "Marsh Flats",
+  "Monumental Henge",
+  "Muddle the Mixture",
+  "One Ring to Rule Them All",
+  "Path of Ancestry",
+  "Patrolling Peacemaker",
+  "Polluted Delta",
+  "Sacred Foundry",
+  "Scalding Tarn",
+  "Search for Glory",
+  "Sigurd, Jarl of Ravensthorpe",
+  "Steam Vents",
+  "Sterling Grove",
+  "Strength of the Harvest",
+  "Strix Serenade",
+  "Summon: Brynhildr",
+  "Summon: Esper Valigarmanda",
+  "Summon: Titan",
+  "Swan Song",
+  "Terra, Magical Adept",
+  "The Apprentice's Folly",
+  "The Flux",
+  "The Horus Heresy",
+  "The Legend of Yangchen",
+  "The Misty Mountains Cold",
+  "Three Blind Mice",
+  "World War Hulk",
+  "Yavimaya, Cradle of Growth",
+  "Yenna, Redtooth Regent",
+  "Yuna, Hope of Spira"
+ ],
+ "maybe_template_que_estao_no_repo": [
+  "Battle at the Helvault",
+  "Binding the Old Gods",
+  "Eidolon of Blossoms",
+  "Elspeth Conquers Death",
+  "Historian's Boon",
+  "In the Darkness Bind Them",
+  "Resourceful Defense",
+  "Song of Eärendil",
+  "Summon: Knights of Round",
+  "Summon: Primal Odin",
+  "Summon: Yojimbo",
+  "The Coming of Galactus",
+  "The Eldest Reborn",
+  "The First Iroan Games"
+ ],
+ "contagens": {
+  "comum": 54,
+  "so_repo": 45,
+  "so_template": 45
+ }
+}

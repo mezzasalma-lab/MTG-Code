@@ -1,0 +1,35 @@
+Commander Spellbook, 2026-12-16. Base = lista atual do Toph (Mox Opal incluso): 29 combos.
+  base: [3 cartas, tag S] Ashaya, Soul of the Wild + Badgermole Cub + Zuran Orb
+  base: [3 cartas, tag S] Ashaya, Soul of the Wild + Bumi, Eclectic Earthbender + Zuran Orb
+  base: [3 cartas, tag S] Ashaya, Soul of the Wild + Earth Kingdom General + Zuran Orb
+  base: [3 cartas, tag S] Ashaya, Soul of the Wild + Earthbending Student + Zuran Orb
+  base: [4 cartas, tag E] Dryad of the Ilysian Grove + Gruul Turf + Horizon Explorer + Springheart Nantuko
+  base: [4 cartas, tag E] Dryad of the Ilysian Grove + Gruul Turf + Spelunking + Springheart Nantuko
+  base: [4 cartas, tag E] Dryad of the Ilysian Grove + Horizon Explorer + Selesnya Sanctuary + Springheart Nantuko
+  base: [4 cartas, tag E] Dryad of the Ilysian Grove + Selesnya Sanctuary + Spelunking + Springheart Nantuko
+  base: [3 cartas, tag E] Felidar Retreat + Gruul Turf + Kodama of the East Tree
+  base: [3 cartas, tag E] Felidar Retreat + Kodama of the East Tree + Selesnya Sanctuary
+  base: [3 cartas, tag P] Field of the Dead + Gruul Turf + Kodama of the East Tree
+  base: [3 cartas, tag P] Field of the Dead + Kodama of the East Tree + Selesnya Sanctuary
+  base: [3 cartas, tag E] Gruul Turf + Kodama of the East Tree + Sapling Nursery
+  base: [3 cartas, tag E] Gruul Turf + Kodama of the East Tree + Scute Swarm
+  base: [3 cartas, tag E] Gruul Turf + Kodama of the East Tree + Springheart Nantuko
+  base: [3 cartas, tag E] Gruul Turf + Kodama of the East Tree + Tireless Provisioner
+  base: [3 cartas, tag E] Kodama of the East Tree + Sapling Nursery + Selesnya Sanctuary
+  base: [3 cartas, tag E] Kodama of the East Tree + Scute Swarm + Selesnya Sanctuary
+  base: [3 cartas, tag E] Kodama of the East Tree + Selesnya Sanctuary + Springheart Nantuko
+  base: [3 cartas, tag E] Kodama of the East Tree + Selesnya Sanctuary + Tireless Provisioner
+  base: [3 cartas, tag E] Krark-Clan Ironworks + Mycosynth Lattice + Toph, the First Metalbender
+  base: [2 cartas, tag E] Lotus Cobra + Springheart Nantuko
+  base: [3 cartas, tag S] Lotus Cobra + Springheart Nantuko + Toph, the First Metalbender
+  base: [3 cartas, tag E] Mycosynth Lattice + Toph, the First Metalbender + Zuran Orb
+  base: [2 cartas, tag S] Nissa, Resurgent Animist + Springheart Nantuko
+  base: [3 cartas, tag S] Nissa, Resurgent Animist + Springheart Nantuko + Toph, the First Metalbender
+  base: [2 cartas, tag E] Springheart Nantuko + Tireless Provisioner
+  base: [3 cartas, tag S] Springheart Nantuko + Tireless Provisioner + Toph, the First Metalbender
+  base: [2 cartas, tag S] The Stasis Coffin + Toph, the First Metalbender
+
+
+sem nenhuma mudanca nos combos (13): All-Fates Scroll; Bender's Waterskin; Birds of Paradise; Chromatic Lantern; Commander's Sphere; Fellwar Stone; Joiner Adept; Lotus Petal; Mind Stone; Ornithopter of Paradise; Talisman of Conviction; Talisman of Impulse; Talisman of Unity
+
+controles: positivo ok (Basalt Monolith + Rings of Brighthearth aparece); corte ok (sem Springheart Nantuko os combos dele somem: ['Springheart Nantuko + Tireless Provisioner', 'Lotus Cobra + Springheart Nantuko', 'Nissa, Resurgent Animist + Springheart Nantuko', 'Lotus Cobra + Springheart Nantuko + Toph, the First Metalbender', 'Springheart Nantuko + Tireless Provisioner + Toph, the First Metalbender', 'Gruul Turf + Kodama of the East Tree + Springheart Nantuko', 'Dryad of the Ilysian Grove + Gruul Turf + Spelunking + Springheart Nantuko', 'Kodama of the East Tree + Selesnya Sanctuary + Springheart Nantuko', 'Dryad of the Ilysian Grove + Selesnya Sanctuary + Spelunking + Springheart Nantuko', 'Dryad of the Ilysian Grove + Gruul Turf + Horizon Explorer + Springheart Nantuko', 'Nissa, Resurgent Animist + Springheart Nantuko + Toph, the First Metalbender', 'Dryad of the Ilysian Grove + Horizon Explorer + Selesnya Sanctuary + Springheart Nantuko']); generico ok (Ghostly Prison + Sphere of Safety: 0 combos novos)

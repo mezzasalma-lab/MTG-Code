@@ -1,0 +1,8 @@
+Bit-identidade (Regra #10): a lista ATUAL (Ancient Tomb, sem swap) jogada no simulador novo == no snapshot anterior (codigo/urdragon_goldfish_v1_antes.py = commit c8f4d29 do arquivo), impressao digital do resultado inteiro de simulate_one e simulate_one_with_interaction, sementes lo..lo+N-1, os dois modos, 8 turnos.
+Script: orquestracao/bitid_ur.py  (python3 -I bitid_ur.py <N> [lo]; roda com o caminho do snapshot dentro do script do scratchpad original)
+
+[N=2.000, sementes 0..1999]
+checked 4000 diverge 0 {}
+
+[N=20.000, sementes 0..19999]
+checked 40000 diverge 0 {}

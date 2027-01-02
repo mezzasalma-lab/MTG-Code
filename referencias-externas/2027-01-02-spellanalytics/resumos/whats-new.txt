@@ -1,0 +1,231 @@
+ 
+ Skip to the content (site.css) -->
+ spell analytics 
+ beta 
+ My decks 
+ Card search 
+ My collection 
+ Precons 
+ How we test 
+ Strategy guides 
+ Calibration 
+ Commander rules 
+ What's new 
+ About 
+ Mode
+ Auto Light or dark, as your device is set 
+ Light Bone pages, ink text 
+ Dark Ink pages, bone text 
+ Purple Lavender pages, violet text 
+ Beta. The bots don't play every card yet ( what they skip ). Something wrong? Tell us . 
+ × 
+What's new
+ What changed on Spellanalytics, newest first. The bots also learn new cards every week: How we test 
+ has the latest numbers.
+ January 2, 2027 
+Play against the bots: when several of your abilities trigger at once, you now choose their order.
+You can now answer your own spell with cards that copy it or make your creature bigger.
+Gods that aren't creatures right now, like Purphoros, are no longer hit by creature removal.
+Overload now costs less with cards like Sapphire Medallion.
+Devoted Druid can now untap to attack, and Felothar can sacrifice Mutagen and Map tokens.
+The bots now draw their whole library when that wins the game, like with Jace, Wielder of Mysteries.
+ January 1, 2027 
+The bots count a combo as ready only when everything it asks for is there.
+A sacrifice cost takes only what the card asks for.
+In a game against the bots, tap your floating mana to see where it came from and what you can spend it on.
+Attack with a group of equal creatures: choose how many go and who they attack.
+My decks can be sorted by win %, or by bracket and then win %.
+With Ashling, the Limitless you choose which evoke cost to pay.
+Your deck's combos load faster and keep working on busy days.
+Drag a card of your deck onto your commander and they trade places. On a phone, hold the card and choose Make it your commander.
+Change commander is back in the deck's Tools menu.
+On an iPhone, a test uses less memory, and the page opens again by itself before the next one.
+ December 30, 2026 
+New in the Deck tab: Your game plan. The bots show how your deck wins, and you correct it.
+The bots now play the plan you save: which combo first, what to search for, and when to attack or answer.
+Recommendations now offer cards for your game plan.
+The bots no longer search for the same win card every time.
+The 25 precons played again with the new bots, 500 games each.
+The bots now play sacrifice decks better: they cast Living Death and cards like it when they gain more than the others.
+The bots now hurt their own creatures when that helps them, like The Incredible Hulk.
+The bots now play Zada, Hedron Grinder and creatures like it better: more creatures first, then one big turn of copies.
+Play against the bots: cards that pay mana to make mana, like Codie, Vociferous Codex, now let you choose how to pay.
+You can now answer a spell with a card that copies it, like Reverberate, and choose the copy's targets.
+You now choose which cost to pay when a card has two, like Fierce Guardianship.
+You now choose if a card with suspend is cast when it loses its last counter.
+A card you may play this turn, like with Dauthi Voidwalker or Urza, Lord High Artificer, now waits until you play it.
+With Opposition Agent, you now choose what the other players find in their libraries.
+ December 29, 2026 
+The 25 precons played again with the new bots, 500 games each.
+The bots now play cards with manifest, cloak, disguise and morph, and a face-down card's name stays hidden.
+We added more than 100 cards you asked for, like Zenith Flare and Parallax Wave.
+The bots now choose the side of a two-sided card that fits their deck, hand and table.
+Play against the bots: a card played as its land side now goes with your lands, and you can tap it for mana.
+Sensei's Divining Top now also repeats with Jhoira, Weatherlight Captain, Mm'menon, the Right Hand and Mystic Forge.
+The log now names the right player when Oppression or Necrogen Mists makes them discard.
+The bots now play stax decks better: Contamination and Smokestack wait until something can feed them.
+With Winter Orb and a way to tap it, like Clock of Omens, the bots tap it before their own turn.
+Discards from cards like Windfall, Dark Deal and Thoughtseize now trigger Waste Not, Megrim and Tergrid, God of Fright.
+When lands are missing, the bots now wait for the stronger side of a two-faced commander, like Tergrid, God of Fright.
+The bots now dredge when it helps their deck, and play for the Shifting Woodland and Aftermath Analyst combo.
+Token copies are now doubled by cards like Anointed Procession, and an enchantment token triggers constellation and eerie.
+Words of Waste and the other four Words now do what they say.
+After you send a report, you can now tell us on Discord.
+Fixes: The Necrobloom now makes its Plant tokens, and Saheeli, Sublime Artificer no longer stops a game.
+The bots now attack with cards that give something each time they attack, like Iron Man, Titan of Innovation.
+When Iron Man trades one artifact for another, the bots now look for the missing combo piece.
+The bots now save mana to cast spells on other players' turns when a deck gains from it, like with Alela, Cunning Conqueror.
+Fixes: Imposter Mech and Bounty Board no longer stop a game.
+When a card reveals cards, like Garruk, Caller of Beasts, you now see them.
+You now choose what your cards copy, like Thespian's Stage or Mirage Mirror.
+Play against the bots: each time you draw, you choose if you dredge, and with which card.
+You can now cycle a card at any time, on other players' turns too.
+Experience counters, energy, the monarch and more now show next to each player's life.
+Most Auras can now go on an opponent's cards too, like Unhallowed Pact.
+With Shifting Woodland, you now choose which card it copies.
+Fixes: a lethal attack now counts before any trigger resolves. Over 100 cards that change damage, like Ojer Axonil, now do what they say.
+Play against the bots: with a card that gives your spells flash, like Vedalken Orrery, you can now cast anything at any time, your commander too.
+The game now stops much less: an ability you can use at any time no longer asks you in every step.
+A card you can play from the top of your library now lights up there. Click it or drag it to the table.
+Auras and Curses on an opponent are now drawn on the card or player they affect.
+The bots now cast the right side of a two-faced commander, like Tergrid, God of Fright.
+Add partner is now also in your commander's card window.
+Fixes: choosing a land's color no longer misses your click. A card that would put zero counters no longer asks you where.
+ December 28, 2026 
+Play against the bots: your cards now ask you much more: targets, players, sacrifices, creature types, and whether an optional effect happens.
+A new window with a search box helps you find a card in your library, or any creature type.
+An arrow shows which of your cards an opponent is aiming at. The new button Skip to your main phase passes for you until your turn, and stops if something targets you.
+An hourglass marks a card whose once-a-turn ability you already used. If your deck has no commander, the game asks you which card it is.
+Your deck's card search now tells you when a card is banned in Commander.
+The list's bracket estimate no longer counts combos that need a third card or spells cast first.
+A test no longer stops with cards like Tainted Aether.
+Fixes: a copy of a token that isn't legendary, like the ones of Homer, the Hermit, now stays on the battlefield. Bruna, Light of Alabaster now brings her Auras when she attacks or blocks.
+ December 27, 2026 
+Your plan now shows your deck's combos with their cards. In Edit plan you turn off the ones you don't want the bots to play.
+On an iPhone, the bots' test uses less memory.
+The 25 precons played each other again with today's bots. Their new win rates are in Precons.
+About has a section to thank the people who support the site.
+Fixes: with some decks, a test got stuck or stopped with an error. That no longer happens. The collection and the game log are easier to read.
+ December 26, 2026 
+Play against the bots: tap a card on the table to see what it can do. Repeat an activation or a sequence as many times as you choose; it stops when something changes.
+You choose what to sacrifice: with cards like Krark-Clan Ironworks, Radiant Lotus and Repurposing Bay, you pick the artifacts and the mana. Your main phase no longer ends by itself in a long combo.
+Customize, in Stats: test your deck against the decks you pick, 1 vs 1 or 4 players.
+On a phone, your graveyard and your exile light up when they hold a card you can use. In Playtest, tap a card there to play it.
+Your decks save by themselves. A deck changed on two devices keeps both versions, the other one in its History.
+The bots now play for their combo: when a deck has a known one, they look for the missing piece, keep the others and go for the win.
+Play against the bots: before it spends a Treasure or a Lotus Petal to pay, the game asks you.
+Play against the bots: you choose X, and one click taps a land for its mana.
+On a phone, Playtest shows your whole hand, and one tap on a card opens its options.
+The bots know about 3,500 more combos, like Gravecrawler with Phyrexian Altar. They also check that a combo really works before they win with it.
+ December 25, 2026 
+The bots play 139 more cards: 27,809 of all 32,654 Commander cards, and 9,989 of the 10,000 most played, are now fully played in 4-player games. Of the 3,356 cards you asked for up to December 24, 3,349 are fully played. Among the new ones: Austere Command, Farewell, Spark Double, Windcrag Siege and Storm, Queen of Wakanda.
+The deck page opens in one step: its price and your commander's picture no longer change while it loads.
+Fixes: Stormsplitter makes one copy for each spell, not 300. A game no longer stops when a bot attacks with Arcbound Ravager.
+ December 24, 2026 
+The bots play 1,749 more cards: 27,670 of all 32,654 Commander cards, and 9,859 of the 10,000 most played, are now fully played in 4-player games. Of the 3,356 cards you asked for up to December 24, 3,328 are fully played. Among the new ones: Doomsday, Earthcraft, Trinisphere, Mind's Desire and Shelob, Child of Ungoliant.
+We read every card that counted as fully played against its printed text. About 600 had a mistake: they count as partly played until we fix them.
+Play against the bots: you now choose the modes of your triggered abilities, and you tap your creatures for mana yourself, like your legendary creatures with Relic of Legends. Deadpool, Trading Card can be played too: after the exchange, each card on the table shows the text it has.
+On a phone, you can change cards and test again without refreshing the page, and a test uses less memory.
+Clearer texts: the sentences that tell what the bots do with a card are corrected on about 1,700 cards.
+Fixes: more than 150 cards that the bots played wrong are fixed, like Vega, the Watcher, which drew a card for every spell, and Mass Polymorph, which exiled everyone's creatures. A game no longer stops when a removal spell is copied with Rest in Peace on the table, and the target bracket you pick is saved again.
+ December 23, 2026 
+The bots play about 5,800 more cards: 25,921 of all 32,654 Commander cards, and 9,799 of the 10,000 most played, are now fully played in 4-player games. Among the new ones: Karn, Scion of Urza, Kalamax, the Stormsire, Acererak the Archlich, Osgir, the Reconstructor, Nicol Bolas, the Ravager, Sliver Overlord and Reflector Mage.
+Shorter texts: what the bots do with each card now takes about a quarter fewer words.
+Faster tests: the smart bot plays its games in about a quarter less time.
+Fixes: a few cards could stop a game, like Delina, Wild Mage, or Slivers when you play against the bots. That no longer happens.
+ December 22, 2026 
+You decide everything: in Play against the bots, the bot no longer casts a card, uses an ability or sacrifices anything on your side unless you ask it to. Abilities like Rogue's Passage, Maze of Ith or Mother of Runes are now yours to use, with the target and the color you pick. In your spells you pick the target, the modes and the extra costs, and you proliferate by tapping the cards on the table. When a card, yours or an opponent's, makes you pay, sacrifice or discard, you choose what.
+More mana by hand: you can now tap the lands and mana rocks that cost mana, like Ferrous Lake and the Signets, and the lands whose mana only some spells can use, like Cavern of Souls. When a land makes more than one color, a small wheel over it asks which one.
+On a phone, your hand stays in view: tap a card that glows to see what it can do, then tap its target on the table.
+Keywords on the table: each creature shows the ones it has right now, like flying or trample, even when they last only until end of turn.
+The bots play more cards: 4,919 of the 5,000 most-played Commander cards are now fully played in 4-player games, and about sixty that they played wrong are fixed. Among the new ones: Sliver Legion, Koth, the Geomancer, Nissa's Pilgrimage, Silumgar, the Drifting Death, The Thirteenth Doctor and Attuma, Atlantean Warlord.
+ December 21, 2026 
+Brackets: the estimate now uses Commander Spellbook's full list of rated two-card combos, and the deck page marks the Game Changers and the combos that set your bracket.
+More picks: in Recommendations, each press of Show more adds 20 cards.
+ December 20, 2026 
+The bots play more cards: 4,856 of the 5,000 most-played Commander cards are now fully played in 4-player games (it was 4,037 on December 18), and the 2,000 most played are all in. Among the new ones: Wasteland, Platinum Angel, The Aetherspark, The Skullspore Nexus, Leyline of the Guildpact and True Conviction, and commanders like Kinnan and Uro.
+Play against the bots: the game stops at every step where you can do something, the step is announced in big letters, and you tap your targets and blockers on the table.
+ December 18, 2026 
+A new look: 18 pages and the menu were redesigned, easier to use on a phone.
+A new table in Play against the bots: each commander's art behind its side, your own choice of which mana pays, and a moment to answer a spell before it resolves.
+What each card does: the deck page shows the jobs of every card (ramp, card draw, removal…), and you can see only the cards with one of them.
+ December 15, 2026 
+Brackets: the site follows Wizards' update of December 14, with the new names, the new limits and the new Game Changers.
+What your deck needs: Stats opens with how your deck wins, and under it what the deck asks for and the cards that give it.
+This is wrong: the button in the Card check now sends us your report when the bots play a card wrong. No account needed.
+Better cuts: fast mana is never a suggested cut, and a casual deck keeps up to 15 removal spells and counterspells.
+ December 11, 2026 
+Card Kingdom prices: each card shows its price at Card Kingdom and a link to buy it there. Spellanalytics is a Card Kingdom partner: we may earn a commission when you buy through our Card Kingdom links. The Shopping page is gone.
+Card search: each card is its picture and its price, all the filters are in one panel, and every copy you own has a tag.
+Short links: share your Wish list, your cards for sale or a folder with a short link. No account needed.
+Play against the bots: you choose what to discard, sacrifice and copy, how to vote and which lands to tap. A card the bots can't play can be finished by hand.
+ December 6, 2026 
+Play against the bots: sit at a table of four with your deck against three precons. You decide, the bots' engine keeps the rules. Free, no account needed.
+Help the bots: when a game ends you can press Send this game, so the bots learn from your choices. Nothing is sent before that press.
+Your plan: choose how the bots play your deck (combo, voltron, control…) and the key cards they look for first.
+Every card, by how the bots play it: How we test lists the ones they play fully, in part or not at all.
+ December 1, 2026 
+We count more strictly: a card no longer counts as fully played when a game we checked showed the bots playing one of its lines wrong, or never using it. So the count went down, from 4,022 to 3,894 of the top 5,000.
+Ask for a card: the deck page shows the cards the bots did not play, with a button to ask for them.
+Contact: a page to write to us .
+ November 20, 2026 
+The bots play more cards: 4,019 of the 5,000 most-played Commander cards are now fully played in 4-player games (it was 3,955). Among the new ones: Privileged Position, Darksteel Forge, Expropriate, Council's Judgment, Karlach, Fury of Avernus, Urza, Chief Artificer, Professor Onyx and Tifa, Martial Artist.
+Opponents now choose for themselves: when a card makes each opponent an offer, asks for a vote or says "do this or else", each bot opponent takes what helps it, refuses what hurts it, and never votes to give another player an extra turn. Tempt with Bunnies, Expropriate, Council's Judgment and Combustible Gearhulk are among the cards that now play this way.
+Three plays the bots learned: handing Codie, Vociferous Codex to an opponent with Confusion in the Ranks or Role Reversal (whoever holds her can't cast permanent spells), casting Meekstone to slow the table down, and using Toxin Analysis at the end of an opponent's turn when the mana is free.
+ November 16, 2026 
+Tests run faster: 4-player games about 50% faster, solo games about 20% faster.
+The bots play more cards: 3,955 of the 5,000 most-played Commander cards pass our card check for 4-player games (it was 3,924). Among the new ones: Portal to Phyrexia, Defense of the Heart, Gishath, Sun's Avatar, Forced Fruition, Twilight Diviner and Muxus, Goblin Grandee.
+A correction to November 15: we listed Villainous Wealth as fully played, but the bots never cast it. They do now. The same fault kept six other X spells from being cast or played right, and they are fixed too: Finale of Devastation, Torment of Hailfire, Agadeem's Awakening, Debt to the Deathless, Mathemagics and Outrageous Robbery.
+How we check changed: every new card is now also played in a real game position before it counts. That found about seventy cards the bots played wrong, most of them doing more than the card prints, among them Mirror Entity, Marionette Master, Goldspan Dragon and Descent into Avernus. They now play as printed, or are marked as played in part. It also showed our count is still a little high: about 40 of the cards it counts are played only in part (tokens that arrive without their own ability, sacrifice outlets the bots use only in answer to removal, a few X spells).
+Precon results rerun: 19 of the 25 win rates moved, none by more than 1.4 points (500 games each). Three pairs of neighbours swapped places: Tramplesaurus Rex is now 5th and Lorehold Spirit 6th, Blight Curse 18th and Doom Prevails 19th, Wakanda Forever 23rd and Prismari Artistry 24th. The order of the four Star Trek precons is the same.
+Shopping: the Print proxies sheet is gone.
+ November 15, 2026 
+The bots play more cards: 3,924 of the 5,000 most-played Commander cards are now fully played in 4-player games (it was 3,576). Among the new ones: Snapcaster Mage, Teferi, Time Raveler, The Scarab God, Insurrection, Valakut Exploration, Villainous Wealth, Witch's Oven and Liliana Vess.
+Precon results rerun: the bots now play more of the precons' own cards, so 20 of the 25 win rates moved, none by more than one point (500 games each). The order of the four Star Trek precons is the same.
+ November 14, 2026 
+The bots play more cards: all 1,000 of the most-played Commander cards are now fully played in 4-player games (it was 987), and 3,576 of the top 5,000 (it was 3,413). Among the new ones: Phyrexian Tower, Dauthi Voidwalker, Opposition Agent, Thespian's Stage, Thoughtseize, and the two cards players asked for, Volcano Hellion and Legolas's Quick Reflexes.
+My collection: Select all in the selection bar, the Search button beside Import and Share, and cards in no folder now simply show in All cards (the Unsorted folder is gone; nothing moved).
+ November 13, 2026 
+Add cards from a photo: in My collection , open Import and pick From a photo…. Take or pick a photo of a binder page or of cards in rows, and the site finds each card; you check every one before it is added. Free, no account needed, and the photo stays on your device.
+The four Star Trek precons, tested: Federation Fleet, Klingon Fury, Landing Party and We Are the Borg, each played 500 games against the bots' table. See how each one wins: the Star Trek page .
+What the bots play: every card of the 25 precons at the bots' table is fully played in 4-player games, and so are 987 of the 1,000 most-played Commander cards (by EDHREC's ranking). A few kinds are still missing or played only in part, like most Auras, -1/-1 effects and mana that can only be spent one way: What the bots don't do yet lists them card by card.
+Spellanalytics is open to everyone: no invitation needed. An account stays optional.
+ November 8, 2026 
+Every card the site names now shows its picture: in the Summary, All details, Recommendations, the Deck guide and the game viewer. Hover for the large one, tap to open it.
+Fix your deck shows each change as a pair, a card to cut and a card to add, with their pictures. It keeps the cards that fit your deck's themes, counting every face of your commander.
+Fix my mana is more honest: one baseline to beat, land counts from 35 to 38 with a guard against flooding, and it recommends only what clearly helps.
+The bots now play Cavern of Souls, Reflecting Pool, the Panorama lands and the bond lands right.
+The Spanish pages are translated all the way through, the deck page included.
+Phone fixes: tables, tiles and long lines fit at 320 px, and nothing scrolls sideways.
+ November 2, 2026 
+Each test plays your deck against three of the 25 precons whose every card the bots play, a new table each game.
+The home's table lists every precon, the newest set first.
+A deck's card shows a typical game, how the deck wins, and how it does against other tables.
+Every precon has a page of its own, in English and Spanish.
+Card search finds cards by what they do ( does: , on: , puts: ), and a card shows the cards like it.
+My collection keeps which printing each copy is.
+ November 1, 2026 
+The site in Spanish: switch in the Mode menu.
+Precons: every precon the bots have tested, with its list, its price and how it plays.
+Import your collection from Moxfield, ManaBox, Archidekt, Deckbox, TCGplayer, MTGGoldfish and more.
+Log a real game, and see real games next to what the bots predicted: Calibration .
+Ask us to teach the bots a card they don't play yet, from the deck card.
+ October 31, 2026 
+Accounts: sign in with an email or with Google to keep your decks and cards on every device. Optional: everything works without one.
+The beta opens to invited players.
+ spell analytics 
+ About 
+ Contact 
+ What's new 
+ How we test 
+ Calibration 
+ Creators 
+ Commander rules 
+ Your data 
+ Privacy 
+ Terms 
+ Feedback 
+ Support the site 
+ Spellanalytics on Discord , Instagram , TikTok and Facebook .
+ Spellanalytics is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. Card data by Scryfall. Combos data from Commander Spellbook, commanderspellbook.com. Bot plays are checked against XMage's card implementations (MIT).
+ Card data and images from Scryfall, scryfall.com: nothing of theirs is behind a paywall here. Suggestions data from EDHREC, edhrec.com. Found a problem or a card the bots play wrong? hello@spellanalytics.com 

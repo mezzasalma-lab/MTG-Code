@@ -1,0 +1,3 @@
+jogos 300 violacoes 98
+por carta (jogos): [('Scute Swarm', 50), ('Conduit of Worlds', 16), ('Sol Ring', 11), ('Oblivion Stone', 8), ('Skullclamp', 6), ('Unstable Obelisk', 6), ('Sword of Feast and Famine', 6), ('Krark-Clan Ironworks', 6)]
+dessas, jogos com cópia is_token=True em campo com o mesmo nome: [('Scute Swarm', 50, 50), ('Conduit of Worlds', 16, 16), ('Sol Ring', 11, 11), ('Oblivion Stone', 8, 8), ('Skullclamp', 6, 6), ('Unstable Obelisk', 6, 6), ('Sword of Feast and Famine', 6, 6), ('Krark-Clan Ironworks', 6, 6)]

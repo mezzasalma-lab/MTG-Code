@@ -1,0 +1,3 @@
+deck toph-naya: 127 nomes varridos; no cache com oraculo: 126; ausentes: 1; sem oraculo: 0
+  AUSENTE    Control Blank Artifact [candidata do A/B]
+(sem --grava: nada foi gravado)

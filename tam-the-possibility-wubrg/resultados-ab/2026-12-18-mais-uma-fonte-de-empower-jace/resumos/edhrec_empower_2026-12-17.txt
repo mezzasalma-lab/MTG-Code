@@ -1,0 +1,21 @@
+EDHREC, pagina do comandante Tam, the Possibility (json.edhrec.com/pages/commanders/tam-the-possibility.json), baixada em 2026-12-17: 11413 decks; 273 cartas listadas (as de baixa inclusao nao aparecem).
+Fontes de Empower Jace JA' na lista (10):
+  Way of the Paradox             7213 decks =  63.2% | sinergia +0.58
+  Way of the Pyromancer          5707 decks =  50.0% | sinergia +0.46
+  Way of the Mind Sculptor       3862 decks =  33.8% | sinergia +0.31
+  Way of the Warlord             1388 decks =  12.2% | sinergia +0.11
+  Way of the Necromancer         4367 decks =  38.3% | sinergia +0.35
+  Way of the Deathbringer        1269 decks =  11.1% | sinergia +0.10
+  Way of the Healer              1982 decks =  17.4% | sinergia +0.16
+  Way of the Wildspeaker         1693 decks =  14.8% | sinergia +0.14
+  Sanctum Lurker                 8495 decks =  74.4% | sinergia +0.68
+  Overwrite the Multiverse       3852 decks =  33.8% | sinergia +0.31
+Candidatas:
+  Jace, Reality Sculptor         4136 decks =  36.2% | sinergia +0.33
+  Way of the Mentor              3127 decks =  27.4% | sinergia +0.25
+  Jace's Machinations            2836 decks =  24.8% | sinergia +0.23
+  Avatar of Burgeoning Echoes    2051 decks =  18.0% | sinergia +0.17
+  Countersculpt                  1816 decks =  15.9% | sinergia +0.15
+  Way of the Cryomancer          1479 decks =  13.0% | sinergia +0.12
+  Protege's Awakening             629 decks =   5.5% | sinergia +0.05
+Outras cartas listadas com 'Way of the' ou 'Jace' no nome (para nao deixar candidata de fora): Jace, Architect of Thought (8.9%), Jace, Multiverse Architect (48.2%), Jace, Unraveler of Secrets (9.9%), Jace, the Mind Sculptor (15.0%), Oath of Jace (12.6%), The Theorist, Jace Beleren (60.2%)

@@ -1,0 +1,14 @@
+Game Changers da lista (flag do cache = anuncio da Wizards de 2026-12-14): 4
+  Displacer Kitten | {3}{U} | categoria Combo Pieces | Creature — Cat Beast
+      Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.
+  Seedborn Muse | {3}{G}{G} | categoria Resource Advantage | Creature — Spirit
+      Untap all permanents you control during each other player's untap step.
+  Aura Shards | {1}{G}{W} | categoria Disruption | Enchantment
+      Whenever a creature you control enters, you may destroy target artifact or enchantment.
+  Teferi's Protection | {2}{W} | categoria Disruption | Instant
+      Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.) / Exile Teferi's Protection.
+
+nao-terrenos: 65; magias NAO-criatura (ativam a Kitten): 43
+permanentes nao-terreno com 'enters' no texto (alvos de blink com valor, triagem por regex): 13
+Shrines (subtipo no type_line): 17: Crescent Island Temple, Honden of Life's Web, Honden of Seeing Winds, Kyoshi Island Plaza, Northern Air Temple, Sanctum of All, Sanctum of Calm Waters, Sanctum of Fruitful Harvest, Sanctum of Shattered Heights, Sanctum of Stone Fangs, Southern Air Temple, The Spirit Oasis, Go-Shintai of Ancient Wars, Go-Shintai of Hidden Cruelty, Go-Shintai of Life's Origin, Go-Shintai of Lost Wisdom, Go-Shintai of Shared Purpose
+etb: Hei Bai, Forest Guardian, Crescent Island Temple, Kyoshi Island Plaza, Northern Air Temple, Southern Air Temple, The Spirit Oasis, Deadeye Navigator, Go-Shintai of Life's Origin, Purphoros, God of the Forge, Annie Joins Up, Skybind, Aura Shards, Touch the Spirit Realm

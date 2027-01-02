@@ -1,0 +1,14 @@
+Scryfall is:gamechanger em 2026-12-14: 53 cartas
+Lista anterior derivada (oficial nova - 10 adicoes + 4 remocoes): 53 cartas
+Lista oficial de 2026-12-14: 59 cartas
+
+Scryfall == lista ANTERIOR derivada: True
+  so no Scryfall: []
+  so na anterior derivada: []
+
+Scryfall == lista OFICIAL NOVA: False
+  oficiais que o Scryfall ainda NAO marca (as 10 adicoes de hoje): ['Demonic Consultation', 'Displacer Kitten', 'Entomb', 'Gemstone Caverns', 'Griselbrand', 'Mana Drain', 'Mox Amber', 'Mox Opal', 'Sylvan Primordial', 'Tainted Pact']
+  que o Scryfall ainda marca e a Wizards REMOVEU hoje: ['Biorhythm', 'Coalition Victory', 'Consecrated Sphinx', 'Panoptic Mirror']
+
+Griselbrand: legalities.commander no Scryfall = 'banned'; oficial (Banned and Restricted de 2026-12-14) = desbanida
+Sylvan Primordial: legalities.commander no Scryfall = 'banned'; oficial (Banned and Restricted de 2026-12-14) = desbanida

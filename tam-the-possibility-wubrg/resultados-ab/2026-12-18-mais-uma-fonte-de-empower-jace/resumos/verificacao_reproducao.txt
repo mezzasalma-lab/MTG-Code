@@ -1,0 +1,29 @@
+xz -t e sinais conferidos: 956 ok, 0 falhas ate aqui
+IGUAL   | resumos/tabela_candidatas_N2000_padrao.md
+IGUAL   | resumos/tabela_candidatas_N2000_resiliencia.md
+IGUAL   | resumos/tabela_candidatas_N2000_playtester.md
+IGUAL   | resumos/soma_candidatas_N2000.json
+IGUAL   | resumos/variantes_diferem_jogo2_N2000_parte3.txt
+IGUAL   | resumos/candidata_vs_inerte_N2000.md
+IGUAL   | resumos/candidata_vs_inerte_N2000.json
+IGUAL   | resumos/valor_empower_N2000.md
+IGUAL   | resumos/valor_empower_N2000.json
+IGUAL   | resumos/tabela_calibracao_N2000.md
+IGUAL   | resumos/tabela_calibracao_N2000.json
+IGUAL   | resumos/descritivo_base_N2000.txt
+IGUAL   | resumos/tabela_candidatas_N10000_padrao.md
+IGUAL   | resumos/tabela_candidatas_N10000_resiliencia.md
+IGUAL   | resumos/soma_candidatas_N10000.json
+IGUAL   | resumos/variantes_diferem_jogo_N10000.txt
+IGUAL   | resumos/candidata_vs_inerte_N10000.md
+IGUAL   | resumos/candidata_vs_inerte_N10000.json
+IGUAL   | resumos/valor_empower_N10000.md
+IGUAL   | resumos/valor_empower_N10000.json
+IGUAL   | resumos/x_da_tam_N10000.md
+IGUAL   | resumos/rank_triagem_N2000.md
+IGUAL   | resumos/cal_N2000_padrao.txt
+IGUAL   | resumos/cal_N2000_resiliencia.txt
+IGUAL   | resumos/cal_N2000_playtester.txt
+SHA256  | SHA256SUMS confere
+---
+982 conferencias ok, 0 falhas

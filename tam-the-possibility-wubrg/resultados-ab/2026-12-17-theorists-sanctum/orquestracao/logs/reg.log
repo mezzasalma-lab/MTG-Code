@@ -1,0 +1,13 @@
+Regressao: N=20000 por configuracao/modo, sementes 5_000_000+i; excecoes + invariantes genericas (carta acima do baralho em alguma zona; contadores negativos)
+lista_atual chaves_ON                    padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista_atual chaves_ON                    resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista_atual chaves_ON                    playtester   partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista_atual chaves_OFF                   padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista_atual chaves_OFF                   resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista_atual chaves_OFF                   playtester   partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Sanctum_no_lugar_do_Baxter chaves_ON     padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Sanctum_no_lugar_do_Baxter chaves_ON     resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Sanctum_no_lugar_do_Baxter chaves_ON     playtester   partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Sanctum_no_lugar_do_Baxter chaves_OFF    padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Sanctum_no_lugar_do_Baxter chaves_OFF    resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Sanctum_no_lugar_do_Baxter chaves_OFF    playtester   partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}

@@ -1,0 +1,39 @@
+Regressao Toph (substitutos do Mox Opal): sementes 5000000+i, 8 turnos; atual N=20000, candidatas N=1000 por variante e modo
+(0 excecoes e 0 'carta acima do baralho'/'campos negativos' esperados; diferente de 0 tem de ser lido a mao)
+lista atual (Mox Opal)                       padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=6111 | campos negativos={}
+lista atual (Mox Opal)                       resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=3090 | campos negativos={}
+chromatic_lantern (Chromatic Lantern)        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=326 | campos negativos={}
+chromatic_lantern (Chromatic Lantern)        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=151 | campos negativos={}
+fellwar_stone (Fellwar Stone)                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=331 | campos negativos={}
+fellwar_stone (Fellwar Stone)                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=152 | campos negativos={}
+mind_stone (Mind Stone)                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=325 | campos negativos={}
+mind_stone (Mind Stone)                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=152 | campos negativos={}
+commander_s_sphere (Commander's Sphere)      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=333 | campos negativos={}
+commander_s_sphere (Commander's Sphere)      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=155 | campos negativos={}
+all_fates_scroll (All-Fates Scroll)          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=329 | campos negativos={}
+all_fates_scroll (All-Fates Scroll)          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=154 | campos negativos={}
+bender_s_waterskin (Bender's Waterskin)      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=322 | campos negativos={}
+bender_s_waterskin (Bender's Waterskin)      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=150 | campos negativos={}
+lotus_petal (Lotus Petal)                    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=332 | campos negativos={}
+lotus_petal (Lotus Petal)                    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=154 | campos negativos={}
+talisman_of_impulse (Talisman of Impulse)    padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=329 | campos negativos={}
+talisman_of_impulse (Talisman of Impulse)    resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=151 | campos negativos={}
+talisman_of_unity (Talisman of Unity)        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=330 | campos negativos={}
+talisman_of_unity (Talisman of Unity)        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=154 | campos negativos={}
+talisman_of_conviction (Talisman of Conviction) padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=328 | campos negativos={}
+talisman_of_conviction (Talisman of Conviction) resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=153 | campos negativos={}
+birds_of_paradise (Birds of Paradise)        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=331 | campos negativos={}
+birds_of_paradise (Birds of Paradise)        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=151 | campos negativos={}
+ornithopter_of_paradise (Ornithopter of Paradise) padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=331 | campos negativos={}
+ornithopter_of_paradise (Ornithopter of Paradise) resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=154 | campos negativos={}
+joiner_adept (Joiner Adept)                  padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=324 | campos negativos={}
+joiner_adept (Joiner Adept)                  resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=153 | campos negativos={}
+control_blank_artifact (Control Blank Artifact) padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=322 | campos negativos={}
+control_blank_artifact (Control Blank Artifact) resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=150 | campos negativos={}
+mind_stone_sem_sac (Mind Stone) {'ROCK_SAC_DRAW': False} padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=324 | campos negativos={}
+mind_stone_sem_sac (Mind Stone) {'ROCK_SAC_DRAW': False} resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=152 | campos negativos={}
+commander_s_sphere_sem_sac (Commander's Sphere) {'ROCK_SAC_DRAW': False} padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=321 | campos negativos={}
+commander_s_sphere_sem_sac (Commander's Sphere) {'ROCK_SAC_DRAW': False} resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=150 | campos negativos={}
+all_fates_scroll_sem_sac (All-Fates Scroll) {'ROCK_SAC_DRAW': False} padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=321 | campos negativos={}
+all_fates_scroll_sem_sac (All-Fates Scroll) {'ROCK_SAC_DRAW': False} resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=150 | campos negativos={}
+Linhas com excecoes != 0: 0 de 36

@@ -1,0 +1,77 @@
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo resiliencia
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8602 (86.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T4                  0.0432       0.0429      -0.0003 ±0.0004  
+  *commander_cast_turn__ate_T5                  0.1209       0.1201      -0.0008 ±0.0007  
+   commander_cast_turn__ate_T6                  0.3796       0.3782      -0.0014 ±0.0016  
+   commander_cast_turn__nunca                   0.3301       0.3308      +0.0007 ±0.0017  
+  *tapped_land_first_plays_total                0.2573       0.3653      +0.1080 ±0.0063  
+  *tapped_land_skipped_for_play_total           0.1237       0.0540      -0.0697 ±0.0071  
+   lands_played_total                           6.1765       6.1746      -0.0019 ±0.0025  
+   ramp_pieces_cast                             0.6210       0.6204      -0.0006 ±0.0009  
+  *len_library                                 81.6294      81.6448      +0.0154 ±0.0068  
+  *lifegain_total                               3.1244       3.0918      -0.0326 ±0.0144  
+  *len_graveyard                                3.4737       3.4526      -0.0211 ±0.0097  
+  *drain_total                                  4.5011       4.4590      -0.0421 ±0.0205  
+  *creatures_sacrificed_total                   2.1889       2.1783      -0.0106 ±0.0052  
+  *death_trigger_events                         2.5922       2.5703      -0.0219 ±0.0109  
+  *urzas_saga_entered_turn__ate_T3              0.0661       0.0644      -0.0017 ±0.0009  
+  *eminence_tokens_created                      2.7393       2.7313      -0.0080 ±0.0041  
+  *len_smart_discard_log                        1.1805       1.1734      -0.0071 ±0.0042  
+  *smart_discards_total                         1.1805       1.1734      -0.0071 ±0.0042  
+  *creatures_destroyed_by_opponent_total        2.4648       2.4517      -0.0131 ±0.0078  
+  *pw_free_creature_total                       0.1237       0.1220      -0.0017 ±0.0011  
+  *len_hand                                     2.9885       2.9983      +0.0098 ±0.0065  
+  *urzas_saga_entered_turn__ate_T2              0.0221       0.0208      -0.0013 ±0.0009  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8412 (84.1%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T3                  0.0046       0.0041      -0.0005 ±0.0005  
+   commander_cast_turn__ate_T4                  0.0432       0.0430      -0.0002 ±0.0009  
+   commander_cast_turn__ate_T5                  0.1209       0.1204      -0.0005 ±0.0011  
+   commander_cast_turn__ate_T6                  0.3796       0.3785      -0.0011 ±0.0018  
+   commander_cast_turn__nunca                   0.3301       0.3307      +0.0006 ±0.0018  
+  *tapped_land_first_plays_total                0.2573       0.3794      +0.1221 ±0.0066  
+  *tapped_land_skipped_for_play_total           0.1237       0.0245      -0.0992 ±0.0077  
+   lands_played_total                           6.1765       6.1740      -0.0025 ±0.0027  
+   ramp_pieces_cast                             0.6210       0.6205      -0.0005 ±0.0009  
+  *drain_total                                  4.5011       4.4371      -0.0640 ±0.0256  
+  *eminence_tokens_created                      2.7393       2.7274      -0.0119 ±0.0048  
+  *lifegain_total                               3.1244       3.0730      -0.0514 ±0.0207  
+  *creatures_sacrificed_total                   2.1889       2.1748      -0.0141 ±0.0058  
+  *len_library                                 81.6294      81.6482      +0.0188 ±0.0079  
+  *death_trigger_events                         2.5922       2.5636      -0.0286 ±0.0127  
+  *len_graveyard                                3.4737       3.4511      -0.0226 ±0.0106  
+  *urzas_saga_entered_turn__ate_T3              0.0661       0.0644      -0.0017 ±0.0009  
+  *urzas_saga_entered_turn__ate_T2              0.0221       0.0203      -0.0018 ±0.0010  
+  *creatures_destroyed_by_opponent_total        2.4648       2.4488      -0.0160 ±0.0087  
+  *len_hand                                     2.9885       3.0010      +0.0125 ±0.0069  
+  *len_smart_discard_log                        1.1805       1.1725      -0.0080 ±0.0046  
+  *smart_discards_total                         1.1805       1.1725      -0.0080 ±0.0046  
+  *pw_free_creature_total                       0.1237       0.1218      -0.0019 ±0.0012  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8999 (90.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+   commander_cast_turn__ate_T4                  0.0432       0.0431      -0.0001 ±0.0003  
+   commander_cast_turn__ate_T5                  0.1209       0.1206      -0.0003 ±0.0007  
+   commander_cast_turn__ate_T6                  0.3796       0.3793      -0.0003 ±0.0011  
+   commander_cast_turn__nunca                   0.3301       0.3313      +0.0012 ±0.0014  
+  *tapped_land_first_plays_total                0.2573       0.3087      +0.0514 ±0.0051  
+  *tapped_land_skipped_for_play_total           0.1237       0.1701      +0.0464 ±0.0048  
+   lands_played_total                           6.1765       6.1778      +0.0013 ±0.0020  
+   ramp_pieces_cast                             0.6210       0.6211      +0.0001 ±0.0005  
+  *urzas_saga_entered_turn__ate_T3              0.0661       0.0650      -0.0011 ±0.0008  
+  *creatures_destroyed_by_opponent_total        2.4648       2.4569      -0.0079 ±0.0063  
+  *urzas_saga_entered_turn__ate_T4              0.1004       0.0999      -0.0005 ±0.0004  
+  *ophiomancer_snakes_created                   0.1934       0.1918      -0.0016 ±0.0014  
+  *caretakers_talent_draws                      0.1088       0.1076      -0.0012 ±0.0011  
+  *drain_total                                  4.5011       4.4869      -0.0142 ±0.0141  
+   lifegain_total                               3.1244       3.1136      -0.0108 ±0.0111  
+   len_library                                 81.6294      81.6341      +0.0047 ±0.0049  
+   len_graveyard                                3.4737       3.4657      -0.0080 ±0.0085  
+   adanto_tokens_created                        0.0470       0.0477      +0.0007 ±0.0008  
+   urzas_saga_entered_turn__ate_T6              0.1407       0.1404      -0.0003 ±0.0003  
+   urzas_saga_tutors                            0.1385       0.1382      -0.0003 ±0.0003  
+   unholy_annex_draws                           0.5086       0.5065      -0.0021 ±0.0025  
+   commander_cast_count                         0.8103       0.8093      -0.0010 ±0.0012  

@@ -1,0 +1,44 @@
+{
+ "deck": "tam-the-possibility-wubrg",
+ "sim": "tam_goldfish_v1.py",
+ "snapshot": "codigo/tam_goldfish_v1_ANTES.py",
+ "turns": 12,
+ "chaves_sanctum_desligadas": {"SANCTUM_BEHOLD": false, "SANCTUM_EMPOWER": false, "SANCTUM_EMPOWER_MAIN1": false},
+ "chaves_sanctum_ligadas": {"SANCTUM_BEHOLD": true, "SANCTUM_EMPOWER": true, "SANCTUM_EMPOWER_MAIN1": true},
+ "modos": {
+  "padrao": {"funcao": "padrao", "flags": {}},
+  "resiliencia": {"funcao": "resiliencia", "flags": {}},
+  "playtester": {"funcao": "resiliencia", "flags": {"OPP_PLAYTESTER": true, "OPP_CARD_MIX": true}}
+ },
+ "ignora_campos": [],
+ "destaque": [
+  "commander_cast_turn__ate_T2", "commander_cast_turn__ate_T3", "commander_cast_turn__ate_T4", "commander_cast_turn__ate_T5", "commander_cast_turn__ate_T6",
+  "first_pw_by_T3", "first_pw_by_T4", "pws_T3", "pws_T4", "pws_T6", "pws_T8", "pw_types_T6", "pw_types_T8",
+  "first_tam_activation_by_T6", "first_tam_activation_by_T8", "first_ultimate_by_T8", "first_ultimate_by_T10",
+  "mana_T3", "mana_T4", "mana_T5", "mana_T6", "lands_T3", "lands_T4", "lands_T6", "hand_T3", "hand_T4", "hand_T6",
+  "gens_T2", "gens_T3", "spells_T2", "spells_T3", "spells_T4",
+  "cleared_T8", "cleared_T10", "first_elim_T6", "first_elim_T8", "self_lost", "died_any",
+  "m_sanctum_entered_tapped", "m_sanctum_entered_untapped", "m_sanctum_empowers",
+  "first_sanctum_turn__ate_T3", "first_sanctum_turn__ate_T6", "first_sanctum_turn__nunca",
+  "first_sanctum_empower_turn__ate_T6", "first_sanctum_empower_turn__nunca"
+ ],
+ "variantes": {
+  "base": {"SWAPS": []},
+  "baxter": {"SWAPS": [["Baxter Building", "Theorist's Sanctum"]]},
+  "great_hall": {"SWAPS": [["Great Hall of the Citadel", "Theorist's Sanctum"]]},
+  "starting_town": {"SWAPS": [["Starting Town", "Theorist's Sanctum"]]},
+  "exotic_orchard": {"SWAPS": [["Exotic Orchard", "Theorist's Sanctum"]]},
+  "plaza": {"SWAPS": [["Plaza of Heroes", "Theorist's Sanctum"]]},
+  "flooded_grove": {"SWAPS": [["Flooded Grove", "Theorist's Sanctum"]]},
+  "leyline_immersion_37": {"SWAPS": [["Leyline Immersion", "Theorist's Sanctum"]]},
+  "controle_command_tower": {"SWAPS": [["Command Tower", "Theorist's Sanctum"]]},
+  "baxter__sem_behold": {"SWAPS": [["Baxter Building", "Theorist's Sanctum"]], "SANCTUM_BEHOLD": false, "SANCTUM_EMPOWER": true, "SANCTUM_EMPOWER_MAIN1": true},
+  "baxter__sem_empower": {"SWAPS": [["Baxter Building", "Theorist's Sanctum"]], "SANCTUM_BEHOLD": true, "SANCTUM_EMPOWER": false, "SANCTUM_EMPOWER_MAIN1": true},
+  "baxter__ilha_virada_sem_texto": {"SWAPS": [["Baxter Building", "Theorist's Sanctum"]], "SANCTUM_BEHOLD": false, "SANCTUM_EMPOWER": false, "SANCTUM_EMPOWER_MAIN1": true},
+  "baxter__so_main2": {"SWAPS": [["Baxter Building", "Theorist's Sanctum"]], "SANCTUM_BEHOLD": true, "SANCTUM_EMPOWER": true, "SANCTUM_EMPOWER_MAIN1": false}
+ },
+ "grupos": {
+  "principal": ["base", "baxter", "great_hall", "starting_town", "exotic_orchard", "plaza", "flooded_grove", "leyline_immersion_37", "controle_command_tower"],
+  "sensibilidade": ["baxter__sem_behold", "baxter__sem_empower", "baxter__ilha_virada_sem_texto", "baxter__so_main2"]
+ }
+}

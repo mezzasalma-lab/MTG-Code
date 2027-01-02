@@ -1,0 +1,25 @@
+resolucao rodada 1: 6 nomes
+nomes unicos: 109 | herdados: 103 | NAO reconhecidos: 0 []
+Daydream resolvido como: Daydream
+Commander Spellbook, 2026-12-17. Base = lista atual do Hei Bai (4 Game Changers): 0 combos completos, 94 'quase' (faltando 1 carta).
+Nomes unicos resolvidos antes: 109 (herdados do arquivo de 2026-12-14: 103); NAO reconhecidos: 0 []. Daydream resolvido como: 'Daydream'.
+
+== O que a Teferi's Protection faz nos combos 'quase' da base: 7
+    [R] Ad Nauseam + Teferi's Protection  (falta: Ad Nauseam) -> Infinite card draw
+    [R] Apocalypse + Teferi's Protection  (falta: Apocalypse) -> Discard your hand, Exile all permanents opponents control, Mass Land Denial
+    [R] Balancing Act + Teferi's Protection  (falta: Balancing Act) -> Each opponent sacrifices all permanents they control, Mass Land Denial
+    [R] Obliterate + Teferi's Protection  (falta: Obliterate) -> Mass Land Denial, Destroy all lands, creatures, and artifacts your opponents control
+    [S] Spellbinder + Teferi's Protection  (falta: Spellbinder) -> Permanents you control phase out during your opponents' turns, You have protection from everything during your opponents' turns, Your life total can't change during your opponents' turns
+    [R] Teferi's Protection + Worldfire  (falta: Worldfire) -> Each opponent's life total becomes 1, Exile all cards in hands and graveyards, Exile all permanents opponents control
+    [S] Teferi's Protection + Zethi, Arcane Blademaster  (falta: Zethi, Arcane Blademaster) -> Permanents you control phase out during your opponents' turns, Your life total can't change during your opponents' turns, Lock
+
+== So' o corte (Teferi's Protection fora, 98 cartas): combos completos que somem = -; 'quase' que somem = 7 (Ad Nauseam + Teferi's Protection; Apocalypse + Teferi's Protection; Balancing Act + Teferi's Protection; Obliterate + Teferi's Protection; Spellbinder + Teferi's Protection; Teferi's Protection + Worldfire; Teferi's Protection + Zethi, Arcane Blademaster)
+
+== Trocas (Teferi's Protection -> candidata): combos completos NOVOS / que SUMIRAM; 'quase' NOVOS (o que a candidata entregaria se faltasse so' 1 carta)
+    'quase' novos com Daydream (2): [E] Daydream + Dualcaster Mage (falta: Dualcaster Mage); [E] Daydream + Naru Meha, Master Wizard (falta: Naru Meha, Master Wizard)
+    'quase' novos com Cloudshift (2): [E] Cloudshift + Dualcaster Mage (falta: Dualcaster Mage); [E] Cloudshift + Naru Meha, Master Wizard (falta: Naru Meha, Master Wizard)
+    'quase' novos com Flicker of Fate (2): [E] Dualcaster Mage + Flicker of Fate (falta: Dualcaster Mage); [E] Flicker of Fate + Naru Meha, Master Wizard (falta: Naru Meha, Master Wizard)
+
+sem nenhuma mudanca nos combos completos (11 de 11): Daydream; Cloudshift; Flicker of Fate; Jukai Naturalist; Fellwar Stone; Rampant Growth; Eidolon of Blossoms; Sanctum of Tranquil Light; Honden of Infinite Rage; Setessan Champion; Go-Shintai of Boundless Vigor
+
+controles: positivo ok (Basalt Monolith + Rings of Brighthearth aparece); corte ok (so' Basalt Monolith, sem o Rings: o combo nao aparece); generico ok (Ghostly Prison + Propaganda: 0 combos novos)

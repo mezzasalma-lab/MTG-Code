@@ -1,0 +1,159 @@
+{
+ "deck": "tam-the-possibility-wubrg",
+ "sim": "tam_goldfish_v1.py",
+ "turns": 12,
+ "base": "base",
+ "compara_pares": false,
+ "modos": {
+  "padrao": {
+   "funcao": "padrao",
+   "flags": {}
+  },
+  "resiliencia": {
+   "funcao": "resiliencia",
+   "flags": {}
+  },
+  "playtester": {
+   "funcao": "resiliencia",
+   "flags": {
+    "OPP_PLAYTESTER": true,
+    "OPP_CARD_MIX": true
+   }
+  }
+ },
+ "destaque": [
+  "commander_cast_turn__ate_T2",
+  "commander_cast_turn__ate_T3",
+  "commander_cast_turn__ate_T4",
+  "commander_cast_turn__ate_T6",
+  "first_pw_by_T4",
+  "pws_T4",
+  "pws_T6",
+  "pws_T8",
+  "pw_types_T6",
+  "pw_types_T8",
+  "first_tam_activation_by_T6",
+  "first_tam_activation_by_T8",
+  "first_ultimate_by_T8",
+  "first_ultimate_by_T10",
+  "mana_T4",
+  "mana_T6",
+  "hand_T4",
+  "hand_T6",
+  "cleared_T8",
+  "cleared_T10",
+  "first_elim_T8",
+  "self_lost",
+  "died_any",
+  "first_empower_turn__ate_T2",
+  "first_empower_turn__ate_T3",
+  "first_empower_turn__ate_T4",
+  "first_empower_turn__ate_T5",
+  "first_empower_turn__ate_T6",
+  "m_empower_events",
+  "m_empower_loyalty",
+  "m_jace_tokens_created"
+ ],
+ "ignora_campos": [],
+ "prefixo": "cal",
+ "variantes": {
+  "base": {
+   "SWAPS": []
+  },
+  "sem_Way_of_the_Paradox": {
+   "SWAPS": [
+    [
+     "Way of the Paradox",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Way_of_the_Pyromancer": {
+   "SWAPS": [
+    [
+     "Way of the Pyromancer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Way_of_the_Mind_Sculptor": {
+   "SWAPS": [
+    [
+     "Way of the Mind Sculptor",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Overwrite_the_Multiverse": {
+   "SWAPS": [
+    [
+     "Overwrite the Multiverse",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Way_of_the_Warlord": {
+   "SWAPS": [
+    [
+     "Way of the Warlord",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Way_of_the_Necromancer": {
+   "SWAPS": [
+    [
+     "Way of the Necromancer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Way_of_the_Deathbringer": {
+   "SWAPS": [
+    [
+     "Way of the Deathbringer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Way_of_the_Healer": {
+   "SWAPS": [
+    [
+     "Way of the Healer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Way_of_the_Wildspeaker": {
+   "SWAPS": [
+    [
+     "Way of the Wildspeaker",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Sanctum_Lurker": {
+   "SWAPS": [
+    [
+     "Sanctum Lurker",
+     "Controle inerte (harness)"
+    ]
+   ]
+  }
+ },
+ "grupos": {
+  "todas": [
+   "base",
+   "sem_Way_of_the_Paradox",
+   "sem_Way_of_the_Pyromancer",
+   "sem_Way_of_the_Mind_Sculptor",
+   "sem_Overwrite_the_Multiverse",
+   "sem_Way_of_the_Warlord",
+   "sem_Way_of_the_Necromancer",
+   "sem_Way_of_the_Deathbringer",
+   "sem_Way_of_the_Healer",
+   "sem_Way_of_the_Wildspeaker",
+   "sem_Sanctum_Lurker"
+  ]
+ }
+}

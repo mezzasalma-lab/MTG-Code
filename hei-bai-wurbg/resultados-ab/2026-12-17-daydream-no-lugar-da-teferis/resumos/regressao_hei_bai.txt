@@ -1,0 +1,65 @@
+Regressao Hei Bai (substitutos de Game Changer): sementes 5000000+i, 8 turnos; atual N=20000, matriz N=1000 por variante e modo
+(0 excecoes e 0 'carta acima do baralho'/'campos negativos' esperados; diferente de 0 tem de ser lido a mao)
+lista atual, 14 chaves LIGADAS (padrao do arquivo)             padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, 14 chaves LIGADAS (padrao do arquivo)             resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, 7 chaves novas DESLIGADAS (comportamento do snapshot a44b5d9) padrao       partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, 7 chaves novas DESLIGADAS (comportamento do snapshot a44b5d9) resiliencia  partidas ok=20000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_cmd_etb` (N=2000)                   padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_cmd_etb` (N=2000)                   resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_new_object_sick` (N=2000)           padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_new_object_sick` (N=2000)           resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_pass2` (N=2000)                     padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_pass2` (N=2000)                     resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_target_at_cast` (N=2000)            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_target_at_cast` (N=2000)            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_x_no_tokens` (N=2000)               padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_x_no_tokens` (N=2000)               resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_rebound_kitten` (N=2000)            padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_rebound_kitten` (N=2000)            resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `blink_always` (N=2000)                  padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `blink_always` (N=2000)                  resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `blink_off` (N=2000)                     padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `blink_off` (N=2000)                     resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `prot_off` (N=2000)                      padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `prot_off` (N=2000)                      resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `prot_leftover` (N=2000)                 padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `prot_leftover` (N=2000)                 resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `prot_free` (N=2000)                     padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `prot_free` (N=2000)                     resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_muse` (N=2000)                      padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `sem_muse` (N=2000)                      resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `muse_inicio` (N=2000)                   padrao       partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+lista atual, conjunto `muse_inicio` (N=2000)                   resiliencia  partidas ok=2000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Daydream                                padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Daydream                                resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Sorcery                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Sorcery                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Instant                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Control Blank Instant                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Cloudshift                              padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Cloudshift                              resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Flicker of Fate                         padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Flicker of Fate                         resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Jukai Naturalist                        padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Jukai Naturalist                        resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Fellwar Stone                           padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Fellwar Stone                           resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Rampant Growth                          padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Rampant Growth                          resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Eidolon of Blossoms                     padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Eidolon of Blossoms                     resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Sanctum of Tranquil Light               padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Sanctum of Tranquil Light               resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Infinite Rage                 padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Honden of Infinite Rage                 resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Setessan Champion                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Setessan Champion                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Go-Shintai of Boundless Vigor           padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Teferi's Protection -> Go-Shintai of Boundless Vigor           resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Enchantment                       padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Aura Shards -> Control Blank Enchantment                       resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Creature 4                   padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Displacer Kitten -> Control Blank Creature 4                   resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Creature 5                      padrao       partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Seedborn Muse -> Control Blank Creature 5                      resiliencia  partidas ok=1000 | excecoes=0  | carta acima do baralho=0 | campos negativos={}
+Linhas com excecoes != 0: 0 de 62; linhas com 'carta acima do baralho' != 0: 0 de 62

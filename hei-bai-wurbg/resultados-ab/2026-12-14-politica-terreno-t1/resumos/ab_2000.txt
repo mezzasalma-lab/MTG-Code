@@ -1,0 +1,55 @@
+LOTE N=2000 sementes 1000000..1001999, 8 turnos, modo padrao
+
+[depois - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1951 (97.5%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T3                  0.5250       0.5300      +0.0050 ±0.0031  
+   commander_cast_turn__ate_T4                  0.9225       0.9240      +0.0015 ±0.0022  
+   ramp_pieces_cast                             1.5660       1.5615      -0.0045 ±0.0061  
+   len_battlefield                             78.4435      78.8600      +0.4165 ±1.3521  
+  *len_hand                                     4.0465       4.0330      -0.0135 ±0.0131  
+  *tapped_land_first_plays_total                0.2335       0.2525      +0.0190 ±0.0061  
+  *tapped_land_skipped_for_play_total           0.1085       0.0725      -0.0360 ±0.0106  
+   fetches_cracked_total                        1.5235       1.5230      -0.0005 ±0.0026  
+  *len_graveyard                               11.0225      10.9655      -0.0570 ±0.0511  
+  *cards_drawn_extra                           14.3480      14.2540      -0.0940 ±0.0896  
+  *len_library                                 63.7495      63.8480      +0.0985 ±0.0963  
+   ephemerate_rebound_pending                   0.0575       0.0565      -0.0010 ±0.0014  
+   library_emptied                              0.0880       0.0870      -0.0010 ±0.0014  
+   mana_spent_this_turn                        14.9060      14.8335      -0.0725 ±0.1191  
+   heliods_generosity_returns_total             0.0405       0.0410      +0.0005 ±0.0010  
+   mind_stone_harnessed                         0.1935       0.1930      -0.0005 ±0.0010  
+   sanctum_of_all_graveyard_returns             0.0190       0.0195      +0.0005 ±0.0010  
+   len_creature_cast_turn                       5.9740       5.9645      -0.0095 ±0.0225  
+   replenish_returns_total                      0.3335       0.3410      +0.0075 ±0.0179  
+   doubles_annie_total                         41.9040      42.2280      +0.3240 ±0.8440  
+   bonus_mana_pool                             10.5940      10.6790      +0.0850 ±0.2296  
+   tokens_created_total                        57.4745      57.9190      +0.4445 ±1.3199  
+
+[T1_sem_geradores - antes] N=2000 | partidas com resultado IDENTICO ao da base: 1881 (94.0%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0710       0.0640      -0.0070 ±0.0037  
+  *commander_cast_turn__ate_T3                  0.5250       0.5320      +0.0070 ±0.0039  
+   commander_cast_turn__ate_T4                  0.9225       0.9240      +0.0015 ±0.0022  
+   ramp_pieces_cast                             1.5660       1.5610      -0.0050 ±0.0089  
+   len_battlefield                             78.4435      79.8245      +1.3810 ±3.5783  
+  *len_hand                                     4.0465       4.0130      -0.0335 ±0.0204  
+  *tapped_land_first_plays_total                0.2335       0.2670      +0.0335 ±0.0082  
+  *tapped_land_skipped_for_play_total           0.1085       0.0330      -0.0755 ±0.0141  
+   fetches_cracked_total                        1.5235       1.5225      -0.0010 ±0.0044  
+  *lands_played_this_turn                       0.5560       0.5510      -0.0050 ±0.0039  
+   sanctum_of_all_graveyard_returns             0.0190       0.0215      +0.0025 ±0.0026  
+   replenish_returns_total                      0.3335       0.3600      +0.0265 ±0.0297  
+   life_origin_reanimates_total                 0.0335       0.0350      +0.0015 ±0.0017  
+   len_graveyard                               11.0225      10.9325      -0.0900 ±0.1066  
+   cards_drawn_extra                           14.3480      14.2215      -0.1265 ±0.1616  
+   len_library                                 63.7495      63.8825      +0.1330 ±0.1716  
+   ephemerate_rebound_pending                   0.0575       0.0560      -0.0015 ±0.0022  
+   bonus_mana_pool                             10.5940      10.9145      +0.3205 ±0.5760  
+   doubles_sanctum_of_all_total                24.9290      25.7735      +0.8445 ±1.6107  
+   fetch_no_target_total                        0.0075       0.0065      -0.0010 ±0.0020  
+   blinks_total                                 5.7605       5.6855      -0.0750 ±0.1516  
+   proxy_drain_total                           35.9170      36.8210      +0.9040 ±1.8897  
+   proxy_life_gained_total                     40.5945      41.4615      +0.8670 ±1.9173  
+
+[T1_todos_1drops - antes] N=2000 | partidas com resultado IDENTICO ao da base: 2000 (100.0%)
+   campo                                          base     variante dif. pareada (IC95%)

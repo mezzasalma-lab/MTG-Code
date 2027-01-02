@@ -1,0 +1,529 @@
+{
+ "deck": "tam-the-possibility-wubrg",
+ "sim": "tam_goldfish_v1.py",
+ "turns": 12,
+ "prefixo": "triagem",
+ "base": "base",
+ "compara_pares": false,
+ "modos": {
+  "padrao": {
+   "funcao": "padrao",
+   "flags": {}
+  },
+  "resiliencia": {
+   "funcao": "resiliencia",
+   "flags": {}
+  }
+ },
+ "destaque": [
+  "commander_cast_turn__ate_T3",
+  "commander_cast_turn__ate_T4",
+  "commander_cast_turn__ate_T6",
+  "first_pw_by_T4",
+  "pws_T4",
+  "pws_T6",
+  "pws_T8",
+  "pw_types_T6",
+  "pw_types_T8",
+  "first_tam_activation_by_T6",
+  "first_tam_activation_by_T8",
+  "first_ultimate_by_T8",
+  "first_ultimate_by_T10",
+  "mana_T4",
+  "mana_T6",
+  "hand_T4",
+  "hand_T6",
+  "cleared_T8",
+  "cleared_T10",
+  "first_elim_T8",
+  "self_lost",
+  "died_any"
+ ],
+ "variantes": {
+  "base": {
+   "SWAPS": []
+  },
+  "sem_Arcane_Signet": {
+   "SWAPS": [
+    [
+     "Arcane Signet",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Birds_of_Paradise": {
+   "SWAPS": [
+    [
+     "Birds of Paradise",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Bloom_Tender": {
+   "SWAPS": [
+    [
+     "Bloom Tender",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Chandra_Legacy_of_Fire": {
+   "SWAPS": [
+    [
+     "Chandra, Legacy of Fire",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Chromatic_Orrery": {
+   "SWAPS": [
+    [
+     "Chromatic Orrery",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Domri_Chaos_Bringer": {
+   "SWAPS": [
+    [
+     "Domri, Chaos Bringer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Faeburrow_Elder": {
+   "SWAPS": [
+    [
+     "Faeburrow Elder",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Fellwar_Stone": {
+   "SWAPS": [
+    [
+     "Fellwar Stone",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Garruk_Wildspeaker": {
+   "SWAPS": [
+    [
+     "Garruk Wildspeaker",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Ignoble_Hierarch": {
+   "SWAPS": [
+    [
+     "Ignoble Hierarch",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Leyline_Immersion": {
+   "SWAPS": [
+    [
+     "Leyline Immersion",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Noble_Hierarch": {
+   "SWAPS": [
+    [
+     "Noble Hierarch",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Sol_Ring": {
+   "SWAPS": [
+    [
+     "Sol Ring",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Wrenn_and_Realmbreaker": {
+   "SWAPS": [
+    [
+     "Wrenn and Realmbreaker",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Dack_Fayden": {
+   "SWAPS": [
+    [
+     "Dack Fayden",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Dihada_Binder_of_Wills": {
+   "SWAPS": [
+    [
+     "Dihada, Binder of Wills",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Garruk_Curse_Breaker": {
+   "SWAPS": [
+    [
+     "Garruk, Curse Breaker",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Minsc_Boo_Timeless_Heroes": {
+   "SWAPS": [
+    [
+     "Minsc & Boo, Timeless Heroes",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Narset_Transcendent": {
+   "SWAPS": [
+    [
+     "Narset Transcendent",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Oath_of_Nissa": {
+   "SWAPS": [
+    [
+     "Oath of Nissa",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Professor_Dellian_Fel": {
+   "SWAPS": [
+    [
+     "Professor Dellian Fel",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Tamiyo_Field_Researcher": {
+   "SWAPS": [
+    [
+     "Tamiyo, Field Researcher",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Teferi_Hero_of_Dominaria": {
+   "SWAPS": [
+    [
+     "Teferi, Hero of Dominaria",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Teferi_Temporal_Archmage": {
+   "SWAPS": [
+    [
+     "Teferi, Temporal Archmage",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_All_Will_Be_One": {
+   "SWAPS": [
+    [
+     "All Will Be One",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Blasphemous_Act": {
+   "SWAPS": [
+    [
+     "Blasphemous Act",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Garruk_Veiled_Butcher": {
+   "SWAPS": [
+    [
+     "Garruk, Veiled Butcher",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Nissa_Ascended_Animist": {
+   "SWAPS": [
+    [
+     "Nissa, Ascended Animist",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Oko_Thief_of_Crowns": {
+   "SWAPS": [
+    [
+     "Oko, Thief of Crowns",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Promise_of_Loyalty": {
+   "SWAPS": [
+    [
+     "Promise of Loyalty",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_The_Eternal_Wanderer": {
+   "SWAPS": [
+    [
+     "The Eternal Wanderer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Dreamtide_Whale": {
+   "SWAPS": [
+    [
+     "Dreamtide Whale",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Flux_Channeler": {
+   "SWAPS": [
+    [
+     "Flux Channeler",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Ichormoon_Gauntlet": {
+   "SWAPS": [
+    [
+     "Ichormoon Gauntlet",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Patrolling_Peacemaker": {
+   "SWAPS": [
+    [
+     "Patrolling Peacemaker",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Staff_of_Compleation": {
+   "SWAPS": [
+    [
+     "Staff of Compleation",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Teferi_s_Talent": {
+   "SWAPS": [
+    [
+     "Teferi's Talent",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_The_Chain_Veil": {
+   "SWAPS": [
+    [
+     "The Chain Veil",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Vraska_Betrayal_s_Sting": {
+   "SWAPS": [
+    [
+     "Vraska, Betrayal's Sting",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Ajani_Unrelenting": {
+   "SWAPS": [
+    [
+     "Ajani Unrelenting",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Elspeth_Sun_s_Champion": {
+   "SWAPS": [
+    [
+     "Elspeth, Sun's Champion",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Kasmina_Enigma_Sage": {
+   "SWAPS": [
+    [
+     "Kasmina, Enigma Sage",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Kiora_of_Salt_and_Sand": {
+   "SWAPS": [
+    [
+     "Kiora of Salt and Sand",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Saheeli_Sublime_Artificer": {
+   "SWAPS": [
+    [
+     "Saheeli, Sublime Artificer",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Liliana_s_Talent": {
+   "SWAPS": [
+    [
+     "Liliana's Talent",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Onakke_Oathkeeper": {
+   "SWAPS": [
+    [
+     "Onakke Oathkeeper",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Ripples_of_Potential": {
+   "SWAPS": [
+    [
+     "Ripples of Potential",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Vronos_Masked_Inquisitor": {
+   "SWAPS": [
+    [
+     "Vronos, Masked Inquisitor",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Aminatou_the_Fateshifter": {
+   "SWAPS": [
+    [
+     "Aminatou, the Fateshifter",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Displacer_Kitten": {
+   "SWAPS": [
+    [
+     "Displacer Kitten",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Oath_of_Teferi": {
+   "SWAPS": [
+    [
+     "Oath of Teferi",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Entrust_the_Spark": {
+   "SWAPS": [
+    [
+     "Entrust the Spark",
+     "Controle inerte (harness)"
+    ]
+   ]
+  },
+  "sem_Tezzeret_the_Seeker": {
+   "SWAPS": [
+    [
+     "Tezzeret the Seeker",
+     "Controle inerte (harness)"
+    ]
+   ]
+  }
+ },
+ "grupos": {
+  "todas": [
+   "base",
+   "sem_Arcane_Signet",
+   "sem_Birds_of_Paradise",
+   "sem_Bloom_Tender",
+   "sem_Chandra_Legacy_of_Fire",
+   "sem_Chromatic_Orrery",
+   "sem_Domri_Chaos_Bringer",
+   "sem_Faeburrow_Elder",
+   "sem_Fellwar_Stone",
+   "sem_Garruk_Wildspeaker",
+   "sem_Ignoble_Hierarch",
+   "sem_Leyline_Immersion",
+   "sem_Noble_Hierarch",
+   "sem_Sol_Ring",
+   "sem_Wrenn_and_Realmbreaker",
+   "sem_Dack_Fayden",
+   "sem_Dihada_Binder_of_Wills",
+   "sem_Garruk_Curse_Breaker",
+   "sem_Minsc_Boo_Timeless_Heroes",
+   "sem_Narset_Transcendent",
+   "sem_Oath_of_Nissa",
+   "sem_Professor_Dellian_Fel",
+   "sem_Tamiyo_Field_Researcher",
+   "sem_Teferi_Hero_of_Dominaria",
+   "sem_Teferi_Temporal_Archmage",
+   "sem_All_Will_Be_One",
+   "sem_Blasphemous_Act",
+   "sem_Garruk_Veiled_Butcher",
+   "sem_Nissa_Ascended_Animist",
+   "sem_Oko_Thief_of_Crowns",
+   "sem_Promise_of_Loyalty",
+   "sem_The_Eternal_Wanderer",
+   "sem_Dreamtide_Whale",
+   "sem_Flux_Channeler",
+   "sem_Ichormoon_Gauntlet",
+   "sem_Patrolling_Peacemaker",
+   "sem_Staff_of_Compleation",
+   "sem_Teferi_s_Talent",
+   "sem_The_Chain_Veil",
+   "sem_Vraska_Betrayal_s_Sting",
+   "sem_Ajani_Unrelenting",
+   "sem_Elspeth_Sun_s_Champion",
+   "sem_Kasmina_Enigma_Sage",
+   "sem_Kiora_of_Salt_and_Sand",
+   "sem_Saheeli_Sublime_Artificer",
+   "sem_Liliana_s_Talent",
+   "sem_Onakke_Oathkeeper",
+   "sem_Ripples_of_Potential",
+   "sem_Vronos_Masked_Inquisitor",
+   "sem_Aminatou_the_Fateshifter",
+   "sem_Displacer_Kitten",
+   "sem_Oath_of_Teferi",
+   "sem_Entrust_the_Spark",
+   "sem_Tezzeret_the_Seeker"
+  ]
+ }
+}

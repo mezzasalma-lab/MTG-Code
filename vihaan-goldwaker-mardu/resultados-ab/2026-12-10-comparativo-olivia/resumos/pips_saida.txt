@@ -1,0 +1,8 @@
+== NOSSA: cartas que pedem cada cor {'B': 30, 'W': 19, 'R': 25} | pips {'B': 35, 'W': 21, 'R': 30}
+   RR ou mais: 5 -> ['Goldspan Dragon', 'Grenzo, Havoc Raiser', 'Rain of Riches', 'Smaug the Magnificent', 'Unexpected Windfall']
+   WW ou mais: 2 -> ["Council's Judgment", 'Mythos of Snapdax']
+   BB ou mais: 5 -> ['Deadly Derision', 'Dictate of Erebos', 'Mari, the Killing Quill', 'Marionette Master', 'Witch of the Moors']
+== OLIVIA: cartas que pedem cada cor {'W': 25, 'R': 25, 'B': 27} | pips {'W': 26, 'R': 27, 'B': 31}
+   RR ou mais: 2 -> ['Structural Assault', 'Port Razer']
+   WW ou mais: 1 -> ['Austere Command']
+   BB ou mais: 4 -> ['Mari, the Killing Quill', 'Vincent Valentine // Galian Beast', 'Marionette Master', 'Moonstone Eulogist']

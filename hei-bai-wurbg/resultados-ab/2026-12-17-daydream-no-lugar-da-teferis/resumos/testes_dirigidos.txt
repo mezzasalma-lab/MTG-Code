@@ -1,0 +1,45 @@
+OK    1. blink do comandante poe uma Shrine em campo (chave ligada)  [campo=['Hei Bai, Forest Guardian', "Honden of Night's Reach"] biblioteca=['Swamp', 'Forest', 'Island'] etb_total=1 etb_blink=1]
+OK    1b. cartas reveladas que nao eram Shrine voltam a biblioteca (nenhuma some)  [['Swamp', 'Forest', 'Island']]
+OK    1c. contadores de leitura: 1 ETB total, 1 vindo de blink
+OK    1. blink do comandante poe uma Shrine em campo (CONTROLE: COMMANDER_ETB_ON_BLINK desligada)  [campo=['Hei Bai, Forest Guardian'] biblioteca=['Forest', 'Island', "Honden of Night's Reach", 'Swamp'] etb_total=0 etb_blink=0]
+OK    2. blink do comandante com Elesh Norn: 2 Shrine(s) em campo  [campo=['Elesh Norn, Mother of Machines', 'Hei Bai, Forest Guardian', "Honden of Night's Reach", 'Honden of Cleansing Fire']]
+OK    2. blink do comandante CONTROLE: sem Elesh Norn: 1 Shrine(s) em campo  [campo=['Hei Bai, Forest Guardian', "Honden of Night's Reach"]]
+OK    3. Hei Bai que acabou de reentrar ativa a habilidade `{T}` no mesmo turno? (chave ligada)  [tokens criados pela ativacao=0]
+OK    3. Hei Bai que acabou de reentrar ativa a habilidade `{T}` no mesmo turno? (CONTROLE: BLINK_NEW_OBJECT_SICK desligada)  [tokens criados pela ativacao=1]
+OK    3b. mana do Birds of Paradise que acabou de reentrar (chave ligada): 0  [dork_mana=0]
+OK    3b. mana do Birds of Paradise que acabou de reentrar (CONTROLE: desligada): 1  [dork_mana=1]
+OK    4a. 'safe': a Hei Bai ativou (criou Spirits) E depois o Daydream a exilou (1 blink do comandante)  [tokens=1 blinks_cmd=1 daydream=1 campo=["Honden of Night's Reach", 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Spirit Token', 'Hei Bai, Forest Guardian', 'Honden of Cleansing Fire']]
+OK    4b. 'safe': o Daydream foi ao cemiterio (conjurado, nao exilado: so' o flashback exila)  [cem=['Daydream']]
+OK    4c. 'safe': o blink pos-ativacao trouxe uma Shrine nova pelo ETB  [etb_blink=1]
+OK    4d. CONTROLE 'always': exila ANTES de ativar e perde a ativacao do turno (menos Spirits que 'safe')  [tokens always=0 safe=1]
+OK    4e. CONTROLE 'off': o Daydream nunca mira a Hei Bai (sem alvo de valor: fica na mao)  [blinks_cmd=0 mao=['Daydream']]
+OK    4f. CONTROLE BLINK_PASS2 desligada: 'safe' sem a 2a passagem nunca conjura o Daydream neste turno (ativa e fica com o Daydream na mao)  [blinks_cmd=0 mao=['Daydream']]
+OK    5a. flashback do Daydream: sai do cemiterio e NAO volta (exilado)  [cem=[]]
+OK    5b. flashback custa 3 (`{2}{W}`)  [gasto=3]
+OK    5c. contadores: 1 cast, 1 flashback, 1 contador +1/+1 posto
+OK    5d. o flashback blinkou a Hei Bai (ETB repetido: Shrine nova)  [campo=["Honden of Night's Reach", 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Hei Bai, Forest Guardian', 'Honden of Cleansing Fire']]
+OK    5e. CONTROLE: conjuracao normal (da mao) vai ao cemiterio, onde o flashback a encontra  [cem=['Daydream']]
+OK    6a. com carta de desenvolvimento na mao e mana de sobra, o Sanctum Weaver e' conjurado antes do flashback  [campo=["Honden of Night's Reach", 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Sanctum Weaver', 'Hei Bai, Forest Guardian', 'Honden of Cleansing Fire']]
+OK    6b. sem criatura-alvo o flashback nao e' conjurado (carta continua no cemiterio)  [cem=['Daydream']]
+OK    7. so' fichas em campo: Daydream sem alvo (nao conjurado)
+OK    8a. Kitten e Daydream blinkam cada um UM permanente (2 blinks)  [[("Go-Shintai of Life's Origin", 'Displacer Kitten'), ('Hei Bai, Forest Guardian', 'Daydream')]]
+OK    8b. e NUNCA o mesmo permanente (BLINK_TARGET_AT_CAST)  [[("Go-Shintai of Life's Origin", 'Displacer Kitten'), ('Hei Bai, Forest Guardian', 'Daydream')]]
+OK    8c. so' a Hei Bai como alvo: o Kitten nao mira o alvo ja' escolhido da magia (1 blink, o do Daydream)  [[('Hei Bai, Forest Guardian', 'Daydream')]]
+OK    8d. CONTROLE BLINK_TARGET_AT_CAST desligada: Kitten e Daydream blinkam a MESMA Hei Bai (a magia nao 'perde' o alvo: erro do motor antigo)  [[('Hei Bai, Forest Guardian', 'Displacer Kitten'), ('Hei Bai, Forest Guardian', 'Daydream')]]
+OK    8e. o FLASHBACK tambem dispara o Kitten (e' conjurar)  [[('The Spirit Oasis', 'Displacer Kitten'), ('Hei Bai, Forest Guardian', 'Daydream')]]
+OK    9. rebound da Ephemerate com o Kitten em campo (chave ligada): 2 blinks no upkeep  [blinks=2]
+OK    9. rebound da Ephemerate com o Kitten em campo (CONTROLE: REBOUND_TRIGGERS_KITTEN desligada): 1 blinks no upkeep  [blinks=1]
+OK    10. Waterbender's com Purphoros (chave ligada): a ficha vai para a fila de retorno? False  [fila=['Purphoros, God of the Forge', "Go-Shintai of Life's Origin"]]
+OK    10. Waterbender's com Purphoros (CONTROLE: BLINK_X_NO_TOKENS desligada): a ficha vai para a fila de retorno? True  [fila=['Purphoros, God of the Forge', 'Spirit Token', "Go-Shintai of Life's Origin"]]
+OK    11a. 'safe' + Hei Bai pronta para ativar: Waterbender's nao a exila  [fila=['Purphoros, God of the Forge']]
+OK    11b. Hei Bai que nao pode ativar neste turno: Waterbender's a exila e ela volta no end step  [fila=['Purphoros, God of the Forge', 'Hei Bai, Forest Guardian']]
+OK    11c. no end step ela reentra (ETB repetido: Shrine nova)  [campo=["Honden of Night's Reach", 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Forest', 'Purphoros, God of the Forge', 'Hei Bai, Forest Guardian', 'Honden of Cleansing Fire']]
+OK    12a. Skybind: a Hei Bai e' o alvo escolhido quando nao pode ativar neste turno  [Hei Bai, Forest Guardian]
+OK    12b. Skybind: a Hei Bai NAO e' alvo enquanto pode ativar ('safe')
+OK    12c. CONTROLE: com as chaves desligadas o comportamento antigo (sem alvo)
+OK    13a. Control Blank Sorcery nunca e' conjurada (controle de slot): 0 de mana gasto no turno  [gasto=0]
+OK    13b. Control Blank Sorcery continua na mao  [['Control Blank Sorcery']]
+OK    13c. Daydream: MV 1, feitico (sorcery), tag de blink + flashback de 3
+OK    14. as 7 chaves de 2026-12-16 continuam ligadas por padrao
+
+Testes: 43 | falhas: 0 

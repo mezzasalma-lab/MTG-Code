@@ -1,0 +1,9 @@
+Commander Spellbook, 2026-12-16. Base = lista atual do Ur-Dragon (Ancient Tomb incluso): 3 combos.
+  base: [2 cartas, tag S] Ancient Gold Dragon + Dragon Tempest
+  base: [3 cartas, tag O] Bladewing the Risen + Miirym, Sentinel Wyrm + Terror of the Peaks
+  base: [2 cartas, tag O] Hellkite Charger + Old Gnawbone
+
+
+sem nenhuma mudanca nos combos (41): Badlands; Boseiju, Who Endures; Carnelian Orb of Dragonkind; Chromatic Lantern; City of Brass; Commander's Sphere; Crucible of the Spirit Dragon; Dragonstorm Globe; Evolving Wilds; Fellwar Stone; Flooded Strand; Forbidden Orchard; Frontier Bivouac; Indatha Triome; Island; Jade Orb of Dragonkind; Jungle Shrine; Lapis Orb of Dragonkind; Maelstrom of the Spirit Dragon; Mox Jasper; Mystic Monastery; Opulent Palace; Plateau; Polluted Delta; Raugrin Triome; Reflecting Pool; Reliquary Tower; Savai Triome; Scalding Tarn; Scrubland; Spara's Headquarters; Spire Garden; Temple of the Dragon Queen; The World Tree; Tundra; Unclaimed Territory; Underground Sea; Verdant Catacombs; Volcanic Island; Wastes; Xander's Lounge
+
+controles: positivo ok (Basalt Monolith + Rings of Brighthearth aparece); corte ok (sem Bladewing o infinito de 3 cartas some: ['Bladewing the Risen + Miirym, Sentinel Wyrm + Terror of the Peaks']); generico ok (Basalt Monolith + Mind Stone: 0 combos novos)

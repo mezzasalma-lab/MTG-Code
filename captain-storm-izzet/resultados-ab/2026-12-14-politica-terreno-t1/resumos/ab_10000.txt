@@ -1,0 +1,74 @@
+LOTE N=10000 sementes 3000000..3009999, 10 turnos, modo padrao
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8885 (88.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.4493       0.5420      +0.0927 ±0.0057  
+  *commander_cast_turn__ate_T3                  0.8321       0.8441      +0.0120 ±0.0023  
+  *commander_cast_turn__ate_T4                  0.9231       0.9264      +0.0033 ±0.0011  
+  *commander_cast_turn__ate_T5                  0.9521       0.9531      +0.0010 ±0.0006  
+  *tapped_land_first_plays_total                0.2978       0.3609      +0.0631 ±0.0053  
+  *tapped_land_skipped_for_play_total           0.1930       0.0571      -0.1359 ±0.0080  
+  *len_battlefield                             26.0380      26.0961      +0.0581 ±0.0427  
+   len_hand                                     2.2530       2.2589      +0.0059 ±0.0149  
+  *commander_uid                                5.5400       5.2869      -0.2531 ±0.0203  
+  *commander_damage_dealt                     140.0691     143.2500      +3.1809 ±0.4800  
+  *proxy_damage_total                         202.8367     205.7594      +2.9227 ±0.4723  
+  *commander_damage_win                         0.9342       0.9380      +0.0038 ±0.0012  
+  *counters_placed_total                       27.5863      27.8653      +0.2790 ±0.0989  
+  *jhoira_ingenuity                             1.6712       1.6854      +0.0142 ±0.0053  
+  *len_graveyard                                7.1408       7.2172      +0.0764 ±0.0303  
+  *len_library                                 71.2582      71.1524      -0.1058 ±0.0421  
+  *cards_drawn_extra                           20.5058      20.6053      +0.0995 ±0.0423  
+  *treasures_created_total                      5.3886       5.4135      +0.0249 ±0.0135  
+  *next_uid                                    34.9259      35.0052      +0.0793 ±0.0496  
+  *library_emptied                              0.0312       0.0326      +0.0014 ±0.0009  
+  *clues_created_total                          2.6635       2.6783      +0.0148 ±0.0100  
+  *bonus_mana_pool                              1.3707       1.3799      +0.0092 ±0.0073  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 8687 (86.9%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.4493       0.5549      +0.1056 ±0.0060  
+  *commander_cast_turn__ate_T3                  0.8321       0.8451      +0.0130 ±0.0024  
+  *commander_cast_turn__ate_T4                  0.9231       0.9267      +0.0036 ±0.0012  
+  *commander_cast_turn__ate_T5                  0.9521       0.9531      +0.0010 ±0.0006  
+  *tapped_land_first_plays_total                0.2978       0.3716      +0.0738 ±0.0057  
+  *tapped_land_skipped_for_play_total           0.1930       0.0318      -0.1612 ±0.0087  
+   len_battlefield                             26.0380      26.0618      +0.0238 ±0.0493  
+   len_hand                                     2.2530       2.2686      +0.0156 ±0.0183  
+  *commander_uid                                5.5400       5.2290      -0.3110 ±0.0226  
+  *commander_damage_dealt                     140.0691     143.9886      +3.9195 ±0.7790  
+  *proxy_damage_total                         202.8367     205.5982      +2.7615 ±0.6882  
+  *commander_damage_win                         0.9342       0.9389      +0.0047 ±0.0014  
+  *counters_placed_total                       27.5863      27.8238      +0.2375 ±0.1157  
+  *len_library                                 71.2582      71.1714      -0.0868 ±0.0452  
+  *cards_drawn_extra                           20.5058      20.5841      +0.0783 ±0.0453  
+  *len_graveyard                                7.1408       7.1977      +0.0569 ±0.0337  
+  *jhoira_ingenuity                             1.6712       1.6792      +0.0080 ±0.0062  
+  *bonus_mana_pool                              1.3707       1.3801      +0.0094 ±0.0076  
+  *tapped_land_this_turn                        1.3598       1.3958      +0.0360 ±0.0332  
+  *clues_created_total                          2.6635       2.6749      +0.0114 ±0.0111  
+   treasures_created_total                      5.3886       5.4028      +0.0142 ±0.0149  
+   library_emptied                              0.0312       0.0321      +0.0009 ±0.0010  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 9854 (98.5%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.4493       0.4372      -0.0121 ±0.0021  
+   commander_cast_turn__ate_T3                  0.8321       0.8319      -0.0002 ±0.0003  
+  *tapped_land_first_plays_total                0.2978       0.2942      -0.0036 ±0.0012  
+  *tapped_land_skipped_for_play_total           0.1930       0.2082      +0.0152 ±0.0025  
+   len_battlefield                             26.0380      26.0276      -0.0104 ±0.0126  
+   len_hand                                     2.2530       2.2501      -0.0029 ±0.0067  
+  *commander_uid                                5.5400       5.5652      +0.0252 ±0.0049  
+  *commander_damage_dealt                     140.0691     139.8021      -0.2670 ±0.1133  
+  *proxy_damage_total                         202.8367     202.5758      -0.2609 ±0.1150  
+  *hand_size_no_max                             0.5160       0.5156      -0.0004 ±0.0004  
+   treasures_created_total                      5.3886       5.3846      -0.0040 ±0.0045  
+   next_uid                                    34.9259      34.9142      -0.0117 ±0.0148  
+   equip_activations_total                      3.5817       3.5797      -0.0020 ±0.0026  
+   counters_placed_total                       27.5863      27.5618      -0.0245 ±0.0332  
+   commander_damage_win                         0.9342       0.9340      -0.0002 ±0.0003  
+   lands_played_this_turn                       0.5120       0.5117      -0.0003 ±0.0004  
+   len_temp_pumps                               1.2928       1.2945      +0.0017 ±0.0025  
+   interaction_plays                            1.5099       1.5090      -0.0009 ±0.0014  
+   jhoira_ingenuity                             1.6712       1.6696      -0.0016 ±0.0025  
+   bonus_mana_pool                              1.3707       1.3719      +0.0012 ±0.0023  

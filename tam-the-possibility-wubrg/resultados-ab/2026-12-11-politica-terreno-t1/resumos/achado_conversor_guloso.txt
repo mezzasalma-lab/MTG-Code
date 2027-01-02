@@ -1,0 +1,8 @@
+Tam `{1}{G}{U}` conjuravel (campo, turno 2, todas as fontes desviradas e sem doenca de invocacao):
+  DIVERGE (simulador diz False; as regras dizem True) ['Breeding Pool', 'Mossfire Valley', 'Ignoble Hierarch']  | FALHA DO SOLVER esperada: Ignoble paga o {1} do Mossfire
+  ok     ['Breeding Pool', 'Mossfire Valley', 'Noble Hierarch']  | controle: Noble ({G}/{W}/{U}) tambem faz {U}, o plano guloso fecha
+  ok     ['Breeding Pool', 'Mossfire Valley', 'Birds of Paradise']  | controle: Birds faz qualquer cor
+  ok     ['Breeding Pool', 'Mossfire Valley', 'Sol Ring']  | controle: Sol Ring paga o {1}
+  ok     ['Breeding Pool', 'Command Tower', 'Ignoble Hierarch']  | controle de corte: sem o conversor, Ignoble + Pool + Tower fecha
+  ok     ['Breeding Pool', 'Mossfire Valley', 'Command Tower']  | controle: Tower paga o {1}
+1 divergencia(s) do solver contra as regras (esperado hoje: 1, o primeiro caso).

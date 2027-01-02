@@ -1,0 +1,8 @@
+21:33:43 inicio
+21:34:11 smoke fim
+21:52:09 ab fim
+22:11:50 retomado a partir de 'reg' (o conteiner reiniciou e derrubou a rodada)
+22:22:48 regressao fim
+22:49:47 bitident fim
+22:51:45 determinismo fim
+22:51:45 tudo fim

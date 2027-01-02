@@ -1,0 +1,1077 @@
+{
+ "data": "2026-12-14",
+ "nomes_resolvidos": {
+  "Abundant Growth": "Abundant Growth",
+  "Arcane Signet": "Arcane Signet",
+  "Arid Mesa": "Arid Mesa",
+  "Awaken the Honored Dead": "Awaken the Honored Dead",
+  "Bala Ged Recovery // Bala Ged Sanctuary": "Bala Ged Recovery // Bala Ged Sanctuary",
+  "Ballad of the Black Flag": "Ballad of the Black Flag",
+  "Barbara Wright": "Barbara Wright",
+  "Basalt Monolith": "Basalt Monolith",
+  "Battle at the Helvault": "Battle at the Helvault",
+  "Binding the Old Gods": "Binding the Old Gods",
+  "Birth of the Imperium": "Birth of the Imperium",
+  "Bloodstained Mire": "Bloodstained Mire",
+  "Bloom Tender": "Bloom Tender",
+  "Bombadil's Song": "Bombadil's Song",
+  "Boseiju, Who Endures": "Boseiju, Who Endures",
+  "Breeding Pool": "Breeding Pool",
+  "City of Brass": "City of Brass",
+  "City of Death": "City of Death",
+  "Clash of the Eikons": "Clash of the Eikons",
+  "Clockspinning": "Clockspinning",
+  "Command Tower": "Command Tower",
+  "Eidolon of Blossoms": "Eidolon of Blossoms",
+  "Elspeth Conquers Death": "Elspeth Conquers Death",
+  "Enchantress's Presence": "Enchantress's Presence",
+  "Enduring Vitality": "Enduring Vitality",
+  "Enlightened Tutor": "Enlightened Tutor",
+  "Estrid's Invocation": "Estrid's Invocation",
+  "Exotic Orchard": "Exotic Orchard",
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+  "Faeburrow Elder": "Faeburrow Elder",
+  "Farseek": "Farseek",
+  "Femeref Enchantress": "Femeref Enchantress",
+  "Fertile Ground": "Fertile Ground",
+  "Firja's Retribution": "Firja's Retribution",
+  "Flooded Strand": "Flooded Strand",
+  "Flux Channeler": "Flux Channeler",
+  "Forest": "Forest",
+  "Godless Shrine": "Godless Shrine",
+  "Goldberry, River-Daughter": "Goldberry, River-Daughter",
+  "Hall of Heliod's Generosity": "Hall of Heliod's Generosity",
+  "Hallowed Fountain": "Hallowed Fountain",
+  "Heaven Sent": "Heaven Sent",
+  "Heroic Intervention": "Heroic Intervention",
+  "Hex Parasite": "Hex Parasite",
+  "Historian's Boon": "Historian's Boon",
+  "In the Darkness Bind Them": "In the Darkness Bind Them",
+  "Indatha Triome": "Indatha Triome",
+  "Island": "Island",
+  "Jetmir's Garden": "Jetmir's Garden",
+  "Jugan Defends the Temple // Remnant of the Rising Star": "Jugan Defends the Temple // Remnant of the Rising Star",
+  "Jukai Naturalist": "Jukai Naturalist",
+  "Kardur's Vicious Return": "Kardur's Vicious Return",
+  "Karn's Bastion": "Karn's Bastion",
+  "Ketria Triome": "Ketria Triome",
+  "Kiora Bests the Sea God": "Kiora Bests the Sea God",
+  "Leyline Binding": "Leyline Binding",
+  "Lightning Greaves": "Lightning Greaves",
+  "Mana Confluence": "Mana Confluence",
+  "Marsh Flats": "Marsh Flats",
+  "Mind Stone": "Mind Stone",
+  "Misty Rainforest": "Misty Rainforest",
+  "Monumental Henge": "Monumental Henge",
+  "Mountain": "Mountain",
+  "Muddle the Mixture": "Muddle the Mixture",
+  "Narci, Fable Singer": "Narci, Fable Singer",
+  "Nesting Grounds": "Nesting Grounds",
+  "Nexus Mentality": "Nexus Mentality",
+  "O'aka, Traveling Merchant": "O'aka, Traveling Merchant",
+  "One Ring to Rule Them All": "One Ring to Rule Them All",
+  "Overgrown Tomb": "Overgrown Tomb",
+  "Path of Ancestry": "Path of Ancestry",
+  "Patrolling Peacemaker": "Patrolling Peacemaker",
+  "Plains": "Plains",
+  "Polluted Delta": "Polluted Delta",
+  "Power Conduit": "Power Conduit",
+  "Prismatic Omen": "Prismatic Omen",
+  "Raffine's Tower": "Raffine's Tower",
+  "Raugrin Triome": "Raugrin Triome",
+  "Reflecting Pool": "Reflecting Pool",
+  "Replenish": "Replenish",
+  "Resourceful Defense": "Resourceful Defense",
+  "Resurgent Belief": "Resurgent Belief",
+  "Rings of Brighthearth": "Rings of Brighthearth",
+  "Ripples of Potential": "Ripples of Potential",
+  "Sacred Foundry": "Sacred Foundry",
+  "Sanctum Weaver": "Sanctum Weaver",
+  "Satsuki, the Living Lore": "Satsuki, the Living Lore",
+  "Savai Triome": "Savai Triome",
+  "Scalding Tarn": "Scalding Tarn",
+  "Scholar of New Horizons": "Scholar of New Horizons",
+  "Search for Glory": "Search for Glory",
+  "Serra's Sanctum": "Serra's Sanctum",
+  "Setessan Champion": "Setessan Champion",
+  "Sigurd, Jarl of Ravensthorpe": "Sigurd, Jarl of Ravensthorpe",
+  "Sol Ring": "Sol Ring",
+  "Song of Eärendil": "Song of Eärendil",
+  "Spara's Headquarters": "Spara's Headquarters",
+  "Starfield of Nyx": "Starfield of Nyx",
+  "Steam Vents": "Steam Vents",
+  "Sterling Grove": "Sterling Grove",
+  "Stomping Ground": "Stomping Ground",
+  "Strength of the Harvest // Haven of the Harvest": "Strength of the Harvest // Haven of the Harvest",
+  "Strionic Resonator": "Strionic Resonator",
+  "Strix Serenade": "Strix Serenade",
+  "Summon: Bahamut": "Summon: Bahamut",
+  "Summon: Brynhildr": "Summon: Brynhildr",
+  "Summon: Esper Valigarmanda": "Summon: Esper Valigarmanda",
+  "Summon: Fenrir": "Summon: Fenrir",
+  "Summon: Knights of Round": "Summon: Knights of Round",
+  "Summon: Primal Odin": "Summon: Primal Odin",
+  "Summon: Titan": "Summon: Titan",
+  "Summon: Yojimbo": "Summon: Yojimbo",
+  "Swamp": "Swamp",
+  "Swan Song": "Swan Song",
+  "Swords to Plowshares": "Swords to Plowshares",
+  "Sythis, Harvest's Hand": "Sythis, Harvest's Hand",
+  "Teferi's Protection": "Teferi's Protection",
+  "Temple Garden": "Temple Garden",
+  "Terra, Magical Adept // Esper Terra": "Terra, Magical Adept // Esper Terra",
+  "The Apprentice's Folly": "The Apprentice's Folly",
+  "The Bath Song": "The Bath Song",
+  "The Coming of Galactus": "The Coming of Galactus",
+  "The Creation of Avacyn": "The Creation of Avacyn",
+  "The Cruelty of Gix": "The Cruelty of Gix",
+  "The Eldest Reborn": "The Eldest Reborn",
+  "The First Iroan Games": "The First Iroan Games",
+  "The Flux": "The Flux",
+  "The Horus Heresy": "The Horus Heresy",
+  "The Kami War // O-Kagachi Made Manifest": "The Kami War // O-Kagachi Made Manifest",
+  "The Legend of Yangchen // Avatar Yangchen": "The Legend of Yangchen // Avatar Yangchen",
+  "The Misty Mountains Cold": "The Misty Mountains Cold",
+  "The World Tree": "The World Tree",
+  "There and Back Again": "There and Back Again",
+  "Three Blind Mice": "Three Blind Mice",
+  "Tom Bombadil": "Tom Bombadil",
+  "Urza's Saga": "Urza's Saga",
+  "Utopia Sprawl": "Utopia Sprawl",
+  "Verdant Catacombs": "Verdant Catacombs",
+  "War of the Last Alliance": "War of the Last Alliance",
+  "Weaver of Harmony": "Weaver of Harmony",
+  "Windswept Heath": "Windswept Heath",
+  "Wooded Foothills": "Wooded Foothills",
+  "World War Hulk": "World War Hulk",
+  "Yavimaya, Cradle of Growth": "Yavimaya, Cradle of Growth",
+  "Yenna, Redtooth Regent": "Yenna, Redtooth Regent",
+  "Yuna, Hope of Spira": "Yuna, Hope of Spira",
+  "Zagoth Triome": "Zagoth Triome",
+  "Ziatora's Proving Ground": "Ziatora's Proving Ground"
+ },
+ "nomes_nao_reconhecidos": [],
+ "listas": {
+  "repo": {
+   "n_cartas_enviadas": 100,
+   "incluidos": {
+    "Clockspinning + There and Back Again": {
+     "id": "112-974",
+     "bracketTag": "C",
+     "n_cartas": 2,
+     "produz": [
+      "Infinite artifact tokens",
+      "Infinite artifact ETB",
+      "Infinite artifact LTB",
+      "Infinite artifact sacrifice triggers",
+      "Infinite death triggers",
+      "Infinite creature LTB",
+      "Infinite creature ETB",
+      "Infinite colored mana",
+      "Infinite storm count",
+      "Infinite magecraft triggers",
+      "Infinite Treasure tokens",
+      "Put all Mountains from your library onto the battlefield"
+     ],
+     "prerequisitos": ""
+    }
+   },
+   "quase": {
+    "Hullbreaker Horror + Sol Ring": {
+     "id": "513-5034--46",
+     "bracketTag": "E"
+    },
+    "Sol Ring + Tidespout Tyrant": {
+     "id": "542-5034",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Freed from the Real": {
+     "id": "4222-5168",
+     "bracketTag": "S"
+    },
+    "Maskwood Nexus + The World Tree": {
+     "id": "643-4218",
+     "bracketTag": "C"
+    },
+    "Bloom Tender + Staff of Domination": {
+     "id": "2645-5168",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Pemmin's Aura": {
+     "id": "3525-5168",
+     "bracketTag": "S"
+    },
+    "Jumbo Cactuar + Swords to Plowshares": {
+     "id": "3779-6323",
+     "bracketTag": "R"
+    },
+    "Brago, King Eternal + Strionic Resonator": {
+     "id": "2751-3557",
+     "bracketTag": "S"
+    },
+    "Faeburrow Elder + Freed from the Real": {
+     "id": "570-4222",
+     "bracketTag": "S"
+    },
+    "Freed from the Real + Sanctum Weaver": {
+     "id": "1355-4222",
+     "bracketTag": "S"
+    },
+    "Faeburrow Elder + Najeela, the Blade-Blossom": {
+     "id": "570-2011",
+     "bracketTag": "S"
+    },
+    "Ad Nauseam + Teferi's Protection": {
+     "id": "335-5141",
+     "bracketTag": "R"
+    },
+    "Estrid's Invocation + Terra, Magical Adept // Esper Terra": {
+     "id": "4948-6575",
+     "bracketTag": "R"
+    },
+    "Purphoros, God of the Forge + The World Tree": {
+     "id": "366-4218",
+     "bracketTag": "C"
+    },
+    "Combat Celebrant + Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+     "id": "2105-3337--140",
+     "bracketTag": "E"
+    },
+    "Pemmin's Aura + Sanctum Weaver": {
+     "id": "1355-3525",
+     "bracketTag": "S"
+    },
+    "Aggravated Assault + Sanctum Weaver": {
+     "id": "1355-3750",
+     "bracketTag": "S"
+    },
+    "Arcane Adaptation + The World Tree": {
+     "id": "803-4218",
+     "bracketTag": "C"
+    },
+    "Faeburrow Elder + Pemmin's Aura": {
+     "id": "570-3525",
+     "bracketTag": "S"
+    },
+    "Rukarumel, Biologist + The World Tree": {
+     "id": "4218-4452",
+     "bracketTag": "C"
+    },
+    "Aggravated Assault + Enduring Vitality": {
+     "id": "3750-6006",
+     "bracketTag": "S"
+    },
+    "Leyline of Transformation + The World Tree": {
+     "id": "4218-5929",
+     "bracketTag": "C"
+    },
+    "Faeburrow Elder + Staff of Domination": {
+     "id": "570-2645",
+     "bracketTag": "S"
+    },
+    "Starfield of Nyx + Touch the Spirit Realm": {
+     "id": "1917-4608",
+     "bracketTag": "E"
+    },
+    "Sanctum Weaver + Staff of Domination": {
+     "id": "1355-2645",
+     "bracketTag": "S"
+    },
+    "Strionic Resonator + Unstoppable Plan": {
+     "id": "2751-6286",
+     "bracketTag": "S"
+    },
+    "Gauntlets of Light + Sanctum Weaver": {
+     "id": "1355-1995",
+     "bracketTag": "S"
+    },
+    "Obliterate + Teferi's Protection": {
+     "id": "2548-5141",
+     "bracketTag": "R"
+    },
+    "Conspiracy + The World Tree": {
+     "id": "4218-4875",
+     "bracketTag": "C"
+    },
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki + Village Bell-Ringer": {
+     "id": "2059-3337",
+     "bracketTag": "S"
+    },
+    "Teferi's Protection + Worldfire": {
+     "id": "3765-5141",
+     "bracketTag": "R"
+    },
+    "Teferi's Protection + Zethi, Arcane Blademaster": {
+     "id": "249-5141",
+     "bracketTag": "S"
+    },
+    "Sanctum Weaver + Seedcradle Witch": {
+     "id": "1355-2024",
+     "bracketTag": "S"
+    },
+    "Parallax Wave + Starfield of Nyx": {
+     "id": "2517-4608",
+     "bracketTag": "E"
+    },
+    "Bloom Tender + Sword of the Paruns": {
+     "id": "5168-5200",
+     "bracketTag": "S"
+    },
+    "Karn's Bastion + Magosi, the Waterveil + Nesting Grounds": {
+     "id": "757-2402-3933",
+     "bracketTag": "R"
+    },
+    "Spellbinder + Teferi's Protection": {
+     "id": "1328-5141",
+     "bracketTag": "S"
+    },
+    "Sanctum Weaver + Umbral Mantle": {
+     "id": "1355-2816",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + High Alert": {
+     "id": "4896-5168",
+     "bracketTag": "S"
+    },
+    "Faeburrow Elder + High Alert": {
+     "id": "570-4896",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Vigean Graftmage": {
+     "id": "4019-5168",
+     "bracketTag": "S"
+    },
+    "Faeburrow Elder + Vigean Graftmage": {
+     "id": "570-4019",
+     "bracketTag": "S"
+    },
+    "Balancing Act + Teferi's Protection": {
+     "id": "70-5141",
+     "bracketTag": "R"
+    },
+    "Virtue of Loyalty // Ardenvale Fealty + Weaver of Harmony": {
+     "id": "1300-5855",
+     "bracketTag": "S"
+    },
+    "Hall of Heliod's Generosity + Second Chance": {
+     "id": "1530-3208",
+     "bracketTag": "R"
+    },
+    "Crab Umbra + Sanctum Weaver": {
+     "id": "1268-1355",
+     "bracketTag": "S"
+    },
+    "Apocalypse + Teferi's Protection": {
+     "id": "4274-5141",
+     "bracketTag": "R"
+    },
+    "Faeburrow Elder + Sword of the Paruns": {
+     "id": "570-5200",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Chain Stasis": {
+     "id": "195-5168",
+     "bracketTag": "S"
+    },
+    "Chain Stasis + Faeburrow Elder": {
+     "id": "195-570",
+     "bracketTag": "S"
+    },
+    "Estrid's Invocation + Mystic Barrier": {
+     "id": "3790-4948",
+     "bracketTag": "S"
+    },
+    "Faeburrow Elder + Gauntlets of Light": {
+     "id": "570-1995",
+     "bracketTag": "S"
+    },
+    "Sanctum Weaver + Sword of the Paruns": {
+     "id": "1355-5200",
+     "bracketTag": "S"
+    },
+    "Intruder Alarm + Weaver of Harmony": {
+     "id": "1300-1636",
+     "bracketTag": "S"
+    },
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki + Intruder Alarm": {
+     "id": "1636-3337",
+     "bracketTag": "S"
+    },
+    "Clockspinning + Sage of Hours": {
+     "id": "112-1494",
+     "bracketTag": "R"
+    },
+    "Curse of Bounty + Weaver of Harmony": {
+     "id": "806-1300",
+     "bracketTag": "S"
+    },
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki + Timestream Navigator": {
+     "id": "1061-3337",
+     "bracketTag": "R"
+    },
+    "Bloom Tender + Gauntlets of Light": {
+     "id": "1995-5168",
+     "bracketTag": "S"
+    },
+    "There and Back Again + Vitu-Ghazi Guildmage": {
+     "id": "974-2255",
+     "bracketTag": "S"
+    },
+    "Sands of Time + Strionic Resonator": {
+     "id": "2751-3737",
+     "bracketTag": "S"
+    },
+    "Awakening + Weaver of Harmony": {
+     "id": "1300-3906",
+     "bracketTag": "S"
+    },
+    "Delaying Shield + Resourceful Defense": {
+     "id": "1761-4153",
+     "bracketTag": "S"
+    },
+    "Sanctum Weaver + Thassa's Ire": {
+     "id": "403-1355",
+     "bracketTag": "S"
+    },
+    "Freed from the Real + Hex Parasite + Satsuki, the Living Lore + There and Back Again": {
+     "id": "974-3984-4222-4417",
+     "bracketTag": "E"
+    },
+    "Celestial Convergence + Hex Parasite": {
+     "id": "4417-4437",
+     "bracketTag": "S"
+    },
+    "Avatar Aang // Aang, Master of Elements + Clockspinning": {
+     "id": "112-7117",
+     "bracketTag": "S"
+    },
+    "High Alert + Sanctum Weaver": {
+     "id": "1355-4896",
+     "bracketTag": "S"
+    },
+    "Ringing Strike Mastery + Sanctum Weaver": {
+     "id": "1355-7500",
+     "bracketTag": "S"
+    },
+    "Replenish + Resourceful Defense + Summon: Esper Valigarmanda": {
+     "id": "4153-6577-6622--114",
+     "bracketTag": "E"
+    },
+    "Historian's Boon + Screams from Within": {
+     "id": "3317-5058",
+     "bracketTag": "E"
+    },
+    "Day of the Dragons + Starfield of Nyx": {
+     "id": "2413-4608",
+     "bracketTag": "O"
+    },
+    "Nest of Scarabs + Resourceful Defense": {
+     "id": "2760-4153",
+     "bracketTag": "E"
+    },
+    "Hapatra, Vizier of Poisons + Resourceful Defense": {
+     "id": "2228-4153",
+     "bracketTag": "E"
+    },
+    "Resourceful Defense + Urabrask // The Great Work": {
+     "id": "2633-4153--198",
+     "bracketTag": "O"
+    },
+    "Hex Parasite + Satsuki, the Living Lore + Staff of Domination + There and Back Again": {
+     "id": "974-2645-3984-4417",
+     "bracketTag": "E"
+    },
+    "Hex Parasite + Pemmin's Aura + Satsuki, the Living Lore + There and Back Again": {
+     "id": "974-3525-3984-4417",
+     "bracketTag": "E"
+    },
+    "Flourishing Defenses + Resourceful Defense": {
+     "id": "1084-4153",
+     "bracketTag": "E"
+    },
+    "Serra's Sanctum + Silvanus's Invoker": {
+     "id": "145-4954",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Myojin of Grim Betrayal + Summon: Knights of Round": {
+     "id": "1305-2233-6619",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Myojin of Cryptic Dreams + Summon: Knights of Round": {
+     "id": "1305-1437-6619",
+     "bracketTag": "O"
+    },
+    "Hex Parasite + Satsuki, the Living Lore + There and Back Again + Umbral Mantle": {
+     "id": "974-2816-3984-4417",
+     "bracketTag": "E"
+    },
+    "Hex Parasite + There and Back Again + Time Sieve": {
+     "id": "974-1558-4417",
+     "bracketTag": "R"
+    }
+   },
+   "estimate_bracket": {
+    "bracketTag": "P",
+    "game_changers_flag_do_spellbook": [
+     "Teferi's Protection",
+     "Enlightened Tutor",
+     "Serra's Sanctum"
+    ],
+    "mass_land_denial": [],
+    "extra_turn": [],
+    "combos": [
+     {
+      "combo": "Clockspinning + There and Back Again",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": true,
+      "arguablyTwoCard": true,
+      "speed": 2,
+      "lock": false,
+      "tag": "C"
+     }
+    ]
+   }
+  },
+  "template": {
+   "n_cartas_enviadas": 100,
+   "incluidos": {
+    "Clockspinning + There and Back Again": {
+     "id": "112-974",
+     "bracketTag": "C",
+     "n_cartas": 2,
+     "produz": [
+      "Infinite artifact tokens",
+      "Infinite artifact ETB",
+      "Infinite artifact LTB",
+      "Infinite artifact sacrifice triggers",
+      "Infinite death triggers",
+      "Infinite creature LTB",
+      "Infinite creature ETB",
+      "Infinite colored mana",
+      "Infinite storm count",
+      "Infinite magecraft triggers",
+      "Infinite Treasure tokens",
+      "Put all Mountains from your library onto the battlefield"
+     ],
+     "prerequisitos": ""
+    },
+    "Estrid's Invocation + Terra, Magical Adept // Esper Terra": {
+     "id": "4948-6575",
+     "bracketTag": "R",
+     "n_cartas": 2,
+     "produz": [
+      "Infinite creature LTB",
+      "Infinite creature ETB",
+      "Infinite colored mana",
+      "Infinite creature sacrifice triggers",
+      "Infinite death triggers"
+     ],
+     "prerequisitos": ""
+    },
+    "Clash of the Eikons + Summon: Esper Valigarmanda + Terra, Magical Adept // Esper Terra": {
+     "id": "6575-6577-7664",
+     "bracketTag": "S",
+     "n_cartas": 3,
+     "produz": [
+      "Cast all instants and sorceries from opponents' graveyards infinite times",
+      "Infinite creature ETB",
+      "Infinite creature tokens with haste",
+      "Infinite magecraft triggers",
+      "Infinite red mana",
+      "Infinite storm count"
+     ],
+     "prerequisitos": ""
+    },
+    "Terra, Magical Adept // Esper Terra + The Apprentice's Folly": {
+     "id": "6575-6617",
+     "bracketTag": "R",
+     "n_cartas": 2,
+     "produz": [
+      "Infinite creature LTB",
+      "Infinite creature ETB",
+      "Infinite colored mana",
+      "Infinite creature sacrifice triggers",
+      "Infinite death triggers",
+      "Infinite creature tokens with haste",
+      "Infinite creature copies of nonlegendary enchantments you control"
+     ],
+     "prerequisitos": ""
+    },
+    "Terra, Magical Adept // Esper Terra + Yenna, Redtooth Regent": {
+     "id": "4679-6575",
+     "bracketTag": "R",
+     "n_cartas": 2,
+     "produz": [
+      "Infinite creature LTB",
+      "Infinite creature ETB",
+      "Infinite colored mana",
+      "Infinite creature sacrifice triggers",
+      "Infinite death triggers",
+      "Draw the game",
+      "Infinite creature tokens with haste",
+      "Infinite creature copies of nonlegendary enchantments you control with haste"
+     ],
+     "prerequisitos": ""
+    },
+    "Barbara Wright + Three Blind Mice + Yenna, Redtooth Regent": {
+     "id": "1305-3663-4679",
+     "bracketTag": "E",
+     "n_cartas": 3,
+     "produz": [
+      "Infinite copies of a specific enchantment"
+     ],
+     "prerequisitos": ""
+    }
+   },
+   "quase": {
+    "Hullbreaker Horror + Sol Ring": {
+     "id": "513-5034--46",
+     "bracketTag": "E"
+    },
+    "Sol Ring + Tidespout Tyrant": {
+     "id": "542-5034",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Freed from the Real": {
+     "id": "4222-5168",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Staff of Domination": {
+     "id": "2645-5168",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Pemmin's Aura": {
+     "id": "3525-5168",
+     "bracketTag": "S"
+    },
+    "Freed from the Real + Sanctum Weaver": {
+     "id": "1355-4222",
+     "bracketTag": "S"
+    },
+    "Combat Celebrant + Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+     "id": "2105-3337--140",
+     "bracketTag": "E"
+    },
+    "Pemmin's Aura + Sanctum Weaver": {
+     "id": "1355-3525",
+     "bracketTag": "S"
+    },
+    "Aggravated Assault + Sanctum Weaver": {
+     "id": "1355-3750",
+     "bracketTag": "S"
+    },
+    "Crackdown Construct + Lightning Greaves": {
+     "id": "876-4944",
+     "bracketTag": "O"
+    },
+    "Sanctum Weaver + Staff of Domination": {
+     "id": "1355-2645",
+     "bracketTag": "S"
+    },
+    "Spark Double + Terra, Magical Adept // Esper Terra": {
+     "id": "3908-6575",
+     "bracketTag": "R"
+    },
+    "Mirrormade + Terra, Magical Adept // Esper Terra": {
+     "id": "2210-6575",
+     "bracketTag": "R"
+    },
+    "Gauntlets of Light + Sanctum Weaver": {
+     "id": "1355-1995",
+     "bracketTag": "S"
+    },
+    "Copy Enchantment + Terra, Magical Adept // Esper Terra": {
+     "id": "736-6575",
+     "bracketTag": "R"
+    },
+    "Cephalid Illusionist + Lightning Greaves": {
+     "id": "876-2904",
+     "bracketTag": "R"
+    },
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki + Village Bell-Ringer": {
+     "id": "2059-3337",
+     "bracketTag": "S"
+    },
+    "Doubling Season + Three Blind Mice + Yenna, Redtooth Regent": {
+     "id": "3663-4679-4772",
+     "bracketTag": "E"
+    },
+    "Sanctum Weaver + Seedcradle Witch": {
+     "id": "1355-2024",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Sword of the Paruns": {
+     "id": "5168-5200",
+     "bracketTag": "S"
+    },
+    "Karn's Bastion + Magosi, the Waterveil + Nesting Grounds": {
+     "id": "757-2402-3933",
+     "bracketTag": "R"
+    },
+    "Sanctum Weaver + Umbral Mantle": {
+     "id": "1355-2816",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + High Alert": {
+     "id": "4896-5168",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Vigean Graftmage": {
+     "id": "4019-5168",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Lightning Greaves + Monk Gyatso": {
+     "id": "876-5168-7070",
+     "bracketTag": "S"
+    },
+    "Doomsday Excruciator + One Ring to Rule Them All": {
+     "id": "189-5909",
+     "bracketTag": "R"
+    },
+    "Anikthea, Hand of Erebos + Barbara Wright + Three Blind Mice": {
+     "id": "1305-3663-5193",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Calix, Guided by Fate + Three Blind Mice": {
+     "id": "860-1305-3663",
+     "bracketTag": "O"
+    },
+    "Virtue of Loyalty // Ardenvale Fealty + Weaver of Harmony": {
+     "id": "1300-5855",
+     "bracketTag": "S"
+    },
+    "Hall of Heliod's Generosity + Second Chance": {
+     "id": "1530-3208",
+     "bracketTag": "R"
+    },
+    "Crab Umbra + Sanctum Weaver": {
+     "id": "1268-1355",
+     "bracketTag": "S"
+    },
+    "Bloom Tender + Chain Stasis": {
+     "id": "195-5168",
+     "bracketTag": "S"
+    },
+    "Estrid's Invocation + Mystic Barrier": {
+     "id": "3790-4948",
+     "bracketTag": "S"
+    },
+    "Sanctum Weaver + Sword of the Paruns": {
+     "id": "1355-5200",
+     "bracketTag": "S"
+    },
+    "Intruder Alarm + Weaver of Harmony": {
+     "id": "1300-1636",
+     "bracketTag": "S"
+    },
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki + Intruder Alarm": {
+     "id": "1636-3337",
+     "bracketTag": "S"
+    },
+    "Clockspinning + Sage of Hours": {
+     "id": "112-1494",
+     "bracketTag": "R"
+    },
+    "Curse of Bounty + Weaver of Harmony": {
+     "id": "806-1300",
+     "bracketTag": "S"
+    },
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki + Timestream Navigator": {
+     "id": "1061-3337",
+     "bracketTag": "R"
+    },
+    "Anger + Barbara Wright + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-4068-6575",
+     "bracketTag": "E"
+    },
+    "Bloom Tender + Gauntlets of Light": {
+     "id": "1995-5168",
+     "bracketTag": "S"
+    },
+    "There and Back Again + Vitu-Ghazi Guildmage": {
+     "id": "974-2255",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Temur Ascendancy + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-2079-6575",
+     "bracketTag": "S"
+    },
+    "Cephalid Aristocrat + Lightning Greaves": {
+     "id": "876-2796",
+     "bracketTag": "R"
+    },
+    "Mystic Barrier + Yenna, Redtooth Regent": {
+     "id": "3790-4679",
+     "bracketTag": "S"
+    },
+    "Awakening + Weaver of Harmony": {
+     "id": "1300-3906",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Rising of the Day + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-1879-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Concordant Crossroads + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-1322-6575",
+     "bracketTag": "S"
+    },
+    "Sanctum Weaver + Thassa's Ire": {
+     "id": "403-1355",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Mass Hysteria + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-1849-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Frostcliff Siege + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-6965",
+     "bracketTag": "S"
+    },
+    "Avatar Aang // Aang, Master of Elements + Clockspinning": {
+     "id": "112-7117",
+     "bracketTag": "S"
+    },
+    "High Alert + Sanctum Weaver": {
+     "id": "1355-4896",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Terra, Magical Adept // Esper Terra + The Fire Crystal": {
+     "id": "1305-6575-6633",
+     "bracketTag": "S"
+    },
+    "Ringing Strike Mastery + Sanctum Weaver": {
+     "id": "1355-7500",
+     "bracketTag": "S"
+    },
+    "Three Blind Mice + Vorinclex, Monstrous Raider + Yenna, Redtooth Regent": {
+     "id": "1887-3663-4679",
+     "bracketTag": "E"
+    },
+    "Ember Island Production + Terra, Magical Adept // Esper Terra": {
+     "id": "6575-7063",
+     "bracketTag": "P"
+    },
+    "Barbara Wright + Fires of Yavimaya + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-5223-6575",
+     "bracketTag": "S"
+    },
+    "Replenish + Resourceful Defense + Summon: Esper Valigarmanda": {
+     "id": "4153-6577-6622--114",
+     "bracketTag": "E"
+    },
+    "Barbara Wright + Fervor + Terra, Magical Adept // Esper Terra": {
+     "id": "969-1305-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Nahiri's Resolve + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-4742-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Terra, Magical Adept // Esper Terra + Tyvar, Jubilant Brawler": {
+     "id": "1305-4927-6575",
+     "bracketTag": "S"
+    },
+    "Lightning Greaves + Monk Gyatso + Sanctum Weaver": {
+     "id": "876-1355-7070",
+     "bracketTag": "E"
+    },
+    "Barbara Wright + Shang-Chi, Master of Kung Fu + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-7730",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Purphoros, Bronze-Blooded + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-3480-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Hammer of Purphoros + Terra, Magical Adept // Esper Terra": {
+     "id": "1115-1305-6575",
+     "bracketTag": "S"
+    },
+    "Dominion Saboteur + Terra, Magical Adept // Esper Terra": {
+     "id": "6575-7936",
+     "bracketTag": "P"
+    },
+    "Barbara Wright + Gimli's Reckless Might + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-7296",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Terra, Magical Adept // Esper Terra + Thousand-Year Elixir": {
+     "id": "1305-5295-6575",
+     "bracketTag": "S"
+    },
+    "Body of Research + One Ring to Rule Them All": {
+     "id": "189-648",
+     "bracketTag": "E"
+    },
+    "Barbara Wright + Estrid's Invocation + Heaven Sent + Widespread Thieving": {
+     "id": "947-1132-1305-4948",
+     "bracketTag": "E"
+    },
+    "Barbara Wright + Maelstrom Wanderer + Terra, Magical Adept // Esper Terra": {
+     "id": "955-1305-6575",
+     "bracketTag": "S"
+    },
+    "Estrid's Invocation + Second Wind + Yenna, Redtooth Regent": {
+     "id": "4056-4679-4948--82",
+     "bracketTag": "E"
+    },
+    "Barbara Wright + Terra, Magical Adept // Esper Terra + Urabrask the Hidden": {
+     "id": "647-1305-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Samut, Tyrant Smasher + Terra, Magical Adept // Esper Terra": {
+     "id": "206-1305-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Terra, Magical Adept // Esper Terra + Tuktuk Rubblefort": {
+     "id": "1305-4885-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Cyclops of Eternal Fury + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-4460-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Tannuk, Steadfast Second + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-6791",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Garna, the Bloodflame + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-4359-6575",
+     "bracketTag": "S"
+    },
+    "Clockspinning + Second Chance + Yuna, Hope of Spira": {
+     "id": "112-1530-6585",
+     "bracketTag": "R"
+    },
+    "Barbara Wright + Barbarian Class + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-7297",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Smellerbee, Rebel Fighter + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-7060",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Kratos, God of War + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-6968",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Obsidian Battle-Axe + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-3232-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Terra, Magical Adept // Esper Terra + Yarus, Roar of the Old Gods": {
+     "id": "1305-5434-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Lavaleaper + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-6575-7175",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Samut, Voice of Dissent + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-1753-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Dynaheir, Invoker Adept + Terra, Magical Adept // Esper Terra": {
+     "id": "1305-4785-6575",
+     "bracketTag": "S"
+    },
+    "Barbara Wright + Dragonlord Kolaghan + Terra, Magical Adept // Esper Terra": {
+     "id": "1251-1305-6575",
+     "bracketTag": "S"
+    },
+    "City of Death + Sigurd, Jarl of Ravensthorpe + There and Back Again + Time Sieve": {
+     "id": "974-1558-5737-5738",
+     "bracketTag": "R"
+    },
+    "Sigurd, Jarl of Ravensthorpe + There and Back Again + Three Blind Mice + Time Sieve": {
+     "id": "974-1558-3663-5737",
+     "bracketTag": "R"
+    }
+   },
+   "estimate_bracket": {
+    "bracketTag": "R",
+    "game_changers_flag_do_spellbook": [],
+    "mass_land_denial": [],
+    "extra_turn": [],
+    "combos": [
+     {
+      "combo": "Clash of the Eikons + Summon: Esper Valigarmanda + Terra, Magical Adept // Esper Terra",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": false,
+      "arguablyTwoCard": false,
+      "speed": 4,
+      "lock": false,
+      "tag": "S"
+     },
+     {
+      "combo": "Estrid's Invocation + Terra, Magical Adept // Esper Terra",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": true,
+      "arguablyTwoCard": true,
+      "speed": 4,
+      "lock": false,
+      "tag": "R"
+     },
+     {
+      "combo": "Terra, Magical Adept // Esper Terra + Yenna, Redtooth Regent",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": true,
+      "arguablyTwoCard": true,
+      "speed": 5,
+      "lock": false,
+      "tag": "R"
+     },
+     {
+      "combo": "Clockspinning + There and Back Again",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": true,
+      "arguablyTwoCard": true,
+      "speed": 2,
+      "lock": false,
+      "tag": "C"
+     },
+     {
+      "combo": "Terra, Magical Adept // Esper Terra + The Apprentice's Folly",
+      "relevant": true,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": true,
+      "arguablyTwoCard": true,
+      "speed": 4,
+      "lock": false,
+      "tag": "R"
+     },
+     {
+      "combo": "Barbara Wright + Three Blind Mice + Yenna, Redtooth Regent",
+      "relevant": false,
+      "borderlineRelevant": true,
+      "definitelyTwoCard": false,
+      "arguablyTwoCard": false,
+      "speed": 5,
+      "lock": false,
+      "tag": "E"
+     }
+    ]
+   }
+  }
+ },
+ "controles": {
+  "repo": {
+   "positivo_basalt_rings_apareceu": true,
+   "corte_generico_basalt_mind_stone_ausente": true,
+   "corte_clockspinning_tinha_o_combo_antes": true,
+   "corte_clockspinning_o_combo_sumiu": true
+  },
+  "template": {
+   "positivo_basalt_rings_apareceu": true,
+   "corte_generico_basalt_mind_stone_ausente": true,
+   "corte_clockspinning_tinha_o_combo_antes": true,
+   "corte_clockspinning_o_combo_sumiu": true
+  }
+ }
+}

@@ -1,0 +1,3 @@
+1. oracle-cache.json: 5456 cartas; game_changer=True em 59; iguais a lista oficial: True; game_changer ausente: 0
+2. tom-bombadil-wubrg/scryfall_oracle.json: 100 cartas; game_changer=True em 3 (Enlightened Tutor, Serra's Sanctum, Teferi's Protection); divergentes da lista oficial: nenhuma
+3. spellbook-todos-os-decks-2026-10-28/dados/resumo_todos.json: foto historica de 2026-10-28 (lista antiga de 53 cartas), tipo list com 46 entradas; NAO alterado de proposito (a rodada de 2026-12-14 esta em game-changers/2026-12-14-atualizacao-oficial/dados/spellbook/)

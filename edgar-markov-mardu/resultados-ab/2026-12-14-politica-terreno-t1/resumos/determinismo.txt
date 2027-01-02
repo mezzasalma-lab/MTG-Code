@@ -1,0 +1,2 @@
+edgar-markov-mardu         padrao       N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+edgar-markov-mardu         resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []

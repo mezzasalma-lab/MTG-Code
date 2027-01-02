@@ -1,0 +1,4 @@
+Bit-identidade do simulador da Prismatic Bridge: lista atual, simulador NOVO (arquivo vivo, com as candidatas registradas) x snapshot ANTERIOR (codigo/prismatic_bridge_goldfish_v1_antes.py, sha256 4114a8fce87c6d7d10dc48f64ca2da7c3e676d9afb9a1220324664435ed94241).
+Comando: python3 -I orquestracao/bitid_pb.py 20000 0   (sementes 3_000_000+i no modo padrao e 6_000_000+i na resiliencia, i = 0..19999, 10 turnos; compara o estado final inteiro, incluindo o estado do RNG)
+Resultado (bruto da execucao, 2026-12-16): checked 40000 diverge 0 {}
+Leitura: checked 40000 = 20000 x 2 modos; diverge 0 = nenhuma partida da lista atual mudou com o codigo novo (as candidatas so' chegam ao jogo por swap).

@@ -1,0 +1,82 @@
+LOTE N=10000 sementes 3000000..3009999, 10 turnos, modo padrao
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 6361 (63.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0182       0.0194      +0.0012 ±0.0007  
+   commander_cast_turn__ate_T3                  0.2575       0.2600      +0.0025 ±0.0031  
+  *commander_cast_turn__ate_T4                  0.6558       0.6453      -0.0105 ±0.0030  
+  *commander_cast_turn__ate_T5                  0.8267       0.8227      -0.0040 ±0.0018  
+   commander_cast_turn__ate_T6                  0.8994       0.8987      -0.0007 ±0.0012  
+   commander_cast_turn__nunca                   0.0149       0.0149      +0.0000 ±0.0004  
+  *tapped_land_first_plays_total                0.4056       0.6069      +0.2013 ±0.0096  
+  *tapped_land_skipped_for_play_total           0.3312       0.2844      -0.0468 ±0.0109  
+   len_battlefield                             26.3786      26.3911      +0.0125 ±0.0291  
+   len_hand                                     6.6900       6.6970      +0.0070 ±0.0324  
+  *clues                                        0.1981       0.1905      -0.0076 ±0.0042  
+  *bumbleflower_triggers_this_turn              3.9474       3.9654      +0.0180 ±0.0138  
+  *spells_cast_this_turn                        3.9678       3.9856      +0.0178 ±0.0138  
+  *tapped_land_this_turn                        0.6649       0.6326      -0.0323 ±0.0319  
+   opponent_forced_draws_total                 18.7939      18.8251      +0.0312 ±0.0352  
+   turn                                         9.7257       9.7280      +0.0023 ±0.0029  
+   commander_damage_dealt                      42.8089      42.3854      -0.4235 ±0.5387  
+   cards_drawn_this_turn                        5.7269       5.7056      -0.0213 ±0.0274  
+   len_graveyard                                5.5989       5.5900      -0.0089 ±0.0141  
+   recursion_events_total                       0.3271       0.3286      +0.0015 ±0.0026  
+   hand_size_no_max                             0.6430       0.6440      +0.0010 ±0.0018  
+   jolrael_overdrive_x                          0.0019       0.0022      +0.0003 ±0.0006  
+   library_emptied                              0.0015       0.0016      +0.0001 ±0.0002  
+   treasures                                    0.7746       0.7779      +0.0033 ±0.0081  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 5863 (58.6%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0182       0.0128      -0.0054 ±0.0015  
+  *commander_cast_turn__ate_T3                  0.2575       0.2524      -0.0051 ±0.0033  
+  *commander_cast_turn__ate_T4                  0.6558       0.6446      -0.0112 ±0.0031  
+  *commander_cast_turn__ate_T5                  0.8267       0.8226      -0.0041 ±0.0018  
+   commander_cast_turn__ate_T6                  0.8994       0.8985      -0.0009 ±0.0012  
+   commander_cast_turn__nunca                   0.0149       0.0149      +0.0000 ±0.0004  
+  *tapped_land_first_plays_total                0.4056       0.6783      +0.2727 ±0.0102  
+  *tapped_land_skipped_for_play_total           0.3312       0.1792      -0.1520 ±0.0115  
+   len_battlefield                             26.3786      26.3716      -0.0070 ±0.0353  
+   len_hand                                     6.6900       6.6902      +0.0002 ±0.0401  
+  *commander_uid                                7.0443       7.0155      -0.0288 ±0.0113  
+  *clues                                        0.1981       0.1895      -0.0086 ±0.0046  
+  *commander_damage_win                         0.3093       0.3158      +0.0065 ±0.0036  
+  *turn                                         9.7257       9.7316      +0.0059 ±0.0036  
+  *won_via_toad                                 0.0369       0.0347      -0.0022 ±0.0015  
+  *proxy_damage_total                         216.2533     214.1317      -2.1216 ±1.5171  
+  *counters_placed_total                       88.9598      87.8570      -1.1028 ±0.8374  
+  *bumbleflower_triggers_this_turn              3.9474       3.9671      +0.0197 ±0.0171  
+  *spells_cast_this_turn                        3.9678       3.9873      +0.0195 ±0.0171  
+  *treasures_created_total                      2.9384       2.9039      -0.0345 ±0.0305  
+  *simic_ascendancy_growth_counters            13.8957      13.4443      -0.4514 ±0.4350  
+   opponent_forced_draws_total                 18.7939      18.8316      +0.0377 ±0.0434  
+   len_graveyard                                5.5989       5.5855      -0.0134 ±0.0162  
+   len_first_counter_this_turn                  3.4810       3.4699      -0.0111 ±0.0143  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 7219 (72.2%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0182       0.0194      +0.0012 ±0.0007  
+   commander_cast_turn__ate_T3                  0.2575       0.2567      -0.0008 ±0.0024  
+  *commander_cast_turn__ate_T4                  0.6558       0.6460      -0.0098 ±0.0024  
+  *commander_cast_turn__ate_T5                  0.8267       0.8245      -0.0022 ±0.0015  
+   commander_cast_turn__ate_T6                  0.8994       0.8997      +0.0003 ±0.0010  
+   commander_cast_turn__nunca                   0.0149       0.0148      -0.0001 ±0.0002  
+  *tapped_land_first_plays_total                0.4056       0.4405      +0.0349 ±0.0079  
+  *tapped_land_skipped_for_play_total           0.3312       0.5160      +0.1848 ±0.0090  
+  *len_battlefield                             26.3786      26.3332      -0.0454 ±0.0247  
+   len_hand                                     6.6900       6.6688      -0.0212 ±0.0297  
+  *opponent_forced_draws_total                 18.7939      18.7252      -0.0687 ±0.0291  
+  *commander_uid                                7.0443       7.0598      +0.0155 ±0.0076  
+  *clues                                        0.1981       0.2053      +0.0072 ±0.0037  
+  *next_uid                                    27.6952      27.6492      -0.0460 ±0.0251  
+  *proxy_damage_total                         216.2533     214.7633      -1.4900 ±0.8281  
+  *cards_drawn_extra                           26.4450      26.3711      -0.0739 ±0.0446  
+  *len_library                                 62.2859      62.3596      +0.0737 ±0.0464  
+  *commander_damage_dealt                      42.8089      42.0779      -0.7310 ±0.4775  
+  *counters_placed_total                       88.9598      88.2943      -0.6655 ±0.4430  
+  *turn                                         9.7257       9.7295      +0.0038 ±0.0026  
+  *len_graveyard                                5.5989       5.5821      -0.0168 ±0.0118  
+  *interaction_plays                            3.5611       3.5529      -0.0082 ±0.0065  
+  *lands_played_this_turn                       0.8850       0.8828      -0.0022 ±0.0020  
+  *won_via_ascendancy                           0.2288       0.2270      -0.0018 ±0.0017  

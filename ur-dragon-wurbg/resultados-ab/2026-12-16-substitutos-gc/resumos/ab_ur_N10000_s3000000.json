@@ -1,0 +1,4690 @@
+{
+ "padrao": {
+  "carnelian_orb_of_dragonkind": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0001,
+     0.000518589483026016
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0025,
+     0.0015047821892033725
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0214,
+     0.0034700954226972295
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0272,
+     0.004086236018401263
+    ],
+    "commander_cast_turn__nunca": [
+     0.0154,
+     0.002878264938344893
+    ],
+    "color_screw_turns": [
+     -0.051,
+     0.015493443404190428
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0123,
+     0.0030960062918372615
+    ],
+    "base_mana_T3": [
+     -0.0363,
+     0.008887316729444547
+    ],
+    "base_mana_T4": [
+     -0.0523,
+     0.010478089044697173
+    ],
+    "base_mana_T5": [
+     -0.0873,
+     0.013097191106305483
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0098,
+     0.002471897307986342
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0281,
+     0.004254378614573415
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0046,
+     0.0027426555362165036
+    ],
+    "life": [
+     0.5076,
+     0.1005194793634127
+    ]
+   },
+   "iguais": 5150,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8323,
+    "fetches_cracked_total": 1.3365,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "chromatic_lantern": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.000438251790713063
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0024,
+     0.0015426656216179877
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.023,
+     0.003455058480389339
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0291,
+     0.004123348841774984
+    ],
+    "commander_cast_turn__nunca": [
+     0.0145,
+     0.002886722653246701
+    ],
+    "color_screw_turns": [
+     -0.0783,
+     0.0166154481314607
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0177,
+     0.00321997691586972
+    ],
+    "base_mana_T3": [
+     -0.0348,
+     0.008891782343991855
+    ],
+    "base_mana_T4": [
+     -0.0492,
+     0.010463680987089578
+    ],
+    "base_mana_T5": [
+     -0.0863,
+     0.013262960982488123
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0119,
+     0.002537429202380967
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.036,
+     0.00443103555025287
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.005,
+     0.0026425000057952812
+    ],
+    "life": [
+     0.4486,
+     0.10037722570080497
+    ]
+   },
+   "iguais": 5179,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8319,
+    "fetches_cracked_total": 1.3321,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "city_of_brass": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0028,
+     0.00123845935086961
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0214,
+     0.0030955924078656678
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0241,
+     0.0034242407293964138
+    ],
+    "commander_cast_turn__nunca": [
+     0.0102,
+     0.002277087285602075
+    ],
+    "color_screw_turns": [
+     -0.1215,
+     0.015657953735770173
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0275,
+     0.0032412074204768593
+    ],
+    "base_mana_T3": [
+     -0.0528,
+     0.00542533600919623
+    ],
+    "base_mana_T4": [
+     -0.0929,
+     0.0069595788139891635
+    ],
+    "base_mana_T5": [
+     -0.1208,
+     0.008339229082581265
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0085,
+     0.0021674598561963777
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0205,
+     0.0033881783800847214
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0032,
+     0.0020360276870598415
+    ],
+    "life": [
+     0.3051,
+     0.09530756410472337
+    ]
+   },
+   "iguais": 8286,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8302,
+    "fetches_cracked_total": 1.3271,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "commander_s_sphere": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.000438251790713063
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0027,
+     0.0015299704423796742
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0232,
+     0.0034656483943815404
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0292,
+     0.004146307393826513
+    ],
+    "commander_cast_turn__nunca": [
+     0.0149,
+     0.0029124437971035817
+    ],
+    "color_screw_turns": [
+     -0.0755,
+     0.0164063803714192
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0168,
+     0.003203891567097328
+    ],
+    "base_mana_T3": [
+     -0.0349,
+     0.008893791948990216
+    ],
+    "base_mana_T4": [
+     -0.0509,
+     0.010444015615490895
+    ],
+    "base_mana_T5": [
+     -0.102,
+     0.013457696620143877
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0122,
+     0.00254444277681862
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0376,
+     0.0045204058850214475
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0059,
+     0.0027626390657957446
+    ],
+    "life": [
+     0.4245,
+     0.11220580957477307
+    ]
+   },
+   "iguais": 5150,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8258,
+    "fetches_cracked_total": 1.3337,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.2369,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "crucible_of_the_spirit_dragon": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0004,
+     0.000391941189707868
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0035,
+     0.0011575785238176631
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0226,
+     0.002939443905137015
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0249,
+     0.0032136038466756196
+    ],
+    "commander_cast_turn__nunca": [
+     0.0109,
+     0.002181016651418181
+    ],
+    "color_screw_turns": [
+     -0.0185,
+     0.007206066470648043
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0017,
+     0.0018695173941765595
+    ],
+    "base_mana_T3": [
+     -0.0773,
+     0.0069168053907335955
+    ],
+    "base_mana_T4": [
+     -0.1379,
+     0.009397920622435718
+    ],
+    "base_mana_T5": [
+     -0.188,
+     0.011372893353510487
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0097,
+     0.0020563203133079954
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0231,
+     0.003254376050604459
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0031,
+     0.001968936741896336
+    ],
+    "life": [
+     0.579,
+     0.08742819139330878
+    ]
+   },
+   "iguais": 8174,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8291,
+    "fetches_cracked_total": 1.3263,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.1306,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "dragonstorm_globe": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.000438251790713063
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0027,
+     0.0015299704423796742
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0231,
+     0.003460358043639273
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0286,
+     0.004138640999329627
+    ],
+    "commander_cast_turn__nunca": [
+     0.0144,
+     0.002880253143079063
+    ],
+    "color_screw_turns": [
+     -0.076,
+     0.016416028522125682
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0172,
+     0.003191058819771131
+    ],
+    "base_mana_T3": [
+     -0.0349,
+     0.008893791948990216
+    ],
+    "base_mana_T4": [
+     -0.05,
+     0.01045855105303851
+    ],
+    "base_mana_T5": [
+     -0.0873,
+     0.013295168798662861
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0112,
+     0.0025310747921703848
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0325,
+     0.004411037148434877
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0064,
+     0.002741268367312139
+    ],
+    "life": [
+     0.5172,
+     0.1029361367010123
+    ]
+   },
+   "iguais": 5135,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8277,
+    "fetches_cracked_total": 1.3321,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 26.6643,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "fellwar_stone": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.000438251790713063
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0019,
+     0.0015051191716180076
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0162,
+     0.0033572971560496996
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0217,
+     0.004056461066648923
+    ],
+    "commander_cast_turn__nunca": [
+     0.0112,
+     0.0026785698503575227
+    ],
+    "color_screw_turns": [
+     -0.0973,
+     0.017099343982447487
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0223,
+     0.003440109374547688
+    ],
+    "base_mana_T3": [
+     0.0,
+     0.009016450833812818
+    ],
+    "base_mana_T4": [
+     -0.0316,
+     0.010017643460837026
+    ],
+    "base_mana_T5": [
+     -0.0668,
+     0.01257120986275153
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0082,
+     0.0024896146086673676
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0232,
+     0.004086311235766502
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0039,
+     0.002439104722963932
+    ],
+    "life": [
+     0.4831,
+     0.1731046374468719
+    ]
+   },
+   "iguais": 5085,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8426,
+    "fetches_cracked_total": 1.3356,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "forbidden_orchard": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0028,
+     0.00123845935086961
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0214,
+     0.0030955924078656678
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0241,
+     0.0034242407293964138
+    ],
+    "commander_cast_turn__nunca": [
+     0.0101,
+     0.0022856785143644115
+    ],
+    "color_screw_turns": [
+     -0.1215,
+     0.015657953735770173
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0275,
+     0.0032412074204768593
+    ],
+    "base_mana_T3": [
+     -0.0528,
+     0.00542533600919623
+    ],
+    "base_mana_T4": [
+     -0.0929,
+     0.0069595788139891635
+    ],
+    "base_mana_T5": [
+     -0.1208,
+     0.008339229082581265
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0085,
+     0.0021674598561963777
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0205,
+     0.0033881783800847214
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0032,
+     0.0020360276870598415
+    ],
+    "life": [
+     0.6404,
+     0.09880699851179515
+    ]
+   },
+   "iguais": 8166,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8302,
+    "fetches_cracked_total": 1.3271,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.8611,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "frontier_bivouac": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0039,
+     0.0013126496986336955
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0248,
+     0.003267252320738748
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0296,
+     0.0036734893258021967
+    ],
+    "commander_cast_turn__nunca": [
+     0.0119,
+     0.0024291293027167023
+    ],
+    "color_screw_turns": [
+     -0.0972,
+     0.01448553750695108
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0199,
+     0.0030807846276220247
+    ],
+    "base_mana_T3": [
+     -0.078,
+     0.007204953413823683
+    ],
+    "base_mana_T4": [
+     -0.1134,
+     0.00835609896239788
+    ],
+    "base_mana_T5": [
+     -0.1429,
+     0.00970752444743199
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0102,
+     0.002243088749540203
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0262,
+     0.0036729517104131253
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0047,
+     0.0020443277215709123
+    ],
+    "life": [
+     0.6516,
+     0.10246311317106498
+    ]
+   },
+   "iguais": 8178,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8282,
+    "fetches_cracked_total": 1.3251,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "island": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0035,
+     0.0011903057265981196
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0231,
+     0.0030971030959848133
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0263,
+     0.0035177239527542205
+    ],
+    "commander_cast_turn__nunca": [
+     0.0106,
+     0.0024550288183746247
+    ],
+    "color_screw_turns": [
+     -0.0369,
+     0.010823901680408905
+    ],
+    "first_color_screw_turn__nunca": [
+     0.006,
+     0.0024137076953276364
+    ],
+    "base_mana_T3": [
+     -0.0555,
+     0.005446806948166334
+    ],
+    "base_mana_T4": [
+     -0.0964,
+     0.006955090640313862
+    ],
+    "base_mana_T5": [
+     -0.1257,
+     0.008842182433122382
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0092,
+     0.0021033742215572555
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0254,
+     0.003757812056176434
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0032,
+     0.0024630064639956117
+    ],
+    "life": [
+     0.6853,
+     0.10482743399872703
+    ]
+   },
+   "iguais": 6378,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8347,
+    "fetches_cracked_total": 1.3253,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "maelstrom_of_the_spirit_dragon": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0033,
+     0.0011905251919313855
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0222,
+     0.003055940520174809
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0278,
+     0.0034637300022017903
+    ],
+    "commander_cast_turn__nunca": [
+     0.0137,
+     0.0024412711832361043
+    ],
+    "color_screw_turns": [
+     -0.0327,
+     0.008139263253773735
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0059,
+     0.0020242403872353034
+    ],
+    "base_mana_T3": [
+     -0.0582,
+     0.005104268335141062
+    ],
+    "base_mana_T4": [
+     -0.0977,
+     0.006575966980435104
+    ],
+    "base_mana_T5": [
+     -0.1376,
+     0.009064605422496147
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0081,
+     0.0022205747809150144
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0196,
+     0.003496225887145365
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.002,
+     0.0025553544457930615
+    ],
+    "life": [
+     0.6318,
+     0.10358413971183804
+    ]
+   },
+   "iguais": 8196,
+   "uso": {
+    "maelstrom_tutors_total": 0.0707,
+    "tutors_used_total": 0.886,
+    "fetches_cracked_total": 1.3245,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "maelstrom_sem_tutor": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0032,
+     0.0012066564563206704
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0216,
+     0.003019660601030278
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0261,
+     0.0033847203724384624
+    ],
+    "commander_cast_turn__nunca": [
+     0.0114,
+     0.00225794782916699
+    ],
+    "color_screw_turns": [
+     -0.0344,
+     0.008115294339863605
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0061,
+     0.002004940743547927
+    ],
+    "base_mana_T3": [
+     -0.0581,
+     0.005085855312022304
+    ],
+    "base_mana_T4": [
+     -0.0964,
+     0.00646853249799889
+    ],
+    "base_mana_T5": [
+     -0.1274,
+     0.00832451662236911
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0089,
+     0.0021310863049824914
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0231,
+     0.003335991796531678
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0026,
+     0.0020737466385535364
+    ],
+    "life": [
+     0.6172,
+     0.099590464090491
+    ]
+   },
+   "iguais": 8256,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8271,
+    "fetches_cracked_total": 1.3267,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "mox_jasper": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0004801079919855499
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0029,
+     0.001370890640611005
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0212,
+     0.0033808457730890567
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0255,
+     0.004047958319530435
+    ],
+    "commander_cast_turn__nunca": [
+     0.0142,
+     0.0028672663111768883
+    ],
+    "color_screw_turns": [
+     -0.0405,
+     0.015432081404452458
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0097,
+     0.002920868968843573
+    ],
+    "base_mana_T3": [
+     -0.0657,
+     0.008610688683117033
+    ],
+    "base_mana_T4": [
+     -0.0983,
+     0.010956178346576702
+    ],
+    "base_mana_T5": [
+     -0.1058,
+     0.013608309294904588
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0074,
+     0.002347641058648878
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0255,
+     0.0040002210109959776
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0023,
+     0.002486676929119459
+    ],
+    "life": [
+     0.5451,
+     0.18153340154447067
+    ]
+   },
+   "iguais": 4610,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8424,
+    "fetches_cracked_total": 1.3367,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "raugrin_triome": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0005,
+     0.0004381816521900839
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0038,
+     0.0012980466948928349
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.027,
+     0.0034102888978848555
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0327,
+     0.00390205793898757
+    ],
+    "commander_cast_turn__nunca": [
+     0.0144,
+     0.002614556209534858
+    ],
+    "color_screw_turns": [
+     -0.0819,
+     0.014725442757650477
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0177,
+     0.0033828991877221863
+    ],
+    "base_mana_T3": [
+     -0.1045,
+     0.008133338052656355
+    ],
+    "base_mana_T4": [
+     -0.1302,
+     0.009089614206457952
+    ],
+    "base_mana_T5": [
+     -0.1573,
+     0.010785112404539781
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0109,
+     0.0023830463363904903
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0278,
+     0.004008731567276343
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0049,
+     0.0024541170688169595
+    ],
+    "life": [
+     0.7291,
+     0.10650876278844607
+    ]
+   },
+   "iguais": 7006,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8257,
+    "fetches_cracked_total": 1.325,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "reflecting_pool": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0033,
+     0.0011905251919313855
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0219,
+     0.0030504812023608007
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0253,
+     0.0033756911225192783
+    ],
+    "commander_cast_turn__nunca": [
+     0.012,
+     0.00227371368852671
+    ],
+    "color_screw_turns": [
+     -0.0609,
+     0.010807077997492403
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0116,
+     0.0025755299970834328
+    ],
+    "base_mana_T3": [
+     -0.0597,
+     0.0054860306997759215
+    ],
+    "base_mana_T4": [
+     -0.0966,
+     0.006689319143938413
+    ],
+    "base_mana_T5": [
+     -0.1265,
+     0.00815499123409724
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0092,
+     0.0021033742215572555
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0232,
+     0.0034097683753647207
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0024,
+     0.002073839270370762
+    ],
+    "life": [
+     0.6347,
+     0.1019689175994393
+    ]
+   },
+   "iguais": 8255,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.826,
+    "fetches_cracked_total": 1.3268,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "scrubland": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0033,
+     0.0011905251919313855
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.022,
+     0.0031310073268339803
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0264,
+     0.00356624952295349
+    ],
+    "commander_cast_turn__nunca": [
+     0.0128,
+     0.0024194438609853393
+    ],
+    "color_screw_turns": [
+     -0.015,
+     0.010445226003999506
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0029,
+     0.002607121194438849
+    ],
+    "base_mana_T3": [
+     -0.057,
+     0.00621542720281811
+    ],
+    "base_mana_T4": [
+     -0.0963,
+     0.007479933033752304
+    ],
+    "base_mana_T5": [
+     -0.1308,
+     0.009124279593776735
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0097,
+     0.0021831928496360256
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0246,
+     0.003656244322615033
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0028,
+     0.0021103766380803817
+    ],
+    "life": [
+     0.706,
+     0.1012063043581979
+    ]
+   },
+   "iguais": 7676,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8306,
+    "fetches_cracked_total": 1.3257,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "spire_garden": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0031,
+     0.001222571752728263
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0206,
+     0.0030852490561661078
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0241,
+     0.003321726571700584
+    ],
+    "commander_cast_turn__nunca": [
+     0.0102,
+     0.002225894753654232
+    ],
+    "color_screw_turns": [
+     -0.0726,
+     0.012358402236898786
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0131,
+     0.002535156997998438
+    ],
+    "base_mana_T3": [
+     -0.0538,
+     0.005204625321968356
+    ],
+    "base_mana_T4": [
+     -0.0912,
+     0.006649401304130346
+    ],
+    "base_mana_T5": [
+     -0.1215,
+     0.008008571643056968
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0084,
+     0.0021587291820810125
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0204,
+     0.0033713594558958094
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0023,
+     0.002083124992546884
+    ],
+    "life": [
+     0.6599,
+     0.10319433323743912
+    ]
+   },
+   "iguais": 8251,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8311,
+    "fetches_cracked_total": 1.327,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "unclaimed_territory": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0032,
+     0.0012066564563206704
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0216,
+     0.003019660601030278
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0261,
+     0.0033847203724384624
+    ],
+    "commander_cast_turn__nunca": [
+     0.0114,
+     0.00225794782916699
+    ],
+    "color_screw_turns": [
+     -0.0344,
+     0.008115294339863605
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0061,
+     0.002004940743547927
+    ],
+    "base_mana_T3": [
+     -0.0581,
+     0.005085855312022304
+    ],
+    "base_mana_T4": [
+     -0.0964,
+     0.00646853249799889
+    ],
+    "base_mana_T5": [
+     -0.1274,
+     0.00832451662236911
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0089,
+     0.0021310863049824914
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0231,
+     0.003335991796531678
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0026,
+     0.0020737466385535364
+    ],
+    "life": [
+     0.6172,
+     0.099590464090491
+    ]
+   },
+   "iguais": 8256,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8271,
+    "fetches_cracked_total": 1.3267,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "wastes": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0035,
+     0.0011575785238176631
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0225,
+     0.0029592774003586123
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0259,
+     0.003246267311166096
+    ],
+    "commander_cast_turn__nunca": [
+     0.0123,
+     0.0022131502969802348
+    ],
+    "color_screw_turns": [
+     -0.0111,
+     0.007044822112605813
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0019,
+     0.0018278783592815013
+    ],
+    "base_mana_T3": [
+     -0.0584,
+     0.005073188050338703
+    ],
+    "base_mana_T4": [
+     -0.0973,
+     0.006484124787589001
+    ],
+    "base_mana_T5": [
+     -0.1292,
+     0.008046133322518611
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0093,
+     0.0020382672677903392
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.024,
+     0.0032812766597243464
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0024,
+     0.0019983619750831793
+    ],
+    "life": [
+     0.6237,
+     0.09829358633034492
+    ]
+   },
+   "iguais": 8256,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.8308,
+    "fetches_cracked_total": 1.326,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  }
+ },
+ "padrao_vs_wastes": {
+  "carnelian_orb_of_dragonkind": {
+   "commander_cast_turn__ate_T3": [
+    0.0002,
+    0.000392
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.001,
+    0.0010734109469844764
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0011,
+    0.0026659343365860867
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0013,
+    0.003544381332969599
+   ],
+   "commander_cast_turn__nunca": [
+    0.0031,
+    0.0028194352526551116
+   ],
+   "color_screw_turns": [
+    -0.0399,
+    0.014551110573433633
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0104,
+    0.002991435796271135
+   ],
+   "base_mana_T4": [
+    0.045,
+    0.008641676218002249
+   ],
+   "base_mana_T5": [
+    0.0419,
+    0.010583519922586963
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0005,
+    0.001828231441317073
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0041,
+    0.0040779079444882484
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0022,
+    0.002478974626154877
+   ],
+   "life": [
+    -0.1161,
+    0.11818988034289545
+   ]
+  },
+  "chromatic_lantern": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0011,
+    0.0011257841291253572
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0005,
+    0.0026515533246577088
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0032,
+    0.0035816606526725965
+   ],
+   "commander_cast_turn__nunca": [
+    0.0022,
+    0.0028401245212718463
+   ],
+   "color_screw_turns": [
+    -0.0672,
+    0.015801407132035275
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0158,
+    0.0031331147343169287
+   ],
+   "base_mana_T4": [
+    0.0481,
+    0.008708360301245787
+   ],
+   "base_mana_T5": [
+    0.0429,
+    0.010836693752595794
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0026,
+    0.0018380285398467916
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.012,
+    0.004104802784615853
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0026,
+    0.002416033691876011
+   ],
+   "life": [
+    -0.1751,
+    0.11712408148457243
+   ]
+  },
+  "city_of_brass": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0007,
+    0.000587869305740709
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0011,
+    0.001426809989127672
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0018,
+    0.001752809902943153
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0021,
+    0.001284662948126484
+   ],
+   "color_screw_turns": [
+    -0.1104,
+    0.014623590167716659
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0256,
+    0.0031081394684755624
+   ],
+   "base_mana_T4": [
+    0.0044,
+    0.0031593861483654455
+   ],
+   "base_mana_T5": [
+    0.0084,
+    0.003756513384733371
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0008,
+    0.0010734753711833605
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0035,
+    0.001988098914473164
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0008,
+    0.0010734753711833605
+   ],
+   "life": [
+    -0.3186,
+    0.03718349853984649
+   ]
+  },
+  "commander_s_sphere": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0008,
+    0.0010734753711833605
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0007,
+    0.0026515359371282504
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0033,
+    0.003597680200890956
+   ],
+   "commander_cast_turn__nunca": [
+    0.0026,
+    0.002826434140643496
+   ],
+   "color_screw_turns": [
+    -0.0644,
+    0.015555975990637879
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0149,
+    0.00311637029487535
+   ],
+   "base_mana_T4": [
+    0.0464,
+    0.00864772138744765
+   ],
+   "base_mana_T5": [
+    0.0272,
+    0.010686762079974241
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0029,
+    0.001827373838029425
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0136,
+    0.0042319528245091395
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0035,
+    0.0025015450850986633
+   ],
+   "life": [
+    -0.1992,
+    0.11397783568764763
+   ]
+  },
+  "crucible_of_the_spirit_dragon": {
+   "commander_cast_turn__ate_T3": [
+    -0.0001,
+    0.000196
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0001,
+    0.0008081667351154555
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.001,
+    0.0012701374590635816
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0014,
+    0.0012998923103095272
+   ],
+   "color_screw_turns": [
+    -0.0074,
+    0.003334773675970679
+   ],
+   "first_color_screw_turn__nunca": [
+    -0.0002,
+    0.0006198250171662891
+   ],
+   "base_mana_T4": [
+    -0.0406,
+    0.003937389531914845
+   ],
+   "base_mana_T5": [
+    -0.0588,
+    0.004701889048633811
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0004,
+    0.000554343994399157
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0009,
+    0.0015054764947841713
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0007,
+    0.0008542767352995441
+   ],
+   "life": [
+    -0.0447,
+    0.045489909242928735
+   ]
+  },
+  "dragonstorm_globe": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0008,
+    0.0010734753711833605
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0006,
+    0.002658780286834805
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0027,
+    0.0036085351080684547
+   ],
+   "commander_cast_turn__nunca": [
+    0.0021,
+    0.0028333818414865946
+   ],
+   "color_screw_turns": [
+    -0.0649,
+    0.01557122373287514
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0153,
+    0.003103269729479116
+   ],
+   "base_mana_T4": [
+    0.0473,
+    0.008674684068481618
+   ],
+   "base_mana_T5": [
+    0.0419,
+    0.01083819687556705
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0019,
+    0.0018898831572969857
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0085,
+    0.004168504537961821
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.004,
+    0.0024781096712523185
+   ],
+   "life": [
+    -0.1065,
+    0.11883587457392053
+   ]
+  },
+  "fellwar_stone": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0016,
+    0.0011756405758038243
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0063,
+    0.0028037151730297334
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0042,
+    0.0036450635202156132
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0011,
+    0.002636954022930985
+   ],
+   "color_screw_turns": [
+    -0.0862,
+    0.01625309627373961
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0204,
+    0.0033713594558958094
+   ],
+   "base_mana_T4": [
+    0.0657,
+    0.008721522326794198
+   ],
+   "base_mana_T5": [
+    0.0624,
+    0.010662397002052723
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0011,
+    0.0019501537058261933
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0008,
+    0.0039005142659339002
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0015,
+    0.0022603040807496998
+   ],
+   "life": [
+    -0.1406,
+    0.18352425133999428
+   ]
+  },
+  "forbidden_orchard": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0007,
+    0.000587869305740709
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0011,
+    0.001426809989127672
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0018,
+    0.001752809902943153
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0022,
+    0.001299466631719605
+   ],
+   "color_screw_turns": [
+    -0.1104,
+    0.014623590167716659
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0256,
+    0.0031081394684755624
+   ],
+   "base_mana_T4": [
+    0.0044,
+    0.0031593861483654455
+   ],
+   "base_mana_T5": [
+    0.0084,
+    0.003756513384733371
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0008,
+    0.0010734753711833605
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0035,
+    0.001988098914473164
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0008,
+    0.0010734753711833605
+   ],
+   "life": [
+    0.0167,
+    0.032826937694543486
+   ]
+  },
+  "frontier_bivouac": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0004,
+    0.0006197878250617782
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0023,
+    0.001785165111424572
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0037,
+    0.002276273048537708
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0004,
+    0.0017087558395077703
+   ],
+   "color_screw_turns": [
+    -0.0861,
+    0.013498897557575842
+   ],
+   "first_color_screw_turn__nunca": [
+    0.018,
+    0.0029123125375604252
+   ],
+   "base_mana_T4": [
+    -0.0161,
+    0.004205805364763879
+   ],
+   "base_mana_T5": [
+    -0.0137,
+    0.0049319863603365585
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0009,
+    0.0012549511228060093
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0022,
+    0.002658456583196437
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0023,
+    0.001579638350804365
+   ],
+   "life": [
+    0.0279,
+    0.05393697386514536
+   ]
+  },
+  "island": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0,
+    0.00039201960147012253
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0006,
+    0.001142863209676295
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0004,
+    0.001639916908610529
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0017,
+    0.001343362289117862
+   ],
+   "color_screw_turns": [
+    -0.0258,
+    0.008851624645424496
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0041,
+    0.0018474056298377237
+   ],
+   "base_mana_T4": [
+    0.0009,
+    0.002487022991195673
+   ],
+   "base_mana_T5": [
+    0.0035,
+    0.003953753818452243
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0001,
+    0.0008081667351154555
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0014,
+    0.002182500258221683
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0008,
+    0.0017530948267983609
+   ],
+   "life": [
+    0.0616,
+    0.04091492936539055
+   ]
+  },
+  "maelstrom_of_the_spirit_dragon": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0002,
+    0.000392
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0003,
+    0.0009400115891725898
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0019,
+    0.0013432593260281859
+   ],
+   "commander_cast_turn__nunca": [
+    0.0014,
+    0.0013857269104361907
+   ],
+   "color_screw_turns": [
+    -0.0216,
+    0.005315207564483757
+   ],
+   "first_color_screw_turn__nunca": [
+    0.004,
+    0.0013270891290925624
+   ],
+   "base_mana_T4": [
+    -0.0004,
+    0.0011760326694798783
+   ],
+   "base_mana_T5": [
+    -0.0084,
+    0.0033796455244281282
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0012,
+    0.001036919635185381
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0044,
+    0.002163280527500783
+   ],
+   "bladewing_loop_turn__nunca": [
+    -0.0004,
+    0.0019403821898544293
+   ],
+   "life": [
+    0.0081,
+    0.042636679700792726
+   ]
+  },
+  "maelstrom_sem_tutor": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0003,
+    0.000438251790713063
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0009,
+    0.0008542047746177131
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0002,
+    0.0011087919442156655
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0009,
+    0.0009398644396488738
+   ],
+   "color_screw_turns": [
+    -0.0233,
+    0.005154614668705923
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0042,
+    0.001326851714076262
+   ],
+   "base_mana_T4": [
+    0.0009,
+    0.0009398644396488738
+   ],
+   "base_mana_T5": [
+    0.0018,
+    0.002479098609291583
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0004,
+    0.000784
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0009,
+    0.001223953690571529
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0002,
+    0.0007333910415610379
+   ],
+   "life": [
+    -0.0065,
+    0.020123799888992072
+   ]
+  },
+  "mox_jasper": {
+   "commander_cast_turn__ate_T3": [
+    0.0001,
+    0.0003394932752918632
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0006,
+    0.000876503581426126
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0013,
+    0.002343797795973629
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0004,
+    0.0033949802832288073
+   ],
+   "commander_cast_turn__nunca": [
+    0.0019,
+    0.002708653330104513
+   ],
+   "color_screw_turns": [
+    -0.0294,
+    0.014402861510976576
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0078,
+    0.0027398748871143193
+   ],
+   "base_mana_T4": [
+    -0.001,
+    0.008157375933363119
+   ],
+   "base_mana_T5": [
+    0.0234,
+    0.010560043977336474
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0019,
+    0.0017636950542609237
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0015,
+    0.0036194338880779432
+   ],
+   "bladewing_loop_turn__nunca": [
+    -0.0001,
+    0.0022942350598513187
+   ],
+   "life": [
+    -0.0786,
+    0.16431330093748617
+   ]
+  },
+  "raugrin_triome": {
+   "commander_cast_turn__ate_T3": [
+    -0.0002,
+    0.0002771719971995785
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0003,
+    0.000588
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0045,
+    0.002044500613420262
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0068,
+    0.002655463347545775
+   ],
+   "commander_cast_turn__nunca": [
+    0.0021,
+    0.0019498384654642906
+   ],
+   "color_screw_turns": [
+    -0.0708,
+    0.01382650633548998
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0158,
+    0.0032297252840049746
+   ],
+   "base_mana_T4": [
+    -0.0329,
+    0.00536857891237093
+   ],
+   "base_mana_T5": [
+    -0.0281,
+    0.006504170803890733
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0016,
+    0.0014664677300098752
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0038,
+    0.0031596852834909163
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0025,
+    0.002026948902213674
+   ],
+   "life": [
+    0.1054,
+    0.06152426003254046
+   ]
+  },
+  "reflecting_pool": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0002,
+    0.000392
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0006,
+    0.001037119696142356
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0006,
+    0.0014133978462369237
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0003,
+    0.0009800313626344692
+   ],
+   "color_screw_turns": [
+    -0.0498,
+    0.00899768168258725
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0097,
+    0.0022524852395910296
+   ],
+   "base_mana_T4": [
+    0.0007,
+    0.001969826333253345
+   ],
+   "base_mana_T5": [
+    0.0027,
+    0.002208284203972068
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0001,
+    0.0008081667351154555
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0008,
+    0.0015433030538528727
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0,
+    0.0009193674584475813
+   ],
+   "life": [
+    0.011,
+    0.04005837580316005
+   ]
+  },
+  "scrubland": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0002,
+    0.0004801079919855499
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0005,
+    0.0013720336029488353
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0005,
+    0.0018491267904037025
+   ],
+   "commander_cast_turn__nunca": [
+    0.0005,
+    0.001479809090218853
+   ],
+   "color_screw_turns": [
+    -0.0039,
+    0.00831794997313494
+   ],
+   "first_color_screw_turn__nunca": [
+    0.001,
+    0.002164910280739681
+   ],
+   "base_mana_T4": [
+    0.001,
+    0.003484291300765029
+   ],
+   "base_mana_T5": [
+    -0.0016,
+    0.004356422659963014
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0004,
+    0.001108771153911922
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0006,
+    0.0021649670691816685
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0004,
+    0.0014667820831220759
+   ],
+   "life": [
+    0.0823,
+    0.03918395599163407
+   ]
+  },
+  "spire_garden": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0004,
+    0.000554343994399157
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0019,
+    0.0012235141523857045
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0018,
+    0.001439939812723583
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0021,
+    0.001158878835088225
+   ],
+   "color_screw_turns": [
+    -0.0615,
+    0.010795100752657476
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0112,
+    0.0022240471236376303
+   ],
+   "base_mana_T4": [
+    0.0061,
+    0.0027624721775346747
+   ],
+   "base_mana_T5": [
+    0.0077,
+    0.0028701022459644587
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0009,
+    0.0009798902228744242
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0036,
+    0.0017296729353396048
+   ],
+   "bladewing_loop_turn__nunca": [
+    -0.0001,
+    0.0010184949148567993
+   ],
+   "life": [
+    0.0362,
+    0.037859279362832406
+   ]
+  },
+  "unclaimed_territory": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0003,
+    0.000438251790713063
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0009,
+    0.0008542047746177131
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0002,
+    0.0011087919442156655
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0009,
+    0.0009398644396488738
+   ],
+   "color_screw_turns": [
+    -0.0233,
+    0.005154614668705923
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0042,
+    0.001326851714076262
+   ],
+   "base_mana_T4": [
+    0.0009,
+    0.0009398644396488738
+   ],
+   "base_mana_T5": [
+    0.0018,
+    0.002479098609291583
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0004,
+    0.000784
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0009,
+    0.001223953690571529
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0002,
+    0.0007333910415610379
+   ],
+   "life": [
+    -0.0065,
+    0.020123799888992072
+   ]
+  }
+ },
+ "resiliencia": {
+  "carnelian_orb_of_dragonkind": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     0.0,
+     0.00048012399638550714
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0017,
+     0.0012848902178346558
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0153,
+     0.0032127620779660855
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0253,
+     0.00413296832413664
+    ],
+    "commander_cast_turn__nunca": [
+     0.0262,
+     0.0040032841315579635
+    ],
+    "color_screw_turns": [
+     -0.061,
+     0.016706647893829116
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0138,
+     0.003256923291164908
+    ],
+    "base_mana_T3": [
+     -0.0363,
+     0.008887316729444547
+    ],
+    "base_mana_T4": [
+     -0.0582,
+     0.010541114048815666
+    ],
+    "base_mana_T5": [
+     -0.0955,
+     0.012666233856518314
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0045,
+     0.001948277274525842
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0195,
+     0.004370612014917189
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0032,
+     0.00223397521609498
+    ],
+    "life": [
+     0.5101,
+     0.07384367935535495
+    ]
+   },
+   "iguais": 6534,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6434,
+    "fetches_cracked_total": 1.2522,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "chromatic_lantern": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.000392
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0019,
+     0.0013143461998245743
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0172,
+     0.003191058819771131
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0273,
+     0.004137372255250651
+    ],
+    "commander_cast_turn__nunca": [
+     0.0267,
+     0.004054471611887936
+    ],
+    "color_screw_turns": [
+     -0.0873,
+     0.017687413425737784
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0194,
+     0.003396326698935865
+    ],
+    "base_mana_T3": [
+     -0.0348,
+     0.008891782343991855
+    ],
+    "base_mana_T4": [
+     -0.0556,
+     0.010553788011256369
+    ],
+    "base_mana_T5": [
+     -0.0946,
+     0.01255458977692408
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0057,
+     0.0018664734163393246
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0267,
+     0.00439110559636589
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0044,
+     0.002180968208074676
+    ],
+    "life": [
+     0.4579,
+     0.07030887560453002
+    ]
+   },
+   "iguais": 6556,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6375,
+    "fetches_cracked_total": 1.2503,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "city_of_brass": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0022,
+     0.0011421099365256878
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0162,
+     0.00279529218784755
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.024,
+     0.0034524443192001973
+    ],
+    "commander_cast_turn__nunca": [
+     0.0191,
+     0.0032049364661682796
+    ],
+    "color_screw_turns": [
+     -0.1394,
+     0.01732628675174402
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0309,
+     0.0034702697975296914
+    ],
+    "base_mana_T3": [
+     -0.0528,
+     0.00542533600919623
+    ],
+    "base_mana_T4": [
+     -0.0926,
+     0.007116674005691868
+    ],
+    "base_mana_T5": [
+     -0.116,
+     0.007730443649358139
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0039,
+     0.0016025872066678611
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0183,
+     0.003633596147027896
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0029,
+     0.0017631721674326647
+    ],
+    "life": [
+     0.331,
+     0.08193593944086568
+    ]
+   },
+   "iguais": 8323,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6309,
+    "fetches_cracked_total": 1.2444,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "commander_s_sphere": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.000392
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0021,
+     0.001284662948126484
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0173,
+     0.003184825123096474
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0276,
+     0.004150515745843599
+    ],
+    "commander_cast_turn__nunca": [
+     0.0267,
+     0.004044984594239731
+    ],
+    "color_screw_turns": [
+     -0.0846,
+     0.01754307251748494
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0186,
+     0.0033753570640646293
+    ],
+    "base_mana_T3": [
+     -0.0349,
+     0.008893791948990216
+    ],
+    "base_mana_T4": [
+     -0.0571,
+     0.010505093840326196
+    ],
+    "base_mana_T5": [
+     -0.1051,
+     0.012682515579274557
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.006,
+     0.001896742998774568
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0286,
+     0.004373348957550775
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0039,
+     0.002242131941247927
+    ],
+    "life": [
+     0.4731,
+     0.08115060556804739
+    ]
+   },
+   "iguais": 6526,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6306,
+    "fetches_cracked_total": 1.2527,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.167,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "crucible_of_the_spirit_dragon": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0003,
+     0.00033944800499459334
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0024,
+     0.0009590950029702334
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0164,
+     0.002610026350471392
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0237,
+     0.00326450836590858
+    ],
+    "commander_cast_turn__nunca": [
+     0.0164,
+     0.002902735074630709
+    ],
+    "color_screw_turns": [
+     -0.0247,
+     0.008586256472154823
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0029,
+     0.0020643089283184225
+    ],
+    "base_mana_T3": [
+     -0.0773,
+     0.0069168053907335955
+    ],
+    "base_mana_T4": [
+     -0.1392,
+     0.009570887010377697
+    ],
+    "base_mana_T5": [
+     -0.1841,
+     0.011046455564046452
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0046,
+     0.0015407467554586786
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.019,
+     0.0034643865889135038
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0028,
+     0.0017956209541718723
+    ],
+    "life": [
+     0.6129,
+     0.08687293588818892
+    ]
+   },
+   "iguais": 8229,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6345,
+    "fetches_cracked_total": 1.2442,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.1526,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "dragonstorm_globe": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.000392
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.002,
+     0.0012696836494406648
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0172,
+     0.003178996179184669
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0273,
+     0.004155902855752844
+    ],
+    "commander_cast_turn__nunca": [
+     0.0257,
+     0.0039997292339600315
+    ],
+    "color_screw_turns": [
+     -0.0854,
+     0.017541583234378728
+    ],
+    "first_color_screw_turn__nunca": [
+     0.019,
+     0.0033745009950652805
+    ],
+    "base_mana_T3": [
+     -0.0349,
+     0.008893791948990216
+    ],
+    "base_mana_T4": [
+     -0.0566,
+     0.010511617278049083
+    ],
+    "base_mana_T5": [
+     -0.0943,
+     0.012605845936579492
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.005,
+     0.0018569277902174355
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0229,
+     0.004416775004971891
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0037,
+     0.002225061783320625
+    ],
+    "life": [
+     0.5022,
+     0.07542174715995424
+    ]
+   },
+   "iguais": 6522,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6353,
+    "fetches_cracked_total": 1.2501,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 12.1466,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "fellwar_stone": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.000392
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0015,
+     0.0012849858983179107
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0121,
+     0.003169884532785874
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0223,
+     0.004148870977342952
+    ],
+    "commander_cast_turn__nunca": [
+     0.0231,
+     0.003908731789317359
+    ],
+    "color_screw_turns": [
+     -0.1071,
+     0.01848975722952145
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0234,
+     0.0036802081114489103
+    ],
+    "base_mana_T3": [
+     0.0,
+     0.009016450833812818
+    ],
+    "base_mana_T4": [
+     -0.0396,
+     0.010162911400342579
+    ],
+    "base_mana_T5": [
+     -0.0765,
+     0.011958971416461114
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0044,
+     0.0019185585081187668
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.019,
+     0.004260181821814122
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0036,
+     0.001978343921280394
+    ],
+    "life": [
+     0.4956,
+     0.07549401036653518
+    ]
+   },
+   "iguais": 6503,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6435,
+    "fetches_cracked_total": 1.2539,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "forbidden_orchard": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0022,
+     0.0011421099365256878
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0162,
+     0.00279529218784755
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.024,
+     0.0034524443192001973
+    ],
+    "commander_cast_turn__nunca": [
+     0.0192,
+     0.003210695581055828
+    ],
+    "color_screw_turns": [
+     -0.1394,
+     0.01732628675174402
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0309,
+     0.0034702697975296914
+    ],
+    "base_mana_T3": [
+     -0.0528,
+     0.00542533600919623
+    ],
+    "base_mana_T4": [
+     -0.0926,
+     0.007116674005691868
+    ],
+    "base_mana_T5": [
+     -0.116,
+     0.007730443649358139
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0039,
+     0.0016025872066678611
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0183,
+     0.003633596147027896
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0029,
+     0.0017631721674326647
+    ],
+    "life": [
+     0.6411,
+     0.08552249434850669
+    ]
+   },
+   "iguais": 8204,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6308,
+    "fetches_cracked_total": 1.2445,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.8545,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "frontier_bivouac": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0029,
+     0.0011582155933745986
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0192,
+     0.0028961308697987905
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0296,
+     0.003735714380221413
+    ],
+    "commander_cast_turn__nunca": [
+     0.0217,
+     0.0034638381479323633
+    ],
+    "color_screw_turns": [
+     -0.1127,
+     0.01594077599326729
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0226,
+     0.0032616195753989246
+    ],
+    "base_mana_T3": [
+     -0.078,
+     0.007204953413823683
+    ],
+    "base_mana_T4": [
+     -0.113,
+     0.008522054417870734
+    ],
+    "base_mana_T5": [
+     -0.1375,
+     0.009201898200537175
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.005,
+     0.00168328944223346
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0222,
+     0.0037960758165190107
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0036,
+     0.0017950731225082489
+    ],
+    "life": [
+     0.624,
+     0.08901914956198398
+    ]
+   },
+   "iguais": 8210,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6316,
+    "fetches_cracked_total": 1.2431,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "island": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0027,
+     0.0010171209009221614
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0167,
+     0.002801028060091391
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0249,
+     0.003543388282202762
+    ],
+    "commander_cast_turn__nunca": [
+     0.0187,
+     0.0033694483833174803
+    ],
+    "color_screw_turns": [
+     -0.0459,
+     0.012455388614609906
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0069,
+     0.0027756254343940584
+    ],
+    "base_mana_T3": [
+     -0.0555,
+     0.005446806948166334
+    ],
+    "base_mana_T4": [
+     -0.0963,
+     0.007078812203175105
+    ],
+    "base_mana_T5": [
+     -0.1204,
+     0.007916074633185301
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0046,
+     0.0016138214326131737
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0208,
+     0.003879180044981431
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0027,
+     0.002045717959494167
+    ],
+    "life": [
+     0.6622,
+     0.08844689214041684
+    ]
+   },
+   "iguais": 6972,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6369,
+    "fetches_cracked_total": 1.2453,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "maelstrom_of_the_spirit_dragon": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0027,
+     0.001054217534980853
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0173,
+     0.002730150568340981
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0272,
+     0.0034321400064831866
+    ],
+    "commander_cast_turn__nunca": [
+     0.0245,
+     0.003366564619271933
+    ],
+    "color_screw_turns": [
+     -0.0419,
+     0.009740412949502843
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0075,
+     0.0023062408535726425
+    ],
+    "base_mana_T3": [
+     -0.0582,
+     0.005104268335141062
+    ],
+    "base_mana_T4": [
+     -0.0976,
+     0.006700962492674677
+    ],
+    "base_mana_T5": [
+     -0.1334,
+     0.008357570135407588
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0038,
+     0.0016382433011342887
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0171,
+     0.0037707104901013038
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0027,
+     0.002082940550696004
+    ],
+    "life": [
+     0.5983,
+     0.0928741867347099
+    ]
+   },
+   "iguais": 8249,
+   "uso": {
+    "maelstrom_tutors_total": 0.0782,
+    "tutors_used_total": 0.7151,
+    "fetches_cracked_total": 1.2416,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "maelstrom_sem_tutor": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0026,
+     0.0010723796334357627
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0166,
+     0.002696430964143981
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0251,
+     0.003341952157470582
+    ],
+    "commander_cast_turn__nunca": [
+     0.0195,
+     0.00310660075594301
+    ],
+    "color_screw_turns": [
+     -0.0429,
+     0.009675413658203237
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0081,
+     0.0022549127977756827
+    ],
+    "base_mana_T3": [
+     -0.0581,
+     0.005085855312022304
+    ],
+    "base_mana_T4": [
+     -0.0963,
+     0.006595556791245048
+    ],
+    "base_mana_T5": [
+     -0.1221,
+     0.007535336445304509
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0049,
+     0.001527869679316825
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0189,
+     0.0035031941772251697
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0032,
+     0.0017520425699499118
+    ],
+    "life": [
+     0.612,
+     0.08460237134432882
+    ]
+   },
+   "iguais": 8301,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6328,
+    "fetches_cracked_total": 1.2438,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "mox_jasper": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0001,
+     0.0004382868557654834
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0018,
+     0.0011755294588188146
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.016,
+     0.0031080999128900045
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0259,
+     0.0040659250860143135
+    ],
+    "commander_cast_turn__nunca": [
+     0.0256,
+     0.0039467944741349405
+    ],
+    "color_screw_turns": [
+     -0.0465,
+     0.01651535533181692
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0107,
+     0.003098288795600903
+    ],
+    "base_mana_T3": [
+     -0.0657,
+     0.008610688683117033
+    ],
+    "base_mana_T4": [
+     -0.1038,
+     0.01098049562897895
+    ],
+    "base_mana_T5": [
+     -0.1145,
+     0.013224340538502017
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0042,
+     0.0018782566923666855
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.022,
+     0.004281636579764812
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.003,
+     0.002091985707508548
+    ],
+    "life": [
+     0.5479,
+     0.09661693813575274
+    ]
+   },
+   "iguais": 6278,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6445,
+    "fetches_cracked_total": 1.2522,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "raugrin_triome": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0004,
+     0.000391941189707868
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0028,
+     0.0011747775090712206
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0199,
+     0.0030431422690842093
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0295,
+     0.003970335642802966
+    ],
+    "commander_cast_turn__nunca": [
+     0.0259,
+     0.0037411278024311614
+    ],
+    "color_screw_turns": [
+     -0.0981,
+     0.016268534676007255
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0204,
+     0.0035705992343427776
+    ],
+    "base_mana_T3": [
+     -0.1045,
+     0.008133338052656355
+    ],
+    "base_mana_T4": [
+     -0.1301,
+     0.009251454747221865
+    ],
+    "base_mana_T5": [
+     -0.1482,
+     0.009918110637286788
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0053,
+     0.0017610267082320786
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0239,
+     0.004108207845712088
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0037,
+     0.002045116891502779
+    ],
+    "life": [
+     0.7261,
+     0.09223230455630378
+    ]
+   },
+   "iguais": 7231,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6279,
+    "fetches_cracked_total": 1.244,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "reflecting_pool": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0027,
+     0.0010900524276517634
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0163,
+     0.0027604909999230324
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0242,
+     0.003395801773450337
+    ],
+    "commander_cast_turn__nunca": [
+     0.019,
+     0.0031629326034971765
+    ],
+    "color_screw_turns": [
+     -0.0742,
+     0.012046143627536138
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0143,
+     0.002764746553293881
+    ],
+    "base_mana_T3": [
+     -0.0597,
+     0.0054860306997759215
+    ],
+    "base_mana_T4": [
+     -0.0961,
+     0.006842533138566099
+    ],
+    "base_mana_T5": [
+     -0.1201,
+     0.007663857631100605
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0049,
+     0.0015528121074180525
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0182,
+     0.003607259912178134
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0032,
+     0.001729974994891052
+    ],
+    "life": [
+     0.619,
+     0.08667144471031285
+    ]
+   },
+   "iguais": 8289,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6357,
+    "fetches_cracked_total": 1.2446,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "scrubland": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0028,
+     0.0010357332957600593
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0167,
+     0.0028687900957130564
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0256,
+     0.003600644021024102
+    ],
+    "commander_cast_turn__nunca": [
+     0.0208,
+     0.003324511130230354
+    ],
+    "color_screw_turns": [
+     -0.021,
+     0.011834821153662354
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0038,
+     0.0028664086169693155
+    ],
+    "base_mana_T3": [
+     -0.057,
+     0.00621542720281811
+    ],
+    "base_mana_T4": [
+     -0.0969,
+     0.007604331266311376
+    ],
+    "base_mana_T5": [
+     -0.124,
+     0.00838097201458106
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.005,
+     0.0015893723951488042
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0193,
+     0.0038373648221765215
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0038,
+     0.0018372256990982197
+    ],
+    "life": [
+     0.679,
+     0.08776065821741012
+    ]
+   },
+   "iguais": 7796,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6357,
+    "fetches_cracked_total": 1.2443,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "spire_garden": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0027,
+     0.0010900524276517634
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0161,
+     0.0027609418984137716
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0237,
+     0.0033687641690689305
+    ],
+    "commander_cast_turn__nunca": [
+     0.0185,
+     0.0030965671497339246
+    ],
+    "color_screw_turns": [
+     -0.0862,
+     0.0137510278614482
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0155,
+     0.0027483167365659382
+    ],
+    "base_mana_T3": [
+     -0.0538,
+     0.005204625321968356
+    ],
+    "base_mana_T4": [
+     -0.0908,
+     0.006788715619583453
+    ],
+    "base_mana_T5": [
+     -0.1159,
+     0.007688662514607228
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0045,
+     0.001577818022134079
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.019,
+     0.00359500356676659
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0026,
+     0.0018170055666736225
+    ],
+    "life": [
+     0.6287,
+     0.08635747007707793
+    ]
+   },
+   "iguais": 8290,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6298,
+    "fetches_cracked_total": 1.245,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "unclaimed_territory": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0026,
+     0.0010723796334357627
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0166,
+     0.002696430964143981
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.0251,
+     0.003341952157470582
+    ],
+    "commander_cast_turn__nunca": [
+     0.0195,
+     0.00310660075594301
+    ],
+    "color_screw_turns": [
+     -0.0429,
+     0.009675413658203237
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0081,
+     0.0022549127977756827
+    ],
+    "base_mana_T3": [
+     -0.0581,
+     0.005085855312022304
+    ],
+    "base_mana_T4": [
+     -0.0963,
+     0.006595556791245048
+    ],
+    "base_mana_T5": [
+     -0.1221,
+     0.007535336445304509
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0049,
+     0.001527869679316825
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0189,
+     0.0035031941772251697
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0032,
+     0.0017520425699499118
+    ],
+    "life": [
+     0.612,
+     0.08460237134432882
+    ]
+   },
+   "iguais": 8301,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6328,
+    "fetches_cracked_total": 1.2438,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  },
+  "wastes": {
+   "dif": {
+    "commander_cast_turn__ate_T3": [
+     -0.0002,
+     0.0002771719971995785
+    ],
+    "commander_cast_turn__ate_T4": [
+     -0.0025,
+     0.0009788231757988507
+    ],
+    "commander_cast_turn__ate_T5": [
+     -0.0166,
+     0.002638821935735879
+    ],
+    "commander_cast_turn__ate_T6": [
+     -0.025,
+     0.00329010493435208
+    ],
+    "commander_cast_turn__nunca": [
+     0.0195,
+     0.003044136960943725
+    ],
+    "color_screw_turns": [
+     -0.0146,
+     0.008227436145297785
+    ],
+    "first_color_screw_turn__nunca": [
+     0.0025,
+     0.002026948902213674
+    ],
+    "base_mana_T3": [
+     -0.0584,
+     0.005073188050338703
+    ],
+    "base_mana_T4": [
+     -0.0971,
+     0.0065910489458826434
+    ],
+    "base_mana_T5": [
+     -0.1232,
+     0.007531005704837345
+    ],
+    "lethal_proxy_turn__ate_T6": [
+     -0.0046,
+     0.0014900406694180032
+    ],
+    "lethal_proxy_turn__nunca": [
+     0.0191,
+     0.0034474992553315442
+    ],
+    "bladewing_loop_turn__nunca": [
+     0.0028,
+     0.0017740955236662736
+    ],
+    "life": [
+     0.6192,
+     0.08367435786831033
+    ]
+   },
+   "iguais": 8301,
+   "uso": {
+    "maelstrom_tutors_total": 0.0,
+    "tutors_used_total": 0.6347,
+    "fetches_cracked_total": 1.2438,
+    "evolving_cracked_total": 0.0,
+    "crucible_mana_total": 0.0,
+    "globe_counters_total": 0.0,
+    "sphere_draws_total": 0.0,
+    "orchard_tokens_given": 0.0,
+    "lapis_scries_total": 0.0
+   }
+  }
+ },
+ "resiliencia_vs_wastes": {
+  "carnelian_orb_of_dragonkind": {
+   "commander_cast_turn__ate_T3": [
+    0.0002,
+    0.000392
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0008,
+    0.000999334781042099
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0013,
+    0.0025176625333954523
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0003,
+    0.003566080918727433
+   ],
+   "commander_cast_turn__nunca": [
+    0.0067,
+    0.003783299405682731
+   ],
+   "color_screw_turns": [
+    -0.0464,
+    0.015173324153361591
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0113,
+    0.003022132349516447
+   ],
+   "base_mana_T4": [
+    0.0389,
+    0.008579472127153164
+   ],
+   "base_mana_T5": [
+    0.0277,
+    0.01042972385960332
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0001,
+    0.0015055785715410233
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0004,
+    0.0039005379057247213
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0004,
+    0.0018594957130444486
+   ],
+   "life": [
+    -0.1091,
+    0.09020199208691594
+   ]
+  },
+  "chromatic_lantern": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0006,
+    0.0009993886031759696
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0006,
+    0.0024481333783321142
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0023,
+    0.003576559096547562
+   ],
+   "commander_cast_turn__nunca": [
+    0.0072,
+    0.0038283759992820965
+   ],
+   "color_screw_turns": [
+    -0.0727,
+    0.016303193503281514
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0169,
+    0.0032096800879568513
+   ],
+   "base_mana_T4": [
+    0.0415,
+    0.008637290357425286
+   ],
+   "base_mana_T5": [
+    0.0286,
+    0.010274766448389807
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0011,
+    0.0013718991862151217
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0076,
+    0.0037571678894421185
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0016,
+    0.001817449548869588
+   ],
+   "life": [
+    -0.1613,
+    0.08593030835507923
+   ]
+  },
+  "city_of_brass": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0003,
+    0.0006500643690961663
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0004,
+    0.001270264496704981
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.001,
+    0.0017086614036664017
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0004,
+    0.0018594957130444486
+   ],
+   "color_screw_turns": [
+    -0.1248,
+    0.015861359175842735
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0284,
+    0.0032911814137038683
+   ],
+   "base_mana_T4": [
+    0.0045,
+    0.0032845388686325444
+   ],
+   "base_mana_T5": [
+    0.0072,
+    0.0034704342000610954
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0007,
+    0.0007590186905058753
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0008,
+    0.001979539844357658
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0001,
+    0.0008982276101768238
+   ],
+   "life": [
+    -0.2882,
+    0.032049495087678646
+   ]
+  },
+  "commander_s_sphere": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0004,
+    0.0009602159839710999
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0007,
+    0.0024559574373945146
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0026,
+    0.003592557546563804
+   ],
+   "commander_cast_turn__nunca": [
+    0.0072,
+    0.003808252016863169
+   ],
+   "color_screw_turns": [
+    -0.07,
+    0.016090721398728934
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0161,
+    0.003187241713044954
+   ],
+   "base_mana_T4": [
+    0.04,
+    0.008561837332363341
+   ],
+   "base_mana_T5": [
+    0.0181,
+    0.010218342468065918
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0014,
+    0.0013577184488466798
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0095,
+    0.003801263805716734
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0011,
+    0.001849027056726226
+   ],
+   "life": [
+    -0.1461,
+    0.0947795146841699
+   ]
+  },
+  "crucible_of_the_spirit_dragon": {
+   "commander_cast_turn__ate_T3": [
+    -0.0001,
+    0.000196
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0001,
+    0.000196
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0002,
+    0.0007840294023889544
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0013,
+    0.001285069612896904
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0031,
+    0.0016964067914271624
+   ],
+   "color_screw_turns": [
+    -0.0101,
+    0.003718920660015154
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0004,
+    0.0009602159839710999
+   ],
+   "base_mana_T4": [
+    -0.0421,
+    0.003984720162555633
+   ],
+   "base_mana_T5": [
+    -0.0609,
+    0.00479287812472546
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0,
+    0.00039201960147012253
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0001,
+    0.0015802803191170543
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0,
+    0.0007334015188004302
+   ],
+   "life": [
+    -0.0063,
+    0.02244855938521328
+   ]
+  },
+  "dragonstorm_globe": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0005,
+    0.000939978891269162
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0006,
+    0.002463776922140519
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0023,
+    0.0036298723656540727
+   ],
+   "commander_cast_turn__nunca": [
+    0.0062,
+    0.0038190013572577675
+   ],
+   "color_screw_turns": [
+    -0.0708,
+    0.01608460007751406
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0165,
+    0.0031743755458374175
+   ],
+   "base_mana_T4": [
+    0.0405,
+    0.00857214638987068
+   ],
+   "base_mana_T5": [
+    0.0289,
+    0.010380468637750124
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0004,
+    0.0014403506501541698
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0038,
+    0.0038800812146942572
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0009,
+    0.0018281725990467066
+   ],
+   "life": [
+    -0.117,
+    0.09062928326130823
+   ]
+  },
+  "fellwar_stone": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.00027719971855757146
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.001,
+    0.0010734109469844764
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0045,
+    0.0026062486476162096
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0027,
+    0.0036823095217460183
+   ],
+   "commander_cast_turn__nunca": [
+    0.0036,
+    0.0037183549995650333
+   ],
+   "color_screw_turns": [
+    -0.0925,
+    0.016949394301765466
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0209,
+    0.0034657276576816765
+   ],
+   "base_mana_T4": [
+    0.0575,
+    0.008704109785194307
+   ],
+   "base_mana_T5": [
+    0.0467,
+    0.010228615339075738
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0002,
+    0.0014927610214454004
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0001,
+    0.0037957129636064695
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0008,
+    0.0016860671457097976
+   ],
+   "life": [
+    -0.1236,
+    0.08909701556654231
+   ]
+  },
+  "forbidden_orchard": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0003,
+    0.0006500643690961663
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0004,
+    0.001270264496704981
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.001,
+    0.0017086614036664017
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0003,
+    0.0018491434121603097
+   ],
+   "color_screw_turns": [
+    -0.1248,
+    0.015861359175842735
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0284,
+    0.0032911814137038683
+   ],
+   "base_mana_T4": [
+    0.0045,
+    0.0032845388686325444
+   ],
+   "base_mana_T5": [
+    0.0072,
+    0.0034704342000610954
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0007,
+    0.0007590186905058753
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0008,
+    0.001979539844357658
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0001,
+    0.0008982276101768238
+   ],
+   "life": [
+    0.0219,
+    0.02768405392471577
+   ]
+  },
+  "frontier_bivouac": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0004,
+    0.0006197878250617782
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0026,
+    0.0014918959929450097
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0046,
+    0.0022671853006136777
+   ],
+   "commander_cast_turn__nunca": [
+    0.0022,
+    0.002463427594460879
+   ],
+   "color_screw_turns": [
+    -0.0981,
+    0.014447350296004368
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0201,
+    0.0030426372249297575
+   ],
+   "base_mana_T4": [
+    -0.0159,
+    0.004393733150693149
+   ],
+   "base_mana_T5": [
+    -0.0143,
+    0.004772969855941327
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0004,
+    0.0008765474133991804
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0031,
+    0.0025624404056452214
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0008,
+    0.0012081838057228051
+   ],
+   "life": [
+    0.0048,
+    0.04029122921019817
+   ]
+  },
+  "island": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0002,
+    0.0002771719971995785
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0001,
+    0.0011259888736103699
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0001,
+    0.0016974935366093982
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0008,
+    0.0017310406661250849
+   ],
+   "color_screw_turns": [
+    -0.0313,
+    0.00966470066445378
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0044,
+    0.0020351670331658993
+   ],
+   "base_mana_T4": [
+    0.0008,
+    0.0025556070218883484
+   ],
+   "base_mana_T5": [
+    0.0028,
+    0.003147905194937044
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0,
+    0.0006789978673091551
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0017,
+    0.0021912028465186557
+   ],
+   "bladewing_loop_turn__nunca": [
+    -0.0001,
+    0.0012550735752807232
+   ],
+   "life": [
+    0.043,
+    0.03041596569660292
+   ]
+  },
+  "maelstrom_of_the_spirit_dragon": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0002,
+    0.000392
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0007,
+    0.0008080526322620642
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0022,
+    0.0012695565536770302
+   ],
+   "commander_cast_turn__nunca": [
+    0.005,
+    0.0019771744793750977
+   ],
+   "color_screw_turns": [
+    -0.0273,
+    0.006065377834432695
+   ],
+   "first_color_screw_turn__nunca": [
+    0.005,
+    0.0015893723951488042
+   ],
+   "base_mana_T4": [
+    -0.0005,
+    0.0012550368407928008
+   ],
+   "base_mana_T5": [
+    -0.0102,
+    0.0026801041564515626
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0008,
+    0.000783882379415736
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.002,
+    0.002128850525625518
+   ],
+   "bladewing_loop_turn__nunca": [
+    -0.0001,
+    0.001479840245132937
+   ],
+   "life": [
+    -0.0209,
+    0.04330913256077425
+   ]
+  },
+  "maelstrom_sem_tutor": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0001,
+    0.0004382868557654834
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0,
+    0.0006789978673091551
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0001,
+    0.0009800470435753388
+   ],
+   "commander_cast_turn__nunca": [
+    0.0,
+    0.001270288692910526
+   ],
+   "color_screw_turns": [
+    -0.0283,
+    0.005744763034959126
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0056,
+    0.001514312403900087
+   ],
+   "base_mana_T4": [
+    0.0008,
+    0.0010370678321926954
+   ],
+   "base_mana_T5": [
+    0.0011,
+    0.0013718991862151217
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0003,
+    0.00033944800499459334
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0002,
+    0.001037178966052032
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0004,
+    0.000554343994399157
+   ],
+   "life": [
+    -0.0072,
+    0.014604350237178819
+   ]
+  },
+  "mox_jasper": {
+   "commander_cast_turn__ate_T3": [
+    0.0001,
+    0.0003394932752918632
+   ],
+   "commander_cast_turn__ate_T4": [
+    0.0007,
+    0.0008080526322620642
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0006,
+    0.002182641082406693
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0009,
+    0.0033892803886009866
+   ],
+   "commander_cast_turn__nunca": [
+    0.0061,
+    0.0036281827100323573
+   ],
+   "color_screw_turns": [
+    -0.0319,
+    0.014585057399007149
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0082,
+    0.0028223206109446704
+   ],
+   "base_mana_T4": [
+    -0.0067,
+    0.00809250170935982
+   ],
+   "base_mana_T5": [
+    0.0087,
+    0.010420355719020875
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0004,
+    0.001385976416632962
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0029,
+    0.003671802476678555
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0002,
+    0.0015433777357094112
+   ],
+   "life": [
+    -0.0713,
+    0.061478424193482144
+   ]
+  },
+  "raugrin_triome": {
+   "commander_cast_turn__ate_T3": [
+    -0.0002,
+    0.0002771719971995785
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0003,
+    0.0006500643690961663
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0033,
+    0.0018059630804268358
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0045,
+    0.0026932452760585514
+   ],
+   "commander_cast_turn__nunca": [
+    0.0064,
+    0.0028913299336600323
+   ],
+   "color_screw_turns": [
+    -0.0835,
+    0.01496015511497479
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0179,
+    0.0033482461632378473
+   ],
+   "base_mana_T4": [
+    -0.033,
+    0.005589235879417827
+   ],
+   "base_mana_T5": [
+    -0.025,
+    0.005931523438125293
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0007,
+    0.0009799529541662895
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0048,
+    0.0031833922711841877
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0009,
+    0.001604312379875323
+   ],
+   "life": [
+    0.1069,
+    0.0475099308428803
+   ]
+  },
+  "reflecting_pool": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0002,
+    0.0004801079919855499
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0003,
+    0.0009800313626344692
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0008,
+    0.001466719217889509
+   ],
+   "commander_cast_turn__nunca": [
+    -0.0005,
+    0.0015308541117399605
+   ],
+   "color_screw_turns": [
+    -0.0596,
+    0.009702937334317447
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0118,
+    0.0023733185259637124
+   ],
+   "base_mana_T4": [
+    0.001,
+    0.0022175111218565636
+   ],
+   "base_mana_T5": [
+    0.0031,
+    0.00234314857764626
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0003,
+    0.000438251790713063
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0009,
+    0.001604312379875323
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0004,
+    0.0006789525992756831
+   ],
+   "life": [
+    -0.0002,
+    0.025307286510186166
+   ]
+  },
+  "scrubland": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0003,
+    0.000438251790713063
+   ],
+   "commander_cast_turn__ate_T5": [
+    -0.0001,
+    0.0012240792439215445
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0006,
+    0.0018800231783451795
+   ],
+   "commander_cast_turn__nunca": [
+    0.0013,
+    0.0019102972787420592
+   ],
+   "color_screw_turns": [
+    -0.0064,
+    0.009460575831095356
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0013,
+    0.0023601330031121632
+   ],
+   "base_mana_T4": [
+    0.0002,
+    0.003560692697614986
+   ],
+   "base_mana_T5": [
+    -0.0008,
+    0.0035498538397838834
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0004,
+    0.000554343994399157
+   ],
+   "lethal_proxy_turn__nunca": [
+    0.0002,
+    0.0022689740981213942
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.001,
+    0.0011427556296264324
+   ],
+   "life": [
+    0.0598,
+    0.031952747710990805
+   ]
+  },
+  "spire_garden": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0002,
+    0.000554385576955961
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0005,
+    0.0010184496472425118
+   ],
+   "commander_cast_turn__ate_T6": [
+    0.0013,
+    0.0014267453626463913
+   ],
+   "commander_cast_turn__nunca": [
+    -0.001,
+    0.0016630828074520054
+   ],
+   "color_screw_turns": [
+    -0.0716,
+    0.01162047934744632
+   ],
+   "first_color_screw_turn__nunca": [
+    0.013,
+    0.0023546480409478766
+   ],
+   "base_mana_T4": [
+    0.0063,
+    0.0027899783310106102
+   ],
+   "base_mana_T5": [
+    0.0073,
+    0.003139016638398977
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    0.0001,
+    0.0006500880093048818
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0001,
+    0.0016044081684400313
+   ],
+   "bladewing_loop_turn__nunca": [
+    -0.0002,
+    0.0008765737115309668
+   ],
+   "life": [
+    0.0095,
+    0.02949416566273428
+   ]
+  },
+  "unclaimed_territory": {
+   "commander_cast_turn__ate_T3": [
+    0.0,
+    0.0
+   ],
+   "commander_cast_turn__ate_T4": [
+    -0.0001,
+    0.0004382868557654834
+   ],
+   "commander_cast_turn__ate_T5": [
+    0.0,
+    0.0006789978673091551
+   ],
+   "commander_cast_turn__ate_T6": [
+    -0.0001,
+    0.0009800470435753388
+   ],
+   "commander_cast_turn__nunca": [
+    0.0,
+    0.001270288692910526
+   ],
+   "color_screw_turns": [
+    -0.0283,
+    0.005744763034959126
+   ],
+   "first_color_screw_turn__nunca": [
+    0.0056,
+    0.001514312403900087
+   ],
+   "base_mana_T4": [
+    0.0008,
+    0.0010370678321926954
+   ],
+   "base_mana_T5": [
+    0.0011,
+    0.0013718991862151217
+   ],
+   "lethal_proxy_turn__ate_T6": [
+    -0.0003,
+    0.00033944800499459334
+   ],
+   "lethal_proxy_turn__nunca": [
+    -0.0002,
+    0.001037178966052032
+   ],
+   "bladewing_loop_turn__nunca": [
+    0.0004,
+    0.000554343994399157
+   ],
+   "life": [
+    -0.0072,
+    0.014604350237178819
+   ]
+  }
+ }
+}

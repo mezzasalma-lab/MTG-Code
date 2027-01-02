@@ -1,0 +1,28 @@
+### lista atual (chaves ligadas)
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Aura Shards -> Eidolon of Blossoms (constelacao)
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Aura Shards -> Honden of Night's Reach (descarte de oponente)
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Displacer Kitten -> Soulherder (blink no fim do turno)
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Displacer Kitten -> Jukai Naturalist (reducao de custo)
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Seedborn Muse -> Go-Shintai of Boundless Vigor
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Seedborn Muse -> Honden of Infinite Rage
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Cloudshift (blink instantaneo)
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+### Teferi's Protection -> Sanctum of Tranquil Light
+hei-bai-wurbg padrao       N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+hei-bai-wurbg resiliencia  N=1500 campos/partida=76 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+FIM

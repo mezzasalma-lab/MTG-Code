@@ -1,0 +1,1247 @@
+[
+ {
+  "name": "Sanctum Weaver",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Terra, Magical Adept // Esper Terra",
+  "roles": {
+   "theme_mill": {
+    "role": "wincon"
+   },
+   "cardDraw": {
+    "role": "general"
+   },
+   "theme_copy": {
+    "role": "wincon"
+   },
+   "theme_infinite_spells_from_graveyards": {
+    "role": "wincon"
+   },
+   "theme_infinite_esper_battery": {
+    "role": "wincon"
+   },
+   "theme_infinite_esper_armada": {
+    "role": "wincon"
+   }
+  },
+  "descriptors": [
+   "wincon"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Ballad of the Black Flag",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "theme_mill": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Jugan Defends the Temple // Remnant of the Rising Star",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   },
+   "theme_pump": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "City of Death",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   },
+   "theme_copy": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Clash of the Eikons",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_counter_manipulation": {
+    "role": "general"
+   },
+   "theme_infinite_spells_from_graveyards": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Estrid's Invocation",
+  "roles": {
+   "theme_copy": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_battery": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Firja's Retribution",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_token_maker": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Clockspinning",
+  "roles": {
+   "theme_counter_manipulation": {
+    "role": "multiplier"
+   },
+   "theme_infinite_treasures": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Bloom Tender",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Indatha Triome",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Jetmir's Garden",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Jukai Naturalist",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Kiora Bests the Sea God",
+  "roles": {
+   "theme_token_maker": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Spara's Headquarters",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Command Tower",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "One Ring to Rule Them All",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_mill": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Exotic Orchard",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Scholar of New Horizons",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   },
+   "theme_counter_manipulation": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Arid Mesa",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Flooded Strand",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Sacred Foundry",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Overgrown Tomb",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Marsh Flats",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Hallowed Fountain",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Breeding Pool",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Misty Rainforest",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "The Flux",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "War of the Last Alliance",
+  "roles": {
+   "theme_infinite_spells_from_graveyards": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_battery": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_armada": {
+    "role": "multiplier"
+   },
+   "theme_infinite_mice": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "The Kami War // O-Kagachi Made Manifest",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Weaver of Harmony",
+  "roles": {
+   "theme_copy": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Wooded Foothills",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Steam Vents",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Windswept Heath",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Summon: Bahamut",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "interaction": {
+    "role": "general"
+   }
+  },
+  "descriptors": [
+   "wincon"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Stomping Ground",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Temple Garden",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Polluted Delta",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Monumental Henge",
+  "roles": {
+   "lands": {
+    "role": "general"
+   },
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Boseiju, Who Endures",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Reflecting Pool",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Mountain",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Forest",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Plains",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Heroic Intervention",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_protection": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Swamp",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Island",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Ketria Triome",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Bombadil's Song",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_protection": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "The Horus Heresy",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "interaction": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Awaken the Honored Dead",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_mill": {
+    "role": "general"
+   },
+   "theme_recursion": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Heaven Sent",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Patrolling Peacemaker",
+  "roles": {
+   "theme_counter_manipulation": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "The Apprentice's Folly",
+  "roles": {
+   "theme_copy": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_armada": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": null
+ },
+ {
+  "name": "Barbara Wright",
+  "roles": {
+   "theme_infinite_mice": {
+    "role": "general"
+   },
+   "theme_counter_manipulation": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Sterling Grove",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_infinite_spells_from_graveyards": {
+    "role": "multiplier"
+   },
+   "theme_infinite_treasures": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_battery": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_armada": {
+    "role": "multiplier"
+   },
+   "theme_infinite_mice": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": null
+ },
+ {
+  "name": "The Legend of Yangchen // Avatar Yangchen",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "interaction": {
+    "role": "general"
+   },
+   "theme_counter_manipulation": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Goldberry, River-Daughter",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "theme_counter_manipulation": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Satsuki, the Living Lore",
+  "roles": {
+   "theme_counter_manipulation": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "There and Back Again",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   },
+   "theme_infinite_treasures": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Sol Ring",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Hall of Heliod's Generosity",
+  "roles": {
+   "lands": {
+    "role": "general"
+   },
+   "theme_recursion": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Strength of the Harvest // Haven of the Harvest",
+  "roles": {
+   "lands": {
+    "role": "general"
+   },
+   "theme_pump": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Nesting Grounds",
+  "roles": {
+   "lands": {
+    "role": "general"
+   },
+   "theme_counter_manipulation": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Summon: Titan",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   },
+   "theme_mill": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Verdant Catacombs",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Bloodstained Mire",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Three Blind Mice",
+  "roles": {
+   "theme_token_maker": {
+    "role": "general"
+   },
+   "theme_infinite_mice": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Lightning Greaves",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_protection": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Birth of the Imperium",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "interaction": {
+    "role": "general"
+   },
+   "theme_token_maker": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "O'aka, Traveling Merchant",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "theme_counter_manipulation": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Summon: Fenrir",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "ramp": {
+    "role": "general"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "ramp": {
+    "role": "general"
+   },
+   "theme_copy": {
+    "role": "general"
+   },
+   "theme_mill": {
+    "role": "general"
+   },
+   "theme_token_maker": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Yenna, Redtooth Regent",
+  "roles": {
+   "theme_copy": {
+    "role": "wincon"
+   },
+   "theme_infinite_esper_armada": {
+    "role": "wincon"
+   },
+   "theme_infinite_mice": {
+    "role": "wincon"
+   },
+   "theme_token_maker": {
+    "role": "wincon"
+   }
+  },
+  "descriptors": [
+   "wincon"
+  ],
+  "cardNote": null
+ },
+ {
+  "name": "Narci, Fable Singer",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": "like"
+ },
+ {
+  "name": "Setessan Champion",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": "like"
+ },
+ {
+  "name": "The Misty Mountains Cold",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   },
+   "theme_token_maker": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "World War Hulk",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   },
+   "theme_pump": {
+    "role": "general"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": null
+ },
+ {
+  "name": "The Cruelty of Gix",
+  "roles": {
+   "theme_infinite_spells_from_graveyards": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_armada": {
+    "role": "multiplier"
+   },
+   "theme_infinite_esper_battery": {
+    "role": "multiplier"
+   },
+   "theme_infinite_treasures": {
+    "role": "multiplier"
+   },
+   "theme_infinite_mice": {
+    "role": "multiplier"
+   }
+  },
+  "descriptors": [
+   "multiplier"
+  ],
+  "cardNote": null
+ },
+ {
+  "name": "Utopia Sprawl",
+  "roles": {
+   "ramp": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Zagoth Triome",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Sigurd, Jarl of Ravensthorpe",
+  "roles": {
+   "theme_counter_manipulation": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Search for Glory",
+  "roles": {
+   "theme_infinite_spells_from_graveyards": {
+    "role": "general"
+   },
+   "theme_infinite_esper_battery": {
+    "role": "general"
+   },
+   "theme_infinite_esper_armada": {
+    "role": "general"
+   },
+   "theme_infinite_mice": {
+    "role": "general"
+   },
+   "theme_infinite_treasures": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Yuna, Hope of Spira",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_recursion": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Replenish",
+  "roles": {
+   "theme_recursion": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Summon: Esper Valigarmanda",
+  "roles": {
+   "theme_recursion": {
+    "role": "general"
+   },
+   "theme_infinite_spells_from_graveyards": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Sythis, Harvest's Hand",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Summon: Brynhildr",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Kardur's Vicious Return",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_mill": {
+    "role": "general"
+   },
+   "theme_recursion": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "The Bath Song",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   },
+   "theme_mill": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Muddle the Mixture",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_protection": {
+    "role": "general"
+   },
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Strix Serenade",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_protection": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Swan Song",
+  "roles": {
+   "interaction": {
+    "role": "general"
+   },
+   "theme_protection": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Abundant Growth",
+  "roles": {
+   "cardDraw": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Karn's Bastion",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Scalding Tarn",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Path of Ancestry",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Yavimaya, Cradle of Growth",
+  "roles": {
+   "lands": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ },
+ {
+  "name": "Bala Ged Recovery // Bala Ged Sanctuary",
+  "roles": {
+   "lands": {
+    "role": "general"
+   },
+   "theme_recursion": {
+    "role": "general"
+   }
+  },
+  "descriptors": [],
+  "cardNote": null
+ }
+]

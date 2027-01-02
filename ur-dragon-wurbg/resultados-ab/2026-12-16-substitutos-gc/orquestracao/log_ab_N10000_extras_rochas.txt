@@ -1,0 +1,6 @@
+    412s  padrao      mox_jasper
+    817s  padrao      dragonstorm_globe
+   1203s  padrao      carnelian_orb_of_dragonkind
+   1422s  resiliencia mox_jasper
+   1609s  resiliencia dragonstorm_globe
+   1791s  resiliencia carnelian_orb_of_dragonkind

@@ -1,0 +1,8 @@
+cache: 5456 cartas
+antes: {'true': 0, 'false': 630, 'ausente': 4826}
+depois: {'true': 59, 'false': 5397, 'ausente': 0}
+entradas cujo game_changer mudou (incl. ausente -> False): 4826
+  das quais viraram True: ['Ad Nauseam', 'Ancient Tomb', 'Aura Shards', "Bolas's Citadel", 'Braids, Cabal Minion', 'Chrome Mox', 'Crop Rotation', 'Cyclonic Rift', 'Demonic Tutor', 'Displacer Kitten', 'Drannith Magistrate', 'Enlightened Tutor', 'Farewell', 'Field of the Dead', 'Fierce Guardianship', 'Force of Will', "Gaea's Cradle", 'Gamble', 'Gemstone Caverns', 'Gifts Ungiven', 'Glacial Chasm', 'Grand Arbiter Augustin IV', 'Grim Monolith', 'Griselbrand', 'Humility', 'Imperial Seal', 'Intuition', "Jeska's Will", "Lion's Eye Diamond", 'Mana Drain', 'Mana Vault', "Mishra's Workshop", 'Mox Diamond', 'Mox Opal', 'Mystical Tutor', 'Narset, Parter of Veils', 'Natural Order', 'Necropotence', 'Notion Thief', 'Opposition Agent', 'Orcish Bowmasters', 'Rhystic Study', 'Seedborn Muse', "Serra's Sanctum", 'Smothering Tithe', 'Survival of the Fittest', 'Sylvan Primordial', "Teferi's Protection", "Tergrid, God of Fright // Tergrid's Lantern", "Thassa's Oracle", 'The One Ring', 'The Tabernacle at Pendrell Vale', 'Underworld Breach', 'Vampiric Tutor', 'Worldly Tutor', 'Mox Amber', 'Demonic Consultation', 'Entomb', 'Tainted Pact']
+  das quais eram True e viraram False: []
+legalidade alterada: [('Griselbrand', 'banned', 'legal'), ('Sylvan Primordial', 'banned', 'legal')]
+removidas hoje presentes no cache: ['Biorhythm', 'Coalition Victory', 'Consecrated Sphinx', 'Panoptic Mirror']

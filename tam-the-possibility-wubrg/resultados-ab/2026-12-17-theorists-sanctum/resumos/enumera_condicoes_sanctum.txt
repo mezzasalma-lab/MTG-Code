@@ -1,0 +1,55 @@
+cartas do deck: 99 | no cache: 99 | Sanctum no cache: True
+
+(a) Jace na lista (subtipo Jace) e quem cria/menciona a ficha:
+   cartas com subtipo Jace: NENHUMA
+   Way of the Paradox:  When Way of the Paradox enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Way of the Pyromancer:  When Way of the Pyromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Way of the Mind Sculptor:  When Way of the Mind Sculptor enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Overwrite the Multiverse:  Exile all creatures. Empower Jace X, where X is the number of creatures exiled this way. (Put that many loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Way of the Warlord:  When Way of the Warlord enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Way of the Necromancer:  When Way of the Necromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Way of the Deathbringer:  When Way of the Deathbringer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Way of the Healer:  When Way of the Healer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Way of the Wildspeaker:  When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+   Sanctum Lurker:  When this creature enters, empower Jace 1.
+
+(b) terrenos com subtipo Island (alvo de 'Search ... Island card' e de behold nao conta; so' o tipo):
+   terrenos na lista: 36 | com tipo Island: 7 ['Breeding Pool', 'Hallowed Fountain', 'Ketria Triome', "Spara's Headquarters", 'Steam Vents', 'Watery Grave', 'Zagoth Triome'] | Sanctum e' Island: True
+   Misty Rainforest: busca ['Forest', 'Island']: alvos na lista 12 -> com a Sanctum 13
+   The World Tree: busca []: alvos na lista 0 -> com a Sanctum 0
+   Verdant Catacombs: busca ['Swamp', 'Forest']: alvos na lista 10 -> com a Sanctum 10
+   Windswept Heath: busca ['Forest', 'Plains']: alvos na lista 10 -> com a Sanctum 10
+   Wooded Foothills: busca ['Mountain', 'Forest']: alvos na lista 10 -> com a Sanctum 10
+
+(c) planeswalkers e tipos (X da Tam):
+   planeswalkers na lista: 25 | tipos distintos: 21 | 'Jace' entre eles: False | com a ficha de Jace (criada por 8 Ways/Sanctum Lurker/Overwrite/Sanctum): 22
+
+(d) terrenos que entram virados (oraculo):
+   sempre virados: ['Indatha Triome', "Jetmir's Garden", 'Ketria Triome', "Spara's Headquarters", 'The World Tree', 'Zagoth Triome']
+   condicionais: ['Bountiful Promenade', 'Breeding Pool', 'Hallowed Fountain', 'Overgrown Tomb', 'Rejuvenating Springs', 'Spire Garden', 'Starting Town', 'Steam Vents', 'Stomping Ground', 'Temple Garden', 'Undergrowth Stadium', 'Watery Grave']
+   Sanctum: condicional ('As this land enters, you may behold a Jace. If you don't, this land enters tapped.')
+
+(e) fontes de cor fixas por troca (terrenos + pedras/criaturas de mana que produzem a cor com so' `{T}`, sem restricao de gasto; NAO e' o numero da auditoria de 2026-10-19 (W 17, U 20, B 16, R 17, G 33), que usa outra contagem; o que vale aqui e' a DIFERENCA entre as trocas; filtros `{X}, {T}` e pay1 contam como conversores, nao como fonte):
+   base: diretas {'B': 12, 'G': 23, 'R': 12, 'U': 15, 'W': 13} | +fetches (alcance por tipo de terreno) {'B': 16, 'G': 27, 'R': 16, 'U': 19, 'W': 17} | filtros, pay1, Plaza, Great Hall, Exotic Orchard e Yavimaya/World Tree condicional ficam fora (Regra 6)
+   Baxter Building -> Sanctum: diretas {'B': 12, 'G': 23, 'R': 12, 'U': 16, 'W': 13} | +fetches {'B': 16, 'G': 27, 'R': 16, 'U': 20, 'W': 17}
+   Great Hall of the Citadel -> Sanctum: diretas {'B': 12, 'G': 23, 'R': 12, 'U': 16, 'W': 13} | +fetches {'B': 16, 'G': 27, 'R': 16, 'U': 20, 'W': 17}
+   Starting Town -> Sanctum: diretas {'B': 11, 'G': 22, 'R': 11, 'U': 15, 'W': 12} | +fetches {'B': 15, 'G': 26, 'R': 15, 'U': 19, 'W': 16}
+   Exotic Orchard -> Sanctum: diretas {'B': 12, 'G': 23, 'R': 12, 'U': 16, 'W': 13} | +fetches {'B': 16, 'G': 27, 'R': 16, 'U': 20, 'W': 17}
+   Plaza of Heroes -> Sanctum: diretas {'B': 12, 'G': 23, 'R': 12, 'U': 16, 'W': 13} | +fetches {'B': 16, 'G': 27, 'R': 16, 'U': 20, 'W': 17}
+   Flooded Grove -> Sanctum: diretas {'B': 12, 'G': 23, 'R': 12, 'U': 16, 'W': 13} | +fetches {'B': 16, 'G': 27, 'R': 16, 'U': 20, 'W': 17}
+   Command Tower -> Sanctum: diretas {'B': 11, 'G': 22, 'R': 11, 'U': 15, 'W': 12} | +fetches {'B': 15, 'G': 26, 'R': 15, 'U': 19, 'W': 16}
+   Leyline Immersion -> Sanctum: diretas {'B': 12, 'G': 23, 'R': 12, 'U': 16, 'W': 13} | +fetches {'B': 16, 'G': 27, 'R': 16, 'U': 20, 'W': 17}
+
+(f) cartas da lista cujo oraculo cita Island/empower/behold:
+   Way of the Paradox | When Way of the Paradox enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace plane
+   Way of the Pyromancer | When Way of the Pyromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace pla
+   Way of the Mind Sculptor | When Way of the Mind Sculptor enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace
+   Way of the Warlord | When Way of the Warlord enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace plane
+   Way of the Necromancer | When Way of the Necromancer enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace pl
+   Way of the Deathbringer | When Way of the Deathbringer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace 
+   Way of the Healer | When Way of the Healer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planes
+   Way of the Wildspeaker | When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace 
+   Sanctum Lurker | When this creature enters, empower Jace 1. / Planeswalkers you control aren't put into their owners' graveyards for having 0 loyalty. / Planeswalkers you control ha
+
+(g) legendarias na lista (para Great Hall e Plaza: 'Spend this mana only to cast legendary spells'):
+   40 cartas com o supertipo Legendary entre as 99 (+ a Tam): nao-terreno 38; planeswalkers legendarios 25 de 25

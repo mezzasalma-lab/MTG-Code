@@ -1,0 +1,76 @@
+ 
+ Skip to the content (site.css) -->
+ spell analytics 
+ beta 
+ My decks 
+ Card search 
+ My collection 
+ Precons 
+ How we test 
+ Strategy guides 
+ Calibration 
+ Commander rules 
+ What's new 
+ About 
+ Mode
+ Auto Light or dark, as your device is set 
+ Light Bone pages, ink text 
+ Dark Ink pages, bone text 
+ Purple Lavender pages, violet text 
+ Beta. The bots don't play every card yet ( what they skip ). Something wrong? Tell us . 
+ × 
+Bots play your Commander deck 500 times.
+ Free, no account needed.
+ Paste your deck
+ Precons
+ Card search
+ Games to watch
+ Play the bots
+ See how it plays Make it yours All precons › Art ©Wizards of the Coast · Scryfall 
+ ‹ 
+ › 
+ Pause 
+How many Magic cards the bots play
+ The bots only play cards they understand. These numbers say which cards they can play. How we test › 
+ 85.7% of the 32,654 Commander-legal cards, played by the bots in 4-player games 
+ 4,994 of the 5,000 most played cards, fully played by the bots in 4-player games 
+ 99.2% of the 25 precons released in 2026 
+ 92.6% agreement with XMage, an open-source Magic rules engine 
+Paste your deck
+ At a table of four, on Spellanalytics. Paste an Archidekt link, or a list from Moxfield, Arena or MTGO. See how it plays and what to change.
+ Paste your deck list or an Archidekt link 
+ Play it Open a file 
+Watch the relevant games
+ The bots' games are kept. Pick one to watch it step by step: the four boards at once, and a log of every action.
+What you get from your deck
+ The bots play your deck 500 times at a table of four. What you get is a card of stats, a ranked list of changes and the most relevant games to watch.
+Your deck's stats
+ Games won with its margin of error, five bars that show where the deck is strong or weak, and how it wins.
+What to change
+ Your mana and each card's impact show what to change.
+Find the cards you need.
+ 32,654 Commander-legal cards, searched by what they do, in your colors and your budget. Say it the way you would at the table.
+ Card search 
+ Open my collection 
+Your collection
+ Bring your cards from your favourite sites, or from CSV files or pictures. See what each of your decks is missing, keep a wish list and set cards aside for sale or trade. Share a wish list, or your cards for sale or trade, as a link or a picture anyone can see.
+ Open my collection 
+Every precon, as the bots play them
+ 500 games each, every seat, against the table · newest set first, then by win rate · the lit row is the one on the banner 
+ The four Star Trek precons, tested in 500 games each › 
+ spell analytics 
+ About 
+ Contact 
+ What's new 
+ How we test 
+ Calibration 
+ Creators 
+ Commander rules 
+ Your data 
+ Privacy 
+ Terms 
+ Feedback 
+ Support the site 
+ Spellanalytics on Discord , Instagram , TikTok and Facebook .
+ Spellanalytics is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. Card data by Scryfall. Combos data from Commander Spellbook, commanderspellbook.com. Bot plays are checked against XMage's card implementations (MIT).
+ Card data and images from Scryfall, scryfall.com: nothing of theirs is behind a paywall here. Suggestions data from EDHREC, edhrec.com. Found a problem or a card the bots play wrong? hello@spellanalytics.com 

@@ -1,0 +1,47 @@
+EDHREC, pagina do comandante Tam, the Possibility, baixada em 2026-12-27: 11994 decks; 272 cartas listadas. (A de 2026-12-17 tinha 11.413 decks e o Avatar em 18,0%.)
+
+Avatar of Burgeoning Echoes:  18.1% (2174 decks) | sinergia +0.17 | listas do EDHREC em que aparece: ['Creatures']
+
+As 8 cartas de corte medidas (S1-S8; escolha do criterio MINHA, o usuario nao nomeou carta):
+  S1 Teferi's Talent             13.4% (1604 decks) | sinergia +0.13
+  S2 Kiora of Salt and Sand      19.0% (2284 decks) | sinergia +0.18
+  S3 The Eternal Wanderer        25.6% (3072 decks) | sinergia +0.24
+  S4 Liliana's Talent             6.5% (778 decks) | sinergia +0.06
+  S5 Patrolling Peacemaker        9.7% (1159 decks) | sinergia +0.09
+  S6 Way of the Deathbringer     11.3% (1358 decks) | sinergia +0.10
+  S7 Promise of Loyalty          11.0% (1325 decks) | sinergia +0.10
+  S8 Way of the Warlord          12.2% (1464 decks) | sinergia +0.11
+
+Cartas NAO-TERRENO da lista por inclusao crescente (as 30 menores; 'NAO LISTADA' = abaixo do corte; as nao listadas vem primeiro):
+  Domri, Chaos Bringer           MV 4 | Legendary Planeswalker — Domri             | NAO LISTADA (abaixo do corte de exibicao)
+  Garruk Wildspeaker             MV 4 | Legendary Planeswalker — Garruk            | NAO LISTADA (abaixo do corte de exibicao)
+  Leyline Immersion              MV 4 | Enchantment — Aura                         | NAO LISTADA (abaixo do corte de exibicao)
+  Dack Fayden                    MV 3 | Legendary Planeswalker — Dack              | NAO LISTADA (abaixo do corte de exibicao)
+  Nissa, Ascended Animist        MV 7 | Legendary Planeswalker — Nissa             | NAO LISTADA (abaixo do corte de exibicao)
+  Staff of Compleation           MV 3 | Artifact                                   | NAO LISTADA (abaixo do corte de exibicao)
+  Displacer Kitten               MV 4 | Creature — Cat Beast                       | NAO LISTADA (abaixo do corte de exibicao)
+  Tezzeret the Seeker            MV 5 | Legendary Planeswalker — Tezzeret          | NAO LISTADA (abaixo do corte de exibicao)
+  Chromatic Orrery               MV 7 | Legendary Artifact                         |   5.0% (600 decks) | sinergia -0.03
+  Liliana's Talent               MV 2 | Enchantment — Aura                         |   6.5% (778 decks) | sinergia +0.06
+  Minsc & Boo, Timeless Heroes   MV 4 | Legendary Planeswalker — Minsc             |   8.5% (1015 decks) | sinergia +0.08
+  Patrolling Peacemaker          MV 3 | Artifact Creature — Robot Soldier          |   9.7% (1159 decks) | sinergia +0.09
+  Promise of Loyalty             MV 5 | Sorcery                                    |  11.0% (1325 decks) | sinergia +0.10
+  Way of the Deathbringer        MV 3 | Legendary Enchantment                      |  11.3% (1358 decks) | sinergia +0.10
+  Way of the Warlord             MV 3 | Legendary Enchantment                      |  12.2% (1464 decks) | sinergia +0.11
+  Narset Transcendent            MV 4 | Legendary Planeswalker — Narset            |  12.3% (1476 decks) | sinergia +0.12
+  Professor Dellian Fel          MV 4 | Legendary Planeswalker — Dellian           |  13.0% (1559 decks) | sinergia +0.12
+  Teferi's Talent                MV 5 | Enchantment — Aura                         |  13.4% (1604 decks) | sinergia +0.13
+  Garruk, Veiled Butcher         MV 5 | Legendary Planeswalker — Garruk            |  14.2% (1703 decks) | sinergia +0.13
+  Noble Hierarch                 MV 1 | Creature — Human Druid                     |  14.6% (1750 decks) | sinergia +0.05
+  Ignoble Hierarch               MV 1 | Creature — Goblin Shaman                   |  14.9% (1788 decks) | sinergia +0.04
+  Way of the Wildspeaker         MV 5 | Legendary Enchantment                      |  15.0% (1804 decks) | sinergia +0.14
+  Garruk, Curse Breaker          MV 5 | Legendary Planeswalker — Garruk            |  15.5% (1865 decks) | sinergia +0.15
+  Aminatou, the Fateshifter      MV 3 | Legendary Planeswalker — Aminatou          |  15.8% (1896 decks) | sinergia +0.14
+  Way of the Healer              MV 4 | Legendary Enchantment                      |  17.6% (2105 decks) | sinergia +0.16
+  Saheeli, Sublime Artificer     MV 3 | Legendary Planeswalker — Saheeli           |  17.9% (2145 decks) | sinergia +0.17
+  All Will Be One                MV 5 | Enchantment                                |  18.2% (2180 decks) | sinergia +0.16
+  Kiora of Salt and Sand         MV 3 | Legendary Creature — Merfolk Noble         |  19.0% (2284 decks) | sinergia +0.18
+  Vronos, Masked Inquisitor      MV 5 | Legendary Planeswalker — Vronos            |  19.4% (2322 decks) | sinergia +0.19
+  Dihada, Binder of Wills        MV 4 | Legendary Planeswalker — Dihada            |  19.7% (2357 decks) | sinergia +0.17
+
+Criaturas da lista (12 sem o comandante; EDHREC medio 14): Birds of Paradise, Bloom Tender, Faeburrow Elder, Ignoble Hierarch, Noble Hierarch, Dreamtide Whale, Flux Channeler, Patrolling Peacemaker, Kiora of Salt and Sand, Onakke Oathkeeper, Sanctum Lurker, Displacer Kitten

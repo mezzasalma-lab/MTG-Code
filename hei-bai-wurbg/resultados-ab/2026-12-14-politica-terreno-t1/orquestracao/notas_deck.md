@@ -1,0 +1,4 @@
+- **Ensaio a seco:** o `_tl_dry_run_mv` de 2026-10-05 virou `_tl_dry_run` (devolve o que saiu da mão e o mana do terreno recém-jogado); o `_tl_dry_run_mv` antigo é um invólucro sobre ele (a regra do T2 não mudou).
+  O "mana do terreno neste turno" é `total_mana(sim)` logo depois do `play_land(sim)` forçado; no T1 o `total_mana` antes do terreno é 0 (teste E1), então o valor absoluto é o do próprio terreno. Fetch que busca terreno virado mede 0, fetch que busca terreno desvirado mede > 0 (testes B1, B2).
+- **Fetch:** `crack_fetch` é determinístico neste simulador (prefere alvo desvirado, sem sorteio), então o ensaio mede o terreno que a fetch de fato busca.
+- **Terrenos virados deste deck** (lidos do arquivo, `_tl_is_tapped`; não alterados): `ETB_TAPPED_LANDS` = Indatha Triome e Ketria Triome, e Abandoned Air Temple enquanto não houver terreno básico em campo (no T1, sempre virado).

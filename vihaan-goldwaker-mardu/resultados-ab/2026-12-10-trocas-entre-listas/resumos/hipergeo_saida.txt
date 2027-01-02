@@ -1,0 +1,7 @@
+cartas vistas N = 7 + T; D=99; sem tutor de carta nas duas listas
+combo                                                T6      T8      T10     T12
+NOSSA  Splendor+Tithe+{Procession|Goldspan|Xorn}      0.49%   0.77%   1.12%   1.56%
+NOSSA  Altar+Mahadi+Revel                             0.18%   0.29%   0.43%   0.62%
+DELA+Splendor  Splendor+Tithe+Procession              0.18%   0.29%   0.43%   0.62%
+DELA+Splendor+Xorn  Splendor+Tithe+{Procession|Xorn}  0.35%   0.54%   0.80%   1.13%
+NOSSA  qualquer um dos 2 grupos (Monte Carlo 400k)    0.67%   1.04%   1.56%   2.17%

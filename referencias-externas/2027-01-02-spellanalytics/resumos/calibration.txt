@@ -1,0 +1,61 @@
+ 
+ Skip to the content (site.css) -->
+ spell analytics 
+ beta 
+ My decks 
+ Card search 
+ My collection 
+ Precons 
+ How we test 
+ Strategy guides 
+ Calibration 
+ Commander rules 
+ What's new 
+ About 
+ Mode
+ Auto Light or dark, as your device is set 
+ Light Bone pages, ink text 
+ Dark Ink pages, bone text 
+ Purple Lavender pages, violet text 
+ Beta. The bots don't play every card yet ( what they skip ). Something wrong? Tell us . 
+ × 
+Calibration
+ Before a deck plays, the bots predict how often it should win. This page checks those predictions against real games: every game is listed, and every miss.
+ Loading the logged games…
+ 0 real games logged with a prediction 
+ 0 misses: a result the bots gave under 1 chance in 5 
+ – win rate the bots predicted for them 
+ – win rate they really had 
+What this means
+ A prediction is a probability, not a promise. At 30% a deck should win about 3 games in 10; winning or losing one proves nothing.
+ One game says almost nothing. Dozens of games start to say something. Until then the totals are a diary, not a verdict, and this page says so.
+ A miss is a result the bots gave less than 1 chance in 5: a win for a deck they gave under 20%, or a loss for one they gave over 80%. A few misses are normal. A pile of them would mean the bots are wrong about that kind of deck.
+ Each game keeps the prediction it was played under: the bots' test of that deck at a table of four, its date and the engine it ran on. Decks change and so do the bots, so a later test never rewrites an old game.
+What this does not show
+ A real table is not the bots' table. The bots play against three fixed precons. A real pod has other decks and other habits, so a gap is not only the bots being wrong.
+ The pilot matters. The bots play every deck the same way, every time. A person plays better and worse than that.
+ Only a few games, from the person who builds the site. They say nothing yet about your deck.
+ Nothing here is collected. The file behind this page, docs/calibration.json, is written by hand from the game tracker and published by hand. It holds the decks, the predictions, the results and the opponents' commanders: no names, no notes, nothing about visitors.
+Predicted against real
+ The games grouped by what the bots predicted. If the predictions are sound, the games won in each row land near its predicted rate.
+ The bots gave Games Predicted win rate Games won Real win rate 
+Every game
+ Date Deck Bots predicted Result Win turn Bots' win turn Cards fully played Engine Miss 
+ No games logged yet. The first ones appear here as they are played.
+ How we test says how the bots play, what they leave out and how we check them.
+ spell analytics 
+ About 
+ Contact 
+ What's new 
+ How we test 
+ Calibration 
+ Creators 
+ Commander rules 
+ Your data 
+ Privacy 
+ Terms 
+ Feedback 
+ Support the site 
+ Spellanalytics on Discord , Instagram , TikTok and Facebook .
+ Spellanalytics is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. Card data by Scryfall. Combos data from Commander Spellbook, commanderspellbook.com. Bot plays are checked against XMage's card implementations (MIT).
+ Card data and images from Scryfall, scryfall.com: nothing of theirs is behind a paywall here. Suggestions data from EDHREC, edhrec.com. Found a problem or a card the bots play wrong? hello@spellanalytics.com 

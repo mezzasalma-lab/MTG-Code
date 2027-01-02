@@ -1,0 +1,11 @@
+Duvidas do goldfish manual #7 do Tam, enviadas ao usuario em 2026-12-11 (antes de compilar qualquer coisa).
+Cada fato abaixo foi conferido por script SO' no bruto (resumos/fatos_das_duvidas.txt). Indices = posicao do evento dentro do bloco.
+
+1. T5: o Boseiju, Who Endures esta na mao desde o T3 (bloco T3, evento 2) e NAO entra terreno no T5 (so' no T6, evento 7). Foi escolha (guardar o channel) ou esquecimento?
+2. T6, eventos 8 a 13: seis fichas-copia de Garruk Wildspeaker (tokenCopy, sem contadores) entram no inicio do turno e nunca mais aparecem. O que eram?
+3. T6, eventos 77 a 83: Way of the Pyromancer ({1}{R}) e Oath of Teferi ({3}{W}{U}) vieram do EXILIO pelo 0 da Chandra. O emblema da Tamiyo so' vale para magias da MAO, e a ruling da Chandra (2023-07-28) diz que se paga todo custo normal. No T6 so' o Orrery (45) e a Tam (46) foram virados; depois da Tam nada foi virado. Como foram pagas?
+4. T6: com a Saheeli em campo houve 5 magias nao-criatura conjuradas (Orrery 27, Way of the Wildspeaker 29, Chandra 43, Pyromancer 82, Oath 83) e 3 Servos (28, 42, 44). Os 2 Servos das magias do exilio nao aparecem: esquecimento, ou nao as considerou conjuradas?
+5. T6, Jace: [-3] (7 -> 4, eventos 38 a 40) e depois +1 e +1 (8 -> 9 -> 10, eventos 85 e 86) = 3 ativacoes no turno; com o Oath o limite e' 2 por planeswalker (ruling 2018-04-27). Foram 3 ativacoes? E o {R}{R} serviu para que?
+6. T6, evento 84: o alvo do Oath foi a Tam (sai do campo e volta no proximo end step). Foi de proposito? Para que?
+7. O jogo parou no T6 de proposito?
+8. Interaction simulator (On): so' aparece o Archivist of Oghma no fim do T5 (evento 30). O simulador agiu em algum momento (algo anulado, destruido, atacado) que nao esta no log?

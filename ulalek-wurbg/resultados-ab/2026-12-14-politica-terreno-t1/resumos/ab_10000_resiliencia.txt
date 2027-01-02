@@ -1,0 +1,77 @@
+LOTE N=10000 sementes 3000000..3009999, 8 turnos, modo resiliencia
+
+[depois - antes] N=10000 | partidas com resultado IDENTICO ao da base: 9681 (96.8%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T3                  0.2180       0.2189      +0.0009 ±0.0006  
+  *commander_cast_turn__ate_T4                  0.6046       0.6054      +0.0008 ±0.0007  
+   commander_cast_turn__ate_T5                  0.8591       0.8593      +0.0002 ±0.0005  
+   commander_cast_turn__ate_T6                  0.9142       0.9143      +0.0001 ±0.0004  
+   commander_cast_turn__nunca                   0.0340       0.0338      -0.0002 ±0.0003  
+  *tapped_land_first_plays_total                0.0785       0.0987      +0.0202 ±0.0028  
+  *tapped_land_skipped_for_play_total           0.0612       0.0124      -0.0488 ±0.0056  
+   len_battlefield                             11.1867      11.1856      -0.0011 ±0.0051  
+   len_hand                                     2.3500       2.3479      -0.0021 ±0.0025  
+  *ruins_oran_rief_counters_total               0.4764       0.4794      +0.0030 ±0.0021  
+  *len_smart_graveyard_snipe_log                0.1711       0.1720      +0.0009 ±0.0008  
+  *smart_graveyard_snipes_total                 0.1711       0.1720      +0.0009 ±0.0008  
+  *finisher_resolved_total                      0.2794       0.2784      -0.0010 ±0.0009  
+   spawn_tokens_created_total                   1.4535       1.4513      -0.0022 ±0.0023  
+   len_smart_counter_log                        0.0943       0.0937      -0.0006 ±0.0006  
+   smart_counters_total                         0.0943       0.0937      -0.0006 ±0.0006  
+   first_finisher_turn__nunca                   0.8336       0.8341      +0.0005 ±0.0005  
+   len_smart_discard_log                        1.0368       1.0385      +0.0017 ±0.0019  
+   smart_discards_total                         1.0368       1.0385      +0.0017 ±0.0019  
+   life                                        38.3939      38.3961      +0.0022 ±0.0024  
+   first_creature_discount_events_total         0.0574       0.0577      +0.0003 ±0.0003  
+   len_smart_enchantment_wipe_log               0.0602       0.0598      -0.0004 ±0.0005  
+   smart_enchantment_wipes_total                0.0602       0.0598      -0.0004 ±0.0005  
+
+[T1_sem_geradores - antes] N=10000 | partidas com resultado IDENTICO ao da base: 9612 (96.1%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T2                  0.0397       0.0393      -0.0004 ±0.0004  
+  *commander_cast_turn__ate_T3                  0.2180       0.2195      +0.0015 ±0.0008  
+  *commander_cast_turn__ate_T4                  0.6046       0.6056      +0.0010 ±0.0007  
+   commander_cast_turn__ate_T5                  0.8591       0.8594      +0.0003 ±0.0005  
+   commander_cast_turn__ate_T6                  0.9142       0.9143      +0.0001 ±0.0004  
+   commander_cast_turn__nunca                   0.0340       0.0338      -0.0002 ±0.0003  
+  *tapped_land_first_plays_total                0.0785       0.1003      +0.0218 ±0.0029  
+  *tapped_land_skipped_for_play_total           0.0612       0.0045      -0.0567 ±0.0059  
+   len_battlefield                             11.1867      11.1887      +0.0020 ±0.0072  
+   len_hand                                     2.3500       2.3500      +0.0000 ±0.0031  
+  *finisher_resolved_total                      0.2794       0.2778      -0.0016 ±0.0013  
+  *len_smart_graveyard_snipe_log                0.1711       0.1723      +0.0012 ±0.0011  
+  *smart_graveyard_snipes_total                 0.1711       0.1723      +0.0012 ±0.0011  
+  *ruins_oran_rief_counters_total               0.4764       0.4792      +0.0028 ±0.0025  
+  *len_smart_counter_log                        0.0943       0.0935      -0.0008 ±0.0007  
+  *smart_counters_total                         0.0943       0.0935      -0.0008 ±0.0007  
+   len_smart_enchantment_wipe_log               0.0602       0.0597      -0.0005 ±0.0005  
+   smart_enchantment_wipes_total                0.0602       0.0597      -0.0005 ±0.0005  
+   glaring_fleshraker_damage_total              1.0253       1.0222      -0.0031 ±0.0033  
+   first_finisher_turn__nunca                   0.8336       0.8342      +0.0006 ±0.0007  
+   flash_online_turns                           1.1819       1.1800      -0.0019 ±0.0022  
+   life                                        38.3939      38.3963      +0.0024 ±0.0031  
+   spell_token_copies_total                     1.2460       1.2479      +0.0019 ±0.0025  
+   len_smart_artifact_wipe_log                  0.2520       0.2528      +0.0008 ±0.0011  
+
+[T1_todos_1drops - antes] N=10000 | partidas com resultado IDENTICO ao da base: 9971 (99.7%)
+   campo                                          base     variante dif. pareada (IC95%)
+  *commander_cast_turn__ate_T3                  0.2180       0.2186      +0.0006 ±0.0006  
+   commander_cast_turn__ate_T4                  0.6046       0.6045      -0.0001 ±0.0003  
+  *tapped_land_first_plays_total                0.0785       0.0773      -0.0012 ±0.0007  
+  *tapped_land_skipped_for_play_total           0.0612       0.0652      +0.0040 ±0.0015  
+   len_battlefield                             11.1867      11.1869      +0.0002 ±0.0027  
+   len_hand                                     2.3500       2.3488      -0.0012 ±0.0012  
+   graveyard_wipe_used                          0.3355       0.3359      +0.0004 ±0.0005  
+   len_smart_graveyard_wipe_log                 0.3355       0.3359      +0.0004 ±0.0005  
+   smart_graveyard_wipes_total                  0.3355       0.3359      +0.0004 ±0.0005  
+   commander_cast_count                         1.3678       1.3682      +0.0004 ±0.0006  
+   ulalek_cc_payments_risky                     0.0409       0.0407      -0.0002 ±0.0003  
+   manifest_tokens_created_total                0.0495       0.0501      +0.0006 ±0.0009  
+   interaction_spells_cast_total                1.9144       1.9148      +0.0004 ±0.0007  
+   tutors_used_total                            0.4172       0.4176      +0.0004 ±0.0007  
+   ulalek_cc_declined_but_had_true_c            0.5912       0.5907      -0.0005 ±0.0009  
+   all_is_dust_cast                             0.0545       0.0544      -0.0001 ±0.0002  
+   colorless_creature_entered_this_turn         0.6003       0.6005      +0.0002 ±0.0004  
+   first_creature_discount_events_total         0.0574       0.0576      +0.0002 ±0.0004  
+   flash_online_turns                           1.1819       1.1820      +0.0001 ±0.0002  
+   lands_played_this_turn                       0.4514       0.4516      +0.0002 ±0.0004  

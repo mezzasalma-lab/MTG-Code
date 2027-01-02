@@ -1,0 +1,23 @@
+xz -t e sinais conferidos: 132 ok, 0 falhas ate aqui
+IGUAL   | resumos/ab_N2000_padrao.txt
+IGUAL   | resumos/ab_N2000_resiliencia.txt
+IGUAL   | resumos/ab_N2000_playtester.txt
+IGUAL   | resumos/resumo_compacto_N2000.txt
+IGUAL   | resumos/tabela_leiame_N2000.md
+IGUAL   | resumos/uso_sanctum_N2000.txt
+IGUAL   | resumos/ab_N10000_padrao.txt
+IGUAL   | resumos/ab_N10000_resiliencia.txt
+IGUAL   | resumos/resumo_compacto_N10000.txt
+IGUAL   | resumos/tabela_leiame_N10000.md
+IGUAL   | resumos/uso_sanctum_N10000.txt
+IGUAL   | resumos/variantes_diferem_jogo_N2000.txt
+IGUAL   | resumos/variantes_diferem_jogo_N10000.txt
+IGUAL   | resumos/saldo_indicadores.txt
+IGUAL   | resumos/tabela_chave_N10000.md
+IGUAL   | resumos/sensibilidades_vs_baxter_N10000.txt
+---
+148 conferencias ok, 0 falhas
+
+real	4m21.294s
+user	4m8.877s
+sys	0m12.042s

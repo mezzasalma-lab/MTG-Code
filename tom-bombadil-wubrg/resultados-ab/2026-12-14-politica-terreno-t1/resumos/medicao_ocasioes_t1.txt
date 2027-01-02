@@ -1,0 +1,4 @@
+{"N": 10000, "partidas_com_terreno_na_mao_no_T1": 9998, "partidas_com_virado_e_desvirado": 7365, "pct_ocasiao": 73.65, "partidas_em_que_a_politica_difere": 2980, "pct_difere": 29.8}
+(novo, antigo): [(('novo joga virado', 'antigo era desvirado'), 2975), (('novo joga desvirado', 'antigo era virado'), 5)]
+o antigo liberava e o novo nao: [((), 2314), (('Hex Parasite',), 434), (('Utopia Sprawl',), 221), (('Hex Parasite', 'Utopia Sprawl'), 11)]
+o novo liberava e o antigo nao: [((), 2975), (('Sol Ring',), 3), (('Sol Ring', 'Strionic Resonator'), 2)]

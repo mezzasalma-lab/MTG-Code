@@ -1,0 +1,84 @@
+== N=2000 sementes+1000000 modo=padrao: partidas que diferem da base (de 2000)
+   chromatic_lantern                     408
+   fellwar_stone                         397
+   mind_stone                            399
+   commander_s_sphere                    410
+   all_fates_scroll                      409
+   bender_s_waterskin                    406
+   lotus_petal                           368
+   talisman_of_impulse                   397
+   talisman_of_unity                     397
+   talisman_of_conviction                397
+   birds_of_paradise                     389
+   ornithopter_of_paradise               396
+   joiner_adept                          543
+   control_blank_artifact                395
+   mind_stone_sem_sac                    398
+   commander_s_sphere_sem_sac            408
+   all_fates_scroll_sem_sac              408
+   par mind_stone x mind_stone_sem_sac: 114 partidas diferem
+   par commander_s_sphere x commander_s_sphere_sem_sac: 327 partidas diferem
+   par all_fates_scroll x all_fates_scroll_sem_sac: 65 partidas diferem
+   par talisman_of_impulse x talisman_of_conviction: 133 partidas diferem
+   par talisman_of_impulse x talisman_of_unity: 113 partidas diferem
+   par talisman_of_unity x talisman_of_conviction: 133 partidas diferem
+   par fellwar_stone x talisman_of_impulse: 255 partidas diferem
+   par birds_of_paradise x ornithopter_of_paradise: 374 partidas diferem
+   par mind_stone x control_blank_artifact: 317 partidas diferem
+== N=2000 sementes+1000000 modo=resiliencia: partidas que diferem da base (de 2000)
+   chromatic_lantern                     342
+   fellwar_stone                         333
+   mind_stone                            334
+   commander_s_sphere                    343
+   all_fates_scroll                      342
+   bender_s_waterskin                    341
+   lotus_petal                           309
+   talisman_of_impulse                   333
+   talisman_of_unity                     333
+   talisman_of_conviction                333
+   birds_of_paradise                     338
+   ornithopter_of_paradise               340
+   joiner_adept                          449
+   control_blank_artifact                334
+   mind_stone_sem_sac                    334
+   commander_s_sphere_sem_sac            342
+   all_fates_scroll_sem_sac              342
+   par mind_stone x mind_stone_sem_sac: 99 partidas diferem
+   par commander_s_sphere x commander_s_sphere_sem_sac: 248 partidas diferem
+   par all_fates_scroll x all_fates_scroll_sem_sac: 34 partidas diferem
+   par talisman_of_impulse x talisman_of_conviction: 131 partidas diferem
+   par talisman_of_impulse x talisman_of_unity: 119 partidas diferem
+   par talisman_of_unity x talisman_of_conviction: 133 partidas diferem
+   par fellwar_stone x talisman_of_impulse: 230 partidas diferem
+   par birds_of_paradise x ornithopter_of_paradise: 319 partidas diferem
+   par mind_stone x control_blank_artifact: 281 partidas diferem
+== N=10000 sementes+3000000 modo=padrao: partidas que diferem da base (de 10000)
+   chromatic_lantern                    2095
+   fellwar_stone                        2041
+   mind_stone                           2061
+   commander_s_sphere                   2116
+   lotus_petal                          1915
+   talisman_of_impulse                  2050
+   talisman_of_conviction               2049
+   birds_of_paradise                    2011
+   ornithopter_of_paradise              2066
+   control_blank_artifact               2045
+   par talisman_of_impulse x talisman_of_conviction: 751 partidas diferem
+   par fellwar_stone x talisman_of_impulse: 1429 partidas diferem
+   par birds_of_paradise x ornithopter_of_paradise: 1966 partidas diferem
+   par mind_stone x control_blank_artifact: 1669 partidas diferem
+== N=10000 sementes+3000000 modo=resiliencia: partidas que diferem da base (de 10000)
+   chromatic_lantern                    1845
+   fellwar_stone                        1806
+   mind_stone                           1823
+   commander_s_sphere                   1856
+   lotus_petal                          1674
+   talisman_of_impulse                  1810
+   talisman_of_conviction               1810
+   birds_of_paradise                    1810
+   ornithopter_of_paradise              1839
+   control_blank_artifact               1811
+   par talisman_of_impulse x talisman_of_conviction: 717 partidas diferem
+   par fellwar_stone x talisman_of_impulse: 1271 partidas diferem
+   par birds_of_paradise x ornithopter_of_paradise: 1732 partidas diferem
+   par mind_stone x control_blank_artifact: 1554 partidas diferem

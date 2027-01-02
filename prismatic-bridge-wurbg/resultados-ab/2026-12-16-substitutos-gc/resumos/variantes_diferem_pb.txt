@@ -1,0 +1,56 @@
+== N=2000 sementes+0 modo=padrao: partidas que diferem da base (de 2000)
+   arcane_denial                         4
+   an_offer_you_can_t_refuse           131
+   negate                                4
+   disallow                            143
+   force_of_negation                   143
+   counterflux                         159
+   pact_of_negation                    193
+   heroic_intervention                 693
+   fellwar_stone                       748
+   control_dead_card                   687
+   force_of_negation_sem_pitch         143
+   mana_drain_sem_bonus_de_mana          0
+   par disallow x force_of_negation_sem_pitch: 0 partidas diferem
+   par counterflux x disallow: 18 partidas diferem
+   par negate x arcane_denial: 0 partidas diferem
+== N=2000 sementes+0 modo=resiliencia: partidas que diferem da base (de 2000)
+   arcane_denial                       312
+   an_offer_you_can_t_refuse           420
+   negate                              236
+   disallow                            332
+   force_of_negation                   404
+   counterflux                         335
+   pact_of_negation                    452
+   heroic_intervention                 320
+   fellwar_stone                       747
+   control_dead_card                   595
+   force_of_negation_sem_pitch         332
+   mana_drain_sem_bonus_de_mana        214
+   par disallow x force_of_negation_sem_pitch: 0 partidas diferem
+   par counterflux x disallow: 5 partidas diferem
+   par negate x arcane_denial: 244 partidas diferem
+== N=10000 sementes+1000000 modo=padrao: partidas que diferem da base (de 10000)
+   arcane_denial                        42
+   an_offer_you_can_t_refuse           619
+   negate                               42
+   force_of_negation                   693
+   pact_of_negation                    928
+   heroic_intervention                3604
+   fellwar_stone                      3895
+   control_dead_card                  3548
+   force_of_negation_sem_pitch         693
+   mana_drain_sem_bonus_de_mana          0
+   par negate x arcane_denial: 0 partidas diferem
+== N=10000 sementes+1000000 modo=resiliencia: partidas que diferem da base (de 10000)
+   arcane_denial                      1509
+   an_offer_you_can_t_refuse          2024
+   negate                             1172
+   force_of_negation                  1884
+   pact_of_negation                   2149
+   heroic_intervention                1546
+   fellwar_stone                      3683
+   control_dead_card                  2899
+   force_of_negation_sem_pitch        1631
+   mana_drain_sem_bonus_de_mana       1082
+   par negate x arcane_denial: 1188 partidas diferem

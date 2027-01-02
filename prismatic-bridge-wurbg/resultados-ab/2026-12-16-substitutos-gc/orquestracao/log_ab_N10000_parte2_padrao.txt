@@ -1,0 +1,2 @@
+   1131s  padrao      heroic_intervention
+   2414s  padrao      mana_drain_sem_bonus_de_mana

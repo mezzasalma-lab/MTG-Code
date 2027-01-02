@@ -1,0 +1,11 @@
+Chance de VER ao menos uma fonte de Empower Jace ate o turno T (7 cartas da mao inicial + T compras; biblioteca de 99; sem mulligan; piso analitico)
+
+  T  cartas   k=10 (atual)  k=11 (+1 fonte)   ganho (pontos)  k=12 (+2)
+  1       8         58.75%           62.46%            3.71     65.87%
+  2       9         63.28%           66.99%            3.71     70.37%
+  3      10         67.36%           71.03%            3.67     74.32%
+  4      11         71.03%           74.61%            3.58     77.78%
+  5      12         74.32%           77.78%            3.46     80.81%
+  6      13         77.27%           80.59%            3.32     83.46%
+  7      14         79.91%           83.07%            3.16     85.77%
+  8      15         82.28%           85.26%            2.99     87.78%

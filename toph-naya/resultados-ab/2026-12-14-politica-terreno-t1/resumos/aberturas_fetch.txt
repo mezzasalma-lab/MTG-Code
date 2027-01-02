@@ -1,0 +1,7 @@
+Toph: 10000 aberturas (mao mantida depois do mulligan, sementes 5000000..5009999); mana de cada terreno medido pelo ensaio a seco do T1
+  com pelo menos 1 terreno na mao:                                   9845 (98.45%)
+  com fetch:                                                         2512 (25.12%)
+  com fetch E outro terreno (a fetch bloqueava a politica):          2439 (24.39%)
+  com fetch + terreno nao-fetch virado + terreno nao-fetch desvirado: 1089 (10.89%)
+  SEM fetch, com terreno virado + desvirado (onde a politica agia):  3706 (37.06%)
+  com terreno nao-fetch virado + desvirado (com ou sem fetch):       4795 (47.95%)

@@ -1,0 +1,371 @@
+{
+ "busca": [
+  {
+   "url": "https://archidekt.com/api/decks/v3/?commanderName=Hei%20Bai%2C%20Forest%20Guardian&orderBy=-viewCount&pageSize=50&page=1",
+   "n": 60,
+   "count": 1000
+  }
+ ],
+ "escolhidos": [
+  {
+   "id": 19890385,
+   "name": "Colorless Five-Color Mono-Color",
+   "updatedAt": "2026-04-30T09:38:11.411289Z",
+   "createdAt": "2026-02-11T22:50:35.201389Z",
+   "viewCount": 6951,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 17250912,
+   "name": "Hei Bingus",
+   "updatedAt": "2025-11-10T04:16:33.548751Z",
+   "createdAt": "2025-11-06T23:15:29.746482Z",
+   "viewCount": 5399,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 20746055,
+   "name": "ATLA Commanders",
+   "updatedAt": "2026-05-01T23:08:31.129786Z",
+   "createdAt": "2026-03-12T02:08:36.960728Z",
+   "viewCount": 5095,
+   "edhBracket": null,
+   "size": 117
+  },
+  {
+   "id": 2236792,
+   "name": "Hei Bai's Shrines",
+   "updatedAt": "2026-12-03T19:24:48.673700Z",
+   "createdAt": "2022-01-07T05:03:57.239456Z",
+   "viewCount": 4027,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17303377,
+   "name": "Hei Bai, the Shriner",
+   "updatedAt": "2026-11-02T14:39:18.677855Z",
+   "createdAt": "2025-11-09T04:32:00.050014Z",
+   "viewCount": 3058,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 6954208,
+   "name": "Domain Expansion",
+   "updatedAt": "2026-07-13T21:31:31.284586Z",
+   "createdAt": "2024-03-07T17:49:15.269401Z",
+   "viewCount": 2393,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 17723203,
+   "name": "Cut-Rate Commander | Hei Bai, Forest Guardian",
+   "updatedAt": "2025-11-28T17:42:52.382240Z",
+   "createdAt": "2025-11-26T00:43:58.354890Z",
+   "viewCount": 2237,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17382605,
+   "name": "Building a Hei Bai, Forest Guardian Commander Deck... Without Shrines? - Hei Bai Shrines",
+   "updatedAt": "2025-11-12T11:56:38.333726Z",
+   "createdAt": "2025-11-12T11:56:36.761406Z",
+   "viewCount": 2073,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 1596462,
+   "name": "Hei Bai Bei",
+   "updatedAt": "2026-12-14T02:37:12.683328Z",
+   "createdAt": "2021-07-06T20:50:26.052770Z",
+   "viewCount": 1786,
+   "edhBracket": 2,
+   "size": 101
+  },
+  {
+   "id": 18601674,
+   "name": "Oh Hei! Ok Bai!",
+   "updatedAt": "2026-03-02T16:09:29.096140Z",
+   "createdAt": "2026-01-01T19:01:14.511409Z",
+   "viewCount": 1732,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17463875,
+   "name": "Panda-monium",
+   "updatedAt": "2026-05-03T06:49:26.794401Z",
+   "createdAt": "2025-11-15T23:19:08.872352Z",
+   "viewCount": 1706,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17251163,
+   "name": "Wheel of shrines - hosted by Hei Bai",
+   "updatedAt": "2026-02-08T02:44:49.168242Z",
+   "createdAt": "2025-11-06T23:28:34.257350Z",
+   "viewCount": 1581,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17481089,
+   "name": "Hei Bai (Avatar Only)",
+   "updatedAt": "2025-11-16T16:45:47.801463Z",
+   "createdAt": "2025-11-16T16:26:27.966553Z",
+   "viewCount": 1514,
+   "edhBracket": 1,
+   "size": 100
+  },
+  {
+   "id": 17077140,
+   "name": "Hei Bai - Legendbeary Shrines",
+   "updatedAt": "2026-11-28T19:01:31.368565Z",
+   "createdAt": "2025-10-30T07:31:09.758473Z",
+   "viewCount": 1489,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17803165,
+   "name": "Hei Bai, Mama!",
+   "updatedAt": "2026-12-13T09:30:17.357927Z",
+   "createdAt": "2025-11-29T13:42:05.898406Z",
+   "viewCount": 1474,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 6255852,
+   "name": "Shrineler's List (Go-Shintai of Life's Origin)",
+   "updatedAt": "2026-07-27T09:39:02.037963Z",
+   "createdAt": "2023-12-29T06:27:55.122378Z",
+   "viewCount": 1381,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17241404,
+   "name": "Hei Bei Shrines",
+   "updatedAt": "2026-09-14T15:57:52.683806Z",
+   "createdAt": "2025-11-06T15:11:03.226400Z",
+   "viewCount": 1355,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 3857309,
+   "name": "Hei Bai, Forest Guardian",
+   "updatedAt": "2026-04-20T23:00:56.995852Z",
+   "createdAt": "2023-01-20T19:12:11.347164Z",
+   "viewCount": 1333,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 18088548,
+   "name": "Hei Bai's 20 Ways to Shrine",
+   "updatedAt": "2025-12-11T07:19:01.973430Z",
+   "createdAt": "2025-12-11T07:09:43.897611Z",
+   "viewCount": 1303,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 7438877,
+   "name": "Hei Bai, Shrines",
+   "updatedAt": "2026-10-10T16:19:12.455622Z",
+   "createdAt": "2024-04-21T16:00:25.264168Z",
+   "viewCount": 1239,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 17500354,
+   "name": "Forest through the Shrines (Hei Bai)",
+   "updatedAt": "2026-02-13T01:28:24.605178Z",
+   "createdAt": "2025-11-17T06:11:45.105966Z",
+   "viewCount": 1211,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 4987545,
+   "name": "Shrines;Gate Legends",
+   "updatedAt": "2026-01-15T09:06:16.348517Z",
+   "createdAt": "2023-07-23T17:56:20.504886Z",
+   "viewCount": 1211,
+   "edhBracket": null,
+   "size": 101
+  },
+  {
+   "id": 2406309,
+   "name": "Hei Bai, watchu doin' ?",
+   "updatedAt": "2026-08-19T19:46:50.177636Z",
+   "createdAt": "2022-02-20T12:52:40.501348Z",
+   "viewCount": 1209,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 2509696,
+   "name": "[B2] 5c Shrines",
+   "updatedAt": "2026-08-29T16:21:19.220412Z",
+   "createdAt": "2022-03-21T10:40:31.098338Z",
+   "viewCount": 1183,
+   "edhBracket": 2,
+   "size": 100
+  },
+  {
+   "id": 22049737,
+   "name": "Rise and Shrine!",
+   "updatedAt": "2026-11-16T02:14:41.526503Z",
+   "createdAt": "2026-04-26T15:07:44.689317Z",
+   "viewCount": 1098,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17382601,
+   "name": "Building a Hei Bai, Forest Guardian Commander Deck... Without Shrines? - Legen.... Wait for It... Chantments!",
+   "updatedAt": "2025-11-12T11:56:14.552892Z",
+   "createdAt": "2025-11-12T11:56:12.831657Z",
+   "viewCount": 1090,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17710451,
+   "name": "Shriney Panda",
+   "updatedAt": "2026-08-12T13:57:12.226802Z",
+   "createdAt": "2025-11-25T14:43:53.766867Z",
+   "viewCount": 1074,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 4381139,
+   "name": "Shriners",
+   "updatedAt": "2025-12-04T14:18:06.034472Z",
+   "createdAt": "2023-04-19T04:10:49.716421Z",
+   "viewCount": 1058,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 17128759,
+   "name": "(3) Shrine Bear",
+   "updatedAt": "2026-12-03T19:27:36.954893Z",
+   "createdAt": "2025-11-01T19:35:30.442558Z",
+   "viewCount": 1040,
+   "edhBracket": null,
+   "size": 117
+  },
+  {
+   "id": 16998795,
+   "name": "Hey, Bye",
+   "updatedAt": "2026-08-12T02:44:35.540479Z",
+   "createdAt": "2025-10-27T03:18:07.985110Z",
+   "viewCount": 1027,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 18730206,
+   "name": "Hei Bai, 6 Shrines",
+   "updatedAt": "2026-12-16T06:45:00.791472Z",
+   "createdAt": "2026-01-06T05:00:43.647830Z",
+   "viewCount": 991,
+   "edhBracket": 3,
+   "size": 101
+  },
+  {
+   "id": 6221370,
+   "name": "Go-Shintai Yourself",
+   "updatedAt": "2026-12-05T10:42:18.987567Z",
+   "createdAt": "2023-12-25T05:20:37.331483Z",
+   "viewCount": 987,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 18679646,
+   "name": "Property Manager",
+   "updatedAt": "2026-12-14T23:08:19.674535Z",
+   "createdAt": "2026-01-04T13:18:16.194068Z",
+   "viewCount": 986,
+   "edhBracket": 2,
+   "size": 105
+  },
+  {
+   "id": 21537989,
+   "name": "Oh My Shrine",
+   "updatedAt": "2026-11-14T18:59:42.614585Z",
+   "createdAt": "2026-04-08T22:03:55.787907Z",
+   "viewCount": 971,
+   "edhBracket": null,
+   "size": 121
+  },
+  {
+   "id": 1897251,
+   "name": "Sanctuary",
+   "updatedAt": "2026-08-28T21:15:00.052034Z",
+   "createdAt": "2021-09-30T22:04:21.998587Z",
+   "viewCount": 935,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 20857553,
+   "name": "Shrine",
+   "updatedAt": "2026-12-15T07:11:43.669917Z",
+   "createdAt": "2026-03-16T03:32:07.029801Z",
+   "viewCount": 929,
+   "edhBracket": 4,
+   "size": 107
+  },
+  {
+   "id": 24544081,
+   "name": "Hei Bai, Youth Pastor",
+   "updatedAt": "2026-09-21T19:27:40.087833Z",
+   "createdAt": "2026-07-21T01:57:45.921124Z",
+   "viewCount": 917,
+   "edhBracket": 4,
+   "size": 100
+  },
+  {
+   "id": 17127814,
+   "name": "Simon Smith and his dancing bear",
+   "updatedAt": "2026-05-22T18:43:23.298828Z",
+   "createdAt": "2025-11-01T18:41:50.586988Z",
+   "viewCount": 900,
+   "edhBracket": null,
+   "size": 100
+  },
+  {
+   "id": 3627378,
+   "name": "Shrine Tribal OP 12/25",
+   "updatedAt": "2025-12-25T02:39:11.084468Z",
+   "createdAt": "2022-12-02T06:46:21.022669Z",
+   "viewCount": 891,
+   "edhBracket": 3,
+   "size": 100
+  },
+  {
+   "id": 18659033,
+   "name": "Lessons learned",
+   "updatedAt": "2026-12-14T18:29:36.611456Z",
+   "createdAt": "2026-01-03T20:00:34.565858Z",
+   "viewCount": 882,
+   "edhBracket": 2,
+   "size": 100
+  }
+ ]
+}

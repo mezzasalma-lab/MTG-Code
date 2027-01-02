@@ -1,0 +1,5 @@
+PROBABILIDADE de ter as pecas ate o turno T (cartas vistas = 7 + T; sem tutor; sem mana/timing)
+T4  (vistas=11): par especifico de 2 cartas =  1.13% | trio especifico =  0.11% | Terra + (Estrid | Folly | Yenna) =  3.09%
+T6  (vistas=13): par especifico de 2 cartas =  1.61% | trio especifico =  0.18% | Terra + (Estrid | Folly | Yenna) =  4.30%
+T8  (vistas=15): par especifico de 2 cartas =  2.16% | trio especifico =  0.29% | Terra + (Estrid | Folly | Yenna) =  5.66%
+T10 (vistas=17): par especifico de 2 cartas =  2.80% | trio especifico =  0.43% | Terra + (Estrid | Folly | Yenna) =  7.17%

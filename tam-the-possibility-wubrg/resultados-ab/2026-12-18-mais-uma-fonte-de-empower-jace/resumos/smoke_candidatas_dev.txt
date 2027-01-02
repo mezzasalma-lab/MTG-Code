@@ -1,0 +1,19 @@
+Fumaca: simulador=/tmp/claude-0/s/116410532163/scratchpad/dev/tam_goldfish_v1.py; N=300 partidas por caso/modo (sementes 1_000_000+i); a carta entra NO LUGAR de 'Oath of Teferi' (SWAPS, SWAP_IN_PLACE)
+Way of the Mentor        {}                               padrao       cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | mentor_triggers: soma=478 partidas>0=36 | empower_events: soma=1182 partidas>0=286
+Way of the Mentor        {}                               resiliencia  cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | mentor_triggers: soma=34 partidas>0=10 | empower_events: soma=815 partidas>0=264
+Way of the Mentor        {}                               playtester   cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | mentor_triggers: soma=353 partidas>0=29 | empower_events: soma=1064 partidas>0=282
+Way of the Mentor        {'FOOD_SACRIFICE_LIFE': True}    padrao       cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | mentor_triggers: soma=460 partidas>0=38 | food_sacrifices: soma=7 partidas>0=7
+Way of the Mentor        {'FOOD_SACRIFICE_LIFE': True}    resiliencia  cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | mentor_triggers: soma=37 partidas>0=13 | food_sacrifices: soma=4 partidas>0=4
+Way of the Mentor        {'FOOD_SACRIFICE_LIFE': True}    playtester   cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | mentor_triggers: soma=359 partidas>0=34 | food_sacrifices: soma=11 partidas>0=10
+Protege's Awakening      {}                               padrao       cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | protege_resolved: soma=110 partidas>0=110
+Protege's Awakening      {}                               resiliencia  cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | protege_resolved: soma=59 partidas>0=59
+Protege's Awakening      {}                               playtester   cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | protege_resolved: soma=105 partidas>0=105
+Jace's Machinations      {}                               padrao       cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | machinations_resolved: soma=112 partidas>0=112
+Jace's Machinations      {}                               resiliencia  cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | machinations_resolved: soma=63 partidas>0=63
+Jace's Machinations      {}                               playtester   cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | machinations_resolved: soma=105 partidas>0=105
+Jace's Machinations      {'MACH_OPP_TURN': True}          padrao       cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | machinations_resolved: soma=92 partidas>0=92 | machinations_cast_in_opp_turn: soma=36 partidas>0=36
+Jace's Machinations      {'MACH_OPP_TURN': True}          resiliencia  cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | machinations_resolved: soma=56 partidas>0=56 | machinations_cast_in_opp_turn: soma=34 partidas>0=34
+Jace's Machinations      {'MACH_OPP_TURN': True}          playtester   cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | machinations_resolved: soma=88 partidas>0=88 | machinations_cast_in_opp_turn: soma=37 partidas>0=37
+Jace, Reality Sculptor   {}                               padrao       cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | jace_rs_plus1_islands: soma=373 partidas>0=64 | jace_rs_minus3: soma=0 partidas>0=0
+Jace, Reality Sculptor   {}                               resiliencia  cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | jace_rs_plus1_islands: soma=74 partidas>0=27 | jace_rs_minus3: soma=85 partidas>0=46
+Jace, Reality Sculptor   {}                               playtester   cartas=99 (carta presente=1) desconhecidas=[] excecoes=0  | jace_rs_plus1_islands: soma=383 partidas>0=64 | jace_rs_minus3: soma=26 partidas>0=17

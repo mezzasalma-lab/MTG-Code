@@ -1,0 +1,17 @@
+Lista vigente: Wizards of the Coast, Commander Brackets Beta Update, 2026-12-14 (2026-12-14), 59 Game Changers; Permanent Fast Mana = 12.
+Mana Drain: Game Changer (Resource Advantage).
+Lista atual da Prismatic Bridge: 4 Game Changers: Farewell (Disruption); Mana Drain (Resource Advantage); Narset, Parter of Veils (Disruption); Rhystic Study (Resource Advantage) | Permanent Fast Mana: 0
+Sem a Mana Drain: 3 Game Changers (Clash admite ate 3), 0 de Permanent Fast Mana.
+
+Arcane Denial                      [contramagicas] -> nao e' Game Changer nem Permanent Fast Mana
+An Offer You Can't Refuse          [contramagicas] -> nao e' Game Changer nem Permanent Fast Mana
+Negate                             [contramagicas] -> nao e' Game Changer nem Permanent Fast Mana
+Disallow                           [contramagicas] -> nao e' Game Changer nem Permanent Fast Mana
+Force of Negation                  [contramagicas] -> nao e' Game Changer nem Permanent Fast Mana
+Counterflux                        [contramagicas] -> nao e' Game Changer nem Permanent Fast Mana
+Pact of Negation                   [contramagicas] -> nao e' Game Changer nem Permanent Fast Mana
+Heroic Intervention                [protecao (hexproof + indestrutivel)] -> nao e' Game Changer nem Permanent Fast Mana
+Fellwar Stone                      [mana] -> nao e' Game Changer nem Permanent Fast Mana
+
+candidatas que sao Game Changer: nenhuma (de 9)
+Control Dead Card: carta sintetica do simulador, nao existe (controle esperado ruim).

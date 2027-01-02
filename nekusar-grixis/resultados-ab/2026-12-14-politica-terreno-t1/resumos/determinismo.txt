@@ -1,0 +1,2 @@
+nekusar-grixis             padrao       N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
+nekusar-grixis             resiliencia  N=1500 sementes divergentes entre 3 hash seeds: 0 [] campos: []
