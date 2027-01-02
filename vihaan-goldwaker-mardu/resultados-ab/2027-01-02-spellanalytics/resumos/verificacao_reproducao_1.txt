@@ -1,0 +1,53 @@
+ok    sha256sum -c SHA256SUMS
+ok    xz -t dados/sim/sim_pre_wip_std.json.xz
+ok    xz -t dados/sim/sim_pre_wip_resil.json.xz
+ok    xz -t dados/sim/sim_atual_std.json.xz
+ok    xz -t dados/sim/sim_atual_resil.json.xz
+ok    xz -t dados/site/b/r500_text.txt.xz
+ok    xz -t dados/site/b/r500_page.html.xz
+ok    xz -t dados/site/b/r500_localstorage.json.xz
+ok    xz -t dados/site/d2/c4_mana_table.txt.xz
+ok    xz -t dados/site/d2/c5_recommendations.txt.xz
+ok    xz -t dados/site/d2/c0_after_test.txt.xz
+ok    xz -t dados/site/d2/c_page.html.xz
+ok    xz -t dados/site/d2/c_log.txt.xz
+ok    xz -t dados/site/d2/c_localstorage.json.xz
+ok    xz -t dados/site/d2/c1_show_all_cards.txt.xz
+ok    xz -t dados/site/d2/c3_show_all_needs.txt.xz
+ok    xz -t dados/site/d3/c4_mana_table.txt.xz
+ok    xz -t dados/site/d3/c5_recommendations.txt.xz
+ok    xz -t dados/site/d3/c0_after_test.txt.xz
+ok    xz -t dados/site/d3/c_page.html.xz
+ok    xz -t dados/site/d3/c_log.txt.xz
+ok    xz -t dados/site/d3/c_localstorage.json.xz
+ok    xz -t dados/site/d3/c1_show_all_cards.txt.xz
+ok    xz -t dados/site/d3/c3_show_all_needs.txt.xz
+ok    xz -t dados/site/d1/c4_mana_table.txt.xz
+ok    xz -t dados/site/d1/c5_recommendations.txt.xz
+ok    xz -t dados/site/d1/c0_after_test.txt.xz
+ok    xz -t dados/site/d1/c_page.html.xz
+ok    xz -t dados/site/d1/c_log.txt.xz
+ok    xz -t dados/site/d1/c_localstorage.json.xz
+ok    xz -t dados/site/d1/c1_show_all_cards.txt.xz
+ok    xz -t dados/site/d1/c3_show_all_needs.txt.xz
+ok    xz -t dados/site/c/c4_mana_table.txt.xz
+ok    xz -t dados/site/c/c5_recommendations.txt.xz
+ok    xz -t dados/site/c/c0_after_test.txt.xz
+ok    xz -t dados/site/c/c_page.html.xz
+ok    xz -t dados/site/c/c_log.txt.xz
+ok    xz -t dados/site/c/c_localstorage.json.xz
+ok    xz -t dados/site/c/c1_show_all_cards.txt.xz
+ok    xz -t dados/site/c/c3_show_all_needs.txt.xz
+ok    cmp resumos/site_extrai.txt
+ok    cmp resumos/sim_resumo_atual.txt
+ok    cmp resumos/sim_resumo_pre_wip.txt
+ok    cmp resumos/pareado_std.txt
+ok    cmp resumos/pareado_resil.txt
+ok    cmp resumos/extra_cmd.txt
+ok    cmp resumos/fontes_cor.txt
+ok    cmp resumos/controle_cor.txt
+ok    re-simulacao atual std == bruto arquivado
+ok    re-simulacao atual resil == bruto arquivado
+ok    re-simulacao pre_wip std == bruto arquivado
+ok    re-simulacao pre_wip resil == bruto arquivado
+conferencias ok: 52 | falhas: 0

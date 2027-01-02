@@ -1,0 +1,4 @@
+ok atual std 10000 12 8.2s /tmp/claude-0/s/116410532163/scratchpad/sim_out/sim_atual_std.json.xz
+ok atual resil 10000 12 6.0s /tmp/claude-0/s/116410532163/scratchpad/sim_out/sim_atual_resil.json.xz
+ok pre_wip std 10000 12 8.4s /tmp/claude-0/s/116410532163/scratchpad/sim_out/sim_pre_wip_std.json.xz
+ok pre_wip resil 10000 12 6.7s /tmp/claude-0/s/116410532163/scratchpad/sim_out/sim_pre_wip_resil.json.xz

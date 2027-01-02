@@ -1,0 +1,23 @@
+Pareado por semente: pre_wip (A) -> atual (B) | modo resil | N=10000 | partidas que diferem em algum contador: ver coluna
+| metrica (B - A) | diferenca ±IC95% (* = alem do IC) | partidas em que a metrica difere |
+|---|---|---|
+| comandante conjurado ate o T2 (pontos) | +0.16 ±0.08 pts * | 16 |
+| comandante conjurado ate o T3 (pontos) | +0.58 ±0.15 pts * | 58 |
+| comandante conjurado ate o T4 (pontos) | +0.02 ±0.06 pts   | 8 |
+| comandante conjurado ate o T5 (pontos) | +0.00 ±0.03 pts   | 2 |
+| comandante conjurado ate o T6 (pontos) | +0.00 ±0.03 pts   | 2 |
+| mana gasta no T1 | -0.02 ±0.00 * | 262 |
+| mana gasta no T2 | +0.01 ±0.00 * | 222 |
+| mana gasta no T3 | +0.01 ±0.00 * | 74 |
+| mana gasta no T4 | +0.00 ±0.00   | 80 |
+| mana gasta no T5 | +0.00 ±0.00 * | 76 |
+| mana gasta no T6 | +0.00 ±0.01   | 73 |
+| terreno jogado no T1 (pontos) | +0.00 ±0.00 pts   | 0 |
+| terreno jogado no T2 (pontos) | +0.00 ±0.00 pts   | 0 |
+| terreno jogado no T3 (pontos) | +0.00 ±0.00 pts   | 0 |
+| terreno jogado no T4 (pontos) | -0.01 ±0.03 pts   | 3 |
+| terrenos em campo no fim do T3 | +0.00 ±0.00   | 0 |
+| magias conjuradas ate o T4 | +0.00 ±0.00   | 64 |
+| conjuracoes com cor inviavel ate o T5 (diagnostico) | -0.01 ±0.00 * | 139 |
+| Revel in Riches ate o T12 (pontos) | +0.04 ±0.04 pts * | 4 |
+| respostas conjuradas (partida toda) | +0.00 ±0.00   | 52 |

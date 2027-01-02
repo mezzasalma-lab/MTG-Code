@@ -1,0 +1,2 @@
+atual | std: 1a conjuracao (cor ignorada) = 3.07 turnos (n=9995); 1o turno viavel COM cor e mana>=3 = 4.12 (n=9973; 27 partidas nunca, ate o T12)
+atual | resil: 1a conjuracao (cor ignorada) = 3.20 turnos (n=9990); 1o turno viavel COM cor e mana>=3 = 4.14 (n=9957; 43 partidas nunca, ate o T12)

@@ -1,0 +1,4 @@
+atual std N=3000 turnos=12: partidas diferentes entre harness e arquivo limpo = 0
+atual resil N=3000 turnos=12: partidas diferentes entre harness e arquivo limpo = 0
+pre_wip std N=3000 turnos=12: partidas diferentes entre harness e arquivo limpo = 0
+pre_wip resil N=3000 turnos=12: partidas diferentes entre harness e arquivo limpo = 0

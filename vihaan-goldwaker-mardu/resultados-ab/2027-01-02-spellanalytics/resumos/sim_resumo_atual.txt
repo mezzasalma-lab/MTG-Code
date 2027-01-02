@@ -1,0 +1,76 @@
+
+## atual | modo std | N=10000 | 12 turnos | sementes 6000000.. | sim_atual_std.json.xz
+
+Mulligans: partidas com >=1 = 43.8% [42.8; 44.8]; media por partida = 0.63 ±0.02; com >=2 = 18.7% [18.0; 19.5]
+Terrenos na mao de abertura (apos o mulligan): 3.13 ±0.02
+
+| Turno | jogos | terrenos em campo | terr. campo+mao | mana disponivel (total c/ Treasure) | mana disponivel (terreno+rocha) | mana gasta | terreno jogado no turno | todos os terrenos ate aqui | comandante em campo no fim do turno | comandante ja conjurado ate aqui | magias conjuradas no turno | cartas extra ate aqui |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 10000 | 0.99 ±0.00 | 3.48 ±0.02 | 0.57 ±0.01 | 0.57 ±0.01 | 0.25 ±0.01 | 99.5% [99.3; 99.6] | 99.5% [99.3; 99.6] | 0.0% [0.0; 0.0] | 0.0% [0.0; 0.0] | 0.21 ±0.01 | 0.01 ±0.00 |
+| 2 | 10000 | 1.98 ±0.00 | 3.87 ±0.02 | 2.05 ±0.01 | 2.04 ±0.01 | 1.36 ±0.02 | 98.2% [98.0; 98.5] | 98.1% [97.8; 98.3] | 8.9% [8.3; 9.5] | 8.9% [8.3; 9.5] | 0.68 ±0.01 | 0.13 ±0.01 |
+| 3 | 10000 | 2.91 ±0.01 | 4.22 ±0.02 | 3.20 ±0.01 | 3.14 ±0.01 | 2.98 ±0.02 | 93.2% [92.7; 93.7] | 92.5% [91.9; 93.0] | 93.4% [92.9; 93.9] | 93.4% [92.9; 93.9] | 1.01 ±0.01 | 0.16 ±0.01 |
+| 4 | 10000 | 3.73 ±0.01 | 4.63 ±0.03 | 4.02 ±0.02 | 3.94 ±0.02 | 3.61 ±0.03 | 82.6% [81.8; 83.3] | 79.7% [78.9; 80.4] | 94.8% [94.4; 95.3] | 96.4% [96.0; 96.8] | 1.24 ±0.01 | 0.39 ±0.02 |
+| 5 | 10000 | 4.46 ±0.02 | 5.08 ±0.03 | 5.10 ±0.03 | 4.70 ±0.02 | 5.12 ±0.04 | 71.9% [71.0; 72.8] | 63.3% [62.4; 64.3] | 97.4% [97.1; 97.7] | 97.7% [97.4; 98.0] | 1.59 ±0.01 | 0.73 ±0.02 |
+| 6 | 10000 | 5.12 ±0.02 | 5.62 ±0.03 | 6.24 ±0.04 | 5.41 ±0.02 | 6.33 ±0.05 | 65.9% [64.9; 66.8] | 48.2% [47.3; 49.2] | 98.4% [98.1; 98.6] | 98.5% [98.3; 98.8] | 1.87 ±0.02 | 1.13 ±0.03 |
+| 7 | 9998 | 5.75 ±0.02 | 6.22 ±0.03 | 7.67 ±0.06 | 6.12 ±0.03 | 7.24 ±0.07 | 63.0% [62.1; 64.0] | 35.9% [34.9; 36.8] | 99.0% [98.8; 99.2] | 99.1% [98.9; 99.2] | 2.04 ±0.02 | 1.61 ±0.04 |
+| 8 | 9980 | 6.37 ±0.03 | 6.85 ±0.04 | 9.46 ±0.09 | 6.83 ±0.03 | 7.92 ±0.11 | 61.1% [60.2; 62.1] | 25.9% [25.1; 26.8] | 99.4% [99.2; 99.5] | 99.4% [99.2; 99.5] | 2.20 ±0.03 | 2.22 ±0.05 |
+
+Partidas que chegam ao T8 (base das metricas de consistencia): 9980 de 10000 (as outras terminaram por Revel in Riches)
+Falta de terreno ate o T4 (>=1 turno sem terreno pra jogar): 20.4% [19.6; 21.2]
+Land screw (sem terreno em 2+ dos 5 primeiros turnos): 13.7% [13.1; 14.4]
+Flood (turno 5-8 com 2+ terrenos na mao e 3+ mana sem uso; mana = total com Treasure): 6.6% [6.1; 7.1] | mana = so' terreno+rocha: 5.1% [4.6; 5.5]
+Consistencia (mulligans<=1, sem screw, sem flood): 67.6% [66.7; 68.5]
+Eficiencia (mana gasta / disponivel nos turnos 2-6): razao das somas = 94.1% (disponivel c/ Treasure) | 100.8% (so' terreno+rocha, pode passar de 100% por mana de gatilho) | media por partida (teto 100%) = 89.78 ±0.27
+
+Respostas conjuradas por partida (7 remocoes/wipes + Teferi's Protection; ate o fim da partida simulada): 2.29 ±0.03 | remocao/wipe do proprio contador `removal_cast_total`: 2.05 ±0.03 | Boros Charm a parte: 0.41 ±0.01
+Respostas ate o T8: 1.01 ±0.02
+
+Revel in Riches (10+ Treasures, vence no upkeep): 14.9% [14.2; 15.6] ate o T12; turno medio = 10.64 ±0.07; ate T8: 1.1% [0.9; 1.3]; ate T10: 5.9% [5.5; 6.4]
+
+### Diagnostico de cor (o simulador NAO exige cor; isto so' CONTA as conjuracoes em que a cor nao bateria)
+Conjuracoes de magia (nao-terreno) no total: 225656; com cor inviavel (piso, otimista): 10271 = 4.55%
+Partidas em que o comandante foi conjurado (1a vez ou recasts) numa hora em que R+W+B nao estavam todos nas fontes desvirtuadas: 51.4% [50.4; 52.3] das 9995 que o conjuraram
+Comandante ate o T3: conjurado no simulador (cor ignorada) = 93.4% [92.9; 93.9] | viavel COM cor e mana >= 3 na mesma trajetoria = 47.8% [46.8; 48.8]
+Comandante ate o T4: conjurado no simulador (cor ignorada) = 96.4% [96.0; 96.8] | viavel COM cor e mana >= 3 na mesma trajetoria = 70.4% [69.5; 71.3]
+Comandante ate o T5: conjurado no simulador (cor ignorada) = 97.7% [97.4; 98.0] | viavel COM cor e mana >= 3 na mesma trajetoria = 85.5% [84.8; 86.2]
+Comandante ate o T6: conjurado no simulador (cor ignorada) = 98.5% [98.3; 98.8] | viavel COM cor e mana >= 3 na mesma trajetoria = 92.1% [91.6; 92.7]
+Conjuracoes com cor inviavel, por carta (as 12 maiores): Vihaan, Goldwaker 5135; Lotho, Corrupt Shirriff 548; Grenzo, Havoc Raiser 502; Path to Exile 387; Boros Charm 352; Jan Jansen, Chaos Crafter 270; Phyrexian Reclamation 229; Magda, the Hoardmaster 227; Requisition Raid 222; Gleaming Splendor 206; Smaug the Magnificent 179; Unexpected Windfall 166
+Partidas SEM nenhuma conjuracao de cor inviavel nos turnos 1-5 (analogo otimista da barra Mana base): 41.1% [40.1; 42.1]
+
+## atual | modo resil | N=10000 | 12 turnos | sementes 6000000.. | sim_atual_resil.json.xz
+
+Mulligans: partidas com >=1 = 43.8% [42.8; 44.8]; media por partida = 0.63 ±0.02; com >=2 = 18.7% [18.0; 19.5]
+Terrenos na mao de abertura (apos o mulligan): 3.13 ±0.02
+
+| Turno | jogos | terrenos em campo | terr. campo+mao | mana disponivel (total c/ Treasure) | mana disponivel (terreno+rocha) | mana gasta | terreno jogado no turno | todos os terrenos ate aqui | comandante em campo no fim do turno | comandante ja conjurado ate aqui | magias conjuradas no turno | cartas extra ate aqui |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 10000 | 0.99 ±0.00 | 3.48 ±0.02 | 0.57 ±0.01 | 0.57 ±0.01 | 0.25 ±0.01 | 99.5% [99.3; 99.6] | 99.5% [99.3; 99.6] | 0.0% [0.0; 0.0] | 0.0% [0.0; 0.0] | 0.21 ±0.01 | 0.01 ±0.00 |
+| 2 | 10000 | 1.98 ±0.00 | 3.87 ±0.02 | 2.05 ±0.01 | 2.04 ±0.01 | 1.36 ±0.02 | 98.2% [98.0; 98.5] | 98.1% [97.8; 98.3] | 8.9% [8.3; 9.5] | 8.9% [8.3; 9.5] | 0.68 ±0.01 | 0.13 ±0.01 |
+| 3 | 10000 | 2.91 ±0.01 | 4.22 ±0.02 | 3.20 ±0.01 | 3.14 ±0.01 | 2.98 ±0.02 | 93.2% [92.7; 93.7] | 92.5% [91.9; 93.0] | 88.6% [88.0; 89.2] | 88.6% [88.0; 89.2] | 1.01 ±0.01 | 0.16 ±0.01 |
+| 4 | 10000 | 3.73 ±0.01 | 4.60 ±0.03 | 4.00 ±0.02 | 3.92 ±0.02 | 3.58 ±0.03 | 82.0% [81.3; 82.8] | 79.1% [78.3; 79.9] | 83.4% [82.7; 84.1] | 91.9% [91.4; 92.5] | 1.22 ±0.01 | 0.39 ±0.02 |
+| 5 | 10000 | 4.44 ±0.02 | 5.00 ±0.03 | 5.00 ±0.03 | 4.64 ±0.02 | 4.89 ±0.04 | 70.4% [69.5; 71.3] | 61.7% [60.8; 62.7] | 89.7% [89.1; 90.3] | 95.9% [95.5; 96.3] | 1.45 ±0.01 | 0.65 ±0.02 |
+| 6 | 10000 | 5.06 ±0.02 | 5.46 ±0.03 | 5.94 ±0.03 | 5.30 ±0.02 | 5.77 ±0.05 | 62.1% [61.1; 63.0] | 44.6% [43.6; 45.5] | 90.6% [90.0; 91.1] | 97.5% [97.2; 97.8] | 1.66 ±0.01 | 0.94 ±0.03 |
+| 7 | 10000 | 5.63 ±0.02 | 5.94 ±0.03 | 6.99 ±0.05 | 5.91 ±0.03 | 6.26 ±0.06 | 56.5% [55.5; 57.4] | 30.1% [29.2; 31.0] | 91.5% [90.9; 92.0] | 98.4% [98.1; 98.6] | 1.71 ±0.02 | 1.26 ±0.03 |
+| 8 | 9994 | 6.16 ±0.03 | 6.43 ±0.03 | 8.08 ±0.07 | 6.48 ±0.03 | 6.49 ±0.07 | 52.8% [51.8; 53.8] | 19.4% [18.6; 20.2] | 92.2% [91.7; 92.7] | 98.9% [98.7; 99.1] | 1.71 ±0.02 | 1.58 ±0.04 |
+
+Partidas que chegam ao T8 (base das metricas de consistencia): 9994 de 10000 (as outras terminaram por Revel in Riches)
+Falta de terreno ate o T4 (>=1 turno sem terreno pra jogar): 20.9% [20.1; 21.7]
+Land screw (sem terreno em 2+ dos 5 primeiros turnos): 14.2% [13.5; 14.9]
+Flood (turno 5-8 com 2+ terrenos na mao e 3+ mana sem uso; mana = total com Treasure): 4.1% [3.8; 4.6] | mana = so' terreno+rocha: 3.3% [3.0; 3.7]
+Consistencia (mulligans<=1, sem screw, sem flood): 69.2% [68.3; 70.1]
+Eficiencia (mana gasta / disponivel nos turnos 2-6): razao das somas = 92.0% (disponivel c/ Treasure) | 97.5% (so' terreno+rocha, pode passar de 100% por mana de gatilho) | media por partida (teto 100%) = 88.81 ±0.27
+
+Respostas conjuradas por partida (7 remocoes/wipes + Teferi's Protection; ate o fim da partida simulada): 1.46 ±0.02 | remocao/wipe do proprio contador `removal_cast_total`: 1.31 ±0.02 | Boros Charm a parte: 0.27 ±0.01
+Respostas ate o T8: 0.82 ±0.02
+
+Revel in Riches (10+ Treasures, vence no upkeep): 2.6% [2.3; 2.9] ate o T12; turno medio = 10.48 ±0.17; ate T8: 0.3% [0.2; 0.5]; ate T10: 1.1% [0.9; 1.3]
+
+### Diagnostico de cor (o simulador NAO exige cor; isto so' CONTA as conjuracoes em que a cor nao bateria)
+Conjuracoes de magia (nao-terreno) no total: 166221; com cor inviavel (piso, otimista): 10833 = 6.52%
+Partidas em que o comandante foi conjurado (1a vez ou recasts) numa hora em que R+W+B nao estavam todos nas fontes desvirtuadas: 51.5% [50.5; 52.5] das 9990 que o conjuraram
+Comandante ate o T3: conjurado no simulador (cor ignorada) = 88.6% [88.0; 89.2] | viavel COM cor e mana >= 3 na mesma trajetoria = 47.8% [46.8; 48.8]
+Comandante ate o T4: conjurado no simulador (cor ignorada) = 91.9% [91.4; 92.5] | viavel COM cor e mana >= 3 na mesma trajetoria = 70.2% [69.3; 71.1]
+Comandante ate o T5: conjurado no simulador (cor ignorada) = 95.9% [95.5; 96.3] | viavel COM cor e mana >= 3 na mesma trajetoria = 84.7% [84.0; 85.4]
+Comandante ate o T6: conjurado no simulador (cor ignorada) = 97.5% [97.2; 97.8] | viavel COM cor e mana >= 3 na mesma trajetoria = 91.3% [90.8; 91.9]
+Conjuracoes com cor inviavel, por carta (as 12 maiores): Vihaan, Goldwaker 5396; Lotho, Corrupt Shirriff 559; Grenzo, Havoc Raiser 524; Path to Exile 395; Boros Charm 368; Jan Jansen, Chaos Crafter 289; Magda, the Hoardmaster 232; Phyrexian Reclamation 232; Requisition Raid 222; Gleaming Splendor 212; Smaug the Magnificent 202; Council's Judgment 197
+Partidas SEM nenhuma conjuracao de cor inviavel nos turnos 1-5 (analogo otimista da barra Mana base): 40.9% [40.0; 41.9]

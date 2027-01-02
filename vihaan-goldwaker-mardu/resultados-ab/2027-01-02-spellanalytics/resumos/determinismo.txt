@@ -1,0 +1,6 @@
+Determinismo do harness: atual | resil | N=2000 | 12 turnos | sementes 6.000.000+i | 3 PYTHONHASHSEED (0, 1, 12345) | hash do JSON sem o campo `segundos`
+PYTHONHASHSEED=0  9e0d56e145d845ca
+PYTHONHASHSEED=1  9e0d56e145d845ca
+PYTHONHASHSEED=12345  9e0d56e145d845ca
+IGUAIS
+Comando: PYTHONHASHSEED=<n> python3 -s orquestracao/comparar_site.py atual resil 2000 12 <saida> 6000000 2 (sem -I, porque -I ignora PYTHONHASHSEED)

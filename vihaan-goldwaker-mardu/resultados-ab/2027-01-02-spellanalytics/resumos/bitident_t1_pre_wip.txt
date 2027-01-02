@@ -1,0 +1,2 @@
+modo std   N=5000 | chave DESLIGADA vs pre_wip: 0 partidas diferentes | chave LIGADA (padrao do arquivo) vs pre_wip: 138 partidas diferentes (2.8%)
+modo resil N=5000 | chave DESLIGADA vs pre_wip: 0 partidas diferentes | chave LIGADA (padrao do arquivo) vs pre_wip: 138 partidas diferentes (2.8%)

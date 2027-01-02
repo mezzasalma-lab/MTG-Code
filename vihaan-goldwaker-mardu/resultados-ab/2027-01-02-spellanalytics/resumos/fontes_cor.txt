@@ -1,0 +1,33 @@
+linhas 93, cartas 99 (fora o comandante)
+  Battlefield Forge                          x1  RW
+  Blackcleave Cliffs                         x1  BR
+  Blood Crypt                                x1  BR
+  Bojuka Bog                                 x1  B
+  Brightclimb Pathway // Grimclimb Pathway   x1  BW
+  Caves of Koilos                            x1  BW
+  Clifftop Retreat                           x1  RW
+  Command Beacon                             x1  (so' incolor)
+  Command Tower                              x1  BRW
+  Demolition Field                           x1  (so' incolor)
+  Desolate Mire                              x1  BW
+  Dragonskull Summit                         x1  BR
+  Exotic Orchard                             x1  BRW
+  Fetid Heath                                x1  BW
+  High Market                                x1  (so' incolor)
+  Isolated Chapel                            x1  BW
+  Luxury Suite                               x1  BR
+  Mountain                                   x3  R
+  Path of Ancestry                           x1  BRW
+  Phyrexian Tower                            x1  B
+  Plains                                     x2  W
+  Rogue's Passage                            x1  (so' incolor)
+  Rugged Prairie                             x1  RW
+  Shadowblood Ridge                          x1  BR
+  Spectator Seating                          x1  RW
+  Sulfurous Springs                          x1  BR
+  Swamp                                      x4  B
+  Tainted Peak                               x1  BR
+  Treasure Vault                             x1  (so' incolor)
+terrenos: 35 | fontes por script (oraculo): W 14, B 21, R 17
+fontes pela tabela LAND_COLORS do simulador: W 14, B 21, R 17
+site (secao 'Colors', 'Land sources', nas 4 rodadas com o relatorio c, d1, d2, d3; as 4 iguais): W 15, B 22, R 18  -> diferenca para o script: W +1, B +1, R +1 (causa NAO identificada)

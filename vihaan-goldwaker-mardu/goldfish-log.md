@@ -1,5 +1,7 @@
 # Goldfish Log — Vihaan, Goldwaker
 
+> **O teste do spellanalytics.com comparado com o simulador (2027-01-02):** [`resultados-ab/2027-01-02-spellanalytics/LEIAME.md`](resultados-ab/2027-01-02-spellanalytics/LEIAME.md) — 5 rodadas de 500 partidas da mesma lista no site (vitórias 15% a 23%, média 18,5%) contra 4 lotes de 10.000 partidas do simulador (padrão e resiliência, com e sem a política de terreno do T1 ainda não validada). Terreno, land screw e mulligan batem; o simulador ignora cor de mana (exceto a Mythos) e põe o comandante até o T3 em 93% das partidas contra 62% do site. Nenhuma carta trocada, simulador não alterado; correção de cor fica como candidata, sem a bateria da Regra #10. Brutos `.xz`, scripts, resumos, `SHA256SUMS` e verificação de reprodução na pasta.
+
 > **Anguished Unmaking no lugar da Requisition Raid — simulação + custo real da Raid (13ª rodada), 2026-12-10:** [`resultados-ab/2026-12-10-anguished-unmaking/LEIAME.md`](resultados-ab/2026-12-10-anguished-unmaking/LEIAME.md) — brutos `.json.xz`, código, testes, bit-identidade, regressão, mutação, determinismo, `SHA256SUMS` e `cmp` (Regra #8 do `CLAUDE.md`).
 
 > **O que cada lista do Vihaan pode emprestar da outra (nossa × Olívia/Commander at Home), 2026-12-10:** [`resultados-ab/2026-12-10-trocas-entre-listas/LEIAME.md`](resultados-ab/2026-12-10-trocas-entre-listas/LEIAME.md) — avaliação por oráculo, rulings, motores e Spellbook antes/depois (sem simulação), dados brutos `.json.xz`, scripts, `SHA256SUMS` e conferência por `cmp` (Regra #8 do `CLAUDE.md`).

@@ -1,0 +1,71 @@
+| metrica | b | c | d1 | d2 | d3 | media | min-max |
+|---|---|---|---|---|---|---|---|
+| vitorias | 87 | 87 | 116 | 77 | 95 | 92.40 | 77-116 |
+| vit_pct | 17 | 17 | 23 | 15 | 19 | 18.20 | 15-23 |
+| vit_mais_menos | 3 | 3 | 4 | 3 | 3 | 3.20 | 3-4 |
+| x_fair_share | 0.7 | 0.7 | 0.9 | 0.6 | 0.8 | 0.74 | 0.6-0.9 |
+| turno_vit_medio | 10.7 | 10.7 | 10.5 | 10.0 | 10.5 | 10.48 | 10.0-10.7 |
+| vit_mais_rapida | 7 | 6 | 6 | 6 | 7 | 6.40 | 6-7 |
+| mana_base | 45 | 43 | 44 | 47 | 50 | 45.80 | 43-50 |
+| consist | 68 | 64 | 67 | 65 | 67 | 66.20 | 64-68 |
+| eficiencia | 83 | 83 | 82 | 82 | 82 | 82.40 | 82-83 |
+| win_cond | 36 | 35 | 41 | 34 | 37 | 36.60 | 34-41 |
+| interacao | 1.0 | 1.0 | 1.1 | 0.9 | 1.0 | 1.00 | 0.9-1.1 |
+| rota_combate | 32 | 41 | 52 | 34 | 47 | 41.20 | 32-52 |
+| rota_combo_alt | 10 | 7 | 12 | 8 | 1 | 7.60 | 1-12 |
+| rota_outras | 45 | 39 | 52 | 35 | 47 | 43.60 | 35-52 |
+| revel_jogos | 6 | 3 | 8 | 5 | - | 5.50 | 3-8 |
+| jogadores_fora | 1501.0 | 1500.0 | 1502.0 | 1504.0 | 1501.0 | 1501.60 | 1500.0-1504.0 |
+| falta_terreno_T4 | - | 24 | 18 | 19 | 18 | 19.75 | 18-24 |
+| faltas_ate_T6 | - | 0.99 | 0.89 | 0.92 | 0.91 | 0.93 | 0.89-0.99 |
+| land_screw | - | 14 | 12 | 12 | 13 | 12.75 | 12-14 |
+| flood | - | 3 | 4 | 3 | 3 | 3.25 | 3-4 |
+| mull_pct | - | 49 | 48 | 48 | 46 | 47.75 | 46-49 |
+| mull_por_jogo | - | 0.85 | 0.84 | 0.87 | 0.83 | 0.85 | 0.83-0.87 |
+| cmd_1a_conj_turno | - | 3.8 | 3.9 | 3.8 | 3.8 | 3.82 | 3.8-3.9 |
+| cmd_removido_pct | - | 62 | 60 | 61 | 65 | 62.00 | 60-65 |
+| cmd_removido_vezes | - | 1.05 | 0.99 | 0.96 | 1.07 | 1.02 | 0.96-1.07 |
+| cmd_salvo_pct | - | 4 | 4 | 4 | 3 | 3.75 | 3-4 |
+| cor_faltando_T5 | - | 52 | 51 | 49 | 49 | 50.25 | 49-52 |
+| cor_faltando_W | - | 36 | 38 | 36 | 33 | 35.75 | 33-38 |
+| cor_faltando_R | - | 36 | 36 | 33 | 30 | 33.75 | 30-36 |
+| cor_faltando_B | - | 29 | 26 | 25 | 29 | 27.25 | 25-29 |
+| terreno_virado_custou | - | 12 | 9 | 8 | 6 | 8.75 | 6-12 |
+| terr_virados_ate_T5 | - | 0.69 | 0.76 | 0.7 | 0.69 | 0.71 | 0.69-0.76 |
+| ramp_T2 | - | 18 | 21 | 22 | 21 | 20.50 | 18-22 |
+| ramp_T3 | - | 23 | 25 | 25 | 25 | 24.50 | 23-25 |
+| ramp_ate_T4 | - | 0.46 | 0.39 | 0.43 | 0.42 | 0.42 | 0.39-0.46 |
+| fontes_W | - | 15 | 15 | 15 | 15 | 15.00 | 15-15 |
+| fontes_B | - | 22 | 22 | 22 | 22 | 22.00 | 22-22 |
+| fontes_R | - | 18 | 18 | 18 | 18 | 18.00 | 18-18 |
+
+Vitorias por rodada (de 500): [87, 87, 116, 77, 95] | media 92.4 (18.5%) | desvio amostral 14.7 jogos (2.9 pontos) | desvio binomial esperado em N=500 com a mesma media: 1.7 pontos
+
+Por turno (media das 4 rodadas com relatorio; entre parenteses min-max):
+| T | terrenos em campo | terrenos campo+mao | todos os terrenos ate aqui | mana que poderia gastar | mana gasta | magias pagas | comandante fora | cor faltando (alguma) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1.00 (1.00-1.00) | 3.48 (3.40-3.50) | 99.75 (99.00-100.00) | 1.00 (1.00-1.00) | 0.10 (0.10-0.10) | 6.00 (6.00-6.00) | 0.00 (0.00-0.00) | 11.8 (11-13) |
+| 2 | 2.00 (2.00-2.00) | 3.80 (3.70-3.90) | 98.50 (98.00-99.00) | 2.18 (2.10-2.20) | 1.00 (1.00-1.00) | 25.75 (25.00-26.00) | 0.75 (0.00-1.00) | 25.2 (24-27) |
+| 3 | 2.90 (2.90-2.90) | 4.17 (4.10-4.20) | 93.50 (92.00-95.00) | 3.27 (3.20-3.30) | 2.82 (2.80-2.90) | 63.75 (63.00-64.00) | 62.25 (60.00-64.00) | 36.5 (35-38) |
+| 4 | 3.77 (3.70-3.80) | 4.55 (4.40-4.70) | 80.50 (76.00-82.00) | 4.17 (4.10-4.20) | 3.40 (3.30-3.50) | 80.75 (80.00-81.00) | 76.75 (75.00-78.00) | 26.2 (24-28) |
+| 5 | 4.50 (4.50-4.50) | 5.00 (4.90-5.10) | 63.25 (60.00-66.00) | 5.15 (5.10-5.20) | 4.45 (4.40-4.50) | 90.50 (90.00-91.00) | 85.75 (85.00-87.00) | 21.0 (21-21) |
+| 6 | 5.10 (5.00-5.20) | 5.47 (5.40-5.50) | 45.75 (42.00-50.00) | 6.05 (6.00-6.10) | 5.53 (5.40-5.60) | 93.50 (93.00-94.00) | 91.00 (90.00-92.00) | 16.2 (15-17) |
+| 7 | 5.62 (5.50-5.70) | 5.95 (5.90-6.00) | 32.50 (30.00-36.00) | 6.85 (6.60-7.00) | 6.30 (6.20-6.50) | 95.25 (95.00-96.00) | 93.75 (93.00-95.00) | n/d |
+| 8 | 6.15 (6.10-6.20) | 6.47 (6.40-6.50) | 22.00 (19.00-25.00) | 7.72 (7.60-7.90) | 7.28 (7.10-7.40) | 96.75 (96.00-97.00) | 96.50 (96.00-97.00) | n/d |
+
+Impacto de carta: cartas na tabela completa por rodada: {'c': 58, 'd1': 63, 'd2': 66, 'd3': 60}
+  Spearman do impacto entre c e d1 (40 cartas em comum): 0.29
+  Spearman do impacto entre c e d2 (40 cartas em comum): 0.28
+  Spearman do impacto entre c e d3 (40 cartas em comum): 0.43
+  Spearman do impacto entre d1 e d2 (40 cartas em comum): 0.32
+  Spearman do impacto entre d1 e d3 (40 cartas em comum): 0.40
+  Spearman do impacto entre d2 e d3 (40 cartas em comum): 0.25
+  cartas cujo impacto troca de sinal entre as 4 rodadas: 27 de 40
+  amplitude media (max-min) do impacto entre as rodadas: 11.2 pontos; banda +- tipica de uma rodada: 10.4 pontos
+  Revel in Riches            [12.0, 9.0, 7.0, 19.0]
+  Mythos of Snapdax          [13.0, 5.0, -1.0, -3.0]
+  Captain Lannery Storm      [-9.0, 6.0, -6.0, 5.0]
+  Lotho, Corrupt Shirriff    [-10.0, -13.0, 4.0, -4.0]
+  Goldspan Dragon            [10.0, 5.0, 11.0, 3.0]
+  Sol Ring                   [8.0, 7.0, 13.0, 13.0]
+  Smothering Tithe           [2.0, 15.0, 3.0, 12.0]

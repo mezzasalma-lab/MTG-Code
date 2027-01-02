@@ -1,0 +1,8 @@
+pips do comandante lidos do cache: ['R', 'W', 'B']
+3 Plains (so' W)                                               pips_ok=False esperado=False ok
+Plains+Swamp+Mountain                                          pips_ok=True  esperado=True  ok
+Command Tower + 2 Plains (1 fonte = 1 pip, condicao de Hall)   pips_ok=False esperado=False ok
+Command Tower + Swamp + Plains                                 pips_ok=True  esperado=True  ok
+3 Swamp                                                        pips_ok=False esperado=False ok
+Exotic Orchard + Plains + Swamp                                pips_ok=True  esperado=True  ok
+CONTROLE: passou

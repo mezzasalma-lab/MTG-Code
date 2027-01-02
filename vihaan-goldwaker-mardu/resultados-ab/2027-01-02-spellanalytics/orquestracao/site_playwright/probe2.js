@@ -1,0 +1,24 @@
+const { chromium } = require('playwright');
+const fs = require('fs');
+const OUT = process.argv[2];
+const TXT = fs.readFileSync(process.argv[3], 'utf8');
+(async () => {
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ viewport: { width: 1400, height: 1000 }, deviceScaleFactor: 1 });
+  const page = await ctx.newPage();
+  const log = [];
+  page.on('console', m => log.push('console:' + m.type() + ':' + m.text().slice(0, 300)));
+  page.on('pageerror', e => log.push('pageerror:' + String(e).slice(0, 300)));
+  await page.goto('https://spellanalytics.com/mydecks.html', { waitUntil: 'networkidle', timeout: 90000 });
+  await page.fill('#mdsText', TXT);
+  await page.getByRole('button', { name: 'Import this deck' }).click();
+  await page.waitForTimeout(8000);
+  console.log('URL after import:', page.url());
+  await page.screenshot({ path: OUT + '/p2_after_import.png', fullPage: false });
+  const vis = await page.evaluate(() => document.body.innerText.slice(0, 3000));
+  fs.writeFileSync(OUT + '/p2_text.txt', vis);
+  const btns = await page.$$eval('button, a', els => els.filter(e => e.offsetParent !== null).map(e => (e.id || '') + '|' + e.textContent.trim().slice(0, 50)).filter(s => s.length > 2));
+  fs.writeFileSync(OUT + '/p2_buttons.txt', btns.join('\n'));
+  fs.writeFileSync(OUT + '/p2_log.txt', log.join('\n'));
+  await browser.close();
+})().catch(e => { console.error('ERR', e.message); process.exit(1); });

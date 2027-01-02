@@ -1,0 +1,1 @@
+21e03156e77c0aa567a8d61d68dc23729066d60c WIP: política do terreno do T1 nos 11 simuladores restantes (NÃO validados; pipelines em execução)
