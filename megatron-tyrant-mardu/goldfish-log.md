@@ -1,5 +1,7 @@
 # Goldfish Log — Megatron, Tyrant
 
+> **Mesa real: "falta de mana, mão cheia e pouco land drop" (2027-01-02) — site spellanalytics (3 × 500 partidas) × simulador (N = 10.000 × 2 modos), hipergeométrica, estrutura da lista e regra de mão; nenhuma carta trocada, simulador não alterado:** [`resultados-ab/2027-01-02-mesa-real-terrenos/LEIAME.md`](resultados-ab/2027-01-02-mesa-real-terrenos/LEIAME.md) — brutos `.json.xz`, resumos, comandos, hashes e verificação
+
 > **Spellbook de 2026-10-28 (todos os decks) — respostas cruas da API e reprodução:** [`resultados-ab/2026-10-28-spellbook/LEIAME.md`](resultados-ab/2026-10-28-spellbook/LEIAME.md)
 
 > **Dados brutos e como reproduzir as tabelas da seção Correção do simulador: London Mulligan e fetch lands (2026-10-03, 2ª rodada):** [`resultados-ab/2026-10-03-mulligan-e-fetches/LEIAME.md`](resultados-ab/2026-10-03-mulligan-e-fetches/LEIAME.md) — brutos `.json.xz` por partida, código antes/depois, resumos, comandos, hashes e verificação de reprodutibilidade (Regra #8 do `CLAUDE.md`).

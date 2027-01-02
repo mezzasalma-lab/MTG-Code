@@ -1,0 +1,43 @@
+ok    SHA256SUMS
+ok    xz -t dados/sim/sim_pre_wip_std.json.xz
+ok    xz -t dados/sim/sim_atual_std_mao_dois_terrenos.json.xz
+ok    xz -t dados/sim/sim_pre_wip_resil.json.xz
+ok    xz -t dados/sim/sim_atual_std_mao_sempre.json.xz
+ok    xz -t dados/sim/sim_atual_std.json.xz
+ok    xz -t dados/sim/sim_atual_resil.json.xz
+ok    xz -t dados/site/m2/c4_mana_table.txt.xz
+ok    xz -t dados/site/m2/progress.txt.xz
+ok    xz -t dados/site/m2/c5_recommendations.txt.xz
+ok    xz -t dados/site/m2/c0_after_test.txt.xz
+ok    xz -t dados/site/m2/c_page.html.xz
+ok    xz -t dados/site/m2/c_log.txt.xz
+ok    xz -t dados/site/m2/c_localstorage.json.xz
+ok    xz -t dados/site/m2/c1_show_all_cards.txt.xz
+ok    xz -t dados/site/m2/c3_show_all_needs.txt.xz
+ok    xz -t dados/site/m1/c4_mana_table.txt.xz
+ok    xz -t dados/site/m1/progress.txt.xz
+ok    xz -t dados/site/m1/c5_recommendations.txt.xz
+ok    xz -t dados/site/m1/c0_after_test.txt.xz
+ok    xz -t dados/site/m1/c_page.html.xz
+ok    xz -t dados/site/m1/c_log.txt.xz
+ok    xz -t dados/site/m1/c_localstorage.json.xz
+ok    xz -t dados/site/m1/c1_show_all_cards.txt.xz
+ok    xz -t dados/site/m1/c3_show_all_needs.txt.xz
+ok    xz -t dados/site/m3/c4_mana_table.txt.xz
+ok    xz -t dados/site/m3/progress.txt.xz
+ok    xz -t dados/site/m3/c5_recommendations.txt.xz
+ok    xz -t dados/site/m3/c0_after_test.txt.xz
+ok    xz -t dados/site/m3/c_page.html.xz
+ok    xz -t dados/site/m3/c_log.txt.xz
+ok    xz -t dados/site/m3/c_localstorage.json.xz
+ok    xz -t dados/site/m3/c1_show_all_cards.txt.xz
+ok    xz -t dados/site/m3/c3_show_all_needs.txt.xz
+ok    cmp comparacao_site_simulador.md
+ok    cmp estrutura_deck.txt
+ok    cmp hiper_e_duas_partidas.txt
+ok    cmp pareado_wip.md
+ok    cmp resumo_sim_padrao_e_resil.md
+ok    cmp resumo_sim_regra_de_mao.md
+ok    cmp site_extrai.txt
+ok    re-simulacao do simulador vivo == bruto sim_atual_std (jogo a jogo)
+resumo: ok=42 falha=0 (temporarios em /tmp/tmp.rtSZg2MEte)

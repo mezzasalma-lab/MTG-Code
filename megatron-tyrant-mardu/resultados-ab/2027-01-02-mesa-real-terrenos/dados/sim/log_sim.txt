@@ -1,0 +1,4 @@
+ok atual std 10000 10 10.1s dados/sim/sim_atual_std.json.xz
+ok atual resil 10000 10 6.4s dados/sim/sim_atual_resil.json.xz
+ok pre_wip std 10000 10 9.4s dados/sim/sim_pre_wip_std.json.xz
+ok pre_wip resil 10000 10 7.2s dados/sim/sim_pre_wip_resil.json.xz

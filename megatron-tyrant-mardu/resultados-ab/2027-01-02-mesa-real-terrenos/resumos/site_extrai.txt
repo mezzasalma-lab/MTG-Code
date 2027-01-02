@@ -1,0 +1,74 @@
+| metrica | m1 | m2 | m3 | media | min-max |
+|---|---|---|---|---|---|
+| vitorias | 49 | 49 | 56 | 51.33 | 49-56 |
+| vit_pct | 10 | 10 | 11 | 10.33 | 10-11 |
+| vit_mais_menos | 3 | 3 | 3 | 3.00 | 3-3 |
+| x_fair_share | 0.4 | 0.4 | 0.4 | 0.40 | 0.4-0.4 |
+| turno_vit_medio | 12.7 | 12.1 | 12.2 | 12.33 | 12.1-12.7 |
+| vit_mais_rapida | 8 | 8 | 8 | 8.00 | 8-8 |
+| mana_base | - | 65 | 67 | 66.00 | 65-67 |
+| consist | 65 | 59 | 66 | 63.33 | 59-66 |
+| eficiencia | 83 | 81 | 81 | 81.67 | 81-83 |
+| win_cond | 24 | 24 | 24 | 24.00 | 24-24 |
+| interacao | 0.9 | 0.9 | 0.9 | 0.90 | 0.9-0.9 |
+| rota_combate | 30 | 28 | 36 | 31.33 | 28-36 |
+| rota_combo_alt | 1 | 4 | - | 2.50 | 1-4 |
+| rota_outras | 18 | 17 | 20 | 18.33 | 17-20 |
+| revel_jogos | - | - | - |  |  |
+| jogadores_fora | 1500.0 | 1500.0 | 1500.0 | 1500.00 | 1500.0-1500.0 |
+| falta_terreno_T4 | 21 | 25 | 21 | 22.33 | 21-25 |
+| faltas_ate_T6 | 0.96 | 1.02 | 0.94 | 0.97 | 0.94-1.02 |
+| land_screw | 14 | 17 | 13 | 14.67 | 13-17 |
+| flood | 5 | 6 | 3 | 4.67 | 3-6 |
+| mull_pct | 47 | 54 | 47 | 49.33 | 47-54 |
+| mull_por_jogo | 0.78 | 0.89 | 0.76 | 0.81 | 0.76-0.89 |
+| cmd_1a_conj_turno | 5.8 | 5.8 | 5.7 | 5.77 | 5.7-5.8 |
+| cmd_removido_pct | 57 | 57 | 55 | 56.33 | 55-57 |
+| cmd_removido_vezes | 0.85 | 0.8 | 0.77 | 0.81 | 0.77-0.85 |
+| cmd_salvo_pct | 3 | 4 | 1 | 2.67 | 1-4 |
+| cor_faltando_T5 | 22 | 23 | 21 | 22.00 | 21-23 |
+| cor_faltando_W | - | - | - |  |  |
+| cor_faltando_R | 15 | 16 | 16 | 15.67 | 15-16 |
+| cor_faltando_B | - | - | - |  |  |
+| terreno_virado_custou | 13 | 16 | 16 | 15.00 | 13-16 |
+| terr_virados_ate_T5 | 1.2 | 1.19 | 1.22 | 1.20 | 1.19-1.22 |
+| ramp_T2 | 54 | 57 | 55 | 55.33 | 54-57 |
+| ramp_T3 | 65 | 67 | 65 | 65.67 | 65-67 |
+| ramp_ate_T4 | 1.06 | 1.08 | 1.01 | 1.05 | 1.01-1.08 |
+| fontes_W | 16 | 16 | 16 | 16.00 | 16-16 |
+| fontes_B | 20 | 20 | 20 | 20.00 | 20-20 |
+| fontes_R | 18 | 18 | 18 | 18.00 | 18-18 |
+| mao_T7 | 4.0 | 4.0 | 4.1 | 4.03 | 4.0-4.1 |
+| magias_por_turno | 1.1 | 1.1 | 1.1 | 1.10 | 1.1-1.1 |
+| custo_medio | 4.32 | 4.32 | 4.32 | 4.32 | 4.32-4.32 |
+| cmd_ate_T6_pct | 70 | 70 | 73 | 71.00 | 70-73 |
+| cmd_custo_mana_T | 5.6 | 5.5 | 5.5 | 5.53 | 5.5-5.6 |
+
+Vitorias por rodada (de 500): [49, 49, 56] | media 51.3 (10.3%) | desvio amostral 4.0 jogos (0.8 pontos) | desvio binomial esperado em N=500 com a mesma media: 1.4 pontos
+
+Por turno (media das 3 rodadas com relatorio; entre parenteses min-max):
+| T | terrenos em campo | terrenos campo+mao | todos os terrenos ate aqui | mana que poderia gastar | mana gasta | magias pagas | comandante fora | cor faltando (alguma) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1.00 (1.00-1.00) | 3.30 (3.20-3.40) | 99.33 (99.00-100.00) | 1.00 (1.00-1.00) | 0.27 (0.20-0.30) | 11.00 (11.00-11.00) | n/d | 4.3 (4-5) |
+| 2 | 2.00 (2.00-2.00) | 3.67 (3.60-3.80) | 98.67 (98.00-99.00) | 2.20 (2.20-2.20) | 1.63 (1.60-1.70) | 32.00 (32.00-32.00) | n/d | 8.3 (8-9) |
+| 3 | 2.93 (2.90-3.00) | 4.10 (4.00-4.20) | 92.67 (91.00-94.00) | 3.60 (3.60-3.60) | 2.90 (2.90-2.90) | 57.67 (57.00-58.00) | n/d | 11.3 (11-12) |
+| 4 | 3.80 (3.80-3.80) | 4.53 (4.50-4.60) | 79.33 (77.00-81.00) | 4.80 (4.80-4.80) | 3.80 (3.80-3.80) | 68.00 (68.00-68.00) | n/d | 12.0 (11-13) |
+| 5 | 4.50 (4.50-4.50) | 5.00 (5.00-5.00) | 62.33 (60.00-64.00) | 5.80 (5.80-5.80) | 4.87 (4.80-4.90) | 75.67 (75.00-76.00) | n/d | 11.0 (11-11) |
+| 6 | 5.17 (5.10-5.20) | 5.50 (5.50-5.50) | 47.33 (45.00-49.00) | 6.43 (6.40-6.50) | 5.53 (5.50-5.60) | 79.33 (79.00-80.00) | n/d | 8.3 (7-9) |
+| 7 | 5.73 (5.70-5.80) | 6.00 (5.90-6.10) | 33.00 (31.00-34.00) | 7.00 (7.00-7.00) | 6.03 (6.00-6.10) | 82.00 (82.00-82.00) | n/d | n/d |
+| 8 | 6.30 (6.30-6.30) | 6.57 (6.50-6.60) | 24.33 (23.00-26.00) | 7.53 (7.50-7.60) | 6.57 (6.50-6.70) | 85.00 (85.00-85.00) | n/d | n/d |
+
+Impacto de carta: cartas na tabela completa por rodada: {'m1': 61, 'm2': 60, 'm3': 57}
+  Spearman do impacto entre m1 e m2 (46 cartas em comum): 0.40
+  Spearman do impacto entre m1 e m3 (46 cartas em comum): 0.43
+  Spearman do impacto entre m2 e m3 (46 cartas em comum): 0.18
+  cartas cujo impacto troca de sinal entre as 3 rodadas: 26 de 46
+  amplitude media (max-min) do impacto entre as rodadas: 7.2 pontos; banda +- tipica de uma rodada: 7.6 pontos
+  Cityscape Leveler          [13.0, -6.0, 4.0]
+  Triplicate Titan           [12.0, 5.0, 14.0]
+  Warstorm Surge             [12.0, 15.0, 8.0]
+  Steel Seraph               [9.0, -2.0, 1.0]
+  Sol Ring                   [-1.0, 2.0, -1.0]
+  Arcane Signet              [8.0, 7.0, -1.0]
+  Mind Stone                 [5.0, 8.0, -1.0]
+  Fellwar Stone              [6.0, -4.0, 6.0]

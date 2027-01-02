@@ -1,0 +1,32 @@
+copias na lista: 100 | nomes nao resolvidos no cache: []
+terrenos (copias): 34 | linhas nao-terreno: 66
+
+terrenos com 'enters tapped' no oraculo (6 copias):
+  - Myriad Landscape x1 | sempre
+  - Nomad Outpost x1 | sempre
+  - Rocky Tar Pit x1 | sempre
+  - Smoldering Marsh x1 | condicional: enters tapped unless you control two or more basic lands
+  - Sunlit Marsh x1 | sempre
+  - Susur Secundi, Void Altar x1 | sempre
+terrenos que entram desvirados mas BUSCAM outro terreno que entra virado (oraculo: 'onto the battlefield tapped'): [('Evolving Wilds', 1), ('Myriad Landscape', 1), ('Terramorphic Expanse', 1)]
+
+Geradores de mana que NAO sao terreno (oraculo tem 'Add {' ou 'add ... mana'), MV, tipo:
+  MV 1  Sol Ring                           Artifact
+  MV 2  Arcane Signet                      Artifact
+  MV 2  Fellwar Stone                      Artifact
+  MV 2  Mind Stone                         Artifact
+  MV 2  Talisman of Conviction             Artifact
+  MV 2  Talisman of Hierarchy              Artifact
+  MV 2  Talisman of Indulgence             Artifact
+  MV 2  Tarrian's Journal                  Legendary Artifact — Book
+  MV 3  Brass's Tunnel-Grinder             Legendary Artifact
+  MV 3  Cursed Mirror                      Artifact
+  MV 5  The Eternity Elevator              Legendary Artifact — Spacecraft
+total: 11 | MV<=2: 8 | MV<=3: 10
+(triagem por regex sobre o oraculo INTEIRO, versos incluidos; leitura a mao em 2027-01-02: Tarrian's Journal e Brass's Tunnel-Grinder so' geram mana no VERSO, depois de virar; rochas reais desde a frente: Sol Ring, Arcane Signet, Fellwar Stone, Mind Stone, 3 Talismans (MV<=2), Cursed Mirror (MV 3), The Eternity Elevator (MV 5))
+
+Curva das 65 magias (sem o comandante): soma MV 281, media 4.323
+distribuicao MV: {1: 7, 2: 12, 3: 16, 4: 4, 5: 8, 6: 5, 7: 1, 8: 4, 9: 6, 11: 1, 12: 1}
+MV>=6: 18 | MV>=8: 12 | MV<=2: 19 | MV 3: 16
+MV>=6: Blightsteel Colossus (12), Metalwork Colossus (11), Blasphemous Act (9), Bygone Colossus (9), Portal to Phyrexia (9), Skitterbeam Battalion (9), Summon: Bahamut (9), Triplicate Titan (9), Cityscape Leveler (8), Decree of Pain (8), Heartless Conscription (8), The Ten Rings (8), Demonic Junker (7), Combustible Gearhulk (6), Nexus of Becoming (6), Noxious Gearhulk (6), Steel Seraph (6), Warstorm Surge (6)
+comandante: custo cheio {3}{R}{W}{B} (MV 6) ou 'More Than Meets the Eye' {1}{R}{W}{B} (4 de mana, entra convertido como Veiculo): oraculo do cache

@@ -1,0 +1,34 @@
+Hipergeometrica pura (99 cartas, 34 terrenos, sem mulligan, sem ramp): P(nenhum land drop perdido ate o Tt) = P(>= t terrenos em 7+t cartas)
+  T1: 97.1%
+  T2: 88.2%
+  T3: 73.7%
+  T4: 56.3%
+  T5: 39.4%
+  T6: 25.4%
+  T7: 15.2%
+  T8: 8.5%
+  (o simulador e o site parecem MELHORES que isso porque o mulligan so' devolve maos ruins; a diferenca e' o efeito do mulligan e do ramp/fetch)
+
+## sim_atual_std (N=10000)
+  ate T4: 0 faltas 80.8% | >=1 falta 19.2% | >=2 faltas 4.0% || nas DUAS partidas (independentes): >=1 em ambas 3.7% | >=2 em ambas 0.16%
+  ate T5: 0 faltas 63.7% | >=1 falta 36.3% | >=2 faltas 12.7% || nas DUAS partidas (independentes): >=1 em ambas 13.2% | >=2 em ambas 1.61%
+  ate T6: 0 faltas 48.7% | >=1 falta 51.3% | >=2 faltas 24.8% || nas DUAS partidas (independentes): >=1 em ambas 26.3% | >=2 em ambas 6.14%
+  ate T8: 0 faltas 26.7% | >=1 falta 73.3% | >=2 faltas 48.4% || nas DUAS partidas (independentes): >=1 em ambas 53.8% | >=2 em ambas 23.38%
+
+## sim_atual_resil (N=10000)
+  ate T4: 0 faltas 80.1% | >=1 falta 19.9% | >=2 faltas 4.0% || nas DUAS partidas (independentes): >=1 em ambas 4.0% | >=2 em ambas 0.16%
+  ate T5: 0 faltas 61.3% | >=1 falta 38.7% | >=2 faltas 13.3% || nas DUAS partidas (independentes): >=1 em ambas 15.0% | >=2 em ambas 1.77%
+  ate T6: 0 faltas 43.6% | >=1 falta 56.4% | >=2 faltas 26.9% || nas DUAS partidas (independentes): >=1 em ambas 31.8% | >=2 em ambas 7.25%
+  ate T8: 0 faltas 19.9% | >=1 falta 80.1% | >=2 faltas 56.2% || nas DUAS partidas (independentes): >=1 em ambas 64.2% | >=2 em ambas 31.61%
+
+## sim_atual_std_mao_dois_terrenos (N=10000)
+  ate T4: 0 faltas 72.3% | >=1 falta 27.7% | >=2 faltas 6.6% || nas DUAS partidas (independentes): >=1 em ambas 7.7% | >=2 em ambas 0.44%
+  ate T5: 0 faltas 54.7% | >=1 falta 45.3% | >=2 faltas 18.6% || nas DUAS partidas (independentes): >=1 em ambas 20.5% | >=2 em ambas 3.47%
+  ate T6: 0 faltas 40.8% | >=1 falta 59.2% | >=2 faltas 32.7% || nas DUAS partidas (independentes): >=1 em ambas 35.0% | >=2 em ambas 10.68%
+  ate T8: 0 faltas 22.0% | >=1 falta 78.0% | >=2 faltas 55.1% || nas DUAS partidas (independentes): >=1 em ambas 60.8% | >=2 em ambas 30.40%
+
+## sim_atual_std_mao_sempre (N=10000)
+  ate T4: 0 faltas 58.2% | >=1 falta 41.8% | >=2 faltas 19.4% || nas DUAS partidas (independentes): >=1 em ambas 17.4% | >=2 em ambas 3.75%
+  ate T5: 0 faltas 43.5% | >=1 falta 56.5% | >=2 faltas 32.3% || nas DUAS partidas (independentes): >=1 em ambas 31.9% | >=2 em ambas 10.43%
+  ate T6: 0 faltas 32.0% | >=1 falta 68.0% | >=2 faltas 45.1% || nas DUAS partidas (independentes): >=1 em ambas 46.3% | >=2 em ambas 20.30%
+  ate T8: 0 faltas 17.3% | >=1 falta 82.7% | >=2 faltas 63.8% || nas DUAS partidas (independentes): >=1 em ambas 68.3% | >=2 em ambas 40.74%
